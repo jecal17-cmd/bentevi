@@ -13,15 +13,18 @@ const COLUMNS := 4
 var title_text := ""
 var caption := ""
 var options: Array = []
-## Imagem opcional acima da grade (ex.: escaninhos_zoom). Sem arquivo, fica só a grade.
+## Imagem opcional (ex.: escaninhos_zoom). Com "cells" (um retângulo por opção, em
+## coordenadas da arte 1920x1080), toca-se direto na imagem; sem arquivo, fica a grade.
 var art_name := ""
+var cells: Array = []
 
 
-func setup(new_title: String, new_caption: String, new_options: Array, new_art: String = "") -> void:
+func setup(new_title: String, new_caption: String, new_options: Array, new_art: String = "", new_cells: Array = []) -> void:
 	title_text = new_title
 	caption = new_caption
 	options = new_options
 	art_name = new_art
+	cells = new_cells
 
 
 func _ready() -> void:
@@ -31,6 +34,12 @@ func _ready() -> void:
 	add_child(v)
 	v.add_child(ThemeFactory.title(title_text))
 	var tex := Art.load_art(art_name) if art_name != "" else null
+	if tex != null and cells.size() == options.size():
+		v.add_child(_art_with_cells(tex))
+		if caption != "":
+			v.add_child(ThemeFactory.label(caption, 0, ThemeFactory.INK_QUIET))
+		_add_back(v)
+		return
 	if tex != null:
 		var image := TextureRect.new()
 		image.texture = tex
@@ -51,9 +60,47 @@ func _ready() -> void:
 		b.add_theme_font_size_override("font_size", 52)
 		b.pressed.connect(chosen.emit.bind(str(option)))
 		grid.add_child(b)
+	_add_back(v)
+
+
+func _add_back(v: VBoxContainer) -> void:
 	var actions := HBoxContainer.new()
 	actions.alignment = BoxContainer.ALIGNMENT_END
 	v.add_child(actions)
 	var back := ThemeFactory.button("Voltar", Vector2(220, 96))
 	back.pressed.connect(closed.emit)
 	actions.add_child(back)
+
+
+## A imagem inteira (16:9) com um botão invisível sobre cada escaninho. Ao tocar,
+## aparece só um contorno creme, como nos objetos da cena.
+func _art_with_cells(tex: Texture2D) -> Control:
+	var area := Control.new()
+	area.custom_minimum_size = Vector2(1280, 720)
+	var image := TextureRect.new()
+	image.texture = tex
+	image.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	image.stretch_mode = TextureRect.STRETCH_SCALE
+	area.add_child(image)
+	var k := 1280.0 / 1920.0
+	var empty := StyleBoxEmpty.new()
+	var ring := StyleBoxFlat.new()
+	ring.bg_color = Color(0, 0, 0, 0)
+	ring.border_color = ThemeFactory.INK
+	ring.set_border_width_all(4)
+	ring.set_corner_radius_all(ThemeFactory.RADIUS)
+	for i in options.size():
+		var r: Rect2 = cells[i]
+		var b := Button.new()
+		b.flat = true
+		b.position = r.position * k
+		b.size = r.size * k
+		b.tooltip_text = str(options[i])
+		for state in ["normal", "disabled"]:
+			b.add_theme_stylebox_override(state, empty)
+		for state in ["hover", "pressed", "focus"]:
+			b.add_theme_stylebox_override(state, ring)
+		b.pressed.connect(chosen.emit.bind(str(options[i])))
+		area.add_child(b)
+	return area

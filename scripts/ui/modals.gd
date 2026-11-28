@@ -112,7 +112,7 @@ func open_clock_set() -> void:
 
 func open_choice(params: Dictionary) -> void:
 	var panel := ChoicePanel.new()
-	panel.setup(params["title"], params.get("caption", ""), params["options"], params.get("art", ""))
+	panel.setup(params["title"], params.get("caption", ""), params["options"], params.get("art", ""), params.get("cells", []))
 	panel.closed.connect(main.close_modal)
 	panel.chosen.connect(func(option):
 		var result: Dictionary = Logic.choose(GameState, params["id"], option)

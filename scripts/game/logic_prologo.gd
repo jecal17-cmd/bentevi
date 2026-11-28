@@ -12,6 +12,11 @@ const CUBBIES := ["XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII"]
 const CUBBY_APITO := "XIV"
 const CUBBY_NAME := "XII"
 const CUBBY_NAME_INDEX := 7
+## Cada escaninho (abertura + plaquinha) na arte escaninhos_zoom, 1920x1080.
+const CUBBY_CELLS := [
+	Rect2(120, 80, 390, 430), Rect2(550, 80, 390, 430), Rect2(988, 80, 390, 430), Rect2(1420, 80, 390, 430),
+	Rect2(120, 530, 390, 440), Rect2(550, 530, 390, 440), Rect2(988, 530, 390, 440), Rect2(1420, 530, 390, 440),
+]
 
 
 static func interact(gs, id: String) -> Dictionary:
@@ -60,8 +65,8 @@ static func interact(gs, id: String) -> Dictionary:
 			if gs.has_flag("apito_pego"):
 				gs.say("Oito nichos vazios. Só poeira e teia agora.")
 				return {}
-			return {"open": "choice", "id": "escaninhos", "title": "Escaninhos da bilheteria", "options": CUBBIES, "art": "escaninhos_zoom",
-				"caption": "Oito escaninhos, cada um com um número romano numa plaquinha de latão, de XI a XVIII. Em qual procurar?"}
+			return {"open": "choice", "id": "escaninhos", "title": "Escaninhos da bilheteria", "options": CUBBIES, "art": "escaninhos_zoom", "cells": CUBBY_CELLS,
+				"caption": "Oito escaninhos, de XI a XVIII. Toque no escaninho onde quer procurar."}
 		"trilhos":
 			if gs.selected_item == "apito":
 				return {"open": "sequence", "id": "apito", "title": "Apito do chefe da estação",

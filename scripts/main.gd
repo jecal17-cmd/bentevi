@@ -226,9 +226,11 @@ func refresh() -> void:
 
 func _art_name() -> String:
 	for v in Hotspots.ART_VARIANTS:
-		if v["view"] == GameState.view and v["era"] == GameState.era and GameState.has_flag(v["flag"]):
-			if Art.load_art(v["art"]) != null:
-				return v["art"]
+		if v["view"] != GameState.view or v["era"] != GameState.era:
+			continue
+		var needed: Array = v.get("flags", [v.get("flag", "")])
+		if needed.all(func(f): return GameState.has_flag(f)) and Art.load_art(v["art"]) != null:
+			return v["art"]
 	return "%s_%d" % [GameState.view, GameState.era]
 
 

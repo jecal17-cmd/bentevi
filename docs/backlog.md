@@ -25,14 +25,18 @@
 
 - [x] Mapa de dependências (cabeçalho de `logic_cap2.gd`).
 - [x] Balança de frascos, herbário com código em latim, receita do chá do esquecimento (0.5.0, arte provisória).
-- [ ] Arte das 3 vistas em 1924 e 1899, zooms e ícones (prompts 16–31 de `docs/prompts-arte-v0.5.0.md`); remedir as áreas de toque.
+- [x] Arte das 3 vistas em 1924 e 1899, zooms e ícones; áreas de toque remedidas (0.5.1).
 
-## Arte pendente da 0.5.0 (prompts enviados)
+## Arte pendente
 
-- [ ] Escaninhos em zoom; mala aberta e gaveta aberta na bilheteria (prompts 1–3).
-- [ ] Espelho de 1899 com a porta aberta e a chave (corrige a arte atual); variantes sem chave, sem recado e com a porta aberta (prompts 7–10).
-- [ ] Salão com velas acesas e com o caixão aberto, no lugar dos efeitos desenhados em código (prompts 11–12).
-- [ ] Ícones: pinça, telegrama, apito, chavinha, chave da porta (prompts 4–6, 14–15); fim do Capítulo 1 (13).
+- [x] Prompts 1–4 e 6–31 de `docs/prompts-arte-v0.5.0.md` (entraram na 0.5.1).
+- [ ] Ícone do telegrama (prompt 5).
+- [ ] Variantes 32–48 de `docs/prompts-arte-v0.5.0-variantes.md` (o código já está pronto; o 43 substitui a imagem atual da porta aberta).
+- [ ] Opcional: ícone do atestado em branco sem texto falso legível.
+
+## Tamanho
+
+- [ ] Antes do Capítulo 3: o APK está em 34,0 MiB (limite 35). Decidir entre Android App Bundle com entrega por capítulo ou WebP 75%.
 
 ## Antes da loja
 

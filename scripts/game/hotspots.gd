@@ -51,43 +51,61 @@ const HOTSPOTS := {
 		{"id": "bilhete_ester", "label": "Recado", "rect": Rect2(780, 600, 140, 70), "shape": "rect", "only": 1924},
 		{"id": "porta", "label": "Porta", "rect": Rect2(1320, 110, 460, 770), "shape": "rect"},
 	],
-	# Capítulo 2: posições provisórias. Remedir sobre a arte quando ela chegar.
+	# Capítulo 2: medido sobre a arte da 0.5.1 (as cenas de 1899 têm o mesmo enquadramento).
 	"balcao": [
-		{"id": "frascos", "label": "Frascos", "rect": Rect2(100, 60, 640, 430), "shape": "rect"},
-		{"id": "balanca", "label": "Balança", "rect": Rect2(800, 240, 460, 420), "shape": "rect"},
-		{"id": "receituario", "label": "Receituário", "rect": Rect2(1320, 470, 360, 200), "shape": "rect"},
-		{"id": "porta_corredor", "label": "Porta", "rect": Rect2(1700, 80, 220, 760), "shape": "rect"},
-		{"id": "nome_balcao", "label": "", "rect": Rect2(300, 700, 300, 80), "shape": "hidden", "only": 1924},
+		{"id": "frascos", "label": "Frascos", "rect": Rect2(0, 20, 620, 600), "shape": "rect"},
+		{"id": "nome_balcao", "label": "", "rect": Rect2(120, 640, 380, 90), "shape": "hidden", "only": 1924},
+		{"id": "balanca", "label": "Balança", "rect": Rect2(630, 320, 450, 400), "shape": "rect"},
+		{"id": "receituario", "label": "Receituário", "rect": Rect2(1030, 650, 470, 230), "shape": "rect"},
+		{"id": "porta_corredor", "label": "Porta", "rect": Rect2(1650, 50, 230, 870), "shape": "rect"},
 	],
 	"herbario": [
-		{"id": "janela", "label": "Janela", "rect": Rect2(60, 80, 300, 520), "shape": "rect"},
-		{"id": "armario", "label": "Armário de gavetinhas", "rect": Rect2(420, 60, 1000, 720), "shape": "rect"},
-		{"id": "herbario_livro", "label": "Herbário", "rect": Rect2(1480, 520, 380, 260), "shape": "rect"},
-		{"id": "nome_herbario", "label": "", "rect": Rect2(700, 120, 140, 80), "shape": "hidden", "only": 1899},
+		{"id": "janela", "label": "Janela", "rect": Rect2(60, 0, 310, 800), "shape": "rect"},
+		{"id": "armario", "label": "Armário de gavetinhas", "rect": Rect2(460, 20, 1460, 880), "shape": "rect"},
+		{"id": "nome_herbario", "label": "", "rect": Rect2(500, 50, 140, 90), "shape": "hidden", "only": 1899},
+		{"id": "herbario_livro", "label": "Herbário", "rect": Rect2(1380, 480, 540, 340), "shape": "rect"},
 	],
 	"laboratorio": [
-		{"id": "escrivaninha", "label": "Escrivaninha", "rect": Rect2(60, 420, 600, 480), "shape": "rect"},
-		{"id": "alambique", "label": "Alambique", "rect": Rect2(1450, 120, 400, 640), "shape": "rect"},
-		{"id": "almofariz", "label": "Almofariz", "rect": Rect2(820, 480, 300, 260), "shape": "rect"},
-		{"id": "receita", "label": "Papel", "rect": Rect2(1160, 600, 240, 120), "shape": "rect", "only": 1924},
-		{"id": "registro", "label": "Livro de registro", "rect": Rect2(1160, 560, 280, 180), "shape": "rect", "only": 1899},
-		{"id": "xicara", "label": "Xícara", "rect": Rect2(1150, 440, 130, 110), "shape": "circle", "only": 1899},
-		{"id": "nome_laboratorio", "label": "", "rect": Rect2(700, 100, 300, 120), "shape": "hidden", "only": 1924},
+		{"id": "escrivaninha", "label": "Escrivaninha", "rect": Rect2(0, 390, 690, 530), "shape": "rect"},
+		{"id": "nome_laboratorio", "label": "", "rect": Rect2(820, 160, 420, 180), "shape": "hidden", "only": 1924},
+		{"id": "alambique", "label": "Alambique", "rect": Rect2(1420, 80, 500, 520), "shape": "rect"},
+		{"id": "almofariz", "label": "Almofariz", "rect": Rect2(780, 380, 200, 220), "shape": "rect"},
+		{"id": "receita", "label": "Papel", "rect": Rect2(1040, 520, 290, 110), "shape": "rect", "only": 1924},
+		{"id": "registro", "label": "Livro de registro", "rect": Rect2(1110, 505, 330, 120), "shape": "rect", "only": 1899},
+		{"id": "xicara", "label": "Xícara", "rect": Rect2(980, 470, 140, 120), "shape": "circle", "only": 1899},
 	],
 }
 
 ## Arte alternativa quando algo muda na cena (ex.: item pego). Vale a primeira da
-## lista cuja marca estiver ativa e cuja imagem existir; sem imagem, fica a arte base.
+## lista cujas marcas (flag, ou todas de flags) estiverem ativas e cuja imagem
+## existir; sem imagem, fica a arte base.
 const ART_VARIANTS := [
 	{"view": "bilheteria", "era": 1924, "flag": "gaveta_aberta", "art": "bilheteria_1924_gaveta_aberta"},
 	{"view": "bilheteria", "era": 1924, "flag": "mala_aberta", "art": "bilheteria_1924_mala_aberta"},
+	{"view": "bilheteria", "era": 1899, "flags": ["chave_pega", "telegrama_pego"], "art": "bilheteria_1899_sem_chave_sem_telegrama"},
+	{"view": "bilheteria", "era": 1899, "flag": "chave_pega", "art": "bilheteria_1899_sem_chave"},
+	{"view": "bilheteria", "era": 1899, "flag": "telegrama_pego", "art": "bilheteria_1899_sem_telegrama"},
+	{"view": "estacao", "era": 1924, "flag": "carruagem_chamada", "art": "estacao_1924_carruagem"},
+	{"view": "estacao", "era": 1899, "flag": "bilhete_pego", "art": "estacao_1899_sem_bilhete"},
 	{"view": "salao", "era": 1924, "flag": "caixao_aberto", "art": "salao_1924_caixao_aberto"},
 	{"view": "salao", "era": 1924, "flag": "velas_acesas", "art": "salao_1924_velas"},
+	# Relógios: as gavetas abrem nesta ordem (cima → meio → pêndulo); cada imagem inclui as anteriores.
+	{"view": "relogios", "era": 1924, "flag": "pendulo_aberto", "art": "relogios_1924_pendulo_aberto"},
+	{"view": "relogios", "era": 1924, "flag": "comoda_aberta", "art": "relogios_1924_comoda_aberta"},
+	{"view": "relogios", "era": 1924, "flag": "fosforos_pegos", "art": "relogios_1924_gaveta_cima"},
+	{"view": "relogios", "era": 1899, "flag": "chave_corda_pega", "art": "relogios_1899_sem_chave"},
+	# A porta só abre depois do aparador (fósforos → luz → foto do espelho → chave de 1899).
 	{"view": "espelho", "era": 1924, "flag": "porta_aberta", "art": "espelho_1924_porta_aberta"},
+	{"view": "espelho", "era": 1924, "flags": ["aparador_aberto", "recado_pego"], "art": "espelho_1924_aparador_sem_recado"},
+	{"view": "espelho", "era": 1924, "flag": "aparador_aberto", "art": "espelho_1924_aparador_aberto"},
 	{"view": "espelho", "era": 1924, "flag": "recado_pego", "art": "espelho_1924_sem_recado"},
 	{"view": "espelho", "era": 1899, "flag": "chave_porta_pega", "art": "espelho_1899_sem_chave"},
-	{"view": "estacao", "era": 1899, "flag": "bilhete_pego", "art": "estacao_1899_sem_bilhete"},
-	{"view": "bilheteria", "era": 1899, "flag": "chave_pega", "art": "bilheteria_1899_sem_chave"},
+	{"view": "balcao", "era": 1924, "flag": "balanca_ok", "art": "balcao_1924_balanca"},
+	{"view": "herbario", "era": 1924, "flag": "armario_aberto", "art": "herbario_1924_aberto"},
+	# Laboratório: a receita é a primeira coisa pega; o pilão só existe depois da escrivaninha.
+	{"view": "laboratorio", "era": 1924, "flag": "pilao_no_lugar", "art": "laboratorio_1924_pilao"},
+	{"view": "laboratorio", "era": 1924, "flag": "escrivaninha_aberta", "art": "laboratorio_1924_escrivaninha"},
+	{"view": "laboratorio", "era": 1924, "flag": "receita_pega", "art": "laboratorio_1924_sem_receita"},
 ]
 
 ## Efeitos desenhados por cima da cena. flag = só com a marca; unless = só sem ela;

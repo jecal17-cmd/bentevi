@@ -32,7 +32,7 @@ static func interact(gs, id: String) -> Dictionary:
 	var past: bool = gs.is_past()
 	match id:
 		"frascos":
-			gs.say("Frascos novos, rótulos caprichados. Augusto conta gotas para um cliente que não vejo." if past
+			gs.say("Frascos novos, rótulos caprichados. Um conta-gotas ainda pinga sobre o balcão." if past
 				else "Fileiras de frascos âmbar. Os rótulos apodreceram. Falta um na prateleira — o escuro, sobre a balança.")
 		"balanca":
 			return _balanca(gs, past)
@@ -47,7 +47,7 @@ static func interact(gs, id: String) -> Dictionary:
 			gs.say("A porta para o corredor. Daqui ouço o pêndulo do salão, que agora anda." if not past
 				else "Fechada. Do outro lado, alguém conta até trinta e um, baixinho.")
 		"janela":
-			gs.say("No jardim de ervas, uma menina de vestido claro corre entre os canteiros." if past
+			gs.say("Por um instante, um vestido claro passa entre os canteiros floridos." if past
 				else "Lá fora, o jardim de ervas virou mato.")
 		"armario":
 			return _armario(gs, past)
@@ -59,10 +59,13 @@ static func interact(gs, id: String) -> Dictionary:
 				gs.set_flag("leu_herbario")
 				gs.add_note("Herbário de 1899: " + herb_pairs_text() + ".")
 				gs.commit()
+			# Com arte: nome popular e, embaixo, o latim, nas áreas vazias das duas páginas.
 			var lines: Array = []
 			for pair in HERBS:
-				lines.append("%s  ·  %s" % [pair[0], pair[1]])
-			return {"open": "zoom", "art": "herbario_livro_1899", "overlay": "paper", "data": {"lines": lines, "columns": 2},
+				lines.append(pair[0])
+				lines.append(pair[1] + ".")
+			return {"open": "zoom", "art": "herbario_livro_1899", "overlay": "paper",
+				"data": {"lines": lines, "columns": 2, "rects": [Rect2(470, 140, 440, 800), Rect2(1010, 140, 400, 800)], "max_size": 44},
 				"caption": "O herbário de Augusto, novo: cada planta seca com o nome popular e o nome em latim."}
 		"escrivaninha":
 			return _escrivaninha(gs, past)
@@ -83,7 +86,8 @@ static func interact(gs, id: String) -> Dictionary:
 				gs.add_note("Livro de registro de Augusto, 14/08/1899: \"Chá para a menina, 7 anos: três colheres rasas. Atestados: 31. Causa: febre.\"")
 				gs.commit()
 			return {"open": "zoom", "art": "registro_zoom_1899", "overlay": "paper",
-				"data": {"lines": ["14 de agosto de 1899", "Chá para a menina, 7 anos:", "três colheres rasas.", "Atestados de óbito: 31.", "Causa: febre."]},
+				"data": {"lines": ["14 de agosto de 1899", "Chá para a menina, 7 anos:", "três colheres rasas.", "Atestados de óbito: 31.", "Causa: febre."],
+					"rects": [Rect2(300, 220, 720, 520)], "max_size": 50},
 				"caption": "Livro de registro, 14 de agosto de 1899: \"Chá para a menina, 7 anos: três colheres rasas. Atestados de óbito: 31. Causa: febre.\""}
 		"xicara":
 			gs.set_flag("passado_resiste")
@@ -103,7 +107,7 @@ static func _balanca(gs, past: bool) -> Dictionary:
 			gs.add_note("Em 1899, o frasco escuro da balança tinha rótulo: \"Xarope de mulungu — 37 gr.\"")
 			gs.commit()
 		return {"open": "zoom", "art": "frasco_zoom_1899", "overlay": "paper",
-			"data": {"lines": ["Xarope de mulungu", "37 gr.", "A. M."]},
+			"data": {"lines": ["Xarope de mulungu", "37 gr.", "A. M."], "rects": [Rect2(800, 520, 320, 220)], "max_size": 46},
 			"caption": "Sobre o prato, o mesmo frasco escuro, com o rótulo novo: \"Xarope de mulungu — 37 gr.\""}
 	if gs.has_flag("balanca_ok"):
 		gs.say("A balança equilibrada. A gavetinha da base está aberta e vazia.")
@@ -156,7 +160,7 @@ static func try_code(gs, code: String) -> bool:
 
 static func _escrivaninha(gs, past: bool) -> Dictionary:
 	if past:
-		gs.say("Augusto escreve sem parar. Ao lado, uma pilha de papéis iguais, já assinados.")
+		gs.say("A tinta ainda está fresca. Sobre a escrivaninha, uma pilha de papéis iguais, já assinados.")
 		return {}
 	if gs.has_flag("escrivaninha_aberta"):
 		gs.say("A gaveta da escrivaninha, vazia. Só o cheiro de tinta.")

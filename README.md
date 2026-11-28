@@ -6,7 +6,13 @@ Protótipo jogável do **prólogo**, do **Capítulo 1** e do **Capítulo 2** de 
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.5)
+## O que tem nesta versão (0.5.1)
+
+- Arte do Nano Banana no Capítulo 2 inteiro (cenas, zooms, fim de capítulo e ícones), nas variantes de cena do prólogo e do Capítulo 1 e nos ícones novos.
+- Escaninhos tocáveis direto na imagem; rótulos e livros escritos sobre o papel pintado.
+- Imagens novas entram como WebP com perda (padrão do projeto); zooms limitados a 1280 px. APK 34,0 MiB.
+
+## Versão 0.5.0
 
 - **Prólogo mais longo** (+4 quebra-cabeças): pinça da câmara escura para tirar um telegrama do fogo de 1899, o sino da matriz que toca um sinal, o escaninho XIV com o apito e o apito nos trilhos que chama a carruagem.
 - **Capítulo 1 mais longo** (+3): cartão da coroa e fechadura de flores do aparador (chavinha da gaveta dos fósforos) e a chave da porta do corredor, tirada da fechadura em 1899.

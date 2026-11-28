@@ -97,7 +97,7 @@ func _draw_canvas(has_art: bool) -> void:
 		"mirror":
 			_draw_mirror(size, has_art)
 		"paper":
-			_draw_paper(size)
+			_draw_paper(size, has_art)
 		"clocks":
 			if has_art:
 				_draw_wall_clocks()
@@ -186,11 +186,15 @@ func _draw_mirror(size: Vector2, has_art: bool) -> void:
 	_canvas.draw_colored_polygon(hem, Color(0.95, 0.93, 0.88, 0.8))
 
 
-## Texto que precisa ser lido (rótulo, livro, herbário) num cartão de papel por cima
-## da arte: a arte dá o clima, o texto fica legível e traduzível.
-func _draw_paper(size: Vector2) -> void:
+## Texto que precisa ser lido (rótulo, livro, herbário). Com arte e "rects" (áreas
+## vazias da imagem, em coordenadas 1920x1080), escreve direto no papel pintado;
+## sem arte, num cartão por cima. O texto fica no código para ser legível e traduzível.
+func _draw_paper(size: Vector2, has_art: bool) -> void:
 	var data: Dictionary = params.get("data", {})
 	var lines: Array = data.get("lines", [])
+	if has_art and data.has("rects"):
+		_draw_on_art(lines, data["rects"], data.get("max_size", 46))
+		return
 	var columns: int = data.get("columns", 1)
 	var rows := ceili(lines.size() / float(columns))
 	var font := ThemeFactory.FONT_ITALIC
@@ -207,6 +211,24 @@ func _draw_paper(size: Vector2) -> void:
 		var pos := Vector2(card.position.x + 20 + c * col_w, card.position.y + 30 + (r + 0.75) * line_h)
 		_canvas.draw_string(font, pos, str(lines[i]), HORIZONTAL_ALIGNMENT_CENTER if columns == 1 else HORIZONTAL_ALIGNMENT_LEFT,
 			col_w, fs, ThemeFactory.INK_DARK)
+
+
+func _draw_on_art(lines: Array, rects: Array, max_size: int) -> void:
+	var k := _art_scale()
+	var per := ceili(lines.size() / float(rects.size()))
+	var ink := Color(0.2, 0.12, 0.07, 0.92)
+	for ri in rects.size():
+		var r: Rect2 = rects[ri]
+		var sub := lines.slice(ri * per, (ri + 1) * per)
+		if sub.is_empty():
+			continue
+		var top := _art_point(r.position)
+		var w := r.size.x * k
+		var line_h := r.size.y * k / sub.size()
+		var fs := int(minf(line_h * 0.72, max_size * k))
+		for i in sub.size():
+			var y := top.y + line_h * (i + 0.5) + fs * 0.35
+			_canvas.draw_string(ThemeFactory.FONT_ITALIC, Vector2(top.x, y), str(sub[i]), HORIZONTAL_ALIGNMENT_CENTER, w, fs, ink)
 
 
 func _draw_clocks(size: Vector2) -> void:
