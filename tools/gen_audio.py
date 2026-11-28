@@ -253,6 +253,49 @@ def sfx_coffin():
 
 # --- Ambientes e música ----------------------------------------------------
 
+def sfx_sino_sinal():
+    # Sino da matriz em 1899: longo, curto, curto, longo (o sinal do telegrama).
+    s = silence(6.5)
+    at = 0.0
+    for kind in "LCCL":
+        if kind == "L":
+            s = place(s, bell(196, 2.2, 1.0), at)
+            at += 1.7
+        else:
+            s = place(s, 0.8 * bell(196, 0.7, 6.0), at)
+            at += 0.55
+    return normalize(s, 0.7)
+
+
+def _apito(d):
+    x = t(d)
+    vib = 1 + 0.004 * np.sin(2 * np.pi * 5.5 * x)
+    tone = sum(np.sin(2 * np.pi * f * vib * x) for f in (523, 659)) / 2
+    air = bandpass(noise(d), 500, 3500) * 0.2
+    return normalize((tone + air) * env(len(x), 0.03, min(0.15, d * 0.4)), 0.55)
+
+
+def sfx_apito_curto():
+    return _apito(0.25)
+
+
+def sfx_apito_longo():
+    return _apito(0.9)
+
+
+def sfx_balanca():
+    s = silence(1.0)
+    s = place(s, 0.6 * bell(1800, 0.5, 9.0), 0.0)
+    s = place(s, 0.4 * bell(2400, 0.4, 12.0), 0.08)
+    return normalize(s, 0.45)
+
+
+def sfx_pilao():
+    d = 1.6
+    s = bandpass(noise(d), 200, 2500) * (0.5 + 0.5 * np.abs(np.sin(2 * np.pi * 2.2 * t(d))))
+    return normalize(s * env(int(SR * d), 0.05, 0.4), 0.45)
+
+
 def amb_1924():
     d = 34
     x = t(d)
@@ -297,8 +340,19 @@ def music_menu():
     return normalize(loopable(s, 2.0), 0.5)
 
 
+NEW_FX = [
+    ("sino_sinal", sfx_sino_sinal), ("apito_curto", sfx_apito_curto), ("apito_longo", sfx_apito_longo),
+    ("balanca", sfx_balanca), ("pilao", sfx_pilao),
+]
+
 if __name__ == "__main__":
-    for name, fn in [
+    import sys
+    # "python3 tools/gen_audio.py novos" gera só os sons da 0.5, sem mexer nos anteriores.
+    if sys.argv[1:] == ["novos"]:
+        for name, fn in NEW_FX:
+            save(name, fn())
+        sys.exit(0)
+    for name, fn in NEW_FX + [
         ("click", sfx_click), ("pickup", sfx_pickup), ("shutter", sfx_shutter),
         ("enter_past", sfx_enter_past), ("leave_past", sfx_leave_past),
         ("lock_open", sfx_lock_open), ("lock_fail", sfx_lock_fail), ("drawer", sfx_drawer),

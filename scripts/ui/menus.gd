@@ -174,7 +174,7 @@ func show_chapter_end() -> void:
 		], "Fim do prólogo", "Nomes dos mineiros encontrados: %d de 31." % names,
 			[["Menu", "title"], ["Seguir para o casarão", "next"]], "carruagem")
 		GameState.play("whistle")
-	else:
+	elif GameState.chapter == 1:
 		Settings.unlock(2)
 		panel.setup([
 			"O fecho cede. A tampa range.",
@@ -182,8 +182,19 @@ func show_chapter_end() -> void:
 			"No meio dela, brilha uma pepita de ouro.",
 			"Atrás de mim, a voz de Dona Ester:",
 			"— Agora a senhora sabe por que todos os relógios param às 3h17.",
-		], "Fim do Capítulo 1", "Capítulo 2 — A Botica: em breve. Nomes dos mineiros encontrados: %d de 31." % names,
-			[["Menu", "title"], ["Jogar o capítulo de novo", "replay"]])
+			"Quando me viro, ela já não está. A porta do corredor ficou aberta. Lá dentro, cheiro de álcool e ervas.",
+		], "Fim do Capítulo 1", "Nomes dos mineiros encontrados: %d de 31." % names,
+			[["Menu", "title"], ["Seguir para a botica", "next"]], "fim_velorio")
+	else:
+		Settings.unlock(3)
+		panel.setup([
+			"O vapor sobe do almofariz. Eu conheço este cheiro.",
+			"Uma xícara pequena. Uma mão de homem. Uma voz calma, perto demais:",
+			"— Beba, menina. Amanhã você não vai lembrar de nada.",
+			"Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto.",
+			"No corredor, alguém pedala uma máquina de costura no escuro.",
+		], "Fim do Capítulo 2", "Capítulo 3 — O Quarto de Costura: em breve. Nomes dos mineiros encontrados: %d de 31." % names,
+			[["Menu", "title"], ["Jogar o capítulo de novo", "replay"]], "fim_botica")
 	panel.chosen.connect(_on_chapter_end_choice)
 	main.open_modal(panel, "chapter_end")
 	Audio.bed("music_menu")
@@ -196,6 +207,6 @@ func _on_chapter_end_choice(id: String) -> void:
 			show_title()
 		"next":
 			main.close_modal()
-			Logic.start_chapter(GameState, 1)
+			Logic.start_chapter(GameState, GameState.chapter + 1)
 		"replay":
-			start_chapter_fresh(1)
+			start_chapter_fresh(GameState.chapter)

@@ -96,6 +96,8 @@ func _draw_canvas(has_art: bool) -> void:
 			_draw_slots(size, has_art)
 		"mirror":
 			_draw_mirror(size, has_art)
+		"paper":
+			_draw_paper(size)
 		"clocks":
 			if has_art:
 				_draw_wall_clocks()
@@ -182,6 +184,29 @@ func _draw_mirror(size: Vector2, has_art: bool) -> void:
 	var hem := PackedVector2Array([Vector2(x0, size.y * 0.8), Vector2(x0 + glass.size.x * 0.2, size.y * 0.8),
 		Vector2(x0 + glass.size.x * 0.26, size.y), Vector2(x0 - glass.size.x * 0.04, size.y)])
 	_canvas.draw_colored_polygon(hem, Color(0.95, 0.93, 0.88, 0.8))
+
+
+## Texto que precisa ser lido (rótulo, livro, herbário) num cartão de papel por cima
+## da arte: a arte dá o clima, o texto fica legível e traduzível.
+func _draw_paper(size: Vector2) -> void:
+	var data: Dictionary = params.get("data", {})
+	var lines: Array = data.get("lines", [])
+	var columns: int = data.get("columns", 1)
+	var rows := ceili(lines.size() / float(columns))
+	var font := ThemeFactory.FONT_ITALIC
+	var fs := 40 if columns == 1 else 34
+	var line_h := fs * 1.35
+	var card := Rect2(Vector2.ZERO, Vector2(size.x * (0.6 if columns == 1 else 0.92), rows * line_h + 60))
+	card.position = (size - card.size) * 0.5
+	_canvas.draw_rect(card, Color(0.94, 0.89, 0.78, 0.94))
+	_canvas.draw_rect(card, Color(0.42, 0.3, 0.18, 0.8), false, 3.0)
+	var col_w := (card.size.x - 40) / columns
+	for i in lines.size():
+		var c := int(i / rows)
+		var r := i % rows
+		var pos := Vector2(card.position.x + 20 + c * col_w, card.position.y + 30 + (r + 0.75) * line_h)
+		_canvas.draw_string(font, pos, str(lines[i]), HORIZONTAL_ALIGNMENT_CENTER if columns == 1 else HORIZONTAL_ALIGNMENT_LEFT,
+			col_w, fs, ThemeFactory.INK_DARK)
 
 
 func _draw_clocks(size: Vector2) -> void:

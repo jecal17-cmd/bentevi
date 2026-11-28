@@ -2,8 +2,16 @@ extends RefCounted
 ## Regras do prólogo — A Estação.
 
 const Hotspots := preload("res://scripts/game/hotspots.gd")
+const Names := preload("res://scripts/game/names.gd")
 
 const LOCK_CODE := "317"
+## O sino da matriz em 1899 e o sinal que chama a carruagem: L = longo, C = curto.
+const BELL_SIGNAL := ["L", "C", "C", "L"]
+const CUBBIES := ["XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII"]
+## Assento 14 no bilhete e 14 no avesso da carta: o escaninho certo.
+const CUBBY_APITO := "XIV"
+const CUBBY_NAME := "XII"
+const CUBBY_NAME_INDEX := 7
 
 
 static func interact(gs, id: String) -> Dictionary:
@@ -34,12 +42,34 @@ static func interact(gs, id: String) -> Dictionary:
 			gs.say("O mesmo retrato, novo. Uma menina de vestido claro olha direto para a câmera." if past
 				else "Um retrato desbotado da família que inaugurou a estação. No canto: 1899.")
 		"fogao":
-			gs.say("O fogão está aceso. Alguém esteve aqui há pouco." if past else "Frio há muitos anos.")
+			return _fogao(gs, past)
 		"igreja":
-			gs.say("O sino toca... e mais uma vez, fora de hora." if past
-				else "A torre da igreja matriz. O sino não toca há anos.")
+			if not past:
+				gs.say("A torre da igreja matriz. O sino não toca há anos.")
+				return {}
+			gs.play("sino_sinal")
+			if not gs.has_flag("ouviu_sino"):
+				gs.set_flag("ouviu_sino")
+				gs.add_note("O sino da matriz, em 1899, tocou fora de hora: longo, curto, curto, longo.")
+				gs.commit()
+			gs.say("Dlém... dlim, dlim... dlém. Longo, curto, curto, longo. O sino toca fora de hora, como um sinal.")
+		"escaninhos":
 			if past:
-				gs.play("chime")
+				gs.say("Os escaninhos estão cheios de cartas, todas lacradas com o mesmo brasão: um M.")
+				return {}
+			if gs.has_flag("apito_pego"):
+				gs.say("Oito nichos vazios. Só poeira e teia agora.")
+				return {}
+			return {"open": "choice", "id": "escaninhos", "title": "Escaninhos da bilheteria", "options": CUBBIES, "art": "escaninhos_zoom",
+				"caption": "Oito escaninhos, cada um com um número romano numa plaquinha de latão, de XI a XVIII. Em qual procurar?"}
+		"trilhos":
+			if gs.selected_item == "apito":
+				return {"open": "sequence", "id": "apito", "title": "Apito do chefe da estação",
+					"caption": "Curto ou longo? O telegrama diz que o apito repete o sino da matriz."}
+			if gs.has_flag("carruagem_chamada"):
+				gs.say("Na curva da estrada, a carruagem espera, com a lanterna acesa.")
+				return {}
+			gs.say("Os trilhos somem no mato. Nenhum trem passa aqui há anos.")
 		"janela":
 			gs.say("Pela janela, a plataforma nova em folha. O relógio anda." if past
 				else "Pela janela, a plataforma. O relógio lá fora parou numa hora estranha.")
@@ -47,6 +77,64 @@ static func interact(gs, id: String) -> Dictionary:
 			gs.say("A bilheteria, recém-pintada. Alguém lá dentro cantarola." if past
 				else "A bilheteria onde deixei minha mala. A porta range com o vento.")
 	return {}
+
+
+static func _fogao(gs, past: bool) -> Dictionary:
+	if not past:
+		if gs.has_flag("telegrama_pego"):
+			gs.say("Frio. Nas cinzas, nada: o telegrama que queimava está comigo.")
+		else:
+			gs.say("Frio há muitos anos. Nas cinzas, um canto de papel: \"...SINAL DE SEMPRE...\"")
+		return {}
+	if gs.has_flag("telegrama_pego"):
+		gs.say("O fogo come o que sobrou da lenha.")
+		return {}
+	if gs.selected_item == "pinca":
+		gs.set_flag("telegrama_pego")
+		gs.remove_item("pinca")
+		gs.add_note("Tirei do fogo de 1899 um telegrama do coronel: o carro do casarão só vem ao sinal; o apito repete o sino da matriz.")
+		gs.play("pickup")
+		gs.say("Com a pinça, puxo o papel das brasas. As bordas ainda fumegam.")
+		gs.add_item("telegrama")
+		gs.commit()
+		return {}
+	gs.play("match")
+	gs.say("No fogo, um telegrama começa a queimar. Quente demais para os dedos.")
+	return {}
+
+
+## Escaninhos: só o XIV guarda o apito; o XII guarda um nome.
+static func choose(gs, option: String) -> Dictionary:
+	if option == CUBBY_APITO and not gs.has_flag("apito_pego"):
+		gs.set_flag("apito_pego")
+		gs.add_note("No escaninho XIV, o do meu assento, estava o apito do chefe da estação.")
+		gs.play("pickup")
+		gs.add_item("apito")
+		gs.commit()
+		return {"close": true}
+	if option == CUBBY_NAME:
+		gs.play("drawer")
+		return Names.find(gs, CUBBY_NAME_INDEX, "No escaninho XII, um envelope sem selo, endereçado a:")
+	gs.play("drawer")
+	gs.say("Escaninho %s: vazio. Só poeira." % option)
+	return {}
+
+
+static func try_sequence(gs, sequence: Array) -> bool:
+	if sequence != BELL_SIGNAL:
+		gs.play("apito_curto")
+		gs.say("O apito ecoa no vale. Nada responde.")
+		return false
+	gs.set_flag("carruagem_chamada")
+	gs.remove_item("apito")
+	gs.add_note("Apitei o sinal do sino. Ao longe, cascos de cavalo: a carruagem do casarão.")
+	gs.play("whistle")
+	if gs.has_flag("gaveta_aberta"):
+		gs.say("Longo, curto, curto, longo. Ao longe, cascos de cavalo.")
+	else:
+		gs.say("Ao longe, cascos de cavalo. A carruagem para na curva... e espera. Ainda há algo trancado na bilheteria.")
+	gs.commit()
+	return true
 
 
 static func _banco(gs, past: bool) -> Dictionary:
@@ -98,10 +186,11 @@ static func try_code(gs, code: String) -> bool:
 		gs.say("O cadeado não cede.")
 		return false
 	gs.set_flag("mala_aberta")
-	gs.add_note("Na mala: a câmera de fole e 3 chapas de vidro.")
+	gs.add_note("Na mala: a câmera de fole, 3 chapas de vidro e a pinça da câmara escura.")
 	gs.play("lock_open")
-	gs.say("A mala abriu. Minha câmera de fole e três chapas de vidro.")
+	gs.say("A mala abriu. Minha câmera de fole, três chapas de vidro e a pinça da câmara escura.")
 	gs.add_item("camera")
+	gs.add_item("pinca")
 	gs.commit()
 	return true
 
@@ -119,15 +208,31 @@ static func stage(gs) -> String:
 		return "chave"
 	if not gs.has_flag("gaveta_aberta"):
 		return "gaveta"
+	if not gs.has_flag("apito_pego"):
+		return "escaninho"
+	if not gs.has_flag("telegrama_pego"):
+		return "telegrama"
+	if not gs.has_flag("ouviu_sino"):
+		return "sino"
+	if not gs.has_flag("carruagem_chamada"):
+		return "apito"
 	return "fim"
+
+
+static func complete(gs) -> bool:
+	return gs.has_flag("bilhete_pego") and gs.has_flag("gaveta_aberta") and gs.has_flag("carruagem_chamada")
 
 
 ## Estado de quem terminou o prólogo (usado ao começar o Capítulo 1 pelo menu).
 static func apply_completed(gs) -> void:
-	for flag in ["mala_aberta", "viu_relogio", "bilhete_pego", "chave_pega", "gaveta_aberta", "entrou_no_passado", "prologo_completo"]:
+	for flag in ["mala_aberta", "viu_relogio", "bilhete_pego", "chave_pega", "gaveta_aberta", "entrou_no_passado",
+			"apito_pego", "telegrama_pego", "ouviu_sino", "carruagem_chamada", "prologo_completo"]:
 		gs.set_flag(flag)
-	for item in ["camera", "bilhete", "carta"]:
-		gs.add_item(item, false)
-	gs.remove_item("chave")
+	gs.add_item("camera", false)
+	gs.add_item("bilhete", false)
+	# Só a câmera e o bilhete seguem viagem; o resto fica registrado no caderno.
+	for item in ["chave", "pinca", "apito", "telegrama", "carta"]:
+		gs.remove_item(item)
 	gs.add_note("Bilhete de 1899 com o meu nome: Lúcia Vaz, 7 anos.")
 	gs.add_note("Carta bordada em linha amarela: \"O bem-te-vi viu. Volte para casa. — C.\"")
+	gs.add_note("Tirei do fogo de 1899 um telegrama do coronel: o carro do casarão só vem ao sinal; o apito repete o sino da matriz.")

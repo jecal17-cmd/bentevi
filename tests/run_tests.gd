@@ -18,6 +18,7 @@ func _init() -> void:
 	test_names()
 	test_hints()
 	test_chapter1_walkthrough()
+	test_chapter2_walkthrough()
 	test_save_roundtrip()
 	test_content()
 	print("%d testes ok, %d falhas" % [passed, failures])
@@ -58,6 +59,33 @@ func test_prologue_walkthrough() -> void:
 	Logic.select_item(gs, "chave")
 	Logic.interact(gs, "gaveta")
 	check(gs.has_item("carta") and not gs.has_item("chave"), "chave abre a gaveta e é gasta")
+	check(not Logic.chapter_complete(gs), "sem chamar a carruagem, o prólogo não termina")
+	check(Logic.stage(gs) == "escaninho", "próxima etapa: escaninho")
+
+	gs.view = "bilheteria"
+	var esc: Dictionary = Logic.interact(gs, "escaninhos")
+	check(esc.get("open") == "choice" and esc["options"].size() == 8, "escaninhos abrem a grade de 8")
+	check(Logic.choose(gs, "escaninhos", "XI").is_empty(), "escaninho errado: vazio")
+	check(Logic.choose(gs, "escaninhos", "XII").get("open") == "name", "escaninho XII guarda um nome")
+	check(not Logic.choose(gs, "escaninhos", "XIV").is_empty() and gs.has_item("apito"), "escaninho XIV dá o apito")
+
+	Logic.enter_photo(gs, "bilheteria")
+	Logic.interact(gs, "fogao")
+	check(not gs.has_flag("telegrama_pego"), "sem a pinça, o telegrama queima")
+	Logic.select_item(gs, "pinca")
+	Logic.interact(gs, "fogao")
+	check(gs.has_item("telegrama") and not gs.has_item("pinca"), "pinça tira o telegrama do fogo de 1899")
+	Logic.leave_photo(gs)
+	Logic.enter_photo(gs, "estacao")
+	Logic.interact(gs, "igreja")
+	check(gs.has_flag("ouviu_sino"), "ouve o sino de 1899")
+	Logic.leave_photo(gs)
+
+	check(Logic.interact(gs, "trilhos").is_empty(), "sem o apito na mão, trilhos são só cenário")
+	Logic.select_item(gs, "apito")
+	check(Logic.interact(gs, "trilhos").get("open") == "sequence", "apito nos trilhos abre a sequência")
+	check(not Logic.try_sequence(gs, "apito", ["C", "L", "L", "C"]), "sinal errado não chama")
+	check(Logic.try_sequence(gs, "apito", ["L", "C", "C", "L"]), "longo, curto, curto, longo chama a carruagem")
 	check(Logic.chapter_complete(gs), "prólogo completo")
 	gs.free()
 
@@ -111,7 +139,7 @@ func test_chapter1_walkthrough() -> void:
 	var gs = fresh()
 	Logic.start_chapter(gs, 1)
 	check(gs.chapter == 1 and gs.view == "salao" and gs.plates == 3, "capítulo 1 começa no salão com 3 chapas")
-	check(gs.has_item("camera") and gs.has_item("carta") and not gs.has_item("chave"), "leva os itens do prólogo")
+	check(gs.has_item("camera") and gs.has_item("bilhete") and not gs.has_item("chave") and gs.inventory.size() == 2, "leva só a câmera e o bilhete")
 	check(Logic.stage(gs) == "c1_coroa", "primeira etapa: coroa")
 
 	var coroa: Dictionary = Logic.interact(gs, "coroa")
@@ -122,7 +150,16 @@ func test_chapter1_walkthrough() -> void:
 
 	gs.view = "relogios"
 	Logic.interact(gs, "gaveta_cima")
-	check(gs.has_item("fosforos"), "fósforos na gaveta de cima")
+	check(not gs.has_item("fosforos"), "gaveta de cima trancada sem a chavinha")
+	gs.view = "espelho"
+	var flowers: Dictionary = Logic.interact(gs, "aparador")
+	check(flowers.get("open") == "lock" and flowers.get("symbols", []).size() == 6, "aparador tem fechadura de flores")
+	check(not Logic.try_code(gs, "aparador", "Rosa-Cravo-Lírio"), "flores fora da ordem da fita não abrem")
+	check(Logic.try_code(gs, "aparador", "Lírio-Cravo-Rosa") and gs.has_item("chavinha"), "lírio, cravo, rosa: chavinha")
+	gs.view = "relogios"
+	Logic.select_item(gs, "chavinha")
+	Logic.interact(gs, "gaveta_cima")
+	check(gs.has_item("fosforos") and not gs.has_item("chavinha"), "fósforos na gaveta de cima")
 	gs.view = "salao"
 	Logic.select_item(gs, "fosforos")
 	Logic.interact(gs, "castical")
@@ -171,7 +208,71 @@ func test_chapter1_walkthrough() -> void:
 	Logic.select_item(gs, "medalha_sol")
 	Logic.interact(gs, "caixao")
 	check(gs.has_flag("caixao_aberto") and gs.has_item("pepita"), "três medalhas abrem o caixão")
+	check(not Logic.chapter_complete(gs) and Logic.stage(gs) == "c1_porta", "falta a porta")
+	gs.view = "espelho"
+	Logic.interact(gs, "porta")
+	check(not gs.has_flag("porta_aberta"), "porta trancada em 1924")
+	Logic.enter_photo(gs, "espelho")
+	Logic.interact(gs, "porta")
+	check(gs.has_item("chave_porta"), "chave da porta em 1899")
+	Logic.leave_photo(gs)
+	Logic.select_item(gs, "chave_porta")
+	Logic.interact(gs, "porta")
+	check(gs.has_flag("porta_aberta") and not gs.has_item("chave_porta"), "chave de 1899 abre a porta")
 	check(Logic.chapter_complete(gs) and Logic.stage(gs) == "fim", "capítulo 1 completo")
+	gs.free()
+
+
+func test_chapter2_walkthrough() -> void:
+	var gs = fresh()
+	Logic.start_chapter(gs, 2)
+	check(gs.chapter == 2 and gs.view == "balcao" and gs.plates == 3, "capítulo 2 começa no balcão com 3 chapas")
+	check(gs.inventory == ["camera"], "só a câmera segue para a botica")
+	check(Logic.stage(gs) == "c2_receita", "primeira etapa: receita")
+
+	gs.view = "laboratorio"
+	Logic.interact(gs, "receita")
+	check(gs.has_item("receita"), "página arrancada")
+	gs.view = "herbario"
+	var lock: Dictionary = Logic.interact(gs, "armario")
+	check(lock.get("open") == "lock" and lock.get("digits") == 4, "armário com cadeado de 4 letras")
+	check(not Logic.try_code(gs, "armario", "A-M-T-P"), "iniciais em português não abrem")
+	Logic.take_photo(gs)
+	Logic.develop(gs, "herbario")
+	Logic.enter_photo(gs, "herbario")
+	check(Logic.interact(gs, "herbario_livro").get("overlay") == "paper", "herbário de 1899 traduz para o latim")
+	Logic.leave_photo(gs)
+	check(Logic.try_code(gs, "armario", "L-E-T-E") and gs.has_item("atestado_branco"), "LETE abre o armário")
+
+	gs.view = "balcao"
+	check(Logic.interact(gs, "balanca").get("open") == "balance", "balança abre o painel")
+	check(Logic.try_balance(gs, [20, 10, 5]) == -1, "35 g: pende para o frasco")
+	check(Logic.try_balance(gs, [50]) == 1, "50 g: pende para os pesos")
+	Logic.take_photo(gs)
+	Logic.develop(gs, "balcao")
+	Logic.enter_photo(gs, "balcao")
+	check(Logic.interact(gs, "balanca").get("overlay") == "paper" and gs.has_flag("viu_rotulo"), "rótulo de 1899: 37 gr")
+	Logic.leave_photo(gs)
+	check(Logic.try_balance(gs, [20, 10, 5, 2]) == 0 and gs.has_item("chave_escrivaninha"), "37 g equilibra e dá a chave")
+
+	gs.view = "laboratorio"
+	check(Logic.interact(gs, "almofariz").is_empty(), "almofariz sem pilão")
+	Logic.select_item(gs, "chave_escrivaninha")
+	Logic.interact(gs, "escrivaninha")
+	check(gs.has_item("atestados") and gs.has_item("mao_pilao"), "escrivaninha: 31 atestados e mão de pilão")
+	Logic.select_item(gs, "mao_pilao")
+	check(Logic.interact(gs, "almofariz").get("open") == "mortar", "pilão no almofariz abre a receita")
+	Logic.take_photo(gs)
+	Logic.develop(gs, "laboratorio")
+	Logic.enter_photo(gs, "laboratorio")
+	Logic.interact(gs, "registro")
+	Logic.interact(gs, "xicara")
+	check(gs.has_flag("viu_registro") and gs.has_flag("passado_resiste"), "registro de 1899 e a xícara que se enche de novo")
+	Logic.leave_photo(gs)
+	check(not Logic.try_mortar(gs, ["Erythrina", "Lactuca", "Tilia", "Eschscholzia"], 3), "ordem errada não serve")
+	check(not Logic.try_mortar(gs, ["Lactuca", "Erythrina", "Tilia", "Eschscholzia"], 2), "dose errada não serve")
+	check(Logic.try_mortar(gs, ["Lactuca", "Erythrina", "Tilia", "Eschscholzia"], 3), "receita certa faz o chá")
+	check(Logic.chapter_complete(gs) and Logic.stage(gs) == "fim", "capítulo 2 completo")
 	gs.free()
 
 
@@ -184,15 +285,16 @@ func test_save_roundtrip() -> void:
 	var other = GameStateScript.new()
 	other.save_path = "user://teste_save.json"
 	check(other.load_game(), "carrega o salvamento")
-	check(other.chapter == 1 and other.names_found == [4] and other.has_item("carta"), "capítulo, nomes e itens voltam iguais")
+	check(other.chapter == 1 and other.names_found == [4] and other.has_item("bilhete"), "capítulo, nomes e itens voltam iguais")
 	DirAccess.remove_absolute(ProjectSettings.globalize_path("user://teste_save.json"))
 	gs.free()
 	other.free()
 
 
 func test_content() -> void:
-	var stages := ["mala", "fotografar", "revelar", "bilhete", "chave", "gaveta", "c1_coroa", "c1_fosforos",
-		"c1_velas", "c1_espelho", "c1_comoda", "c1_corda", "c1_pendulo", "c1_caixao", "fim"]
+	var stages := ["mala", "fotografar", "revelar", "bilhete", "chave", "gaveta", "escaninho", "telegrama", "sino", "apito",
+		"c1_coroa", "c1_aparador", "c1_fosforos", "c1_velas", "c1_espelho", "c1_comoda", "c1_corda", "c1_pendulo", "c1_caixao",
+		"c1_porta", "c2_receita", "c2_herbario", "c2_balanca", "c2_escrivaninha", "c2_dose", "c2_cha", "fim"]
 	for s in stages:
 		check(Content.HINTS.has(s) and Content.HINTS[s].size() == 3, "3 dicas para " + s)
 	var ids := {}
@@ -209,6 +311,10 @@ func test_content() -> void:
 	for spot in Content.NAME_SPOTS:
 		check(ids.has(spot), "ponto de nome %s existe" % spot)
 	check(Content.MINERS.size() == 31, "31 mineiros")
+	var used := {}
+	for spot in Content.NAME_SPOTS:
+		used[Content.NAME_SPOTS[spot][0]] = true
+	check(used.size() == Content.NAME_SPOTS.size(), "cada ponto de nome guarda um mineiro diferente")
 
 
 func check(condition: bool, label: String) -> void:

@@ -1,12 +1,20 @@
 # BENTEVI — O pássaro viu tudo
 
-Protótipo jogável do **prólogo** e do **Capítulo 1** de BENTEVI, um jogo de quebra-cabeças e suspense em estilo *escape room*, da Bentevi Apps.
+Protótipo jogável do **prólogo**, do **Capítulo 1** e do **Capítulo 2** de BENTEVI, um jogo de quebra-cabeças e suspense em estilo *escape room*, da Bentevi Apps.
 
 > Minas Gerais, 1924. Lúcia Vaz, perita de seguros, chega a uma estação vazia. Toda foto que ela revela mostra o lugar como era em 14 de agosto de 1899 — e ela pode entrar nelas.
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.4)
+## O que tem nesta versão (0.5)
+
+- **Prólogo mais longo** (+4 quebra-cabeças): pinça da câmara escura para tirar um telegrama do fogo de 1899, o sino da matriz que toca um sinal, o escaninho XIV com o apito e o apito nos trilhos que chama a carruagem.
+- **Capítulo 1 mais longo** (+3): cartão da coroa e fechadura de flores do aparador (chavinha da gaveta dos fósforos) e a chave da porta do corredor, tirada da fechadura em 1899.
+- **Capítulo 2 — A Botica** jogável, com arte provisória: receita arrancada, cadeado de letras do herbário (latim), balança de 37 gramas, os 31 atestados e o almofariz do chá do esquecimento.
+- Novos painéis: grade de escolha, apito (curto/longo, também em texto), balança e almofariz; cadeados de símbolos (flores e letras).
+- 12 nomes de mineiros escondidos (eram 8). Prompts de arte em `docs/prompts-arte-v0.5.0.md`; análise em `docs/analise-v0.5.0.md`.
+
+## Versão 0.4
 
 - 0.4.1: parede dos cinco relógios em zoom com arte própria; ponteiros e nomes desenhados por cima.
 
@@ -42,10 +50,10 @@ Protótipo jogável do **prólogo** e do **Capítulo 1** de BENTEVI, um jogo de 
 ### Testes
 
 ```bash
-# Regras do jogo (123 verificações)
+# Regras do jogo (215 verificações)
 godot --headless -s tests/run_tests.gd
 
-# Joga o prólogo e o Capítulo 1 inteiros pela interface, sem tela
+# Joga o prólogo e os capítulos 1 e 2 inteiros pela interface, sem tela
 godot --headless -- --smoke
 ```
 

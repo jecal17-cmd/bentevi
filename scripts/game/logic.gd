@@ -8,11 +8,15 @@ extends RefCounted
 ##   {"open": "zoom", "art": "...", "caption": "...", "overlay": "...", "action": {...}}
 ##   {"open": "name", "index": 14, "where": "..."}
 ##   {"open": "clock_set"} · {"open": "hint"}
+##   {"open": "choice", "id", "title", "options", "caption"} · {"open": "sequence", "id", "title", "caption"}
+##   {"open": "balance"} · {"open": "mortar"}
 
 const Content := preload("res://scripts/game/content.gd")
 const Hotspots := preload("res://scripts/game/hotspots.gd")
 const Prologo := preload("res://scripts/game/logic_prologo.gd")
 const Cap1 := preload("res://scripts/game/logic_cap1.gd")
+const Cap2 := preload("res://scripts/game/logic_cap2.gd")
+const Names := preload("res://scripts/game/names.gd")
 
 
 static func interact(gs, id: String) -> Dictionary:
@@ -26,22 +30,48 @@ static func interact(gs, id: String) -> Dictionary:
 	if Content.NAME_SPOTS.has(id):
 		var spot: Array = Content.NAME_SPOTS[id]
 		return find_name(gs, spot[0], spot[1])
-	if _chapter_of_view(gs.view) == 0:
-		return Prologo.interact(gs, id)
-	return Cap1.interact(gs, id)
+	match _chapter_of_view(gs.view):
+		0:
+			return Prologo.interact(gs, id)
+		1:
+			return Cap1.interact(gs, id)
+	return Cap2.interact(gs, id)
 
 
 static func try_code(gs, lock_id: String, code: String) -> bool:
 	match lock_id:
 		"mala":
 			return Prologo.try_code(gs, code)
-		"comoda":
-			return Cap1.try_code(gs, code)
+		"comoda", "aparador":
+			return Cap1.try_code(gs, lock_id, code)
+		"armario":
+			return Cap2.try_code(gs, code)
 	return false
 
 
 static func zoom_action(gs, action_id: String) -> void:
 	Cap1.zoom_action(gs, action_id)
+
+
+## Escolha numa grade de opções (escaninhos do prólogo).
+static func choose(gs, choice_id: String, option: String) -> Dictionary:
+	if choice_id == "escaninhos":
+		return Prologo.choose(gs, option)
+	return {}
+
+
+static func try_sequence(gs, sequence_id: String, sequence: Array) -> bool:
+	if sequence_id == "apito":
+		return Prologo.try_sequence(gs, sequence)
+	return false
+
+
+static func try_balance(gs, weights: Array) -> int:
+	return Cap2.try_balance(gs, weights)
+
+
+static func try_mortar(gs, herbs: Array, spoons: int) -> bool:
+	return Cap2.try_mortar(gs, herbs, spoons)
 
 
 static func set_clock(gs, hour: int, minute: int) -> bool:
@@ -50,14 +80,7 @@ static func set_clock(gs, hour: int, minute: int) -> bool:
 
 ## Registra um nome de mineiro. Se já foi encontrado, só repete onde estava.
 static func find_name(gs, index: int, where: String) -> Dictionary:
-	if gs.names_found.has(index):
-		gs.say("%s %s" % [where, Content.MINERS[index].split(",")[0]])
-		return {}
-	gs.names_found.append(index)
-	gs.add_note("Nome %d de 31: %s." % [gs.names_found.size(), Content.MINERS[index]])
-	gs.play("name")
-	gs.commit()
-	return {"open": "name", "index": index, "where": where}
+	return Names.find(gs, index, where)
 
 
 static func select_item(gs, id: String) -> void:
@@ -135,6 +158,8 @@ static func go_next_view(gs) -> void:
 static func start_chapter(gs, chapter: int) -> void:
 	if chapter >= 1:
 		Prologo.apply_completed(gs)
+	if chapter >= 2:
+		Cap1.apply_completed(gs)
 	gs.chapter = chapter
 	gs.view = Content.CHAPTERS[chapter]["start_view"]
 	gs.era = 1924
@@ -145,13 +170,18 @@ static func start_chapter(gs, chapter: int) -> void:
 	gs.hint_level = 0
 	if chapter == 1:
 		Cap1.on_start(gs)
+	elif chapter == 2:
+		Cap2.on_start(gs)
 	gs.commit()
 
 
 static func stage(gs) -> String:
-	if gs.chapter == 0:
-		return Prologo.stage(gs)
-	return Cap1.stage(gs)
+	match gs.chapter:
+		0:
+			return Prologo.stage(gs)
+		1:
+			return Cap1.stage(gs)
+	return Cap2.stage(gs)
 
 
 ## Cada pedido na mesma etapa sobe um nível (até a solução).
@@ -171,9 +201,12 @@ static func next_hint(gs) -> String:
 static func chapter_complete(gs) -> bool:
 	if gs.is_past():
 		return false
-	if gs.chapter == 0:
-		return gs.has_flag("bilhete_pego") and gs.has_flag("gaveta_aberta")
-	return gs.has_flag("caixao_aberto")
+	match gs.chapter:
+		0:
+			return Prologo.complete(gs)
+		1:
+			return Cap1.complete(gs)
+	return Cap2.complete(gs)
 
 
 static func _chapter_of_view(view: String) -> int:

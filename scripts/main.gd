@@ -1,6 +1,6 @@
 extends Control
-## Controlador da tela: monta a interface, repassa toques para a lógica,
-## abre os painéis e cuida de som e transições. As regras ficam em scripts/game/.
+## Controlador da tela: monta a interface, repassa toques para a lógica e cuida de
+## som e transições. Os painéis ficam em scripts/ui/modals.gd; as regras, em scripts/game/.
 
 const ThemeFactory := preload("res://scripts/ui/theme_factory.gd")
 const Content := preload("res://scripts/game/content.gd")
@@ -11,12 +11,7 @@ const InventoryBar := preload("res://scripts/ui/inventory_bar.gd")
 const Ripple := preload("res://scripts/ui/ripple.gd")
 const Art := preload("res://scripts/ui/art.gd")
 const Menus := preload("res://scripts/ui/menus.gd")
-const LockPanel := preload("res://scripts/ui/panels/lock_panel.gd")
-const DarkroomPanel := preload("res://scripts/ui/panels/darkroom_panel.gd")
-const ListPanel := preload("res://scripts/ui/panels/list_panel.gd")
-const ZoomPanel := preload("res://scripts/ui/panels/zoom_panel.gd")
-const ItemPanel := preload("res://scripts/ui/panels/item_panel.gd")
-const ClockSetPanel := preload("res://scripts/ui/panels/clock_set_panel.gd")
+const Modals := preload("res://scripts/ui/modals.gd")
 const SmokeTest := preload("res://scripts/debug/smoke_test.gd")
 
 const MESSAGE_SECONDS := 6.0
@@ -36,6 +31,7 @@ var message_label: Label
 var message_timer: Timer
 var modal_layer: Control
 var menus: Menus
+var modals: Modals
 ## Tipo do painel aberto: "", "title", "item", "chapter_end", "pause"...
 var modal_kind := ""
 var item_queue: Array = []
@@ -46,9 +42,10 @@ func _ready() -> void:
 	theme = ThemeFactory.build(Settings.large_text)
 	_build_ui()
 	menus = Menus.new(self)
+	modals = Modals.new(self)
 	GameState.changed.connect(refresh)
 	GameState.message.connect(show_message)
-	GameState.item_added.connect(_on_item_added)
+	GameState.item_added.connect(func(id): modals.on_item_added(id))
 	GameState.sound.connect(Audio.sfx)
 	Settings.changed.connect(_on_settings_changed)
 	if OS.get_cmdline_user_args().has("--smoke"):
@@ -77,7 +74,7 @@ func on_back(from_android: bool) -> void:
 			if from_android:
 				get_tree().quit()
 		"item":
-			_close_item_panel()
+			modals.close_item_panel()
 		"chapter_end":
 			pass
 		"":
@@ -255,6 +252,8 @@ func _overlays() -> Array:
 			continue
 		if o.has("unless") and GameState.has_flag(o["unless"]):
 			continue
+		if o.has("painted") and o["painted"].has(_art_name()):
+			continue
 		result.append(o)
 	return result
 
@@ -311,13 +310,21 @@ func on_hotspot(id: String) -> void:
 func handle_result(result: Dictionary) -> void:
 	match result.get("open", ""):
 		"lock":
-			open_lock(result["id"], result["digits"], result["title"])
+			modals.open_lock(result["id"], result["digits"], result["title"], result.get("symbols", []))
 		"zoom":
-			open_zoom(result)
+			modals.open_zoom(result)
 		"name":
-			open_name(result["index"], result["where"])
+			modals.open_name(result["index"], result["where"])
 		"clock_set":
-			open_clock_set()
+			modals.open_clock_set()
+		"choice":
+			modals.open_choice(result)
+		"sequence":
+			modals.open_sequence(result)
+		"balance":
+			modals.open_balance()
+		"mortar":
+			modals.open_mortar()
 		"hint":
 			ask_hint()
 	check_chapter_end()
@@ -343,12 +350,13 @@ func leave_photo() -> void:
 func check_chapter_end() -> void:
 	if not Logic.chapter_complete(GameState):
 		return
-	if not item_queue.is_empty() or modal_kind in ["item", "name", "chapter_end"]:
+	if not item_queue.is_empty() or modal_kind in ["item", "name", "chapter_end", "story"]:
 		return
 	menus.show_chapter_end()
 
 
-# --- Painéis --------------------------------------------------------------
+# --- Painéis (base) -------------------------------------------------------
+# Os painéis em si são abertos por scripts/ui/modals.gd.
 
 ## opaque: fundo sólido, para menus abertos a partir do menu principal.
 func open_modal(panel: Control, kind: String, opaque: bool = false) -> void:
@@ -372,123 +380,13 @@ func close_modal() -> void:
 		child.queue_free()
 
 
-func _on_item_added(id: String) -> void:
-	item_queue.append(id)
-	if modal_kind != "item":
-		call_deferred("_show_next_item")
-
-
-func _show_next_item() -> void:
-	if item_queue.is_empty() or modal_kind == "item":
-		return
-	open_item(item_queue[0], true)
-
-
-func open_item(id: String, is_new: bool) -> void:
-	var panel := ItemPanel.new()
-	panel.setup_item(id, is_new)
-	panel.closed.connect(_close_item_panel)
-	panel.use_requested.connect(func(item_id):
-		close_modal()
-		GameState.selected_item = item_id
-		GameState.commit()
-		show_message("%s pronto para usar. Toque no lugar certo da cena." % Content.item_name(item_id)))
-	open_modal(panel, "item")
-	if not is_new:
-		GameState.play("page")
-
-
-func _close_item_panel() -> void:
-	if not item_queue.is_empty():
-		item_queue.pop_front()
-	else:
-		# Examinar pelo inventário: fechar também desmarca o item.
-		GameState.selected_item = ""
-		GameState.commit()
-	close_modal()
-	if not item_queue.is_empty():
-		open_item(item_queue[0], true)
-		return
-	check_chapter_end()
-
-
-func open_name(index: int, where: String) -> void:
-	var panel := ItemPanel.new()
-	panel.setup_name(index, where)
-	panel.closed.connect(func():
-		close_modal()
-		check_chapter_end())
-	open_modal(panel, "name")
-
-
-func open_lock(lock_id: String, digits: int, title_text: String) -> void:
-	var panel := LockPanel.new()
-	panel.setup(digits, title_text)
-	panel.closed.connect(close_modal)
-	panel.submitted.connect(func(code):
-		if Logic.try_code(GameState, lock_id, code):
-			if modal_kind == "lock":
-				close_modal())
-	open_modal(panel, "lock")
-
-
-func open_zoom(params: Dictionary) -> void:
-	var panel := ZoomPanel.new()
-	panel.setup(params)
-	panel.closed.connect(close_modal)
-	panel.action.connect(func(action_id):
-		close_modal()
-		Logic.zoom_action(GameState, action_id))
-	open_modal(panel, "zoom")
-
-
-func open_clock_set() -> void:
-	var panel := ClockSetPanel.new()
-	panel.closed.connect(close_modal)
-	panel.submitted.connect(func(hour, minute):
-		if Logic.set_clock(GameState, hour, minute) and modal_kind == "clock":
-			close_modal())
-	open_modal(panel, "clock")
+func open_notebook() -> void:
+	modals.open_notebook()
 
 
 func open_album() -> void:
-	var rows: Array = []
-	for view in GameState.photos:
-		var developed: bool = GameState.photos[view] == "developed"
-		rows.append({
-			"text": Content.view_title(view) + (" · revelada" if developed else " · não revelada"),
-			"action": "Entrar na foto" if developed else "Revelar",
-			"id": view,
-			"kind": "enter" if developed else "develop",
-		})
-	var panel := ListPanel.new()
-	panel.setup("Álbum · %d chapa(s) livre(s)" % GameState.plates, rows, "Nenhuma foto ainda.")
-	panel.closed.connect(close_modal)
-	panel.action.connect(func(view, kind):
-		if kind == "develop":
-			open_darkroom(view)
-		else:
-			close_modal()
-			Logic.enter_photo(GameState, view))
-	open_modal(panel, "album")
+	modals.open_album()
 
 
-func open_darkroom(view: String) -> void:
-	var panel := DarkroomPanel.new()
-	panel.setup(Content.view_title(view), view)
-	panel.closed.connect(close_modal)
-	panel.developed.connect(func():
-		Logic.develop(GameState, view)
-		open_album())
-	open_modal(panel, "darkroom")
-
-
-func open_notebook() -> void:
-	var rows: Array = []
-	for i in range(GameState.notes.size() - 1, -1, -1):
-		rows.append({"text": "• " + GameState.notes[i]})
-	var panel := ListPanel.new()
-	panel.setup("Caderno de Lúcia · nomes encontrados: %d de 31" % GameState.names_found.size(), rows, "Ainda não anotei nada.")
-	panel.closed.connect(close_modal)
-	open_modal(panel, "notebook")
-	GameState.play("page")
+func open_item(id: String, is_new: bool) -> void:
+	modals.open_item(id, is_new)

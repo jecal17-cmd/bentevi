@@ -3,8 +3,16 @@ extends RefCounted
 ## Cadeia principal: medalha da coroa · fósforos → velas → foto do salão ·
 ## reflexo de 1899 (1408) → cômoda (medalha + atestado) · chave de corda de 1899 →
 ## pêndulo em 2h40 (medalha) · três medalhas → caixão.
+## Desde a 0.5: cartão da coroa → aparador de flores → chavinha → gaveta de cima
+## (fósforos) · chave da porta tirada da fechadura em 1899 → porta de 1924.
+
+const Names := preload("res://scripts/game/names.gd")
 
 const MIRROR_CODE := "1408"
+## Aparador: a plaquinha diz "Saudades eternas", como a fita da coroa (Ester, Augusto
+## e Celeste); o cartão da floricultura dá a flor de cada um.
+const FLOWERS := ["Lírio", "Cravo", "Rosa", "Dália", "Violeta", "Jasmim"]
+const FLOWER_CODE := "Lírio-Cravo-Rosa"
 const OFFICIAL_TIME := [2, 40]
 const MEDALS := {"medalha_torre": "slot_torre", "medalha_muleta": "slot_muleta", "medalha_sol": "slot_sol"}
 ## Mineiro cujo nome está no recibo: o pai de Lúcia.
@@ -57,29 +65,67 @@ static func interact(gs, id: String) -> Dictionary:
 				gs.say("O coronel, mais jovem. Na moldura: \"Mina da Aurora, 1890\".")
 				return {}
 			gs.say("Coronel Joaquim Monteverde. Alguém raspou os olhos da pintura.")
-			return _find_name_once(gs, 6, "Atrás da moldura, a lápis:")
+			return Names.find(gs, 6, "Atrás da moldura, a lápis:", true)
 		"espelho":
 			return _espelho(gs, past)
 		"aparador":
-			gs.say("Sobre o aparador, uma passagem de volta nunca usada: Rio de Janeiro, 15 de agosto de 1899." if past
-				else "Um aparador de jacarandá. Cheira a cera e a flores murchas.")
+			if past:
+				gs.say("Sobre o aparador, uma passagem de volta nunca usada: Rio de Janeiro, 15 de agosto de 1899.")
+				return {}
+			if gs.has_flag("aparador_aberto"):
+				gs.say("O livro de condolências, com só três assinaturas. A família recebeu poucas visitas.")
+				return {}
+			return {"open": "lock", "id": "aparador", "digits": 3, "symbols": FLOWERS,
+				"title": "Fechadura de flores · na plaquinha: \"Saudades eternas\""}
 		"bilhete_ester":
-			if gs.has_item("bilhete_ester"):
+			if gs.has_flag("recado_pego") or gs.has_item("bilhete_ester"):
 				gs.say("Já peguei o recado de Dona Ester.")
 				return {}
+			gs.set_flag("recado_pego")
 			gs.play("page")
 			gs.add_item("bilhete_ester")
 			gs.commit()
 		"porta":
-			gs.say("Aberta. Do corredor vem o riso de duas crianças." if past
-				else "Trancada. Do outro lado, passos que param quando eu paro.")
+			return _porta(gs, past)
+	return {}
+
+
+static func _porta(gs, past: bool) -> Dictionary:
+	if past:
+		if gs.has_flag("chave_porta_pega"):
+			gs.say("A porta aberta. O riso das crianças se afasta pelo corredor.")
+			return {}
+		gs.set_flag("chave_porta_pega")
+		gs.add_note("Em 1899, a porta do corredor estava aberta, com a chave na fechadura, do lado de dentro.")
+		gs.play("pickup")
+		gs.say("Aberta. Do corredor vem o riso de duas crianças. Na fechadura, do lado de dentro, uma chave de ferro.")
+		gs.add_item("chave_porta")
+		gs.commit()
+		return {}
+	if gs.has_flag("porta_aberta"):
+		gs.say("A porta do corredor está aberta. Lá dentro, cheiro de álcool e ervas.")
+		return {}
+	if gs.selected_item == "chave_porta":
+		gs.set_flag("porta_aberta")
+		gs.remove_item("chave_porta")
+		gs.add_note("A chave de 1899 abriu a porta do corredor. Os passos do outro lado fugiram.")
+		gs.play("lock_open")
+		gs.say("A chave de 1899 gira. Do outro lado, passos que se afastam, depressa.")
+		gs.commit()
+		return {}
+	gs.play("lock_fail")
+	gs.say("Trancada. Do outro lado, passos que param quando eu paro. Pelo buraco da fechadura, nenhuma chave.")
 	return {}
 
 
 static func _coroa(gs) -> Dictionary:
+	if not gs.has_flag("leu_cartao"):
+		gs.set_flag("leu_cartao")
+		gs.add_note("Cartão da coroa: \"Lírios por Ester, cravos por Augusto, rosas por Celeste.\" Na fita: \"Saudades eternas — Ester, Augusto e Celeste.\"")
+		gs.commit()
 	var result := {
 		"open": "zoom", "art": "coroa_zoom", "overlay": "ribbon",
-		"caption": "Na fita: \"Saudades eternas — Ester, Augusto e Celeste.\"",
+		"caption": "Na fita: \"Saudades eternas — Ester, Augusto e Celeste.\" Preso a ela, o cartão da floricultura: \"Lírios por Ester, cravos por Augusto, rosas por Celeste.\"",
 	}
 	if not gs.has_flag("medalha_torre_pega"):
 		result["caption"] += " Entre os lírios, algo prateado."
@@ -93,6 +139,20 @@ static func zoom_action(gs, action_id: String) -> void:
 		gs.play("pickup")
 		gs.add_item("medalha_torre")
 		gs.commit()
+
+
+static func _try_flowers(gs, code: String) -> bool:
+	if code != FLOWER_CODE:
+		gs.play("lock_fail")
+		gs.say("As flores de latão giram, mas a portinha não cede.")
+		return false
+	gs.set_flag("aparador_aberto")
+	gs.add_note("Lírio, cravo, rosa: o aparador abriu. Dentro, o livro de condolências e uma chavinha.")
+	gs.play("lock_open")
+	gs.say("Um estalo. Dentro do aparador, o livro de condolências — e, marcando a página, uma chavinha.")
+	gs.add_item("chavinha")
+	gs.commit()
+	return true
 
 
 static func _caixao(gs) -> Dictionary:
@@ -131,6 +191,8 @@ static func _open_coffin(gs) -> void:
 	gs.play("coffin")
 	gs.add_note("Na boca do coronel, terra da mina — e uma pepita de ouro.")
 	gs.add_item("pepita")
+	if not gs.has_flag("porta_aberta"):
+		gs.say("Terra da mina na boca do coronel. Atrás da porta trancada, alguém chora baixinho.")
 
 
 static func _castical(gs, past: bool) -> Dictionary:
@@ -214,6 +276,11 @@ static func _gaveta_cima(gs, past: bool) -> Dictionary:
 	if gs.has_flag("fosforos_pegos"):
 		gs.say("Só tocos de vela e cheiro de mofo.")
 		return {}
+	if gs.selected_item != "chavinha":
+		gs.play("lock_fail")
+		gs.say("Trancada. Uma fechadura miúda, de chave pequena.")
+		return {}
+	gs.remove_item("chavinha")
 	gs.set_flag("fosforos_pegos")
 	gs.play("drawer")
 	gs.add_item("fosforos")
@@ -230,7 +297,7 @@ static func _gaveta_baixo(gs, past: bool) -> Dictionary:
 		return {}
 	gs.play("drawer")
 	gs.add_note("Recibo da Mina da Aurora: Tomás Vaz, perfurador. Vaz. O meu sobrenome.")
-	return _find_name_once(gs, FATHER_INDEX, "Num recibo de pagamento da Mina da Aurora, 14 de agosto de 1899:")
+	return Names.find(gs, FATHER_INDEX, "Num recibo de pagamento da Mina da Aurora, 14 de agosto de 1899:", true)
 
 
 static func _espelho(gs, past: bool) -> Dictionary:
@@ -250,28 +317,36 @@ static func _espelho(gs, past: bool) -> Dictionary:
 	}
 
 
-static func _find_name_once(gs, index: int, where: String) -> Dictionary:
-	if gs.names_found.has(index):
-		return {}
-	gs.names_found.append(index)
-	gs.add_note("Nome %d de 31: %s." % [gs.names_found.size(), preload("res://scripts/game/content.gd").MINERS[index]])
-	gs.play("name")
-	gs.commit()
-	return {"open": "name", "index": index, "where": where}
-
-
 static func stage(gs) -> String:
 	for pair in [
-		["medalha_torre_pega", "c1_coroa"], ["fosforos_pegos", "c1_fosforos"], ["velas_acesas", "c1_velas"],
-		["viu_reflexo", "c1_espelho"], ["comoda_aberta", "c1_comoda"], ["chave_corda_pega", "c1_corda"],
-		["pendulo_aberto", "c1_pendulo"], ["caixao_aberto", "c1_caixao"],
+		["medalha_torre_pega", "c1_coroa"], ["aparador_aberto", "c1_aparador"], ["fosforos_pegos", "c1_fosforos"],
+		["velas_acesas", "c1_velas"], ["viu_reflexo", "c1_espelho"], ["comoda_aberta", "c1_comoda"],
+		["chave_corda_pega", "c1_corda"], ["pendulo_aberto", "c1_pendulo"], ["caixao_aberto", "c1_caixao"],
+		["porta_aberta", "c1_porta"],
 	]:
 		if not gs.has_flag(pair[0]):
 			return pair[1]
 	return "fim"
 
 
-static func try_code(gs, code: String) -> bool:
+static func complete(gs) -> bool:
+	return gs.has_flag("caixao_aberto") and gs.has_flag("porta_aberta")
+
+
+## Estado de quem terminou o Capítulo 1 (usado ao começar o Capítulo 2 pelo menu).
+static func apply_completed(gs) -> void:
+	for flag in ["medalha_torre_pega", "leu_cartao", "aparador_aberto", "fosforos_pegos", "velas_acesas", "viu_reflexo",
+			"comoda_aberta", "chave_corda_pega", "pendulo_aberto", "caixao_aberto", "chave_porta_pega", "porta_aberta"]:
+		gs.set_flag(flag)
+	for item in ["bilhete_ester", "atestado", "pepita", "medalha_torre", "medalha_muleta", "medalha_sol", "chave_porta", "chavinha", "fosforos", "chave_corda", "bilhete"]:
+		gs.remove_item(item)
+	gs.add_note("Atestado do coronel: 2h40, \"o coração\", assinado pelo filho Augusto. Os relógios dizem 3h17.")
+	gs.add_note("Na boca do coronel, terra da mina — e uma pepita de ouro.")
+
+
+static func try_code(gs, lock_id: String, code: String) -> bool:
+	if lock_id == "aparador":
+		return _try_flowers(gs, code)
 	if code != MIRROR_CODE:
 		gs.play("lock_fail")
 		gs.say("Os quatro discos giram, mas a gaveta não cede.")

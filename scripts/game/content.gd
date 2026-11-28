@@ -7,9 +7,10 @@ const Hotspots := preload("res://scripts/game/hotspots.gd")
 const CHAPTERS := {
 	0: {"title": "Prólogo — A Estação", "start_view": "bilheteria", "plates": 3},
 	1: {"title": "Capítulo 1 — O Velório", "start_view": "salao", "plates": 3},
-	2: {"title": "Capítulo 2 — A Botica", "start_view": "", "plates": 3},
+	2: {"title": "Capítulo 2 — A Botica", "start_view": "balcao", "plates": 3},
+	3: {"title": "Capítulo 3 — O Quarto de Costura", "start_view": "", "plates": 3},
 }
-const LAST_PLAYABLE_CHAPTER := 1
+const LAST_PLAYABLE_CHAPTER := 2
 
 ## Vistas de cada capítulo formam um anel: as setas giram entre elas.
 const VIEWS := {
@@ -18,6 +19,9 @@ const VIEWS := {
 	"salao": {"chapter": 1, "title": "Salão do velório", "next": "relogios", "prev": "espelho"},
 	"relogios": {"chapter": 1, "title": "Parede dos relógios", "next": "espelho", "prev": "salao"},
 	"espelho": {"chapter": 1, "title": "Espelho", "next": "salao", "prev": "relogios"},
+	"balcao": {"chapter": 2, "title": "Balcão da botica", "next": "herbario", "prev": "laboratorio"},
+	"herbario": {"chapter": 2, "title": "Armário do herbário", "next": "laboratorio", "prev": "balcao"},
+	"laboratorio": {"chapter": 2, "title": "Bancada de Augusto", "next": "balcao", "prev": "herbario"},
 }
 
 ## doc: true = documento, mostrado como papel. back = o que há no verso.
@@ -29,6 +33,13 @@ const ITEMS := {
 		"back": "No verso, a lápis:\n\"Assento 14. Acompanhante: C. Monteverde.\"",
 	},
 	"chave": {"name": "Chave", "desc": "Uma chave de latão. Em 1899 ela ainda brilhava."},
+	"pinca": {"name": "Pinça de revelação", "short": "Pinça", "desc": "A pinça de bambu da câmara escura. Tira a chapa do banho sem queimar os dedos."},
+	"telegrama": {
+		"name": "Telegrama", "doc": true,
+		"desc": "TELEGRAMMA · S. LÁZARO DAS CINZAS · 14 AGO 1899\nAO CHEFE DA ESTAÇÃO:\nO CARRO DO CASARÃO SÓ VEM AO SINAL DE SEMPRE PT\nO APITO REPETE O SINO DA MATRIZ PT\nNINGUÉM SOBE SEM O CARRO PT\n— J. M.",
+		"back": "As bordas estão queimadas. No canto, a lápis:\n\"O sino toca fora de hora para quem sabe ouvir.\"",
+	},
+	"apito": {"name": "Apito do chefe da estação", "short": "Apito", "desc": "Apito de latão, preso a uma corrente. Ainda tem gosto de ferrugem."},
 	"carta": {
 		"name": "Carta", "doc": true,
 		"desc": "Não há tinta. A mensagem foi bordada em linha amarela:\n\n\"O bem-te-vi viu.\nVolte para casa.\n— C.\"",
@@ -49,6 +60,24 @@ const ITEMS := {
 	},
 	"chave_corda": {"name": "Chave de corda", "short": "Corda", "desc": "Chave de dar corda, de latão. Veio de 1899 e ainda está morna."},
 	"pepita": {"name": "Pepita", "desc": "Uma pepita de ouro coberta de terra escura. Terra da Mina da Aurora."},
+	"chavinha": {"name": "Chavinha", "desc": "Uma chave miúda, de cômoda. Cheira a sachê de alfazema."},
+	"chave_porta": {"name": "Chave da porta", "short": "Porta", "desc": "Chave grande, de ferro. Em 1899 ela estava na fechadura, do lado de dentro."},
+	"receita": {
+		"name": "Página arrancada", "short": "Receita", "doc": true,
+		"desc": "Receituário de A. M. — 14 de agosto de 1899.\n\nPara fazer esquecer.\nQuatro ervas, moídas nesta ordem:\nalface-brava, mulungu, tília\ne papoula-da-califórnia.\nAdoçar com mel. A dose, pela idade.",
+		"back": "No verso, um passarinho desenhado a lápis, com letra de criança.",
+	},
+	"atestado_branco": {
+		"name": "Atestado em branco", "short": "Em branco", "doc": true,
+		"desc": "ATESTADO DE ÓBITO\nNome: ____________\nCausa: febre.\n\nDr. Augusto Monteverde.\n\nAssinado antes de alguém morrer.",
+	},
+	"chave_escrivaninha": {"name": "Chave da escrivaninha", "short": "Chave", "desc": "Chave de latão, com uma etiqueta: \"Escr.\". Estava na gavetinha da balança."},
+	"atestados": {
+		"name": "Trinta e um atestados", "short": "Atestados", "doc": true,
+		"desc": "Um maço amarrado com barbante preto.\nTrinta e um atestados de óbito.\nTodos de 14 de agosto de 1899.\nTodos com a mesma causa: febre.\nTodos assinados por Augusto.",
+		"back": "No último, a mesma letra tremida do atestado do coronel:\n\"Não foi febre.\"",
+	},
+	"mao_pilao": {"name": "Mão de pilão", "short": "Pilão", "desc": "Mão de pilão de bronze, gasta de tanto moer. Cheira a ervas amargas."},
 }
 
 ## Onde cada item pode ser usado (id do ponto de toque).
@@ -59,6 +88,12 @@ const ITEM_TARGETS := {
 	"medalha_muleta": ["caixao"],
 	"medalha_sol": ["caixao"],
 	"chave_corda": ["pendulo"],
+	"pinca": ["fogao"],
+	"apito": ["trilhos"],
+	"chavinha": ["gaveta_cima"],
+	"chave_porta": ["porta"],
+	"chave_escrivaninha": ["escrivaninha"],
+	"mao_pilao": ["almofariz"],
 }
 
 ## Os 31 mineiros da Mina da Aurora (fictícios). O jogo completo esconde todos.
@@ -89,6 +124,9 @@ const NAME_SPOTS := {
 	"nome_fogao": [3, "Gravado na porta do fogão, ainda quente:"],
 	"nome_cavalete": [4, "Entalhado no cavalete do caixão:"],
 	"nome_toalha": [5, "Bordado na barra da toalha:"],
+	"nome_balcao": [8, "Riscado no tampo do balcão, sob a poeira:"],
+	"nome_herbario": [9, "Numa etiqueta de gavetinha, no lugar do nome da erva:"],
+	"nome_laboratorio": [10, "Na parede, a lápis, entre contas de cabeça:"],
 }
 
 ## Três níveis por etapa: um empurrão, uma direção, a solução.
@@ -99,14 +137,26 @@ const HINTS := {
 	"bilhete": ["O banco da plataforma já foi novo um dia.", "Revele a foto da plataforma e entre nela.", "Dentro da foto de 1899, toque no bilhete sobre o banco."],
 	"chave": ["A gaveta da bilheteria nem sempre esteve trancada.", "Fotografe a bilheteria, revele a chapa e entre na foto.", "Em 1899, toque na chave sobre o balcão."],
 	"gaveta": ["Uma chave antiga para uma gaveta antiga.", "Volte para 1924 e toque na chave no inventário.", "Com a chave selecionada, toque na gaveta da bilheteria."],
+	"escaninho": ["Um número se repete no bilhete e no avesso da carta.", "O bilhete diz \"Assento 14\"; a carta tem um 14 em ponto-cruz. Os escaninhos da bilheteria são numerados.", "Abra o escaninho XIV, na bilheteria de 1924."],
+	"telegrama": ["Em 1899, o fogão da bilheteria estava aceso. Alguém queimava papéis.", "O papel está quente demais para os dedos. O que mais veio na mala?", "Entre na foto da bilheteria e use a pinça no fogão."],
+	"sino": ["O telegrama fala do sino da matriz.", "Em 1924 o sino não toca. Em 1899 ele tocava fora de hora.", "Entre na foto da plataforma e toque na igreja. O sino toca: longo, curto, curto, longo."],
+	"apito": ["\"O apito repete o sino da matriz.\"", "Com o apito na mão, toque nos trilhos da plataforma, em 1924.", "Apite longo, curto, curto, longo."],
 	"c1_coroa": ["Flores de velório guardam mais do que saudade.", "Olhe de perto a coroa de flores.", "Na coroa, toque em Pegar a medalha."],
-	"c1_fosforos": ["O salão está escuro demais. Onde se guardam fósforos numa casa assim?", "A cômoda da parede dos relógios tem três gavetas.", "Abra a gaveta de cima da cômoda."],
+	"c1_aparador": ["O aparador do espelho tem uma fechadura de flores.", "Na plaquinha do aparador: \"Saudades eternas\". A mesma frase está na fita da coroa, e o cartão da coroa diz a flor de cada um.", "Gire para Lírio, Cravo e Rosa: Ester, Augusto e Celeste, na ordem da fita."],
+	"c1_fosforos": ["O salão está escuro demais. Onde se guardam fósforos numa casa assim?", "A gaveta de cima da cômoda tem uma fechadura miúda.", "Use a chavinha do aparador na gaveta de cima da cômoda."],
 	"c1_velas": ["Sem luz, a câmera não guarda nada.", "Selecione os fósforos no inventário.", "Com os fósforos selecionados, toque no castiçal."],
 	"c1_espelho": ["Ela pediu para não descobrir o espelho. Em 1899 ninguém pediu nada.", "Fotografe o espelho, revele e entre na foto.", "Em 1899, toque no espelho e leia o que está escrito no reflexo."],
 	"c1_comoda": ["Números escritos ao contrário, vistos num espelho.", "No reflexo, lê-se 1408 — a data do bilhete: 14 de agosto.", "Na gaveta do meio da cômoda, use o código 1-4-0-8."],
 	"c1_corda": ["O relógio grande está sem corda há 25 anos.", "Fotografe a parede dos relógios e entre na foto.", "Em 1899, toque no relógio de pêndulo e pegue a chave de corda."],
 	"c1_pendulo": ["Na base do relógio: \"Marque a hora oficial.\"", "A hora oficial está num documento assinado pelo filho.", "Dê corda no pêndulo e acerte os ponteiros em 2h40."],
 	"c1_caixao": ["Três medalhas, três encaixes.", "Selecione uma medalha e toque no caixão. Repita com as outras.", "Use as medalhas da torre, da muleta e do sol no fecho do caixão."],
+	"c1_porta": ["Passos atrás da porta trancada. Em 1899, ela estava aberta.", "Entre na foto do espelho e olhe a porta de perto.", "Pegue a chave na fechadura em 1899 e use-a na porta de 1924."],
+	"c2_receita": ["Augusto anotava tudo. Falta uma página no receituário do balcão.", "Procure na bancada de Augusto.", "Pegue a página arrancada sobre a bancada, no laboratório."],
+	"c2_herbario": ["O cadeado do armário pede letras, não números.", "A receita dá as ervas em português; o armário fala latim. O herbário de 1899 traduz.", "As iniciais em latim, na ordem da receita: L-E-T-E."],
+	"c2_balanca": ["A balança espera o peso certo do frasco escuro.", "Em 1924 o rótulo apodreceu. Em 1899 ele era novo.", "Ponha 20, 10, 5 e 2 gramas: 37 gr."],
+	"c2_escrivaninha": ["Uma gavetinha se abriu na base da balança.", "A chave tem uma etiqueta: \"Escr.\".", "Use a chave na escrivaninha do laboratório."],
+	"c2_dose": ["A receita diz: \"A dose, pela idade.\"", "Augusto anotava as doses. Em 1899, o livro dele estava aberto na bancada.", "Fotografe a bancada, entre na foto e leia o livro de registro: três colheres."],
+	"c2_cha": ["Está tudo aqui para refazer o chá.", "Ponha a mão de pilão no almofariz e moa as ervas do armário na ordem da receita.", "Lactuca, Erythrina, Tilia, Eschscholzia — três colheres."],
 	"fim": ["Bem-te-vi! Escute...", "Bem-te-vi! Alguém está vindo.", "Bem-te-vi! Não há mais nada aqui."],
 }
 
