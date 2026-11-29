@@ -163,3 +163,7 @@ docs/            briefing e backlog
 As imagens atuais foram geradas com IA para prototipagem. Onde ainda não há imagem (Capítulo 1), o jogo desenha uma arte provisória em código. Os sons são provisórios, gerados por síntese em `tools/gen_audio.py`. A fonte é a Crimson Text (SIL Open Font License, `assets/fonts/OFL.txt`). O plano do jogo prevê arte final desenhada à mão; a Steam exige declarar conteúdo gerado por IA que o jogador vê.
 
 Código, história e personagens © Bentevi Apps. Todos os direitos reservados.
+
+## Idiomas
+
+Português, inglês, chinês (simplificado e tradicional), japonês e coreano. Como traduzir textos novos: `docs/idiomas.md`.

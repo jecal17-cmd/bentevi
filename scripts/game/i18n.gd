@@ -20,10 +20,10 @@ const LANGUAGES := [
 ## Fonte de apoio para os idiomas asiáticos (a Crimson Text só tem o alfabeto latino).
 ## Cada arquivo foi recortado só com os caracteres usados no jogo (tools/recortar_fonte_cjk.py).
 const CJK_FONTS := {
-	"zh_CN": "res://assets/fonts/cjk/NotoSerifSC-bentevi.ttf",
-	"zh_TW": "res://assets/fonts/cjk/NotoSerifTC-bentevi.ttf",
-	"ja": "res://assets/fonts/cjk/NotoSerifJP-bentevi.ttf",
-	"ko": "res://assets/fonts/cjk/NotoSerifKR-bentevi.ttf",
+	"zh_CN": "res://assets/fonts/cjk/NotoSerifSC-bentevi.woff2",
+	"zh_TW": "res://assets/fonts/cjk/NotoSerifTC-bentevi.woff2",
+	"ja": "res://assets/fonts/cjk/NotoSerifJP-bentevi.woff2",
+	"ko": "res://assets/fonts/cjk/NotoSerifKR-bentevi.woff2",
 }
 
 

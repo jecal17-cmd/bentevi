@@ -2,7 +2,7 @@
 """Gera as fontes de apoio do chinês, japonês e coreano, só com os caracteres do jogo.
 
 A Noto Serif CJK inteira tem dezenas de MB por idioma; recortada nos caracteres que as
-traduções usam, cai para centenas de KB. Rode de novo sempre que um .po mudar.
+traduções usam, cai para 100–200 KB em WOFF2. Rode de novo sempre que um .po mudar.
 
 Origem das fontes: pacotes npm @fontsource/noto-serif-{sc,tc,jp,kr} (licença OFL),
 que trazem a fonte em fatias .woff2. Uso:
@@ -60,7 +60,9 @@ def main(pasta: str) -> None:
                 f.save(p)
                 pecas.append(str(p))
             fonte = Merger().merge(pecas)
-            destino = SAIDA / f"{nome}-bentevi.ttf"
+            # WOFF2 ocupa um quarto do TTF; o Godot lê direto.
+            fonte.flavor = "woff2"
+            destino = SAIDA / f"{nome}-bentevi.woff2"
             fonte.save(destino)
             faltam = alvo - set(TTFont(destino).getBestCmap())
             print(f"{idioma}: {len(alvo)} caracteres, {len(pecas)} fatias, {destino.stat().st_size // 1024} KB"

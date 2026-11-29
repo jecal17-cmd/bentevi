@@ -2,13 +2,13 @@
 
 importer="font_data_dynamic"
 type="FontFile"
-uid="uid://bfbp8ycx0vqk8"
-path="res://.godot/imported/NotoSerifKR-bentevi.ttf-4d1d77c23ea4c4952deea8d3aa168eaa.fontdata"
+uid="uid://doro2f2eh0fom"
+path="res://.godot/imported/NotoSerifJP-bentevi.woff2-8a6b00655b11c548b69a139ad08772e4.fontdata"
 
 [deps]
 
-source_file="res://assets/fonts/cjk/NotoSerifKR-bentevi.ttf"
-dest_files=["res://.godot/imported/NotoSerifKR-bentevi.ttf-4d1d77c23ea4c4952deea8d3aa168eaa.fontdata"]
+source_file="res://assets/fonts/cjk/NotoSerifJP-bentevi.woff2"
+dest_files=["res://.godot/imported/NotoSerifJP-bentevi.woff2-8a6b00655b11c548b69a139ad08772e4.fontdata"]
 
 [params]
 

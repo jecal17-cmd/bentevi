@@ -7,6 +7,7 @@ extends RefCounted
 ## Desenho completo em docs/cap3-quarto-de-costura.md.
 
 const Names := preload("res://scripts/game/names.gd")
+const I18n := preload("res://scripts/game/i18n.gd")
 const Content := preload("res://scripts/game/content.gd")
 
 ## Costuras do vestido, vistas de frente (como o jogador vê o manequim).
@@ -29,13 +30,15 @@ const LID := ["Lua", "Flor", "Pássaro", "Folha", "Estrela"]
 const OLD_SPOOLS := ["Preto", "Vinho", "Carmim", "Anil", "Musgo", "Marfim"]
 
 ## "Linha preta", "linha amarela": nome da linha com a concordância certa.
+## Cada nome escrito por inteiro (e não "linha " + cor) para virar chave de tradução.
+const THREAD_NAMES := {
+	"Preto": "linha preta", "Amarelo": "linha amarela", "Marfim": "linha marfim", "Carmim": "linha carmim",
+	"Musgo": "linha musgo", "Anil": "linha anil", "Vinho": "linha vinho",
+}
+
+
 static func thread_name(color: String) -> String:
-	match color:
-		"Preto":
-			return "linha preta"
-		"Amarelo":
-			return "linha amarela"
-	return "linha " + color.to_lower()
+	return THREAD_NAMES.get(color, "linha " + color.to_lower())
 
 
 ## Recado bordado no manto: uma letra amarela por nome, na ordem dos nomes.
@@ -196,7 +199,7 @@ static func _manequim(gs, past: bool) -> Dictionary:
 static func choose(gs, option: String) -> Dictionary:
 	if option != SECRET_POCKET:
 		gs.play("drawer")
-		gs.say("%s: descosturo e só acho o forro. Celeste costura firme." % option)
+		gs.say(I18n.f("%s: descosturo e só acho o forro. Celeste costura firme.", I18n.t(option)))
 		return {}
 	gs.set_flag("bolso_aberto")
 	gs.selected_item = ""
@@ -231,12 +234,12 @@ static func _dechado(gs, past: bool) -> Dictionary:
 		return {}
 	if not gs.has_flag("viu_dechado"):
 		gs.set_flag("viu_dechado")
-		gs.add_note("Dechado de Celeste, 1899: " + sampler_text() + ".")
+		gs.add_note(I18n.f("Dechado de Celeste, 1899: %s.", sampler_text()))
 		gs.commit()
 	var lines: Array = []
 	var tag_lines: Array = []
 	for pair in SAMPLER:
-		lines.append("%s — %s" % [pair[0], thread_name(pair[1])])
+		lines.append("%s — %s" % [I18n.t(pair[0]), I18n.t(thread_name(pair[1]))])
 		tag_lines.append(thread_name(pair[1]))
 	return {"open": "zoom", "art": "dechado_zoom_1899", "overlay": "paper",
 		# Na arte, o motivo já está desenhado ao lado da etiqueta: nela vai só o nome da linha.
@@ -306,7 +309,7 @@ static func mantle_marks() -> Array:
 static func sampler_text() -> String:
 	var parts: Array[String] = []
 	for pair in SAMPLER:
-		parts.append("%s = %s" % [pair[0].to_lower(), pair[1].to_lower()])
+		parts.append("%s = %s" % [I18n.t(pair[0]).to_lower(), I18n.t(pair[1]).to_lower()])
 	return ", ".join(parts)
 
 

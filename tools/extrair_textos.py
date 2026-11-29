@@ -30,7 +30,7 @@ IGNORAR = {
     # Iguais em todos os idiomas: nomes próprios pintados na arte, latim, números romanos,
     # letras do cadeado, códigos de puzzle e o que vem pintado no rótulo.
     "Joaquim", "Ester", "Augusto", "Celeste", "L.", "A. M.", "37 gr.", "† 14 · VIII · 1899",
-    "Lírio-Cravo-Rosa", "Lactuca", "Passiflora", "Erythrina", "Melissa", "Tilia", "Humulus", "Eschscholzia",
+    "Lírio-Cravo-Rosa", "SOBAMESA", "linha ", "— C.", "Lactuca", "Passiflora", "Erythrina", "Melissa", "Tilia", "Humulus", "Eschscholzia",
     "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII",
 }
 IGNORAR |= set("ABCDEFGHIJLMNOPRSTUV")

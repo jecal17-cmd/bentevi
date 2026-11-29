@@ -55,7 +55,8 @@ func _ready() -> void:
 	grid.add_theme_constant_override("v_separation", 14)
 	v.add_child(grid)
 	for s in spools:
-		var label := Cap3.thread_name(str(s))
+		# Traduz antes de pôr a maiúscula: "Linha preta" não é chave de tradução, "linha preta" é.
+		var label := tr(Cap3.thread_name(str(s)))
 		var b := ThemeFactory.button(label[0].to_upper() + label.substr(1), Vector2(310, 100))
 		b.pressed.connect(add.bind(str(s)))
 		grid.add_child(b)
@@ -88,4 +89,11 @@ func add(spool: String) -> void:
 
 func _update() -> void:
 	for i in _slot_labels.size():
-		_slot_labels[i].text = Cap3.thread_name(chosen[i]).trim_prefix("linha ") if i < chosen.size() else "—"
+		_slot_labels[i].text = _slot_text(chosen[i]) if i < chosen.size() else "—"
+
+
+# Em português, "preta"/"amarela" concordam com "linha"; nos outros idiomas, o nome da cor basta.
+func _slot_text(color: String) -> String:
+	if TranslationServer.get_locale().begins_with("pt"):
+		return Cap3.thread_name(color).trim_prefix("linha ")
+	return tr(color)

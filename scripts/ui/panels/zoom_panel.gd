@@ -282,8 +282,14 @@ func _draw_on_art(lines: Array, rects: Array, max_size: int) -> void:
 		var line_h := r.size.y * k / sub.size()
 		var fs := int(minf(line_h * 0.72, max_size * k))
 		for i in sub.size():
-			var y := top.y + line_h * (i + 0.5) + fs * 0.35
-			_canvas.draw_string(ThemeFactory.FONT_ITALIC, Vector2(top.x, y), tr(str(sub[i])), HORIZONTAL_ALIGNMENT_CENTER, w, fs, ink)
+			var text := tr(str(sub[i]))
+			# Traduções podem ser mais longas que o português: encolhe a letra para caber na etiqueta.
+			var line_fs := fs
+			var text_w := ThemeFactory.FONT_ITALIC.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+			if text_w > w * 0.94:
+				line_fs = maxi(int(fs * w * 0.94 / text_w), 10)
+			var y := top.y + line_h * (i + 0.5) + line_fs * 0.35
+			_canvas.draw_string(ThemeFactory.FONT_ITALIC, Vector2(top.x, y), text, HORIZONTAL_ALIGNMENT_CENTER, w, line_fs, ink)
 
 
 func _draw_clocks(size: Vector2) -> void:
