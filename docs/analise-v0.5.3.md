@@ -61,3 +61,9 @@ A margem do APK voltou a ficar curta. Antes do Capítulo 3, decidir entre Androi
 
 - Sem aparelho real: FPS e tempo de abertura não medidos.
 - 0.5.0 a 0.5.3 ainda não estão no GitHub (sem permissão de escrita nesta sessão).
+
+## Adendo 0.5.4 (code 11, 29/11/2026)
+
+- **Ícones (sev. 2, resolvido):** a limpeza da 0.5.3 deixou dois defeitos: buracos que deviam ser vazios ficaram brancos (argola e etiqueta da chave da escrivaninha) e os ícones da 0.3 tinham "manchas" que eram, na verdade, furos de transparência mostrando o fundo escuro (medalhas, bilhete, carta, pepita). O recorte foi refeito a partir das imagens originais, guardadas em `assets_src/items/`: o modelo de segmentação separa os buracos reais; papel claro volta a ser sólido pelo contorno a tinta; a sombra é cortada. Nos ícones da 0.3 sem original, os furos internos foram fechados e só a argola das medalhas ficou vazada. Conferido sobre fundo vermelho, que denuncia qualquer furo ou halo.
+- **Relógio da plataforma (sev. 2, resolvido):** zoom novo, mesmo modelo da cena.
+- **Tamanho:** APK e web medidos após a troca (ver resumo da entrega).

@@ -6,7 +6,12 @@ Protótipo jogável do **prólogo**, do **Capítulo 1** e do **Capítulo 2** de 
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.5.3)
+## O que tem nesta versão (0.5.4)
+
+- Recorte de todos os ícones refeito: buracos de verdade transparentes (argola da chave, furo do bilhete), papel sólido, sem sombra e sem halo branco. Imagens originais em `assets_src/items/`; para recortar de novo: `python3 tools/recortar_icone.py`.
+- Ícones novos do bilhete, carta, recado e atestado; zoom do relógio da plataforma igual ao da cena.
+
+## Versão 0.5.3
 
 - Últimas variantes de cena (carruagem, balança equilibrada, gavetinha do pêndulo, 1899 sem a chave de corda), mostrador novo do relógio de pêndulo e parede dos relógios redesenhada.
 - Medalhas do caixão do tamanho exato das aberturas; ícones sem o halo branco (`tools/limpar_icones.py`).
