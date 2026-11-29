@@ -7,6 +7,8 @@ extends PanelContainer
 signal closed
 signal action(id: String)
 
+const SceneArt := preload("res://scripts/ui/scene_art.gd")
+const Hotspots := preload("res://scripts/game/hotspots.gd")
 const ThemeFactory := preload("res://scripts/ui/theme_factory.gd")
 const ClockFace := preload("res://scripts/ui/clock_face.gd")
 const Art := preload("res://scripts/ui/art.gd")
@@ -14,13 +16,13 @@ const Art := preload("res://scripts/ui/art.gd")
 const VIEW_SIZE := Vector2(1100, 620)
 ## Linha central da fita em coroa_zoom (coordenadas da imagem 1920x1080), curva cúbica.
 const RIBBON_CURVE := [Vector2(625, 694), Vector2(830, 694), Vector2(1120, 542), Vector2(1325, 542)]
-## relogios_zoom (1920x1080): centro (x, y) e raio do anel de algarismos de cada
-## mostrador, e as plaquinhas de latão em branco onde escrevemos os nomes.
-const WALL_CLOCKS := [Vector3(308, 493, 70), Vector3(642, 464, 61), Vector3(973, 484, 66), Vector3(1316, 490, 69), Vector3(1649, 496, 62)]
-const WALL_PLATES := [Rect2(227, 683, 154, 50), Rect2(565, 784, 153, 50), Rect2(894, 780, 153, 52), Rect2(1236, 773, 154, 52), Rect2(1569, 649, 153, 53)]
+## Nomes das plaquinhas da parede, na ordem de Hotspots.WALL_CLOCKS.
 const CLOCK_NAMES := ["Joaquim", "Ester", "Augusto", "Celeste", "L."]
 
 var params: Dictionary = {}
+## Ícones das medalhas carregados antes do primeiro desenho (carregar dentro do
+## draw deixava um quadrado branco no lugar da imagem no renderizador de compatibilidade).
+var _medal_icons: Dictionary = {}
 var _canvas: Control
 
 
@@ -29,6 +31,9 @@ func setup(new_params: Dictionary) -> void:
 
 
 func _ready() -> void:
+	if params.get("overlay", "") == "slots":
+		for key in ["torre", "muleta", "sol"]:
+			_medal_icons[key] = Art.load_art("items/medalha_" + key)
 	var v := VBoxContainer.new()
 	v.add_theme_constant_override("separation", 20)
 	add_child(v)
@@ -98,7 +103,7 @@ func _draw_canvas(has_art: bool) -> void:
 			_draw_mirror(size, has_art)
 		"paper":
 			_draw_paper(size, has_art)
-		"clocks":
+		"wall":
 			if has_art:
 				_draw_wall_clocks()
 			else:
@@ -114,10 +119,7 @@ func _draw_ribbon(size: Vector2, has_art: bool) -> void:
 		if params.has("action"):
 			_canvas.draw_circle(size * 0.5 + Vector2(150, -120), 26, Color("c0c4c8"))
 	if has_art:
-		# A fita já está na arte: escrevemos sobre ela, letra a letra, seguindo a curva.
-		var ink := Color(0.2, 0.12, 0.07, 0.9)
-		_text_on_curve("Saudades eternas", RIBBON_CURVE, font, 30, -17.0, ink)
-		_text_on_curve("Ester, Augusto e Celeste", RIBBON_CURVE, font, 30, 17.0, ink)
+		# Desde a 0.5.2 o texto vem pintado na fita (coroa_zoom); escrever por cima duplicaria.
 		return
 	var band := Rect2(0, size.y * 0.62, size.x, 90)
 	_canvas.draw_rect(band, Color(0.94, 0.9, 0.8, 0.88))
@@ -132,11 +134,19 @@ func _draw_slots(size: Vector2, has_art: bool) -> void:
 		# Os encaixes vazios estão na arte; desenhamos só as medalhas já colocadas.
 		var centers := [Vector2(388, 410), Vector2(551, 410), Vector2(715, 410)]
 		for i in 3:
-			if data.get(keys[i], false):
-				_canvas.draw_circle(centers[i], 63, Color(0.76, 0.78, 0.8))
-				_canvas.draw_arc(centers[i], 63, 0, TAU, 48, Color(0.5, 0.52, 0.55), 4.0)
-				_canvas.draw_arc(centers[i], 50, 0, TAU, 48, Color(0.9, 0.91, 0.92, 0.7), 2.0)
-				_draw_symbol(keys[i], centers[i], Color("2b221b"))
+			if not data.get(keys[i], false):
+				continue
+			# Mesma imagem da medalha no inventário, encaixada no buraco.
+			var icon: Texture2D = _medal_icons.get(keys[i])
+			var c: Vector2 = centers[i]
+			var d := 132.0
+			if icon != null:
+				var s := icon.get_size()
+				var fit := d / maxf(s.x, s.y)
+				_canvas.draw_texture_rect(icon, Rect2(c - s * fit * 0.5, s * fit), false)
+			else:
+				_canvas.draw_circle(c, d * 0.48, Color(0.76, 0.78, 0.8))
+				_draw_symbol(keys[i], c, Color("2b221b"))
 		return
 	_canvas.draw_rect(Rect2(size.x * 0.1, size.y * 0.3, size.x * 0.8, size.y * 0.4), Color("8a6a3a"))
 	for i in 3:
@@ -192,6 +202,8 @@ func _draw_mirror(size: Vector2, has_art: bool) -> void:
 func _draw_paper(size: Vector2, has_art: bool) -> void:
 	var data: Dictionary = params.get("data", {})
 	var lines: Array = data.get("lines", [])
+	if has_art and data.get("painted", false):
+		return
 	if has_art and data.has("rects"):
 		_draw_on_art(lines, data["rects"], data.get("max_size", 46))
 		return
@@ -256,21 +268,20 @@ func _art_scale() -> float:
 	return maxf(_canvas.size.x / 1920.0, _canvas.size.y / 1080.0)
 
 
-## Ponteiros e nomes sobre a arte da parede, que vem com mostradores sem ponteiros.
+## Zoom da parede: recorte da cena (params.region). Ponteiros e plaquinhas nos mesmos
+## pontos da cena, convertidos para o recorte; aqui a plaquinha mostra o nome.
 func _draw_wall_clocks() -> void:
 	var times: Array = params.get("data", {}).get("times", [])
-	var k := _art_scale()
-	var font := ThemeFactory.FONT_SEMIBOLD
-	for i in mini(times.size(), WALL_CLOCKS.size()):
-		var c: Vector3 = WALL_CLOCKS[i]
-		var t: Array = times[i]
-		ClockFace.draw_clock(_canvas, _art_point(Vector2(c.x, c.y)), c.z * k * 1.2, t[0], t[1], Color.WHITE, false)
-		var plate: Rect2 = WALL_PLATES[i]
-		var top := _art_point(plate.position)
-		var w := plate.size.x * k
-		var fs := int(plate.size.y * k * 0.62)
-		_canvas.draw_string(font, Vector2(top.x, top.y + plate.size.y * k * 0.5 + fs * 0.36), CLOCK_NAMES[i],
-			HORIZONTAL_ALIGNMENT_CENTER, w, fs, Color(0.17, 0.11, 0.06, 0.9))
+	var region: Rect2 = params["region"]
+	var size := _canvas.size
+	var k := maxf(size.x / region.size.x, size.y / region.size.y)
+	var offset := (size - region.size * k) * 0.5
+	var to_canvas := func(p: Vector2) -> Vector2: return (p - region.position) * k + offset
+	for i in mini(times.size(), Hotspots.WALL_CLOCKS.size()):
+		var c: Vector3 = Hotspots.WALL_CLOCKS[i]
+		ClockFace.draw_clock(_canvas, to_canvas.call(Vector2(c.x, c.y)), c.z * k, times[i][0], times[i][1], Color.WHITE, false)
+		var plate: Rect2 = Hotspots.WALL_PLATES[i]
+		SceneArt.draw_plate(_canvas, Rect2(to_canvas.call(plate.position), plate.size * k), CLOCK_NAMES[i], k, ThemeFactory.FONT_SEMIBOLD)
 
 
 ## Escreve o texto centralizado ao longo de uma curva cúbica dada em coordenadas da

@@ -114,8 +114,20 @@ const OVERLAYS := [
 	{"view": "salao", "era": 1924, "unless": "velas_acesas", "type": "dark"},
 	{"view": "salao", "era": 1924, "flag": "velas_acesas", "type": "glow", "painted": ["salao_1924_velas", "salao_1924_caixao_aberto"],
 		"points": [Vector2(1533, 330), Vector2(1580, 322), Vector2(1633, 288), Vector2(1693, 330), Vector2(1733, 325)]},
+	{"view": "relogios", "era": 1924, "type": "wall_clocks"},
+	{"view": "relogios", "era": 1899, "type": "wall_clocks"},
 	{"view": "salao", "era": 1924, "flag": "caixao_aberto", "type": "open_coffin", "painted": ["salao_1924_caixao_aberto"], "rect": Rect2(620, 615, 840, 120)},
 ]
+
+## Relógios da cena "relogios" (iguais em 1924 e 1899): centro e raio do mostrador.
+## A arte vem sem ponteiros (tools/apagar_ponteiros.py); o jogo desenha a hora de cada época.
+## Ordem: Joaquim, Ester, Augusto, Celeste, "L." e, por último, o relógio de pêndulo.
+const WALL_CLOCKS := [Vector3(598, 218, 41), Vector3(814, 333, 41), Vector3(1001, 168, 40), Vector3(1017, 453, 40), Vector3(1222, 306, 40)]
+const GRANDFATHER_CLOCK := Vector3(1557, 240, 45)
+## Plaquinha de latão sob cada relógio da parede (o nome só é legível no zoom).
+const WALL_PLATES := [Rect2(533, 392, 130, 34), Rect2(749, 426, 130, 34), Rect2(936, 256, 130, 34), Rect2(952, 558, 130, 34), Rect2(1157, 426, 130, 34)]
+## O zoom da parede é um recorte da própria cena: mesmos relógios, mesmos lugares.
+const WALL_REGION := Rect2(440, 72, 935, 527)
 
 ## Área do vidro do espelho em espelho_1899 (usada no zoom do reflexo).
 const MIRROR_GLASS := Rect2(720, 150, 275, 370)

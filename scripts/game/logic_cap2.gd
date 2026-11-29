@@ -107,7 +107,7 @@ static func _balanca(gs, past: bool) -> Dictionary:
 			gs.add_note("Em 1899, o frasco escuro da balança tinha rótulo: \"Xarope de mulungu — 37 gr.\"")
 			gs.commit()
 		return {"open": "zoom", "art": "frasco_zoom_1899", "overlay": "paper",
-			"data": {"lines": ["Xarope de mulungu", "37 gr.", "A. M."], "rects": [Rect2(800, 520, 320, 220)], "max_size": 46},
+			"data": {"lines": ["Xarope de mulungu", "37 gr.", "A. M."], "painted": true},
 			"caption": "Sobre o prato, o mesmo frasco escuro, com o rótulo novo: \"Xarope de mulungu — 37 gr.\""}
 	if gs.has_flag("balanca_ok"):
 		gs.say("A balança equilibrada. A gavetinha da base está aberta e vazia.")

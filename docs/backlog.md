@@ -30,13 +30,16 @@
 ## Arte pendente
 
 - [x] Prompts 1–4 e 6–31 de `docs/prompts-arte-v0.5.0.md` (entraram na 0.5.1).
-- [ ] Ícone do telegrama (prompt 5).
-- [ ] Variantes 32–48 de `docs/prompts-arte-v0.5.0-variantes.md` (o código já está pronto; o 43 substitui a imagem atual da porta aberta).
-- [ ] Opcional: ícone do atestado em branco sem texto falso legível.
+- [x] Ícone do telegrama, atestado sem texto, fim do Cap. 1 em 3h17, coroa e frasco com texto pintado, coroa sem medalha (0.5.2).
+- [x] Variantes 32–48, exceto 36, 39, 40 e 44 (0.5.2).
+- [ ] Variantes 36 (carruagem), 39 (gavetinha do pêndulo), 40 (sem a chave de corda, 1899) e 44 (balança equilibrada). Nas 39 e 40, rodar `tools/apagar_ponteiros.py` depois de alinhar.
+- [ ] Zooms do relógio de pêndulo e do relógio da plataforma iguais aos da cena (prompts 55 e 56 de `docs/prompts-arte-v0.5.2.md`); parede mais nítida (57, opcional).
+- [ ] Versões em inglês das imagens com texto (coroa e frasco).
+- [ ] Imagens para os cadeados (mala, cômoda, aparador, armário) e para a balança.
 
 ## Tamanho
 
-- [ ] Antes do Capítulo 3: o APK está em 34,0 MiB (limite 35). Decidir entre Android App Bundle com entrega por capítulo ou WebP 75%.
+- [ ] Antes do Capítulo 3: o APK está em 33,3 MiB (limite 35; WebP 78% desde a 0.5.2). Decidir entre Android App Bundle com entrega por capítulo ou WebP 75%.
 
 ## Antes da loja
 

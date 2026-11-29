@@ -102,9 +102,32 @@ func _draw_overlays() -> void:
 				for p in points:
 					_overlay_layer.draw_circle(p, 16, Color(1.0, 0.75, 0.35, 0.35))
 					_overlay_layer.draw_circle(p, 7, Color(1.0, 0.9, 0.6, 0.95))
+			"wall_clocks":
+				_draw_wall_clocks(o)
 			"open_coffin":
 				var r: Rect2 = o["rect"]
 				_overlay_layer.draw_rect(Rect2(r.position + Vector2(40, 20), Vector2(r.size.x - 80, r.size.y * 0.45)), Color(0.05, 0.03, 0.02, 0.85))
+
+
+func _draw_wall_clocks(o: Dictionary) -> void:
+	var times: Array = o["times"]
+	for i in Hotspots.WALL_CLOCKS.size():
+		var c: Vector3 = Hotspots.WALL_CLOCKS[i]
+		ClockFace.draw_clock(_overlay_layer, Vector2(c.x, c.y), c.z, times[i][0], times[i][1], Color.WHITE, false)
+		draw_plate(_overlay_layer, Hotspots.WALL_PLATES[i], "", 1.0)
+	var g: Vector3 = Hotspots.GRANDFATHER_CLOCK
+	ClockFace.draw_clock(_overlay_layer, Vector2(g.x, g.y), g.z, o["grandfather"][0], o["grandfather"][1], Color.WHITE, false)
+
+
+## Plaquinha de latão (cena e zoom). Sem nome na cena: pequena demais para ler.
+static func draw_plate(ci: CanvasItem, r: Rect2, text: String, k: float, font: Font = null) -> void:
+	ci.draw_rect(r, Color(0.58, 0.46, 0.26, 0.95))
+	ci.draw_rect(r.grow(-3.0 * k), Color(0.68, 0.55, 0.32, 0.95))
+	ci.draw_rect(r, Color(0.26, 0.18, 0.1, 0.95), false, maxf(1.5, 2.0 * k))
+	if text != "" and font != null:
+		var fs := int(r.size.y * 0.62)
+		ci.draw_string(font, Vector2(r.position.x, r.position.y + r.size.y * 0.5 + fs * 0.36), text,
+			HORIZONTAL_ALIGNMENT_CENTER, r.size.x, fs, Color(0.17, 0.11, 0.06, 0.95))
 
 
 func _draw_bird(r: Rect2) -> void:

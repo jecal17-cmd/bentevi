@@ -2,22 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bwje2c8h5thy1"
-path="res://.godot/imported/relogios_zoom.jpg-66b67d377c02fcbd555e0c5d540afec5.ctex"
+uid="uid://ce0gk2bmclvlx"
+path="res://.godot/imported/coroa_zoom_sem_medalha.jpg-d3c6965ec7c9ddf10312eda645bc9d89.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/relogios_zoom.jpg"
-dest_files=["res://.godot/imported/relogios_zoom.jpg-66b67d377c02fcbd555e0c5d540afec5.ctex"]
+source_file="res://assets/art/coroa_zoom_sem_medalha.jpg"
+dest_files=["res://.godot/imported/coroa_zoom_sem_medalha.jpg-d3c6965ec7c9ddf10312eda645bc9d89.ctex"]
 
 [params]
 
 compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.85
+compress/lossy_quality=0.78
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

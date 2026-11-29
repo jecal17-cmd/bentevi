@@ -256,6 +256,10 @@ func _overlays() -> Array:
 			continue
 		if o.has("painted") and o["painted"].has(_art_name()):
 			continue
+		if o["type"] == "wall_clocks":
+			o = o.duplicate()
+			o["times"] = Logic.Cap1.wall_times(GameState.is_past())
+			o["grandfather"] = Logic.Cap1.grandfather_time(GameState)
 		result.append(o)
 	return result
 

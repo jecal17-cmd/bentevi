@@ -124,7 +124,7 @@ static func _coroa(gs) -> Dictionary:
 		gs.add_note("Cartão da coroa: \"Lírios por Ester, cravos por Augusto, rosas por Celeste.\" Na fita: \"Saudades eternas — Ester, Augusto e Celeste.\"")
 		gs.commit()
 	var result := {
-		"open": "zoom", "art": "coroa_zoom", "overlay": "ribbon",
+		"open": "zoom", "art": "coroa_zoom_sem_medalha" if gs.has_flag("medalha_torre_pega") else "coroa_zoom", "overlay": "ribbon",
 		"caption": "Na fita: \"Saudades eternas — Ester, Augusto e Celeste.\" Preso a ela, o cartão da floricultura: \"Lírios por Ester, cravos por Augusto, rosas por Celeste.\"",
 	}
 	if not gs.has_flag("medalha_torre_pega"):
@@ -214,16 +214,32 @@ static func _castical(gs, past: bool) -> Dictionary:
 	return {}
 
 
-static func _parede(past: bool) -> Dictionary:
+## Horas dos cinco relógios da parede (Joaquim, Ester, Augusto, Celeste, "L.").
+static func wall_times(past: bool) -> Array:
 	if past:
-		return {
-			"open": "zoom", "art": "relogios_zoom", "overlay": "clocks", "data": {"times": [[9, 40], [6, 5], [11, 50], [3, 17], [3, 17]]},
-			"caption": "Em 1899, cada um marca uma hora. Só o de Celeste e o da plaquinha \"L.\" já estão em 3h17.",
-		}
-	return {
-		"open": "zoom", "art": "relogios_zoom", "overlay": "clocks", "data": {"times": [[3, 17], [3, 17], [3, 17], [3, 17], [3, 17]]},
-		"caption": "Cinco relógios, cinco plaquinhas: Joaquim, Ester, Augusto, Celeste... e uma só com \"L.\". Todos parados em 3h17.",
+		return [[9, 40], [6, 5], [11, 50], [3, 17], [3, 17]]
+	return [[3, 17], [3, 17], [3, 17], [3, 17], [3, 17]]
+
+
+## Relógio de pêndulo: em 1924 parado em 3h17 até ser acertado para 2h40.
+static func grandfather_time(gs) -> Array:
+	if gs.is_past():
+		return [9, 40]
+	return [2, 40] if gs.has_flag("pendulo_aberto") else [3, 17]
+
+
+static func _parede(past: bool) -> Dictionary:
+	# O zoom é um recorte da própria cena, para os relógios serem os mesmos nos dois.
+	var result := {
+		"open": "zoom", "art": "relogios_1899" if past else "relogios_1924",
+		"region": preload("res://scripts/game/hotspots.gd").WALL_REGION,
+		"overlay": "wall", "data": {"times": wall_times(past)},
 	}
+	if past:
+		result["caption"] = "Em 1899, cada um marca uma hora. Só o de Celeste e o da plaquinha \"L.\" já estão em 3h17."
+	else:
+		result["caption"] = "Cinco relógios, cinco plaquinhas: Joaquim, Ester, Augusto, Celeste... e uma só com \"L.\". Todos parados em 3h17."
+	return result
 
 
 static func _pendulo(gs, past: bool) -> Dictionary:
