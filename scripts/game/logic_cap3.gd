@@ -14,15 +14,15 @@ const POCKETS := ["Gola", "Peito, à esquerda", "Peito, à direita", "Cintura, �
 ## O manequim está de frente: o coração de quem veste fica à direita de quem olha.
 const SECRET_POCKET := "Peito, à direita"
 ## Posições das costuras em vestido_zoom (1920x1080), na ordem de POCKETS.
-const POCKET_CELLS := [Rect2(830, 90, 260, 140), Rect2(640, 270, 300, 200), Rect2(980, 270, 300, 200),
-	Rect2(640, 520, 300, 180), Rect2(980, 520, 300, 180), Rect2(620, 790, 680, 180)]
+const POCKET_CELLS := [Rect2(860, 60, 200, 200), Rect2(720, 360, 220, 160), Rect2(1000, 360, 220, 160),
+	Rect2(720, 660, 220, 170), Rect2(1000, 660, 220, 170), Rect2(640, 950, 660, 120)]
 
 ## Dechado de 1899: motivo → linha. Cruz e coração não estão na tampa.
 const SAMPLER := [["Pássaro", "Amarelo"], ["Lua", "Marfim"], ["Flor", "Carmim"], ["Folha", "Musgo"],
 	["Estrela", "Anil"], ["Cruz", "Preto"], ["Coração", "Vinho"]]
 ## Etiquetas em branco à direita de cada motivo em dechado_zoom_1899 (o texto é escrito pelo jogo).
-const SAMPLER_TAGS := [Rect2(1020, 95, 560, 100), Rect2(1020, 225, 560, 100), Rect2(1020, 355, 560, 100),
-	Rect2(1020, 485, 560, 100), Rect2(1020, 615, 560, 100), Rect2(1020, 745, 560, 100), Rect2(1020, 875, 560, 100)]
+const SAMPLER_TAGS := [Rect2(990, 145, 260, 75), Rect2(990, 262, 260, 75), Rect2(990, 382, 260, 75),
+	Rect2(990, 502, 260, 75), Rect2(990, 622, 260, 75), Rect2(990, 740, 260, 75), Rect2(990, 860, 260, 75)]
 ## Encaixes entalhados na tampa da caixa, da esquerda para a direita.
 const LID := ["Lua", "Flor", "Pássaro", "Folha", "Estrela"]
 ## Carretéis velhos que já estão na caixa em 1924 (o amarelo vem do bolso).
@@ -219,9 +219,9 @@ static func _molde(gs, past: bool) -> Dictionary:
 		gs.add_note("Molde de 1899, na letra de Celeste: \"Como em todos os meus vestidos: bolso secreto do lado do coração de quem veste.\"")
 		gs.commit()
 	return {"open": "zoom", "art": "molde_zoom_1899", "overlay": "paper",
-		"data": {"lines": ["Vestido de viagem — menina, 7 anos", "Busto 62 · Cintura 56 · Comprimento 70",
+		"data": {"lines": ["Vestido de viagem — menina, 7 anos", "Busto 62 · Cintura 56", "Comprimento 70",
 			"Como em todos os meus vestidos:", "bolso secreto do lado do coração", "de quem veste.", "— C."],
-			"rects": [Rect2(560, 200, 800, 640)], "max_size": 48},
+			"rects": [Rect2(1060, 160, 760, 720)], "max_size": 46},
 		"caption": "O molde de papel, novo, cheio de alfinetes. Na margem, a letra de Celeste: \"Como em todos os meus vestidos: bolso secreto do lado do coração de quem veste.\""}
 
 
@@ -234,10 +234,13 @@ static func _dechado(gs, past: bool) -> Dictionary:
 		gs.add_note("Dechado de Celeste, 1899: " + sampler_text() + ".")
 		gs.commit()
 	var lines: Array = []
+	var tag_lines: Array = []
 	for pair in SAMPLER:
 		lines.append("%s — %s" % [pair[0], thread_name(pair[1])])
+		tag_lines.append(thread_name(pair[1]))
 	return {"open": "zoom", "art": "dechado_zoom_1899", "overlay": "paper",
-		"data": {"lines": lines, "rects": SAMPLER_TAGS, "max_size": 46},
+		# Na arte, o motivo já está desenhado ao lado da etiqueta: nela vai só o nome da linha.
+		"data": {"lines": lines, "art_lines": tag_lines, "rects": SAMPLER_TAGS, "max_size": 44},
 		"caption": "O dechado de Celeste, novo. Ao lado de cada motivo, uma etiqueta alfinetada com o nome da linha."}
 
 

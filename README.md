@@ -6,7 +6,13 @@ Protótipo jogável do **prólogo** e dos **Capítulos 1, 2 e 3** de BENTEVI, um
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.6.0)
+## O que tem nesta versão (0.6.1)
+
+- Arte do Nano Banana em todo o Capítulo 3: 6 cenas, 4 variantes, 7 zooms e 5 ícones (folha 5), com as áreas de toque remedidas.
+- Correções nas imagens recebidas em `tools/corrigir_cap3.py` (inicial "L" no lencinho; carretéis de 1899 em sépia).
+- Imagens em WebP 65% para o APK caber em 35 MiB (34,55 MiB).
+
+## Versão 0.6.0
 
 - **Capítulo 3 — O Quarto de Costura** jogável, com arte provisória: tesoura do cesto, molde de 1899 e o bolso secreto do vestido de luto, dechado de 1899 e a caixa de carretéis por cor, o baú com o vestidinho "L. V.", o manto dos 31 nomes com um recado em linha amarela e a menina debaixo da mesa, em 1899.
 - Novo painel da caixa de carretéis; zoom do manto com as letras amarelas contornadas (legíveis sobre o linho claro).

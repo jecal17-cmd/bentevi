@@ -74,29 +74,29 @@ const HOTSPOTS := {
 		{"id": "registro", "label": "Livro de registro", "rect": Rect2(1110, 505, 330, 120), "shape": "rect", "only": 1899},
 		{"id": "xicara", "label": "Xícara", "rect": Rect2(980, 470, 140, 120), "shape": "circle", "only": 1899},
 	],
-	# Capítulo 3: provisório até a arte chegar (os prompts pedem estas mesmas posições).
+	# Capítulo 3: medido sobre a arte da 0.6.1 (as cenas de 1899 e as variantes foram alinhadas à de 1924).
 	# Pontos de nome com 112 px de altura (≈ 48 dp), como os botões.
 	"costura": [
-		{"id": "janela", "label": "Janela", "rect": Rect2(860, 40, 360, 380), "shape": "rect"},
-		{"id": "maquina", "label": "Máquina de costura", "rect": Rect2(130, 300, 640, 600), "shape": "rect"},
-		{"id": "nome_maquina", "label": "", "rect": Rect2(300, 720, 280, 112), "shape": "hidden", "only": 1924},
-		{"id": "nome_pedal", "label": "", "rect": Rect2(300, 798, 300, 112), "shape": "hidden", "only": 1899},
-		{"id": "sob_mesa", "label": "Toalha da mesa", "rect": Rect2(940, 640, 860, 270), "shape": "rect"},
-		{"id": "caixa_carreteis", "label": "Caixa de carretéis", "rect": Rect2(1120, 470, 300, 150), "shape": "rect"},
-		{"id": "cesto", "label": "Cesto", "rect": Rect2(1480, 450, 260, 170), "shape": "circle"},
+		{"id": "janela", "label": "Janela", "rect": Rect2(700, 0, 520, 400), "shape": "rect"},
+		{"id": "maquina", "label": "Máquina de costura", "rect": Rect2(40, 200, 730, 720), "shape": "rect"},
+		{"id": "nome_maquina", "label": "", "rect": Rect2(310, 640, 170, 112), "shape": "hidden", "only": 1924},
+		{"id": "nome_pedal", "label": "", "rect": Rect2(480, 620, 190, 112), "shape": "hidden", "only": 1899},
+		{"id": "sob_mesa", "label": "Toalha da mesa", "rect": Rect2(960, 580, 960, 340), "shape": "rect"},
+		{"id": "caixa_carreteis", "label": "Caixa de carretéis", "rect": Rect2(1180, 430, 310, 140), "shape": "rect"},
+		{"id": "cesto", "label": "Cesto", "rect": Rect2(1530, 270, 330, 230), "shape": "circle"},
 	],
 	"manequim": [
-		{"id": "molde", "label": "Molde", "rect": Rect2(220, 120, 360, 440), "shape": "rect"},
-		{"id": "nome_molde", "label": "", "rect": Rect2(230, 448, 340, 112), "shape": "hidden", "only": 1899},
-		{"id": "manequim", "label": "Manequim", "rect": Rect2(700, 100, 520, 810), "shape": "rect"},
-		{"id": "gaveteiro", "label": "Gaveteiro", "rect": Rect2(1360, 420, 440, 490), "shape": "rect"},
+		{"id": "molde", "label": "Molde", "rect": Rect2(200, 110, 430, 490), "shape": "rect"},
+		{"id": "nome_molde", "label": "", "rect": Rect2(220, 480, 400, 112), "shape": "hidden", "only": 1899},
+		{"id": "manequim", "label": "Manequim", "rect": Rect2(790, 70, 350, 850), "shape": "rect"},
+		{"id": "gaveteiro", "label": "Gaveteiro", "rect": Rect2(1330, 560, 590, 360), "shape": "rect"},
 	],
 	"bastidor": [
-		{"id": "dechado", "label": "Dechado", "rect": Rect2(100, 90, 330, 400), "shape": "rect"},
-		{"id": "manto", "label": "Manto", "rect": Rect2(520, 60, 880, 640), "shape": "rect"},
-		{"id": "bau", "label": "Baú", "rect": Rect2(60, 640, 540, 270), "shape": "rect"},
-		{"id": "cadeira", "label": "Cadeira", "rect": Rect2(1460, 360, 380, 550), "shape": "rect"},
-		{"id": "nome_cadeira", "label": "", "rect": Rect2(1500, 620, 300, 112), "shape": "hidden", "only": 1924},
+		{"id": "dechado", "label": "Dechado", "rect": Rect2(115, 115, 280, 400), "shape": "rect"},
+		{"id": "manto", "label": "Manto", "rect": Rect2(560, 140, 860, 600), "shape": "rect"},
+		{"id": "bau", "label": "Baú", "rect": Rect2(60, 720, 500, 200), "shape": "rect"},
+		{"id": "cadeira", "label": "Cadeira", "rect": Rect2(1340, 430, 540, 490), "shape": "rect"},
+		{"id": "nome_cadeira", "label": "", "rect": Rect2(1380, 740, 300, 112), "shape": "hidden", "only": 1924},
 	],
 }
 

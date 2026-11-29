@@ -42,12 +42,13 @@
 
 - [x] Desenho do capítulo (`docs/cap3-quarto-de-costura.md`): 8 etapas, 4 nomes, dicas e caderno (0.6.0).
 - [x] Jogável com arte provisória, testes de regra e de interface (0.6.0).
-- [ ] Arte: prompts 62–79 de `docs/prompts-arte-v0.6.0.md`; depois alinhar variantes, recortar a folha 5 e remedir as áreas de toque.
+- [x] Arte: prompts 62–79, variantes alinhadas, folha 5 recortada, áreas de toque remedidas (0.6.1).
+- [ ] Opcional: prompts 80–83 (dechado e molde das cenas iguais aos zooms).
 - [ ] Aprovação dos detalhes de enredo novos (passagem de 15/08/1899, vestidinho no baú, a máquina que abafa o choro).
 
 ## Tamanho
 
-- [ ] Antes do Capítulo 3: o APK está em 34,1 MiB (limite 35; WebP 78% desde a 0.5.2). Decidir entre Android App Bundle com entrega por capítulo ou WebP 75%.
+- [ ] **Antes do Capítulo 4:** APK em 34,55 MiB com WebP 65% (0.6.1). Decidir a meta (proposta: jogo completo ≤ 80 MB como App Bundle; web só com a demo).
 
 ## Antes da loja
 

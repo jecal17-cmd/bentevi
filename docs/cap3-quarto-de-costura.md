@@ -40,7 +40,7 @@ As cores das linhas vêm escritas nas etiquetas e no dechado: o puzzle não depe
 | 11 | Geraldo Souza | A lápis na borda do molde (manequim, 1899) |
 | 12 | Cícero Antunes | Gravado na base de ferro da máquina (mesa, 1924) |
 | 13 | Domingos Ferreira | Bordado sob o assento da cadeira de Celeste (bastidor, 1924) |
-| 15 | Vicente Paulo | Riscado no pedal da máquina (mesa, 1899) |
+| 15 | Vicente Paulo | Riscado na roda de ferro do pedal (mesa, 1899) |
 
 ## Detalhes de enredo novos (precisam de aprovação)
 

@@ -148,3 +148,31 @@ Five separate objects laid out on a perfectly flat, uniform pure green backgroun
 2. Recortar a folha 79 (`tools/recortar_icone.py`, com a ordem já registrada).
 3. Medir as áreas de toque sobre a arte e conferir as costuras do zoom 72, as etiquetas do 75 e a área lisa do 76.
 4. WebP 78% (`tools/ajustar_importacao.py`) e conferir o tamanho do APK.
+
+---
+
+## Opcionais (0.6.1) — coerência entre cena e zoom
+
+As 18 imagens entraram na 0.6.1. Ficaram duas diferenças pequenas entre a cena e o zoom; o puzzle funciona sem corrigir (a pista vale pelo zoom), mas um jogador atento pode estranhar.
+
+### 80. `bastidor_1924.jpg` — EDITAR `bastidor_1924.jpg` (dechado igual ao zoom) · 1920×1080, 16:9
+
+```
+Edit the attached image. Keep everything exactly the same — composition, camera, lighting, every object in the same place and size. Change only the small framed embroidery sampler on the wall at the upper left: it now shows exactly seven small embroidered motifs in a single vertical column, evenly spaced from top to bottom — a small bird, a crescent moon, a five-petal flower, a single leaf, a five-pointed star, a cross, a heart — all faded to the same dusty sepia color, with one empty pin to the right of each motif. Same style: hand-drawn 2D illustration, sepia ink lines with soft watercolor wash, muted brown, cream and charcoal palette. The few yellow stitches on the mantle stay the only yellow. No people, no text. Full-bleed, no paper margin, no white border, no frame around the picture. 16:9, 1920x1080.
+```
+
+### 81. `bastidor_1924_bau_aberto.jpg` — EDITAR `bastidor_1924_bau_aberto.jpg` · 1920×1080, 16:9
+
+Mesmo texto do 80, anexando a imagem do baú aberto.
+
+### 82. `bastidor_1899.jpg` — EDITAR `bastidor_1899.jpg` · 1920×1080, 16:9
+
+```
+Edit the attached image. Keep everything exactly the same — composition, camera, lighting, every object in the same place and size. Change only the small framed embroidery sampler on the wall at the upper left: it now shows exactly seven small embroidered motifs in a single vertical column, evenly spaced from top to bottom — a small bird stitched in warm yellow, then a crescent moon, a five-petal flower, a single leaf, a five-pointed star, a cross and a heart in sepia tones — and to the right of each motif one small blank paper tag pinned flat, seven tags lined up in a column. Same style: hand-drawn 2D illustration, sepia ink lines with soft watercolor wash, muted brown, cream and charcoal palette, warm lamplight. The yellow bird and the yellow initial on the handkerchief are the only yellow. No people, no text, no letters on the tags. Full-bleed, no paper margin, no white border, no frame around the picture. 16:9, 1920x1080.
+```
+
+### 83. `manequim_1899.jpg` — EDITAR `manequim_1899.jpg` (molde igual ao zoom) · 1920×1080, 16:9
+
+```
+Edit the attached image. Keep everything exactly the same — composition, camera, lighting, every object in the same place and size. Change only the brown-paper sewing pattern pinned on the wall at the upper left: on its left part, the separate pencil outline pieces of a small girl's dress (two bodice pieces, a puffed sleeve, two skirt panels) with dotted seam lines; its right part is an empty margin; a tape measure hangs from a pin at the top edge. Same style: hand-drawn 2D illustration, sepia ink lines with soft watercolor wash, muted brown, cream and charcoal palette, warm lamplight. No yellow anywhere. No people, no text, no letters, no numbers. Full-bleed, no paper margin, no white border, no frame around the picture. 16:9, 1920x1080.
+```

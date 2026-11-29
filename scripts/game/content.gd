@@ -152,7 +152,7 @@ const NAME_SPOTS := {
 	"nome_molde": [11, "A lápis, na borda do molde, entre as medidas:"],
 	"nome_maquina": [12, "Gravado na base de ferro da máquina de costura:"],
 	"nome_cadeira": [13, "Bordado por baixo do assento da cadeira de Celeste:"],
-	"nome_pedal": [15, "Riscado no pedal da máquina, gasto por muitos pés:"],
+	"nome_pedal": [15, "Riscado na roda de ferro do pedal, gasta de tanto girar:"],
 }
 
 ## Três níveis por etapa: um empurrão, uma direção, a solução.

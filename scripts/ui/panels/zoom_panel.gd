@@ -21,7 +21,7 @@ const COFFIN_SLOT_DIAMETER := 198.0
 ## Nomes das plaquinhas da parede, na ordem de Hotspots.WALL_CLOCKS.
 const CLOCK_NAMES := ["Joaquim", "Ester", "Augusto", "Celeste", "L."]
 ## Área lisa do tecido em manto_zoom (1920x1080) onde os nomes são bordados em código.
-const MANTLE_AREA := Rect2(260, 170, 1400, 760)
+const MANTLE_AREA := Rect2(290, 190, 1340, 600)
 
 var params: Dictionary = {}
 ## Ícones das medalhas carregados antes do primeiro desenho (carregar dentro do
@@ -211,7 +211,7 @@ func _draw_paper(size: Vector2, has_art: bool) -> void:
 	if has_art and data.get("painted", false):
 		return
 	if has_art and data.has("rects"):
-		_draw_on_art(lines, data["rects"], data.get("max_size", 46))
+		_draw_on_art(data.get("art_lines", lines), data["rects"], data.get("max_size", 46))
 		return
 	var columns: int = data.get("columns", 1)
 	var rows := ceili(lines.size() / float(columns))
