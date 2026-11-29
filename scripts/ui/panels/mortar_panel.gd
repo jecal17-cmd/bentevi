@@ -34,6 +34,8 @@ func _ready() -> void:
 	v.add_child(grid)
 	for h in herbs:
 		var b := ThemeFactory.button(str(h), Vector2(310, 100))
+		# Nomes em latim: iguais em todos os idiomas ("Valeriana" não pode virar "Valerian").
+		b.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 		b.add_theme_font_override("font", ThemeFactory.FONT_ITALIC)
 		b.pressed.connect(add.bind(str(h)))
 		grid.add_child(b)
@@ -94,5 +96,5 @@ func set_spoons(value: int) -> void:
 
 
 func _update() -> void:
-	_display.text = "No pilão: " + (" → ".join(chosen) if not chosen.is_empty() else "nada ainda")
+	_display.text = tr("No pilão: %s") % (" → ".join(chosen) if not chosen.is_empty() else tr("nada ainda"))
 	_spoons_label.text = str(spoons)

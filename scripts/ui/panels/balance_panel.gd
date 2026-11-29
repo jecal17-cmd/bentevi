@@ -53,7 +53,7 @@ func _ready() -> void:
 	grid.add_theme_constant_override("v_separation", 16)
 	v.add_child(grid)
 	for w in weights:
-		var b := ThemeFactory.button("%d g" % w, Vector2(180, 110))
+		var b := ThemeFactory.button(tr("%d g") % w, Vector2(180, 110))
 		b.pressed.connect(toggle.bind(w))
 		grid.add_child(b)
 		_buttons[w] = b

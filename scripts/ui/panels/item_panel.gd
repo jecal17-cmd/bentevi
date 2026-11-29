@@ -83,9 +83,9 @@ func _build_item_card(v: VBoxContainer) -> void:
 
 
 func _build_name_card(v: VBoxContainer) -> void:
-	v.add_child(ThemeFactory.label("Nome %d de 31" % _names_count(), 30, ThemeFactory.INK_QUIET))
+	v.add_child(ThemeFactory.label(tr("Nome %d de 31") % _names_count(), 30, ThemeFactory.INK_QUIET))
 	v.add_child(ThemeFactory.label(name_where, 0, ThemeFactory.INK_QUIET))
-	var parts: PackedStringArray = Content.MINERS[name_index].split(", ", true, 1)
+	var parts: PackedStringArray = tr(Content.MINERS[name_index]).split(", ", true, 1)
 	v.add_child(ThemeFactory.title(parts[0]))
 	if parts.size() > 1:
 		v.add_child(ThemeFactory.label(parts[1]))

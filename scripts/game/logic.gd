@@ -11,6 +11,7 @@ extends RefCounted
 ##   {"open": "choice", "id", "title", "options", "caption"} · {"open": "sequence", "id", "title", "caption"}
 ##   {"open": "balance"} · {"open": "mortar"} · {"open": "spools"}
 
+const I18n := preload("res://scripts/game/i18n.gd")
 const Content := preload("res://scripts/game/content.gd")
 const Hotspots := preload("res://scripts/game/hotspots.gd")
 const Prologo := preload("res://scripts/game/logic_prologo.gd")
@@ -120,7 +121,7 @@ static func take_photo(gs) -> bool:
 	gs.plates -= 1
 	gs.photos[gs.view] = "taken"
 	gs.play("shutter")
-	gs.say("Clique. A chapa guardou: %s. Revele no Álbum." % Content.view_title(gs.view))
+	gs.say(I18n.f("Clique. A chapa guardou: %s. Revele no Álbum.", Content.view_title(gs.view)))
 	gs.commit()
 	return true
 
@@ -213,7 +214,7 @@ static func next_hint(gs) -> String:
 	gs.hint_level = index + 1
 	gs.play("bird")
 	gs.commit()
-	return "Bem-te-vi (%d/3): %s" % [index + 1, lines[index]]
+	return I18n.f("Bem-te-vi (%d/3): %s", [index + 1, I18n.t(lines[index])])
 
 
 static func chapter_complete(gs) -> bool:

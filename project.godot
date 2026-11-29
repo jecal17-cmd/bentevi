@@ -40,6 +40,11 @@ window/handheld/orientation=0
 
 common/drop_mouse_on_gui_input_disabled=true
 
+[internationalization]
+
+locale/fallback="pt_BR"
+locale/translations=PackedStringArray("res://locale/en.po", "res://locale/zh_CN.po", "res://locale/zh_TW.po", "res://locale/ja.po", "res://locale/ko.po")
+
 [rendering]
 
 renderer/rendering_method="gl_compatibility"

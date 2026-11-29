@@ -1,6 +1,7 @@
 extends RefCounted
 ## Regras do prólogo — A Estação.
 
+const I18n := preload("res://scripts/game/i18n.gd")
 const Hotspots := preload("res://scripts/game/hotspots.gd")
 const Names := preload("res://scripts/game/names.gd")
 
@@ -121,7 +122,7 @@ static func choose(gs, option: String) -> Dictionary:
 		gs.play("drawer")
 		return Names.find(gs, CUBBY_NAME_INDEX, "No escaninho XII, um envelope sem selo, endereçado a:")
 	gs.play("drawer")
-	gs.say("Escaninho %s: vazio. Só poeira." % option)
+	gs.say(I18n.f("Escaninho %s: vazio. Só poeira.", option))
 	return {}
 
 

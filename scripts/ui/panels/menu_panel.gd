@@ -27,7 +27,7 @@ func _ready() -> void:
 	if subtitle != "":
 		var sub := ThemeFactory.label(subtitle, 0, ThemeFactory.INK_QUIET)
 		sub.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		sub.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+		sub.autowrap_mode = ThemeFactory.wrap_mode()
 		v.add_child(sub)
 	for option in options:
 		var b := ThemeFactory.button(option[0], Vector2(560, 100))

@@ -211,11 +211,11 @@ func refresh() -> void:
 	_transition()
 	era_label.text = "%s · %s · %s" % [
 		Content.chapter_title(gs.chapter).split(" — ")[0], Content.view_title(gs.view),
-		"1899, dentro da foto" if past else "1924"]
+		tr("1899, dentro da foto") if past else "1924"]
 	left_button.visible = not past
 	right_button.visible = not past
 	photo_button.visible = gs.has_item("camera") and not past
-	photo_button.text = "Fotografar (%d)" % gs.plates
+	photo_button.text = tr("Fotografar (%d)") % gs.plates
 	photo_button.disabled = gs.plates <= 0
 	album_button.visible = not gs.photos.is_empty() and not past
 	leave_button.visible = past
@@ -343,7 +343,7 @@ func _on_inventory_pressed(id: String) -> void:
 		open_item(id, false)
 		return
 	Logic.select_item(GameState, id)
-	show_message("%s na mão. Toque na cena para usar, ou toque de novo no item para examinar." % Content.item_name(id))
+	show_message(tr("%s na mão. Toque na cena para usar, ou toque de novo no item para examinar.") % Content.item_name(id))
 
 
 func ask_hint() -> void:

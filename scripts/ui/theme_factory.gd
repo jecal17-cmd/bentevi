@@ -23,9 +23,11 @@ const FONT_HERO := 160
 const FONT_REGULAR := preload("res://assets/fonts/CrimsonText-Regular.ttf")
 const FONT_SEMIBOLD := preload("res://assets/fonts/CrimsonText-SemiBold.ttf")
 const FONT_ITALIC := preload("res://assets/fonts/CrimsonText-Italic.ttf")
+const I18n := preload("res://scripts/game/i18n.gd")
 
 
 static func build(large_text: bool = false) -> Theme:
+	_apply_language_fonts()
 	var t := Theme.new()
 	t.default_font = FONT_REGULAR
 	t.default_font_size = FONT_BODY_LARGE if large_text else FONT_BODY
@@ -75,6 +77,26 @@ static func build(large_text: bool = false) -> Theme:
 	return t
 
 
+## Chinês, japonês e coreano usam a fonte de apoio quando falta o caractere na Crimson
+## Text. Vai nas três fontes porque algumas telas desenham texto direto com elas.
+static func _apply_language_fonts() -> void:
+	var cjk := I18n.cjk_font(TranslationServer.get_locale())
+	var chain: Array[Font] = []
+	if cjk != null:
+		chain.append(cjk)
+	for f in [FONT_REGULAR, FONT_SEMIBOLD, FONT_ITALIC]:
+		f.fallbacks = chain
+
+
+## Chinês e japonês não separam palavras com espaço: quebram a linha em qualquer
+## caractere. Os demais (coreano incluído) quebram entre palavras.
+static func wrap_mode() -> TextServer.AutowrapMode:
+	var code := TranslationServer.get_locale()
+	if code.begins_with("zh") or code.begins_with("ja"):
+		return TextServer.AUTOWRAP_ARBITRARY
+	return TextServer.AUTOWRAP_WORD_SMART
+
+
 ## Estilo do contorno quando o jogador liga "Mostrar áreas de toque".
 static func hotspot_hint_style() -> StyleBoxFlat:
 	return box(Color(1, 1, 1, 0.05), Color(INK, 0.55), 2)
@@ -109,7 +131,7 @@ static func label(text: String, size: int = 0, color: Color = INK) -> Label:
 	if size >= FONT_TITLE:
 		l.add_theme_font_override("font", FONT_SEMIBOLD)
 	l.add_theme_color_override("font_color", color)
-	l.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	l.autowrap_mode = wrap_mode()
 	return l
 
 

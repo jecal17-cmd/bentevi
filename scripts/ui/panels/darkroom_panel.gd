@@ -37,7 +37,7 @@ func _ready() -> void:
 	var v := VBoxContainer.new()
 	v.add_theme_constant_override("separation", 20)
 	add_child(v)
-	var heading := ThemeFactory.title("Câmara escura · %s" % place_title)
+	var heading := ThemeFactory.title(tr("Câmara escura · %s") % place_title)
 	heading.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	v.add_child(heading)
 

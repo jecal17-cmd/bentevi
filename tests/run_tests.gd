@@ -7,12 +7,16 @@ const Logic := preload("res://scripts/game/logic.gd")
 const Content := preload("res://scripts/game/content.gd")
 const Hotspots := preload("res://scripts/game/hotspots.gd")
 const Cap3 := preload("res://scripts/game/logic_cap3.gd")
+const Art := preload("res://scripts/ui/art.gd")
+const I18n := preload("res://scripts/game/i18n.gd")
 
 var failures := 0
 var passed := 0
 
 
 func _init() -> void:
+	# As regras conferem mensagens em português, qualquer que seja o idioma da máquina.
+	TranslationServer.set_locale("pt_BR")
 	test_prologue_walkthrough()
 	test_photo_rules()
 	test_wrong_item()
@@ -24,6 +28,7 @@ func _init() -> void:
 	test_chapter3_rules()
 	test_save_roundtrip()
 	test_content()
+	test_languages()
 	print("%d testes ok, %d falhas" % [passed, failures])
 	quit(1 if failures > 0 else 0)
 
@@ -409,6 +414,47 @@ func test_content() -> void:
 	for spot in Content.NAME_SPOTS:
 		used[Content.NAME_SPOTS[spot][0]] = true
 	check(used.size() == Content.NAME_SPOTS.size(), "cada ponto de nome guarda um mineiro diferente")
+
+
+## Todo texto de jogo (itens, dicas, vistas, mineiros) tem tradução em cada idioma,
+## e as imagens com texto pintado trocam para a versão em inglês fora do português.
+func test_languages() -> void:
+	var texts: Array = []
+	for id in Content.ITEMS:
+		for key in ["name", "desc", "back"]:
+			if Content.ITEMS[id].has(key):
+				texts.append(Content.ITEMS[id][key])
+	for stage in Content.HINTS:
+		texts.append_array(Content.HINTS[stage])
+	for view in Content.VIEWS:
+		texts.append(Content.VIEWS[view]["title"])
+	for c in Content.CHAPTERS:
+		texts.append(Content.CHAPTERS[c]["title"])
+	for spot in Content.NAME_SPOTS:
+		texts.append(Content.NAME_SPOTS[spot][1])
+	# Iguais ao português por natureza (nome de planta, nome próprio).
+	var same_ok := ["Mulungu"]
+	for l in I18n.LANGUAGES:
+		var code: String = l[0]
+		if code == "pt_BR":
+			continue
+		TranslationServer.set_locale(code)
+		var missing := 0
+		for t in texts:
+			if TranslationServer.translate(t) == t and not same_ok.has(t):
+				missing += 1
+				if missing <= 3:
+					print("  sem tradução (%s): %s" % [code, t])
+		check(missing == 0, "%s: itens, dicas, vistas e capítulos traduzidos" % code)
+		for m in Content.MINERS:
+			check(TranslationServer.translate(m).split(", ").size() >= 3, "%s: mineiro no formato nome, idade, ofício" % code)
+		check(I18n.f("Nome %d de 31: %s.", [3, "x"]).contains("3"), "%s: molde com número" % code)
+		var art := Art.load_art("coroa_zoom")
+		check(art != null and art.resource_path.ends_with("coroa_zoom_en.jpg"), "%s: coroa com fita em inglês" % code)
+		check(I18n.is_cjk(code) == (I18n.cjk_font(code) != null), "%s: fonte de apoio" % code)
+	TranslationServer.set_locale("pt_BR")
+	check(Content.item_name("camera") == "Câmera", "português volta ao original")
+	check(Art.load_art("coroa_zoom").resource_path.ends_with("coroa_zoom.jpg"), "coroa em português")
 
 
 func check(condition: bool, label: String) -> void:

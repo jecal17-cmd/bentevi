@@ -3,6 +3,7 @@ extends RefCounted
 ## Posições das áreas de toque ficam em hotspots.gd.
 
 const Hotspots := preload("res://scripts/game/hotspots.gd")
+const I18n := preload("res://scripts/game/i18n.gd")
 
 const CHAPTERS := {
 	0: {"title": "Prólogo — A Estação", "start_view": "bilheteria", "plates": 3},
@@ -200,26 +201,27 @@ const CREDITS := [
 	"Roteiro, programação e sons provisórios: Bentevi Apps com Claude.",
 	"Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão.",
 	"Fonte: Crimson Text (SIL Open Font License).",
+	"Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License).",
 	"Feito com o motor Godot.",
 	"Em memória dos trabalhadores das minas de Minas Gerais.",
 ]
 
 
 static func item_name(id: String) -> String:
-	return ITEMS.get(id, {}).get("name", id)
+	return I18n.t(ITEMS.get(id, {}).get("name", id))
 
 
 ## Nome curto para o espaço do inventário quando o item ainda não tem ícone.
 static func item_short(id: String) -> String:
-	return ITEMS.get(id, {}).get("short", item_name(id))
+	return I18n.t(ITEMS.get(id, {}).get("short", ITEMS.get(id, {}).get("name", id)))
 
 
 static func item_desc(id: String) -> String:
-	return ITEMS.get(id, {}).get("desc", "")
+	return I18n.t(ITEMS.get(id, {}).get("desc", ""))
 
 
 static func item_back(id: String) -> String:
-	return ITEMS.get(id, {}).get("back", "")
+	return I18n.t(ITEMS.get(id, {}).get("back", ""))
 
 
 static func is_document(id: String) -> bool:
@@ -227,11 +229,11 @@ static func is_document(id: String) -> bool:
 
 
 static func view_title(view: String) -> String:
-	return VIEWS.get(view, {}).get("title", view)
+	return I18n.t(VIEWS.get(view, {}).get("title", view))
 
 
 static func chapter_title(chapter: int) -> String:
-	return CHAPTERS.get(chapter, {}).get("title", "")
+	return I18n.t(CHAPTERS.get(chapter, {}).get("title", ""))
 
 
 static func hotspots_for(view: String, era: int) -> Array:

@@ -3,6 +3,7 @@ extends RefCounted
 ## câmara escura, caderno, escolha, apito, balança, almofariz e carretéis.
 ## Separado de main.gd para cada arquivo ter uma responsabilidade.
 
+const I18n := preload("res://scripts/game/i18n.gd")
 const Content := preload("res://scripts/game/content.gd")
 const Logic := preload("res://scripts/game/logic.gd")
 const Cap2 := preload("res://scripts/game/logic_cap2.gd")
@@ -51,7 +52,7 @@ func open_item(id: String, is_new: bool) -> void:
 		main.close_modal()
 		GameState.selected_item = item_id
 		GameState.commit()
-		main.show_message("%s pronto para usar. Toque no lugar certo da cena." % Content.item_name(item_id)))
+		main.show_message(I18n.f("%s pronto para usar. Toque no lugar certo da cena.", Content.item_name(item_id))))
 	main.open_modal(panel, "item")
 	if not is_new:
 		GameState.play("page")
@@ -183,13 +184,13 @@ func open_album() -> void:
 	for view in GameState.photos:
 		var developed: bool = GameState.photos[view] == "developed"
 		rows.append({
-			"text": Content.view_title(view) + (" · revelada" if developed else " · não revelada"),
+			"text": I18n.f("%s · revelada" if developed else "%s · não revelada", Content.view_title(view)),
 			"action": "Entrar na foto" if developed else "Revelar",
 			"id": view,
 			"kind": "enter" if developed else "develop",
 		})
 	var panel := ListPanel.new()
-	panel.setup("Álbum · %d chapa(s) livre(s)" % GameState.plates, rows, "Nenhuma foto ainda.")
+	panel.setup(I18n.f("Álbum · %d chapa(s) livre(s)", GameState.plates), rows, "Nenhuma foto ainda.")
 	panel.closed.connect(main.close_modal)
 	panel.action.connect(func(view, kind):
 		if kind == "develop":
@@ -213,9 +214,9 @@ func open_darkroom(view: String) -> void:
 func open_notebook() -> void:
 	var rows: Array = []
 	for i in range(GameState.notes.size() - 1, -1, -1):
-		rows.append({"text": "• " + GameState.notes[i]})
+		rows.append({"text": "• " + I18n.t(GameState.notes[i])})
 	var panel := ListPanel.new()
-	panel.setup("Caderno de Lúcia · nomes encontrados: %d de 31" % GameState.names_found.size(), rows, "Ainda não anotei nada.")
+	panel.setup(I18n.f("Caderno de Lúcia · nomes encontrados: %d de 31", GameState.names_found.size()), rows, "Ainda não anotei nada.")
 	panel.closed.connect(main.close_modal)
 	main.open_modal(panel, "notebook")
 	GameState.play("page")

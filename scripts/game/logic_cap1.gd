@@ -6,6 +6,7 @@ extends RefCounted
 ## Desde a 0.5: cartão da coroa → aparador de flores → chavinha → gaveta de cima
 ## (fósforos) · chave da porta tirada da fechadura em 1899 → porta de 1924.
 
+const I18n := preload("res://scripts/game/i18n.gd")
 const Names := preload("res://scripts/game/names.gd")
 
 const MIRROR_CODE := "1408"
@@ -128,7 +129,8 @@ static func _coroa(gs) -> Dictionary:
 		"caption": "Na fita: \"Saudades eternas — Ester, Augusto e Celeste.\" Preso a ela, o cartão da floricultura: \"Lírios por Ester, cravos por Augusto, rosas por Celeste.\"",
 	}
 	if not gs.has_flag("medalha_torre_pega"):
-		result["caption"] += " Entre os lírios, algo prateado."
+		# Traduz as duas partes antes de juntar: o texto montado não é chave de tradução.
+		result["caption"] = I18n.t(result["caption"]) + I18n.t(" Entre os lírios, algo prateado.")
 		result["action"] = {"label": "Pegar a medalha", "id": "pegar_medalha"}
 	return result
 
@@ -163,7 +165,7 @@ static func _caixao(gs) -> Dictionary:
 		gs.play("lock_open")
 		var placed := placed_medals(gs)
 		if placed < 3:
-			gs.say("A medalha se encaixa com um estalo. Faltam %d." % (3 - placed))
+			gs.say(I18n.f("A medalha se encaixa com um estalo. Faltam %d.", 3 - placed))
 		else:
 			_open_coffin(gs)
 		gs.commit()

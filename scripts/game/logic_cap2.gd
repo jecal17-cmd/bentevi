@@ -5,6 +5,7 @@ extends RefCounted
 ## → chave da escrivaninha → 31 atestados + mão de pilão · livro de registro de 1899
 ## (três colheres) → almofariz: as quatro ervas na ordem da receita → o chá.
 
+const I18n := preload("res://scripts/game/i18n.gd")
 const Names := preload("res://scripts/game/names.gd")
 
 ## Iniciais em latim das ervas da receita, na ordem: Lactuca, Erythrina, Tilia, Eschscholzia.
@@ -57,7 +58,7 @@ static func interact(gs, id: String) -> Dictionary:
 				return {}
 			if not gs.has_flag("leu_herbario"):
 				gs.set_flag("leu_herbario")
-				gs.add_note("Herbário de 1899: " + herb_pairs_text() + ".")
+				gs.add_note(I18n.f("Herbário de 1899: %s.", herb_pairs_text()))
 				gs.commit()
 			# Com arte: nome popular e, embaixo, o latim, nas áreas vazias das duas páginas.
 			var lines: Array = []
@@ -218,7 +219,7 @@ static func try_mortar(gs, herbs: Array, spoons: int) -> bool:
 static func herb_pairs_text() -> String:
 	var parts: Array[String] = []
 	for pair in HERBS:
-		parts.append("%s = %s" % [pair[0], pair[1]])
+		parts.append("%s = %s" % [I18n.t(pair[0]), pair[1]])
 	return ", ".join(parts)
 
 

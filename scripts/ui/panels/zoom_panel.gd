@@ -129,7 +129,7 @@ func _draw_ribbon(size: Vector2, has_art: bool) -> void:
 		return
 	var band := Rect2(0, size.y * 0.62, size.x, 90)
 	_canvas.draw_rect(band, Color(0.94, 0.9, 0.8, 0.88))
-	_canvas.draw_string(font, Vector2(0, band.get_center().y + 16), "Saudades eternas — Ester, Augusto e Celeste",
+	_canvas.draw_string(font, Vector2(0, band.get_center().y + 16), tr("Saudades eternas — Ester, Augusto e Celeste"),
 		HORIZONTAL_ALIGNMENT_CENTER, size.x, 46, ThemeFactory.INK_DARK)
 
 
@@ -227,7 +227,7 @@ func _draw_paper(size: Vector2, has_art: bool) -> void:
 		var c := int(i / rows)
 		var r := i % rows
 		var pos := Vector2(card.position.x + 20 + c * col_w, card.position.y + 30 + (r + 0.75) * line_h)
-		_canvas.draw_string(font, pos, str(lines[i]), HORIZONTAL_ALIGNMENT_CENTER if columns == 1 else HORIZONTAL_ALIGNMENT_LEFT,
+		_canvas.draw_string(font, pos, tr(str(lines[i])), HORIZONTAL_ALIGNMENT_CENTER if columns == 1 else HORIZONTAL_ALIGNMENT_LEFT,
 			col_w, fs, ThemeFactory.INK_DARK)
 
 
@@ -283,7 +283,7 @@ func _draw_on_art(lines: Array, rects: Array, max_size: int) -> void:
 		var fs := int(minf(line_h * 0.72, max_size * k))
 		for i in sub.size():
 			var y := top.y + line_h * (i + 0.5) + fs * 0.35
-			_canvas.draw_string(ThemeFactory.FONT_ITALIC, Vector2(top.x, y), str(sub[i]), HORIZONTAL_ALIGNMENT_CENTER, w, fs, ink)
+			_canvas.draw_string(ThemeFactory.FONT_ITALIC, Vector2(top.x, y), tr(str(sub[i])), HORIZONTAL_ALIGNMENT_CENTER, w, fs, ink)
 
 
 func _draw_clocks(size: Vector2) -> void:

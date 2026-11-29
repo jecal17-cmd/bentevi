@@ -3,6 +3,7 @@ extends RefCounted
 ##   godot --headless -- --smoke [--shots=/pasta/para/capturas]
 ## Imprime "SMOKE OK" e sai com código 0, ou lista as falhas e sai com 1.
 
+const ThemeFactory := preload("res://scripts/ui/theme_factory.gd")
 const LockPanel := preload("res://scripts/ui/panels/lock_panel.gd")
 const DarkroomPanel := preload("res://scripts/ui/panels/darkroom_panel.gd")
 const ListPanel := preload("res://scripts/ui/panels/list_panel.gd")
@@ -29,6 +30,13 @@ static func run(main: Node) -> void:
 	for arg in OS.get_cmdline_user_args():
 		if arg.begins_with("--shots="):
 			shots_dir = arg.trim_prefix("--shots=")
+	# O teste confere textos em português; --lang=ja (etc.) só serve para tirar capturas.
+	var lang := "pt_BR"
+	for arg in OS.get_cmdline_user_args():
+		if arg.begins_with("--lang="):
+			lang = arg.trim_prefix("--lang=")
+	TranslationServer.set_locale(lang)
+	main.theme = ThemeFactory.build(Settings.large_text)
 	GameState.save_enabled = false
 	Settings.save_enabled = false
 	Settings.unlocked_chapter = 0

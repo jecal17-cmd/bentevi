@@ -63,7 +63,7 @@ func _confirm_overwrite(chapter: int, from_title: bool) -> void:
 	var panel := MenuPanel.new()
 	var where := Content.chapter_title(_saved_chapter()).split(" — ")[0]
 	panel.setup("Começar de novo?", [["Sim, apagar o jogo salvo", "yes"], ["Voltar", "no"]],
-		"O jogo salvo (%s) será substituído." % where)
+		tr("O jogo salvo (%s) será substituído.") % where)
 	panel.chosen.connect(func(choice: String):
 		GameState.play("click")
 		if choice == "yes":
@@ -146,7 +146,7 @@ func continue_game() -> void:
 	if not GameState.load_game():
 		start_chapter_fresh(0)
 		return
-	GameState.say("De volta a %s." % Content.view_title(GameState.view).to_lower())
+	GameState.say(tr("De volta a %s.") % Content.view_title(GameState.view).to_lower())
 	main.check_chapter_end()
 
 
@@ -171,7 +171,7 @@ func show_chapter_end() -> void:
 			"O cocheiro tira o chapéu, sem surpresa nenhuma:",
 			"— Dona Lúcia. Faz vinte e cinco anos que esperamos a senhora.",
 			"No alto do relógio parado, o bem-te-vi canta uma vez.",
-		], "Fim do prólogo", "Nomes dos mineiros encontrados: %d de 31." % names,
+		], "Fim do prólogo", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
 			[["Menu", "title"], ["Seguir para o casarão", "next"]], "carruagem")
 		GameState.play("whistle")
 	elif GameState.chapter == 1:
@@ -183,7 +183,7 @@ func show_chapter_end() -> void:
 			"Atrás de mim, a voz de Dona Ester:",
 			"— Agora a senhora sabe por que todos os relógios param às 3h17.",
 			"Quando me viro, ela já não está. A porta do corredor ficou aberta. Lá dentro, cheiro de álcool e ervas.",
-		], "Fim do Capítulo 1", "Nomes dos mineiros encontrados: %d de 31." % names,
+		], "Fim do Capítulo 1", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
 			[["Menu", "title"], ["Seguir para a botica", "next"]], "fim_velorio")
 	elif GameState.chapter == 2:
 		Settings.unlock(3)
@@ -193,7 +193,7 @@ func show_chapter_end() -> void:
 			"— Beba, menina. Amanhã você não vai lembrar de nada.",
 			"Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto.",
 			"No corredor, alguém pedala uma máquina de costura no escuro.",
-		], "Fim do Capítulo 2", "Nomes dos mineiros encontrados: %d de 31." % names,
+		], "Fim do Capítulo 2", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
 			[["Menu", "title"], ["Seguir para o quarto de costura", "next"]], "fim_botica")
 	else:
 		Settings.unlock(4)
@@ -204,7 +204,7 @@ func show_chapter_end() -> void:
 			"De madrugada, uma mão me tira debaixo da mesa e me põe num trem. Na plataforma, um bem-te-vi canta.",
 			"O vestidinho do baú é do meu tamanho de então. Na gola, em linha amarela: L. V.",
 			"A menina sou eu.",
-		], "Fim do Capítulo 3", "Capítulo 4 — A Capela: em breve. Nomes dos mineiros encontrados: %d de 31." % names,
+		], "Fim do Capítulo 3", tr("Capítulo 4 — A Capela: em breve. Nomes dos mineiros encontrados: %d de 31.") % names,
 			[["Menu", "title"], ["Jogar o capítulo de novo", "replay"]], "fim_costura")
 	panel.chosen.connect(_on_chapter_end_choice)
 	main.open_modal(panel, "chapter_end")

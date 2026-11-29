@@ -1,0 +1,2156 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+#: scripts/game/content.gd:9
+msgid "Prólogo — A Estação"
+msgstr "序章 — 车站"
+
+#: scripts/game/content.gd:10
+msgid "Capítulo 1 — O Velório"
+msgstr "第一章 — 守灵"
+
+#: scripts/game/content.gd:11
+msgid "Capítulo 2 — A Botica"
+msgstr "第二章 — 药房"
+
+#: scripts/game/content.gd:12
+msgid "Capítulo 3 — O Quarto de Costura"
+msgstr "第三章 — 缝纫室"
+
+#: scripts/game/content.gd:18 scripts/game/hotspots.gd:23
+msgid "Bilheteria"
+msgstr "售票处"
+
+#: scripts/game/content.gd:19
+msgid "Plataforma"
+msgstr "站台"
+
+#: scripts/game/content.gd:20
+msgid "Salão do velório"
+msgstr "守灵厅"
+
+#: scripts/game/content.gd:21
+msgid "Parede dos relógios"
+msgstr "挂钟墙"
+
+#: scripts/game/content.gd:22 scripts/game/hotspots.gd:49
+msgid "Espelho"
+msgstr "镜子"
+
+#: scripts/game/content.gd:23
+msgid "Balcão da botica"
+msgstr "药房柜台"
+
+#: scripts/game/content.gd:24
+msgid "Armário do herbário"
+msgstr "植物标本柜"
+
+#: scripts/game/content.gd:25
+msgid "Bancada de Augusto"
+msgstr "Augusto 的工作台"
+
+#: scripts/game/content.gd:30
+msgid "Câmera"
+msgstr "相机"
+
+#: scripts/game/content.gd:30
+msgid "Minha câmera de fole. Cada chapa guarda um lugar como ele é... ou como foi."
+msgstr "我的折叠式相机。每块底片都会留住一个地方现在的样子……或是它曾经的样子。"
+
+#: scripts/game/content.gd:32
+msgid "Bilhete"
+msgstr "车票"
+
+#: scripts/game/content.gd:33
+msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n14 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
+msgstr "米纳斯西部铁路。\n里约热内卢 → São Lázaro das Cinzas。\n1899年8月14日。\n乘客：Lúcia Vaz，7岁。"
+
+#: scripts/game/content.gd:34
+msgid "No verso, a lápis:\n\"Assento 14. Acompanhante: C. Monteverde.\""
+msgstr "背面用铅笔写着：\n“14号座位。陪同人：C. Monteverde。”"
+
+#: scripts/game/content.gd:36 scripts/game/content.gd:75
+msgid "Chave"
+msgstr "钥匙"
+
+#: scripts/game/content.gd:36
+msgid "Uma chave de latão. Em 1899 ela ainda brilhava."
+msgstr "一把黄铜钥匙。1899年时它还闪闪发亮。"
+
+#: scripts/game/content.gd:37
+msgid "Pinça de revelação"
+msgstr "显影夹"
+
+#: scripts/game/content.gd:37
+msgid "Pinça"
+msgstr "夹子"
+
+#: scripts/game/content.gd:37
+msgid "A pinça de bambu da câmara escura. Tira a chapa do banho sem queimar os dedos."
+msgstr "暗房用的竹制夹子。能把底片从药水里夹出来，不烫手指。"
+
+#: scripts/game/content.gd:39
+msgid "Telegrama"
+msgstr "电报"
+
+#: scripts/game/content.gd:40
+msgid "TELEGRAMMA · S. LÁZARO DAS CINZAS · 14 AGO 1899\nAO CHEFE DA ESTAÇÃO:\nO CARRO DO CASARÃO SÓ VEM AO SINAL DE SEMPRE PT\nO APITO REPETE O SINO DA MATRIZ PT\nNINGUÉM SOBE SEM O CARRO PT\n— J. M."
+msgstr "电报 · S. LÁZARO DAS CINZAS · 1899年8月14日\n致站长：\n庄园马车只认老规矩的信号 STOP\n哨声要重复教堂的钟声 STOP\n没有马车谁也上不去 STOP\n— J. M."
+
+#: scripts/game/content.gd:41
+msgid "As bordas estão queimadas. No canto, a lápis:\n\"O sino toca fora de hora para quem sabe ouvir.\""
+msgstr "边缘烧焦了。角落里用铅笔写着：\n“钟声会在不该响的时候响起，只给懂得聆听的人。”"
+
+#: scripts/game/content.gd:43 scripts/game/logic_prologo.gd:73
+msgid "Apito do chefe da estação"
+msgstr "站长的哨子"
+
+#: scripts/game/content.gd:43
+msgid "Apito"
+msgstr "哨子"
+
+#: scripts/game/content.gd:43
+msgid "Apito de latão, preso a uma corrente. Ainda tem gosto de ferrugem."
+msgstr "一只拴着链子的黄铜哨子。还带着铁锈的味道。"
+
+#: scripts/game/content.gd:45
+msgid "Carta"
+msgstr "信"
+
+#: scripts/game/content.gd:46
+msgid "Não há tinta. A mensagem foi bordada em linha amarela:\n\n\"O bem-te-vi viu.\nVolte para casa.\n— C.\""
+msgstr "没有墨水。这段话是用黄线绣出来的：\n\n“Bem-te-vi 看见了。\n回家吧。\n— C.”"
+
+#: scripts/game/content.gd:47
+msgid "No avesso do bordado, um pequeno pássaro de peito amarelo... e um número em ponto-cruz: 14."
+msgstr "刺绣的背面，有一只黄胸脯的小鸟……还有一个十字绣的数字：14。"
+
+#: scripts/game/content.gd:50
+msgid "Recado de Ester"
+msgstr "Ester 的便条"
+
+#: scripts/game/content.gd:50 scripts/game/hotspots.gd:51
+msgid "Recado"
+msgstr "便条"
+
+#: scripts/game/content.gd:51
+msgid "\"Seja bem-vinda, senhora Vaz.\nA família repousa.\nPor respeito ao meu marido,\nnão descubra o espelho.\n— Ester Monteverde\""
+msgstr "“欢迎您，Vaz 女士。\n家人正在安息。\n出于对我丈夫的尊重，\n请不要揭开镜子上的布。\n— Ester Monteverde”"
+
+#: scripts/game/content.gd:53
+msgid "Fósforos"
+msgstr "火柴"
+
+#: scripts/game/content.gd:53
+msgid "Uma caixa de fósforos de pau. Restam poucos."
+msgstr "一盒木杆火柴。所剩无几。"
+
+#: scripts/game/content.gd:54
+msgid "Medalha (torre)"
+msgstr "圣牌（塔）"
+
+#: scripts/game/content.gd:54
+msgid "Torre"
+msgstr "塔"
+
+#: scripts/game/content.gd:54
+msgid "Medalha de Santa Bárbara, padroeira dos mineiros. Uma torre gravada."
+msgstr "圣芭芭拉圣牌，矿工的主保圣人。上面刻着一座塔。"
+
+#: scripts/game/content.gd:55
+msgid "Medalha (muleta)"
+msgstr "圣牌（拐杖）"
+
+#: scripts/game/content.gd:55
+msgid "Muleta"
+msgstr "拐杖"
+
+#: scripts/game/content.gd:55
+msgid "Medalha de São Lázaro. Uma muleta gravada. Fria, como se ninguém a tocasse há anos."
+msgstr "圣拉匝禄圣牌。上面刻着一根拐杖。冰冷，仿佛多年没人碰过。"
+
+#: scripts/game/content.gd:56
+msgid "Medalha (sol)"
+msgstr "圣牌（太阳）"
+
+#: scripts/game/content.gd:56
+msgid "Sol"
+msgstr "太阳"
+
+#: scripts/game/content.gd:56
+msgid "Medalha de Nossa Senhora da Aurora. Um sol nascente — o mesmo nome da mina."
+msgstr "曙光圣母圣牌。一轮初升的太阳——和那座矿同名：曙光矿。"
+
+#: scripts/game/content.gd:58
+msgid "Atestado"
+msgstr "证明"
+
+#: scripts/game/content.gd:59
+msgid "ATESTADO DE ÓBITO\nJoaquim Monteverde, 71 anos.\nCausa: o coração.\nHora oficial: 2h40.\n\nDr. Augusto Monteverde, médico e filho."
+msgstr "死亡证明\nJoaquim Monteverde，71岁。\n死因：心脏。\n官方时间：2点40分。\n\nAugusto Monteverde 医生，医生兼儿子。"
+
+#: scripts/game/content.gd:60
+msgid "No verso, outra letra, tremida:\n\"Os relógios não mentem.\""
+msgstr "背面是另一种笔迹，颤抖着：\n“钟不会说谎。”"
+
+#: scripts/game/content.gd:62
+msgid "Chave de corda"
+msgstr "上弦钥匙"
+
+#: scripts/game/content.gd:62
+msgid "Corda"
+msgstr "上弦"
+
+#: scripts/game/content.gd:62
+msgid "Chave de dar corda, de latão. Veio de 1899 e ainda está morna."
+msgstr "一把黄铜上弦钥匙。它来自1899年，还带着余温。"
+
+#: scripts/game/content.gd:63
+msgid "Pepita"
+msgstr "金块"
+
+#: scripts/game/content.gd:63
+msgid "Uma pepita de ouro coberta de terra escura. Terra da Mina da Aurora."
+msgstr "一块沾满黑土的金块。是曙光矿的土。"
+
+#: scripts/game/content.gd:64
+msgid "Chavinha"
+msgstr "小钥匙"
+
+#: scripts/game/content.gd:64
+msgid "Uma chave miúda, de cômoda. Cheira a sachê de alfazema."
+msgstr "一把小小的五斗柜钥匙。有薰衣草香包的味道。"
+
+#: scripts/game/content.gd:65
+msgid "Chave da porta"
+msgstr "门钥匙"
+
+#: scripts/game/content.gd:65 scripts/game/hotspots.gd:52 scripts/game/hotspots.gd:60
+msgid "Porta"
+msgstr "门"
+
+#: scripts/game/content.gd:65
+msgid "Chave grande, de ferro. Em 1899 ela estava na fechadura, do lado de dentro."
+msgstr "一把大铁钥匙。1899年时它插在锁里，在门的内侧。"
+
+#: scripts/game/content.gd:67
+msgid "Página arrancada"
+msgstr "撕下的一页"
+
+#: scripts/game/content.gd:67
+msgid "Receita"
+msgstr "药方"
+
+#: scripts/game/content.gd:68
+msgid "Receituário de A. M. — 14 de agosto de 1899.\n\nPara fazer esquecer.\nQuatro ervas, moídas nesta ordem:\nalface-brava, mulungu, tília\ne papoula-da-califórnia.\nAdoçar com mel. A dose, pela idade."
+msgstr "A. M. 的处方簿 — 1899年8月14日。\n\n用来让人遗忘。\n四种草药，按此顺序研磨：\n野莴苣、刺桐、椴树\n和花菱草。\n加蜂蜜调味。剂量按年龄。"
+
+#: scripts/game/content.gd:69
+msgid "No verso, um passarinho desenhado a lápis, com letra de criança."
+msgstr "背面有一只铅笔画的小鸟，是孩子的笔迹。"
+
+#: scripts/game/content.gd:72
+msgid "Atestado em branco"
+msgstr "空白证明"
+
+#: scripts/game/content.gd:72
+msgid "Em branco"
+msgstr "空白"
+
+#: scripts/game/content.gd:73
+msgid "ATESTADO DE ÓBITO\nNome: ____________\nCausa: febre.\n\nDr. Augusto Monteverde.\n\nAssinado antes de alguém morrer."
+msgstr "死亡证明\n姓名：____________\n死因：发烧。\n\nAugusto Monteverde 医生。\n\n在有人死去之前就已签好。"
+
+#: scripts/game/content.gd:75
+msgid "Chave da escrivaninha"
+msgstr "书桌钥匙"
+
+#: scripts/game/content.gd:75
+msgid "Chave de latão, com uma etiqueta: \"Escr.\". Estava na gavetinha da balança."
+msgstr "一把挂着标签的黄铜钥匙：“书桌”。它在天平的小抽屉里。"
+
+#: scripts/game/content.gd:77
+msgid "Trinta e um atestados"
+msgstr "三十一份证明"
+
+#: scripts/game/content.gd:77
+msgid "Atestados"
+msgstr "证明"
+
+#: scripts/game/content.gd:78
+msgid "Um maço amarrado com barbante preto.\nTrinta e um atestados de óbito.\nTodos de 14 de agosto de 1899.\nTodos com a mesma causa: febre.\nTodos assinados por Augusto."
+msgstr "一沓用黑绳捆着的文件。\n三十一份死亡证明。\n全都是1899年8月14日。\n死因全都一样：发烧。\n全都由 Augusto 签字。"
+
+#: scripts/game/content.gd:79
+msgid "No último, a mesma letra tremida do atestado do coronel:\n\"Não foi febre.\""
+msgstr "最后一份上，是和上校死亡证明上同样颤抖的笔迹：\n“不是发烧。”"
+
+#: scripts/game/content.gd:81
+msgid "Mão de pilão"
+msgstr "杵"
+
+#: scripts/game/content.gd:81
+msgid "Pilão"
+msgstr "杵"
+
+#: scripts/game/content.gd:81
+msgid "Mão de pilão de bronze, gasta de tanto moer. Cheira a ervas amargas."
+msgstr "一根青铜杵，磨得光滑。有苦涩草药的味道。"
+
+#: scripts/game/content.gd:102
+msgid "José Firmino da Silva, 34 anos, britador"
+msgstr "José Firmino da Silva, 34岁, 碎石工"
+
+#: scripts/game/content.gd:102
+msgid "Benedito Alves, 41 anos, carregador"
+msgstr "Benedito Alves, 41岁, 搬运工"
+
+#: scripts/game/content.gd:103
+msgid "Antônio Ribeiro, o Tonico, 19 anos, ajudante"
+msgstr "Antônio Ribeiro（Tonico）, 19岁, 学徒"
+
+#: scripts/game/content.gd:103
+msgid "Sebastião Moreira, 52 anos, capataz"
+msgstr "Sebastião Moreira, 52岁, 工头"
+
+#: scripts/game/content.gd:104
+msgid "Joaquim Pereira Lima, 28 anos, perfurador"
+msgstr "Joaquim Pereira Lima, 28岁, 钻孔工"
+
+#: scripts/game/content.gd:104
+msgid "Raimundo Nonato, 37 anos, foguista"
+msgstr "Raimundo Nonato, 37岁, 爆破工"
+
+#: scripts/game/content.gd:105
+msgid "Francisco das Chagas, 23 anos, carregador"
+msgstr "Francisco das Chagas, 23岁, 搬运工"
+
+#: scripts/game/content.gd:105
+msgid "Manoel Bento, 45 anos, britador"
+msgstr "Manoel Bento, 45岁, 碎石工"
+
+#: scripts/game/content.gd:106
+msgid "Luiz Gonzaga Prado, 31 anos, ferreiro"
+msgstr "Luiz Gonzaga Prado, 31岁, 铁匠"
+
+#: scripts/game/content.gd:106
+msgid "Pedro Cândido, 26 anos, perfurador"
+msgstr "Pedro Cândido, 26岁, 钻孔工"
+
+#: scripts/game/content.gd:107
+msgid "João Batista Cruz, 39 anos, madeireiro"
+msgstr "João Batista Cruz, 39岁, 支护木工"
+
+#: scripts/game/content.gd:107
+msgid "Geraldo Souza, 17 anos, ajudante"
+msgstr "Geraldo Souza, 17岁, 学徒"
+
+#: scripts/game/content.gd:108
+msgid "Cícero Antunes, 48 anos, britador"
+msgstr "Cícero Antunes, 48岁, 碎石工"
+
+#: scripts/game/content.gd:108
+msgid "Domingos Ferreira, 33 anos, carregador"
+msgstr "Domingos Ferreira, 33岁, 搬运工"
+
+#: scripts/game/content.gd:109
+msgid "Tomás Vaz, 36 anos, perfurador"
+msgstr "Tomás Vaz, 36岁, 钻孔工"
+
+#: scripts/game/content.gd:109
+msgid "Vicente Paulo, 29 anos, foguista"
+msgstr "Vicente Paulo, 29岁, 爆破工"
+
+#: scripts/game/content.gd:110
+msgid "Expedito Gomes, 44 anos, carregador"
+msgstr "Expedito Gomes, 44岁, 搬运工"
+
+#: scripts/game/content.gd:110
+msgid "Olímpio Barbosa, 50 anos, britador"
+msgstr "Olímpio Barbosa, 50岁, 碎石工"
+
+#: scripts/game/content.gd:111
+msgid "Severino Matos, 22 anos, ajudante"
+msgstr "Severino Matos, 22岁, 学徒"
+
+#: scripts/game/content.gd:111
+msgid "Belmiro Castro, 38 anos, madeireiro"
+msgstr "Belmiro Castro, 38岁, 支护木工"
+
+#: scripts/game/content.gd:112
+msgid "Lázaro Santana, 27 anos, perfurador"
+msgstr "Lázaro Santana, 27岁, 钻孔工"
+
+#: scripts/game/content.gd:112
+msgid "Inácio Rocha, 35 anos, carregador"
+msgstr "Inácio Rocha, 35岁, 搬运工"
+
+#: scripts/game/content.gd:113
+msgid "Zacarias Lopes, 42 anos, britador"
+msgstr "Zacarias Lopes, 42岁, 碎石工"
+
+#: scripts/game/content.gd:113
+msgid "Firmino Teles, 30 anos, ferreiro"
+msgstr "Firmino Teles, 30岁, 铁匠"
+
+#: scripts/game/content.gd:114
+msgid "Bernardino Reis, 46 anos, carregador"
+msgstr "Bernardino Reis, 46岁, 搬运工"
+
+#: scripts/game/content.gd:114
+msgid "Agenor Dias, 24 anos, perfurador"
+msgstr "Agenor Dias, 24岁, 钻孔工"
+
+#: scripts/game/content.gd:115
+msgid "Hilário Campos, 55 anos, capataz"
+msgstr "Hilário Campos, 55岁, 工头"
+
+#: scripts/game/content.gd:115
+msgid "Teodoro Nunes, 32 anos, foguista"
+msgstr "Teodoro Nunes, 32岁, 爆破工"
+
+#: scripts/game/content.gd:116
+msgid "Valdomiro Assis, 20 anos, ajudante"
+msgstr "Valdomiro Assis, 20岁, 学徒"
+
+#: scripts/game/content.gd:116
+msgid "Arlindo Prates, 40 anos, britador"
+msgstr "Arlindo Prates, 40岁, 碎石工"
+
+#: scripts/game/content.gd:117
+msgid "Cândido Mendes, 18 anos, ajudante"
+msgstr "Cândido Mendes, 18岁, 学徒"
+
+#: scripts/game/content.gd:122
+msgid "Riscado a canivete na cerca:"
+msgstr "用小刀刻在栅栏上："
+
+#: scripts/game/content.gd:123
+msgid "Escrito a giz na porta da bilheteria:"
+msgstr "用粉笔写在售票处的门上："
+
+#: scripts/game/content.gd:124
+msgid "Riscado no peitoril da janela:"
+msgstr "刻在窗台上："
+
+#: scripts/game/content.gd:125
+msgid "Gravado na porta do fogão, ainda quente:"
+msgstr "刻在炉门上，还是热的："
+
+#: scripts/game/content.gd:126
+msgid "Entalhado no cavalete do caixão:"
+msgstr "刻在棺材的支架上："
+
+#: scripts/game/content.gd:127
+msgid "Bordado na barra da toalha:"
+msgstr "绣在桌布的边上："
+
+#: scripts/game/content.gd:128
+msgid "Riscado no tampo do balcão, sob a poeira:"
+msgstr "刻在柜台台面上，埋在灰尘下："
+
+#: scripts/game/content.gd:129
+msgid "Numa etiqueta de gavetinha, no lugar do nome da erva:"
+msgstr "在一个小抽屉的标签上，本该写草药名的地方："
+
+#: scripts/game/content.gd:130
+msgid "Na parede, a lápis, entre contas de cabeça:"
+msgstr "在墙上，用铅笔，夹在一堆算式中间："
+
+#: scripts/game/content.gd:135
+msgid "O relógio lá fora parou numa hora estranha."
+msgstr "外面的钟停在一个奇怪的时间。"
+
+#: scripts/game/content.gd:135
+msgid "A mala pede três números. Que horas o relógio marca?"
+msgstr "手提箱要三个数字。那座钟指着几点？"
+
+#: scripts/game/content.gd:135
+msgid "Abra a mala com o código 3-1-7."
+msgstr "用密码 3-1-7 打开手提箱。"
+
+#: scripts/game/content.gd:136
+msgid "Minha câmera guarda lugares. Talvez guarde mais do que isso."
+msgstr "我的相机能留住地方。也许不只是地方。"
+
+#: scripts/game/content.gd:136
+msgid "Toque em Fotografar para gastar uma chapa neste lugar."
+msgstr "点击“拍照”，在这里用掉一块底片。"
+
+#: scripts/game/content.gd:136
+msgid "Vá até a plataforma e toque em Fotografar."
+msgstr "去站台，点击“拍照”。"
+
+#: scripts/game/content.gd:137
+msgid "A chapa guardou o lugar, mas a imagem ainda está escondida."
+msgstr "底片留住了这个地方，但影像还藏着。"
+
+#: scripts/game/content.gd:137
+msgid "Abra o Álbum e toque em Revelar."
+msgstr "打开“相册”，点击“冲洗”。"
+
+#: scripts/game/content.gd:137
+msgid "Na câmara escura, toque em Retirar quando o marcador estiver na faixa clara."
+msgstr "在暗房里，当指针停在亮带上时点击“取出”。"
+
+#: scripts/game/content.gd:138
+msgid "O banco da plataforma já foi novo um dia."
+msgstr "站台的长椅也曾是新的。"
+
+#: scripts/game/content.gd:138
+msgid "Revele a foto da plataforma e entre nela."
+msgstr "冲洗站台的照片，然后走进去。"
+
+#: scripts/game/content.gd:138
+msgid "Dentro da foto de 1899, toque no bilhete sobre o banco."
+msgstr "在1899年的照片里，点击长椅上的车票。"
+
+#: scripts/game/content.gd:139
+msgid "A gaveta da bilheteria nem sempre esteve trancada."
+msgstr "售票处的抽屉并不是一直锁着的。"
+
+#: scripts/game/content.gd:139
+msgid "Fotografe a bilheteria, revele a chapa e entre na foto."
+msgstr "给售票处拍照，冲洗底片，然后走进照片。"
+
+#: scripts/game/content.gd:139
+msgid "Em 1899, toque na chave sobre o balcão."
+msgstr "在1899年，点击柜台上的钥匙。"
+
+#: scripts/game/content.gd:140
+msgid "Uma chave antiga para uma gaveta antiga."
+msgstr "一把旧钥匙，配一个旧抽屉。"
+
+#: scripts/game/content.gd:140
+msgid "Volte para 1924 e toque na chave no inventário."
+msgstr "回到1924年，在物品栏里点击钥匙。"
+
+#: scripts/game/content.gd:140
+msgid "Com a chave selecionada, toque na gaveta da bilheteria."
+msgstr "选中钥匙后，点击售票处的抽屉。"
+
+#: scripts/game/content.gd:141
+msgid "Um número se repete no bilhete e no avesso da carta."
+msgstr "车票上和信的背面都出现了同一个数字。"
+
+#: scripts/game/content.gd:141
+msgid "O bilhete diz \"Assento 14\"; a carta tem um 14 em ponto-cruz. Os escaninhos da bilheteria são numerados."
+msgstr "车票上写着“14号座位”；信上有一个十字绣的14。售票处的信格是编了号的。"
+
+#: scripts/game/content.gd:141
+msgid "Abra o escaninho XIV, na bilheteria de 1924."
+msgstr "在1924年的售票处，打开第 XIV 号信格。"
+
+#: scripts/game/content.gd:142
+msgid "Em 1899, o fogão da bilheteria estava aceso. Alguém queimava papéis."
+msgstr "1899年，售票处的炉子生着火。有人在烧纸。"
+
+#: scripts/game/content.gd:142
+msgid "O papel está quente demais para os dedos. O que mais veio na mala?"
+msgstr "纸太烫了，手指拿不了。手提箱里还有什么？"
+
+#: scripts/game/content.gd:142
+msgid "Entre na foto da bilheteria e use a pinça no fogão."
+msgstr "走进售票处的照片，用夹子去夹炉子里的东西。"
+
+#: scripts/game/content.gd:143
+msgid "O telegrama fala do sino da matriz."
+msgstr "电报提到了教堂的钟。"
+
+#: scripts/game/content.gd:143
+msgid "Em 1924 o sino não toca. Em 1899 ele tocava fora de hora."
+msgstr "1924年钟不响了。1899年它会在不该响的时候响起。"
+
+#: scripts/game/content.gd:143
+msgid "Entre na foto da plataforma e toque na igreja. O sino toca: longo, curto, curto, longo."
+msgstr "走进站台的照片，点击教堂。钟声响起：长、短、短、长。"
+
+#: scripts/game/content.gd:144
+msgid "\"O apito repete o sino da matriz.\""
+msgstr "“哨声要重复教堂的钟声。”"
+
+#: scripts/game/content.gd:144
+msgid "Com o apito na mão, toque nos trilhos da plataforma, em 1924."
+msgstr "拿着哨子，在1924年点击站台的铁轨。"
+
+#: scripts/game/content.gd:144
+msgid "Apite longo, curto, curto, longo."
+msgstr "吹：长、短、短、长。"
+
+#: scripts/game/content.gd:145
+msgid "Flores de velório guardam mais do que saudade."
+msgstr "葬礼的花圈藏着的不只是哀思。"
+
+#: scripts/game/content.gd:145
+msgid "Olhe de perto a coroa de flores."
+msgstr "仔细看看花圈。"
+
+#: scripts/game/content.gd:145
+msgid "Na coroa, toque em Pegar a medalha."
+msgstr "在花圈上，点击“取下圣牌”。"
+
+#: scripts/game/content.gd:146
+msgid "O aparador do espelho tem uma fechadura de flores."
+msgstr "镜子下的边柜有一把花朵锁。"
+
+#: scripts/game/content.gd:146
+msgid "Na plaquinha do aparador: \"Saudades eternas\". A mesma frase está na fita da coroa, e o cartão da coroa diz a flor de cada um."
+msgstr "边柜的小铭牌上写着：“Forever missed”（永远怀念）。花圈的缎带上也写着同样的话，而花圈的卡片写明了每个人的花。"
+
+#: scripts/game/content.gd:146
+msgid "Gire para Lírio, Cravo e Rosa: Ester, Augusto e Celeste, na ordem da fita."
+msgstr "转到百合、康乃馨和玫瑰：Ester、Augusto 和 Celeste，按缎带上的顺序。"
+
+#: scripts/game/content.gd:147
+msgid "O salão está escuro demais. Onde se guardam fósforos numa casa assim?"
+msgstr "大厅太暗了。这样的房子会把火柴放在哪里？"
+
+#: scripts/game/content.gd:147
+msgid "A gaveta de cima da cômoda tem uma fechadura miúda."
+msgstr "五斗柜最上面的抽屉有一把小锁。"
+
+#: scripts/game/content.gd:147
+msgid "Use a chavinha do aparador na gaveta de cima da cômoda."
+msgstr "用边柜里的小钥匙打开五斗柜最上面的抽屉。"
+
+#: scripts/game/content.gd:148
+msgid "Sem luz, a câmera não guarda nada."
+msgstr "没有光，相机什么也留不住。"
+
+#: scripts/game/content.gd:148
+msgid "Selecione os fósforos no inventário."
+msgstr "在物品栏里选中火柴。"
+
+#: scripts/game/content.gd:148
+msgid "Com os fósforos selecionados, toque no castiçal."
+msgstr "选中火柴后，点击烛台。"
+
+#: scripts/game/content.gd:149
+msgid "Ela pediu para não descobrir o espelho. Em 1899 ninguém pediu nada."
+msgstr "她让我别揭开镜子。1899年可没人提这个要求。"
+
+#: scripts/game/content.gd:149
+msgid "Fotografe o espelho, revele e entre na foto."
+msgstr "给镜子拍照，冲洗，然后走进照片。"
+
+#: scripts/game/content.gd:149
+msgid "Em 1899, toque no espelho e leia o que está escrito no reflexo."
+msgstr "在1899年，点击镜子，读一读倒影里写的字。"
+
+#: scripts/game/content.gd:150
+msgid "Números escritos ao contrário, vistos num espelho."
+msgstr "倒着写的数字，在镜子里看。"
+
+#: scripts/game/content.gd:150
+msgid "No reflexo, lê-se 1408 — a data do bilhete: 14 de agosto."
+msgstr "倒影里写着 1408——就是车票上的日期：8月14日。"
+
+#: scripts/game/content.gd:150
+msgid "Na gaveta do meio da cômoda, use o código 1-4-0-8."
+msgstr "在五斗柜中间的抽屉上，输入密码 1-4-0-8。"
+
+#: scripts/game/content.gd:151
+msgid "O relógio grande está sem corda há 25 anos."
+msgstr "那座大钟已经25年没上弦了。"
+
+#: scripts/game/content.gd:151
+msgid "Fotografe a parede dos relógios e entre na foto."
+msgstr "给挂钟墙拍照，然后走进照片。"
+
+#: scripts/game/content.gd:151
+msgid "Em 1899, toque no relógio de pêndulo e pegue a chave de corda."
+msgstr "在1899年，点击摆钟，拿走上弦钥匙。"
+
+#: scripts/game/content.gd:152
+msgid "Na base do relógio: \"Marque a hora oficial.\""
+msgstr "钟座上写着：“拨到官方时间。”"
+
+#: scripts/game/content.gd:152
+msgid "A hora oficial está num documento assinado pelo filho."
+msgstr "官方时间写在一份由儿子签字的文件上。"
+
+#: scripts/game/content.gd:152
+msgid "Dê corda no pêndulo e acerte os ponteiros em 2h40."
+msgstr "给摆钟上弦，把指针拨到2点40分。"
+
+#: scripts/game/content.gd:153
+msgid "Três medalhas, três encaixes."
+msgstr "三枚圣牌，三个凹槽。"
+
+#: scripts/game/content.gd:153
+msgid "Selecione uma medalha e toque no caixão. Repita com as outras."
+msgstr "选中一枚圣牌，点击棺材。其他的也照做。"
+
+#: scripts/game/content.gd:153
+msgid "Use as medalhas da torre, da muleta e do sol no fecho do caixão."
+msgstr "把塔、拐杖和太阳三枚圣牌放进棺材的锁扣。"
+
+#: scripts/game/content.gd:154
+msgid "Passos atrás da porta trancada. Em 1899, ela estava aberta."
+msgstr "锁着的门后有脚步声。1899年时，它是开着的。"
+
+#: scripts/game/content.gd:154
+msgid "Entre na foto do espelho e olhe a porta de perto."
+msgstr "走进镜子的照片，仔细看看那扇门。"
+
+#: scripts/game/content.gd:154
+msgid "Pegue a chave na fechadura em 1899 e use-a na porta de 1924."
+msgstr "在1899年从锁上取下钥匙，用它打开1924年的门。"
+
+#: scripts/game/content.gd:155
+msgid "Augusto anotava tudo. Falta uma página no receituário do balcão."
+msgstr "Augusto 什么都会记下来。柜台上的处方簿少了一页。"
+
+#: scripts/game/content.gd:155
+msgid "Procure na bancada de Augusto."
+msgstr "去 Augusto 的工作台找找。"
+
+#: scripts/game/content.gd:155
+msgid "Pegue a página arrancada sobre a bancada, no laboratório."
+msgstr "拿走实验室工作台上那张撕下的纸。"
+
+#: scripts/game/content.gd:156
+msgid "O cadeado do armário pede letras, não números."
+msgstr "柜子的挂锁要的是字母，不是数字。"
+
+#: scripts/game/content.gd:156
+msgid "A receita dá as ervas em português; o armário fala latim. O herbário de 1899 traduz."
+msgstr "药方上写的是草药的俗名；柜子说的是拉丁文。1899年的植物标本册可以翻译。"
+
+#: scripts/game/content.gd:156
+msgid "As iniciais em latim, na ordem da receita: L-E-T-E."
+msgstr "拉丁名的首字母，按药方的顺序：L-E-T-E。"
+
+#: scripts/game/content.gd:157
+msgid "A balança espera o peso certo do frasco escuro."
+msgstr "天平在等那只深色药瓶的准确重量。"
+
+#: scripts/game/content.gd:157
+msgid "Em 1924 o rótulo apodreceu. Em 1899 ele era novo."
+msgstr "1924年标签已经烂了。1899年它还是新的。"
+
+#: scripts/game/content.gd:157
+msgid "Ponha 20, 10, 5 e 2 gramas: 37 gr."
+msgstr "放上20、10、5和2克：37 gr。"
+
+#: scripts/game/content.gd:158
+msgid "Uma gavetinha se abriu na base da balança."
+msgstr "天平底座上弹开了一个小抽屉。"
+
+#: scripts/game/content.gd:158
+msgid "A chave tem uma etiqueta: \"Escr.\"."
+msgstr "钥匙上挂着标签：“书桌”。"
+
+#: scripts/game/content.gd:158
+msgid "Use a chave na escrivaninha do laboratório."
+msgstr "用钥匙打开实验室里的书桌。"
+
+#: scripts/game/content.gd:159
+msgid "A receita diz: \"A dose, pela idade.\""
+msgstr "药方上写着：“剂量按年龄。”"
+
+#: scripts/game/content.gd:159
+msgid "Augusto anotava as doses. Em 1899, o livro dele estava aberto na bancada."
+msgstr "Augusto 会记下剂量。1899年，他的本子摊开在工作台上。"
+
+#: scripts/game/content.gd:159
+msgid "Fotografe a bancada, entre na foto e leia o livro de registro: três colheres."
+msgstr "给工作台拍照，走进照片，读一读记录簿：三勺。"
+
+#: scripts/game/content.gd:160
+msgid "Está tudo aqui para refazer o chá."
+msgstr "重新调制那杯茶所需的一切都在这里。"
+
+#: scripts/game/content.gd:160
+msgid "Ponha a mão de pilão no almofariz e moa as ervas do armário na ordem da receita."
+msgstr "把杵放进研钵，按药方的顺序研磨柜子里的草药。"
+
+#: scripts/game/content.gd:160
+msgid "Lactuca, Erythrina, Tilia, Eschscholzia — três colheres."
+msgstr "Lactuca、Erythrina、Tilia、Eschscholzia——三勺。"
+
+#: scripts/game/content.gd:161
+msgid "Bem-te-vi! Escute..."
+msgstr "Bem-te-vi！听……"
+
+#: scripts/game/content.gd:161
+msgid "Bem-te-vi! Alguém está vindo."
+msgstr "Bem-te-vi！有人来了。"
+
+#: scripts/game/content.gd:161
+msgid "Bem-te-vi! Não há mais nada aqui."
+msgstr "Bem-te-vi！这里已经没有别的了。"
+
+#: scripts/game/content.gd:165
+msgid "BENTEVI — O pássaro viu tudo"
+msgstr "BENTEVI — 鸟儿看见了一切"
+
+#: scripts/game/content.gd:166
+msgid "Uma produção Bentevi Apps."
+msgstr "Bentevi Apps 出品。"
+
+#: scripts/game/content.gd:167
+msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
+msgstr "剧本、程序和临时音效：Bentevi Apps 与 Claude。"
+
+#: scripts/game/content.gd:168
+msgid "Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão."
+msgstr "原型美术由 Nano Banana 生成。最终美术将全部手绘。"
+
+#: scripts/game/content.gd:169
+msgid "Fonte: Crimson Text (SIL Open Font License)."
+msgstr "字体：Crimson Text（SIL Open Font License）。"
+
+#: scripts/game/content.gd:170
+msgid "Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License)."
+msgstr "中文、日文和韩文字体：Noto Serif CJK（SIL Open Font License）。"
+
+#: scripts/game/content.gd:171
+msgid "Feito com o motor Godot."
+msgstr "使用 Godot 引擎制作。"
+
+#: scripts/game/content.gd:172
+msgid "Em memória dos trabalhadores das minas de Minas Gerais."
+msgstr "谨以此纪念米纳斯吉拉斯州的矿工们。"
+
+#: scripts/game/hotspots.gd:9 scripts/game/hotspots.gd:30 scripts/game/hotspots.gd:63
+msgid "Janela"
+msgstr "窗户"
+
+#: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:48
+msgid "Retrato"
+msgstr "肖像"
+
+#: scripts/game/hotspots.gd:11
+msgid "Fogão"
+msgstr "炉子"
+
+#: scripts/game/hotspots.gd:12
+msgid "Escaninhos"
+msgstr "信格"
+
+#: scripts/game/hotspots.gd:13 scripts/game/hotspots.gd:14
+msgid "Gaveta"
+msgstr "抽屉"
+
+#: scripts/game/hotspots.gd:15
+msgid "Mala"
+msgstr "手提箱"
+
+#: scripts/game/hotspots.gd:20
+msgid "Igreja"
+msgstr "教堂"
+
+#: scripts/game/hotspots.gd:24
+msgid "Banco"
+msgstr "长椅"
+
+#: scripts/game/hotspots.gd:25
+msgid "Trilhos"
+msgstr "铁轨"
+
+#: scripts/game/hotspots.gd:31
+msgid "Gaiola"
+msgstr "鸟笼"
+
+#: scripts/game/hotspots.gd:32
+msgid "Coroa de flores"
+msgstr "花圈"
+
+#: scripts/game/hotspots.gd:33
+msgid "Caixão"
+msgstr "棺材"
+
+#: scripts/game/hotspots.gd:34
+msgid "Mesa posta"
+msgstr "摆好的餐桌"
+
+#: scripts/game/hotspots.gd:35
+msgid "Castiçal"
+msgstr "烛台"
+
+#: scripts/game/hotspots.gd:40
+msgid "Cinco relógios"
+msgstr "五座钟"
+
+#: scripts/game/hotspots.gd:41 scripts/game/hotspots.gd:42 scripts/ui/panels/clock_set_panel.gd:44
+msgid "Relógio de pêndulo"
+msgstr "摆钟"
+
+#: scripts/game/hotspots.gd:43
+msgid "Gaveta de cima"
+msgstr "上层抽屉"
+
+#: scripts/game/hotspots.gd:44
+msgid "Gaveta do meio"
+msgstr "中层抽屉"
+
+#: scripts/game/hotspots.gd:45
+msgid "Gaveta de baixo"
+msgstr "下层抽屉"
+
+#: scripts/game/hotspots.gd:50
+msgid "Aparador"
+msgstr "边柜"
+
+#: scripts/game/hotspots.gd:56
+msgid "Frascos"
+msgstr "药瓶"
+
+#: scripts/game/hotspots.gd:58
+msgid "Balança"
+msgstr "天平"
+
+#: scripts/game/hotspots.gd:59
+msgid "Receituário"
+msgstr "处方簿"
+
+#: scripts/game/hotspots.gd:64
+msgid "Armário de gavetinhas"
+msgstr "小抽屉柜"
+
+#: scripts/game/hotspots.gd:66
+msgid "Herbário"
+msgstr "植物标本册"
+
+#: scripts/game/hotspots.gd:69
+msgid "Escrivaninha"
+msgstr "书桌"
+
+#: scripts/game/hotspots.gd:71
+msgid "Alambique"
+msgstr "蒸馏器"
+
+#: scripts/game/hotspots.gd:72 scripts/ui/panels/mortar_panel.gd:28
+msgid "Almofariz"
+msgstr "研钵"
+
+#: scripts/game/hotspots.gd:73
+msgid "Papel"
+msgstr "纸"
+
+#: scripts/game/hotspots.gd:74
+msgid "Livro de registro"
+msgstr "记录簿"
+
+#: scripts/game/hotspots.gd:75
+msgid "Xícara"
+msgstr "茶杯"
+
+#: scripts/game/logic.gd:26
+msgid "Isso não parece servir aqui."
+msgstr "这个好像用不上。"
+
+#: scripts/game/logic.gd:95
+msgid "Dentro de uma foto, a câmera não funciona."
+msgstr "在照片里，相机不起作用。"
+
+#: scripts/game/logic.gd:100
+msgid "Já tenho uma chapa deste lugar."
+msgstr "这个地方我已经拍过了。"
+
+#: scripts/game/logic.gd:103
+msgid "Acabaram as chapas."
+msgstr "底片用完了。"
+
+#: scripts/game/logic.gd:107
+msgid "Escuro demais. A chapa não guardaria nada sem luz."
+msgstr "太暗了。没有光，底片什么也留不住。"
+
+#: scripts/game/logic.gd:112
+msgid "Clique. A chapa guardou: %s. Revele no Álbum."
+msgstr "咔嚓。底片留住了：%s。去相册里冲洗吧。"
+
+#: scripts/game/logic.gd:120
+msgid "A imagem surge na chapa... mas não é o lugar de hoje."
+msgstr "影像在底片上浮现……但那不是今天的样子。"
+
+#: scripts/game/logic.gd:133
+msgid "As fotos reveladas mostram 14 de agosto de 1899. Posso entrar nelas."
+msgstr "冲洗出的照片显示的是1899年8月14日。我可以走进去。"
+
+#: scripts/game/logic.gd:134
+msgid "O cheiro de verniz novo. O relógio anda. Isto é 1899."
+msgstr "新清漆的气味。钟在走。这里是1899年。"
+
+#: scripts/game/logic.gd:199
+msgid "Bem-te-vi (%d/3): %s"
+msgstr "Bem-te-vi（%d/3）：%s"
+
+#: scripts/game/logic_cap1.gd:15
+msgid "Lírio"
+msgstr "百合"
+
+#: scripts/game/logic_cap1.gd:15
+msgid "Cravo"
+msgstr "康乃馨"
+
+#: scripts/game/logic_cap1.gd:15
+msgid "Rosa"
+msgstr "玫瑰"
+
+#: scripts/game/logic_cap1.gd:15
+msgid "Dália"
+msgstr "大丽花"
+
+#: scripts/game/logic_cap1.gd:15
+msgid "Violeta"
+msgstr "紫罗兰"
+
+#: scripts/game/logic_cap1.gd:15
+msgid "Jasmim"
+msgstr "茉莉"
+
+#: scripts/game/logic_cap1.gd:24
+msgid "Casarão Monteverde, noite do velório. A família \"repousa\"."
+msgstr "Monteverde 庄园，守灵之夜。家人正在“安息”。"
+
+#: scripts/game/logic_cap1.gd:25
+msgid "A carruagem me deixou no casarão. A porta estava aberta, e ninguém veio me receber."
+msgstr "马车把我送到了庄园。门开着，却没有人来迎接我。"
+
+#: scripts/game/logic_cap1.gd:32
+msgid "Lá fora, homens com lampiões descem a encosta, rumo à mina."
+msgstr "外面，提着灯的男人们沿着山坡走向矿井。"
+
+#: scripts/game/logic_cap1.gd:33
+msgid "A lua sobre o morro. Lá embaixo, a boca da mina, fechada com tábuas."
+msgstr "山丘上的月亮。下面是用木板封住的矿口。"
+
+#: scripts/game/logic_cap1.gd:37
+msgid "A gaiola está aberta e vazia. Ninguém sabe dizer para onde ele foi."
+msgstr "鸟笼开着，空空的。没人说得出它去了哪里。"
+
+#: scripts/game/logic_cap1.gd:43
+msgid "Em 1899, a mesa estava posta para seis, com um sétimo prato de criança."
+msgstr "1899年，餐桌摆了六人份，还有第七个孩子用的盘子。"
+
+#: scripts/game/logic_cap1.gd:45
+msgid "Uma mesa posta para seis. No canto, um sétimo lugar improvisado: um prato pequeno, de criança."
+msgstr "一张摆了六人份的餐桌。角落里临时加了第七个位子：一个小盘子，是孩子用的。"
+
+#: scripts/game/logic_cap1.gd:56
+msgid "Trancada também em 1899. Nesta casa, alguém sempre guardou segredos."
+msgstr "1899年也锁着。这栋房子里，总有人藏着秘密。"
+
+#: scripts/game/logic_cap1.gd:59
+msgid "A gaveta do meio está vazia agora."
+msgstr "中层抽屉现在空了。"
+
+#: scripts/game/logic_cap1.gd:61
+msgid "Cadeado de quatro números"
+msgstr "四位数字挂锁"
+
+#: scripts/game/logic_cap1.gd:66
+msgid "O coronel, mais jovem. Na moldura: \"Mina da Aurora, 1890\"."
+msgstr "年轻些的上校。画框上写着：“曙光矿，1890”。"
+
+#: scripts/game/logic_cap1.gd:68
+msgid "Coronel Joaquim Monteverde. Alguém raspou os olhos da pintura."
+msgstr "Joaquim Monteverde 上校。有人刮掉了画像的眼睛。"
+
+#: scripts/game/logic_cap1.gd:69
+msgid "Atrás da moldura, a lápis:"
+msgstr "画框背后，用铅笔写着："
+
+#: scripts/game/logic_cap1.gd:74
+msgid "Sobre o aparador, uma passagem de volta nunca usada: Rio de Janeiro, 15 de agosto de 1899."
+msgstr "边柜上，有一张从未用过的回程车票：里约热内卢，1899年8月15日。"
+
+#: scripts/game/logic_cap1.gd:77
+msgid "O livro de condolências, com só três assinaturas. A família recebeu poucas visitas."
+msgstr "吊唁簿上只有三个签名。这家人没什么访客。"
+
+#: scripts/game/logic_cap1.gd:80
+msgid "Fechadura de flores · na plaquinha: \"Saudades eternas\""
+msgstr "花朵锁 · 小铭牌上写着：“Forever missed”（永远怀念）"
+
+#: scripts/game/logic_cap1.gd:83
+msgid "Já peguei o recado de Dona Ester."
+msgstr "我已经拿了 Ester 夫人的便条。"
+
+#: scripts/game/logic_cap1.gd:97
+msgid "A porta aberta. O riso das crianças se afasta pelo corredor."
+msgstr "敞开的门。孩子们的笑声沿着走廊远去。"
+
+#: scripts/game/logic_cap1.gd:100
+msgid "Em 1899, a porta do corredor estava aberta, com a chave na fechadura, do lado de dentro."
+msgstr "1899年，走廊的门开着，钥匙插在锁里，在门的内侧。"
+
+#: scripts/game/logic_cap1.gd:102
+msgid "Aberta. Do corredor vem o riso de duas crianças. Na fechadura, do lado de dentro, uma chave de ferro."
+msgstr "开着。走廊里传来两个孩子的笑声。锁上，在门的内侧，插着一把铁钥匙。"
+
+#: scripts/game/logic_cap1.gd:107
+msgid "A porta do corredor está aberta. Lá dentro, cheiro de álcool e ervas."
+msgstr "走廊的门开着。里面有酒精和草药的气味。"
+
+#: scripts/game/logic_cap1.gd:112
+msgid "A chave de 1899 abriu a porta do corredor. Os passos do outro lado fugiram."
+msgstr "1899年的钥匙打开了走廊的门。门另一边的脚步声逃走了。"
+
+#: scripts/game/logic_cap1.gd:114
+msgid "A chave de 1899 gira. Do outro lado, passos que se afastam, depressa."
+msgstr "1899年的钥匙转动了。门另一边，脚步声匆匆远去。"
+
+#: scripts/game/logic_cap1.gd:118
+msgid "Trancada. Do outro lado, passos que param quando eu paro. Pelo buraco da fechadura, nenhuma chave."
+msgstr "锁着。门另一边，我停，脚步也停。锁孔里没有钥匙。"
+
+#: scripts/game/logic_cap1.gd:125
+msgid "Cartão da coroa: \"Lírios por Ester, cravos por Augusto, rosas por Celeste.\" Na fita: \"Saudades eternas — Ester, Augusto e Celeste.\""
+msgstr "花圈卡片：“百合献给 Ester，康乃馨献给 Augusto，玫瑰献给 Celeste。”缎带上：“Forever missed — Ester, Augusto and Celeste”（永远怀念 Ester、Augusto 和 Celeste）。"
+
+#: scripts/game/logic_cap1.gd:129
+msgid "Na fita: \"Saudades eternas — Ester, Augusto e Celeste.\" Preso a ela, o cartão da floricultura: \"Lírios por Ester, cravos por Augusto, rosas por Celeste.\""
+msgstr "缎带上：“Forever missed — Ester, Augusto and Celeste”（永远怀念 Ester、Augusto 和 Celeste）。上面别着花店的卡片：“百合献给 Ester，康乃馨献给 Augusto，玫瑰献给 Celeste。”"
+
+#: scripts/game/logic_cap1.gd:133
+msgid " Entre os lírios, algo prateado."
+msgstr "百合之间，有个银色的东西。"
+
+#: scripts/game/logic_cap1.gd:134
+msgid "Pegar a medalha"
+msgstr "取下圣牌"
+
+#: scripts/game/logic_cap1.gd:149
+msgid "As flores de latão giram, mas a portinha não cede."
+msgstr "黄铜花朵转动了，但小门纹丝不动。"
+
+#: scripts/game/logic_cap1.gd:152
+msgid "Lírio, cravo, rosa: o aparador abriu. Dentro, o livro de condolências e uma chavinha."
+msgstr "百合、康乃馨、玫瑰：边柜打开了。里面是吊唁簿和一把小钥匙。"
+
+#: scripts/game/logic_cap1.gd:154
+msgid "Um estalo. Dentro do aparador, o livro de condolências — e, marcando a página, uma chavinha."
+msgstr "咔哒一声。边柜里是吊唁簿——夹在书页间的，是一把小钥匙。"
+
+#: scripts/game/logic_cap1.gd:168
+msgid "A medalha se encaixa com um estalo. Faltam %d."
+msgstr "圣牌咔哒一声嵌了进去。还差 %d 枚。"
+
+#: scripts/game/logic_cap1.gd:174
+msgid "Terra da mina escorre da boca do coronel. Não consigo olhar de novo."
+msgstr "矿井的土从上校嘴里流出来。我不敢再看。"
+
+#: scripts/game/logic_cap1.gd:179
+msgid "Um fecho de latão com três encaixes: uma torre, uma muleta, um sol."
+msgstr "一个黄铜锁扣，有三个凹槽：一座塔、一根拐杖、一轮太阳。"
+
+#: scripts/game/logic_cap1.gd:194 scripts/game/logic_cap1.gd:365
+msgid "Na boca do coronel, terra da mina — e uma pepita de ouro."
+msgstr "上校嘴里是矿井的土——还有一块金块。"
+
+#: scripts/game/logic_cap1.gd:197
+msgid "Terra da mina na boca do coronel. Atrás da porta trancada, alguém chora baixinho."
+msgstr "上校嘴里满是矿井的土。锁着的门后，有人在低声哭泣。"
+
+#: scripts/game/logic_cap1.gd:202
+msgid "As velas estão acesas, e ninguém parece notar que estou aqui."
+msgstr "蜡烛点着，似乎没人注意到我在这里。"
+
+#: scripts/game/logic_cap1.gd:205
+msgid "As velas tremem. A luz chega até o caixão."
+msgstr "烛光摇曳。光照到了棺材上。"
+
+#: scripts/game/logic_cap1.gd:211
+msgid "Acendi as velas do salão. Agora há luz para fotografar."
+msgstr "我点亮了大厅的蜡烛。现在有足够的光拍照了。"
+
+#: scripts/game/logic_cap1.gd:212
+msgid "Uma a uma, as cinco velas acendem. O salão aparece — e o caixão no meio dele."
+msgstr "五支蜡烛一支接一支亮起。大厅显露出来——还有正中央的棺材。"
+
+#: scripts/game/logic_cap1.gd:215
+msgid "Cinco velas apagadas. O salão está escuro demais."
+msgstr "五支熄灭的蜡烛。大厅太暗了。"
+
+#: scripts/game/logic_cap1.gd:244
+msgid "Em 1899, cada um marca uma hora. Só o de Celeste e o da plaquinha \"L.\" já estão em 3h17."
+msgstr "1899年，每座钟各指着不同的时间。只有 Celeste 的钟和铭牌上写着“L.”的钟已经停在3点17分。"
+
+#: scripts/game/logic_cap1.gd:246
+msgid "Cinco relógios, cinco plaquinhas: Joaquim, Ester, Augusto, Celeste... e uma só com \"L.\". Todos parados em 3h17."
+msgstr "五座钟，五块小铭牌：Joaquim、Ester、Augusto、Celeste……还有一块只写着“L.”。全都停在3点17分。"
+
+#: scripts/game/logic_cap1.gd:253
+msgid "O pêndulo bate firme. A porta de vidro continua aberta."
+msgstr "钟摆稳稳地摆动。玻璃门还开着。"
+
+#: scripts/game/logic_cap1.gd:256
+msgid "Em 1899, a chave de corda ficava pendurada dentro do relógio de pêndulo."
+msgstr "1899年，上弦钥匙挂在摆钟里面。"
+
+#: scripts/game/logic_cap1.gd:262
+msgid "O pêndulo balança. Os outros cinco continuam em 3h17."
+msgstr "钟摆在摆动。其余五座钟仍停在3点17分。"
+
+#: scripts/game/logic_cap1.gd:268
+msgid "Três voltas na corda. O pêndulo hesita... e começa a bater."
+msgstr "上了三圈弦。钟摆犹豫了一下……开始摆动。"
+
+#: scripts/game/logic_cap1.gd:273
+msgid "Parado, sem corda há anos. Na base, gravado: \"Marque a hora oficial.\""
+msgstr "停了，多年没上弦。钟座上刻着：“拨到官方时间。”"
+
+#: scripts/game/logic_cap1.gd:274
+msgid "Na base do relógio de pêndulo: \"Marque a hora oficial.\""
+msgstr "摆钟的钟座上写着：“拨到官方时间。”"
+
+#: scripts/game/logic_cap1.gd:282
+msgid "Os ponteiros ficam onde os deixei, mas nada acontece."
+msgstr "指针停在我拨的位置，但什么也没发生。"
+
+#: scripts/game/logic_cap1.gd:285
+msgid "O atestado diz 2h40. Os relógios dizem 3h17. Alguém mentiu."
+msgstr "死亡证明写的是2点40分。钟却说3点17分。有人撒了谎。"
+
+#: scripts/game/logic_cap1.gd:287
+msgid "O relógio bate duas vezes. Na base, uma gavetinha se abre."
+msgstr "钟敲了两下。钟座里弹开了一个小抽屉。"
+
+#: scripts/game/logic_cap1.gd:295
+msgid "Guardanapos bordados, ainda engomados."
+msgstr "绣花餐巾，还浆得笔挺。"
+
+#: scripts/game/logic_cap1.gd:298
+msgid "Só tocos de vela e cheiro de mofo."
+msgstr "只有蜡烛头和霉味。"
+
+#: scripts/game/logic_cap1.gd:302
+msgid "Trancada. Uma fechadura miúda, de chave pequena."
+msgstr "锁着。一把小锁，配一把小钥匙。"
+
+#: scripts/game/logic_cap1.gd:314
+msgid "Emperrada. A madeira inchou com a umidade de muitos anos."
+msgstr "卡住了。木头被多年的潮气泡胀了。"
+
+#: scripts/game/logic_cap1.gd:317
+msgid "Só papéis da mina e o recibo com o nome do meu pai."
+msgstr "只有矿上的文件，还有写着我父亲名字的收据。"
+
+#: scripts/game/logic_cap1.gd:320
+msgid "Recibo da Mina da Aurora: Tomás Vaz, perfurador. Vaz. O meu sobrenome."
+msgstr "曙光矿的收据：Tomás Vaz，钻孔工。Vaz。我的姓。"
+
+#: scripts/game/logic_cap1.gd:321
+msgid "Num recibo de pagamento da Mina da Aurora, 14 de agosto de 1899:"
+msgstr "在一张曙光矿的工资收据上，1899年8月14日："
+
+#: scripts/game/logic_cap1.gd:327
+msgid "Coberto por um pano preto. Dona Ester pediu... e, por enquanto, vou respeitar."
+msgstr "盖着黑布。Ester 夫人请求过……目前，我会尊重她。"
+
+#: scripts/game/logic_cap1.gd:329
+msgid "Um espelho grande, coberto por um pano preto, como manda o luto."
+msgstr "一面大镜子，按丧礼的规矩盖着黑布。"
+
+#: scripts/game/logic_cap1.gd:333
+msgid "No reflexo de 1899, alguém escreveu a giz na parede, ao contrário: 1408."
+msgstr "在1899年的倒影里，有人用粉笔在墙上倒着写了：1408。"
+
+#: scripts/game/logic_cap1.gd:337
+msgid "No reflexo, alguém escreveu a giz na parede atrás de mim — ao contrário. Atrás da cortina, a barra de um vestido claro."
+msgstr "倒影里，有人用粉笔在我身后的墙上写了字——是倒着写的。窗帘后面，露出一条浅色裙子的下摆。"
+
+#: scripts/game/logic_cap1.gd:364
+msgid "Atestado do coronel: 2h40, \"o coração\", assinado pelo filho Augusto. Os relógios dizem 3h17."
+msgstr "上校的死亡证明：2点40分，“心脏”，由儿子 Augusto 签字。钟却说3点17分。"
+
+#: scripts/game/logic_cap1.gd:373
+msgid "Os quatro discos giram, mas a gaveta não cede."
+msgstr "四个转盘转动了，但抽屉纹丝不动。"
+
+#: scripts/game/logic_cap1.gd:376
+msgid "Na cômoda: o atestado de óbito do coronel, assinado pelo filho."
+msgstr "五斗柜里：上校的死亡证明，由他的儿子签字。"
+
+#: scripts/game/logic_cap1.gd:378
+msgid "A gaveta do meio abre. Uma medalha e um documento dobrado."
+msgstr "中层抽屉打开了。一枚圣牌和一份折起来的文件。"
+
+#: scripts/game/logic_cap2.gd:17
+msgid "Alface-brava"
+msgstr "野莴苣"
+
+#: scripts/game/logic_cap2.gd:17
+msgid "Maracujá"
+msgstr "西番莲"
+
+#: scripts/game/logic_cap2.gd:17
+msgid "Mulungu"
+msgstr "刺桐"
+
+#: scripts/game/logic_cap2.gd:17
+msgid "Erva-cidreira"
+msgstr "香蜂草"
+
+#: scripts/game/logic_cap2.gd:18
+msgid "Tília"
+msgstr "椴树"
+
+#: scripts/game/logic_cap2.gd:18
+msgid "Lúpulo"
+msgstr "啤酒花"
+
+#: scripts/game/logic_cap2.gd:18
+msgid "Papoula-da-califórnia"
+msgstr "花菱草"
+
+#: scripts/game/logic_cap2.gd:18 scripts/game/logic_cap2.gd:18
+msgid "Valeriana"
+msgstr "缬草"
+
+#: scripts/game/logic_cap2.gd:28
+msgid "A porta do corredor dava na botica de Augusto, o filho boticário."
+msgstr "走廊的门通往 Augusto 的药房，他是做药剂师的儿子。"
+
+#: scripts/game/logic_cap2.gd:29
+msgid "Atravessei o corredor. A porta do fundo dava na botica de Augusto: vidro, álcool, ervas secas."
+msgstr "我穿过走廊。尽头的门通往 Augusto 的药房：玻璃、酒精、晒干的草药。"
+
+#: scripts/game/logic_cap2.gd:36
+msgid "Frascos novos, rótulos caprichados. Um conta-gotas ainda pinga sobre o balcão."
+msgstr "崭新的药瓶，标签工工整整。一支滴管还在柜台上滴着。"
+
+#: scripts/game/logic_cap2.gd:37
+msgid "Fileiras de frascos âmbar. Os rótulos apodreceram. Falta um na prateleira — o escuro, sobre a balança."
+msgstr "一排排琥珀色的药瓶。标签都烂了。架子上少了一瓶——那只深色的，在天平上。"
+
+#: scripts/game/logic_cap2.gd:42
+msgid "O receituário aberto no dia 14 de agosto: \"Para a menina — ver bancada.\""
+msgstr "处方簿翻在8月14日那一页：“给那个女孩——见工作台。”"
+
+#: scripts/game/logic_cap2.gd:44
+msgid "No receituário de Augusto, arrancaram a página de 14 de agosto de 1899."
+msgstr "Augusto 的处方簿里，1899年8月14日那一页被撕掉了。"
+
+#: scripts/game/logic_cap2.gd:46
+msgid "O receituário de Augusto. Arrancaram a página de 14 de agosto de 1899."
+msgstr "Augusto 的处方簿。1899年8月14日那一页被撕掉了。"
+
+#: scripts/game/logic_cap2.gd:48
+msgid "A porta para o corredor. Daqui ouço o pêndulo do salão, que agora anda."
+msgstr "通往走廊的门。从这里能听见大厅的钟摆，它现在走起来了。"
+
+#: scripts/game/logic_cap2.gd:49
+msgid "Fechada. Do outro lado, alguém conta até trinta e um, baixinho."
+msgstr "关着。门另一边，有人低声数到三十一。"
+
+#: scripts/game/logic_cap2.gd:51
+msgid "Por um instante, um vestido claro passa entre os canteiros floridos."
+msgstr "一瞬间，一条浅色的裙子从开花的花圃间掠过。"
+
+#: scripts/game/logic_cap2.gd:52
+msgid "Lá fora, o jardim de ervas virou mato."
+msgstr "外面，草药园已经荒成了杂草。"
+
+#: scripts/game/logic_cap2.gd:57
+msgid "O herbário de Augusto. As páginas grudaram com a umidade; abrir agora seria rasgar tudo."
+msgstr "Augusto 的植物标本册。书页受潮粘在了一起；现在翻开会全部撕坏。"
+
+#: scripts/game/logic_cap2.gd:61
+msgid "Herbário de 1899: %s."
+msgstr "1899年的植物标本册：%s。"
+
+#: scripts/game/logic_cap2.gd:70
+msgid "O herbário de Augusto, novo: cada planta seca com o nome popular e o nome em latim."
+msgstr "Augusto 的植物标本册，还是新的：每株干燥的植物都写着俗名和拉丁名。"
+
+#: scripts/game/logic_cap2.gd:77
+msgid "Só a marca do papel na poeira da bancada."
+msgstr "工作台的灰尘上只留下纸的印子。"
+
+#: scripts/game/logic_cap2.gd:80
+msgid "Página arrancada: \"Para fazer esquecer. Alface-brava, mulungu, tília e papoula-da-califórnia. A dose, pela idade.\""
+msgstr "撕下的一页：“用来让人遗忘。野莴苣、刺桐、椴树和花菱草。剂量按年龄。”"
+
+#: scripts/game/logic_cap2.gd:87
+msgid "Livro de registro de Augusto, 14/08/1899: \"Chá para a menina, 7 anos: três colheres rasas. Atestados: 31. Causa: febre.\""
+msgstr "Augusto 的记录簿，1899年8月14日：“给女孩的茶，7岁：三平勺。死亡证明：31份。死因：发烧。”"
+
+#: scripts/game/logic_cap2.gd:90
+msgid "14 de agosto de 1899"
+msgstr "1899年8月14日"
+
+#: scripts/game/logic_cap2.gd:90
+msgid "Chá para a menina, 7 anos:"
+msgstr "给女孩的茶，7岁："
+
+#: scripts/game/logic_cap2.gd:90
+msgid "três colheres rasas."
+msgstr "三平勺。"
+
+#: scripts/game/logic_cap2.gd:90
+msgid "Atestados de óbito: 31."
+msgstr "死亡证明：31份。"
+
+#: scripts/game/logic_cap2.gd:90
+msgid "Causa: febre."
+msgstr "死因：发烧。"
+
+#: scripts/game/logic_cap2.gd:92
+msgid "Livro de registro, 14 de agosto de 1899: \"Chá para a menina, 7 anos: três colheres rasas. Atestados de óbito: 31. Causa: febre.\""
+msgstr "记录簿，1899年8月14日：“给女孩的茶，7岁：三平勺。死亡证明：31份。死因：发烧。”"
+
+#: scripts/game/logic_cap2.gd:95
+msgid "Em 1899, derramei o chá da xícara de criança. Quando olhei de novo, ela estava cheia. O passado resiste."
+msgstr "在1899年，我把孩子茶杯里的茶倒掉了。再看时，它又是满的。过去在抗拒。"
+
+#: scripts/game/logic_cap2.gd:97
+msgid "Uma xícara de criança, cheia de chá morno. Eu a derramo... e, quando olho de novo, ela está cheia."
+msgstr "一只孩子用的茶杯，盛满温茶。我把它倒掉……再看时，它又满了。"
+
+#: scripts/game/logic_cap2.gd:99
+msgid "O alambique ferve. Uma gota por segundo, como um relógio."
+msgstr "蒸馏器在沸腾。一秒一滴，像钟一样。"
+
+#: scripts/game/logic_cap2.gd:100
+msgid "O alambique, frio. No vidro, a marca de muitas fervuras."
+msgstr "蒸馏器是冷的。玻璃上留着多次煮沸的痕迹。"
+
+#: scripts/game/logic_cap2.gd:108
+msgid "Em 1899, o frasco escuro da balança tinha rótulo: \"Xarope de mulungu — 37 gr.\""
+msgstr "1899年，天平上那只深色药瓶贴着标签：“Mulungu syrup — 37 gr.”（刺桐糖浆）"
+
+#: scripts/game/logic_cap2.gd:111
+msgid "Xarope de mulungu"
+msgstr "刺桐糖浆"
+
+#: scripts/game/logic_cap2.gd:112
+msgid "Sobre o prato, o mesmo frasco escuro, com o rótulo novo: \"Xarope de mulungu — 37 gr.\""
+msgstr "秤盘上是同一只深色药瓶，贴着新标签：“Mulungu syrup — 37 gr.”（刺桐糖浆）"
+
+#: scripts/game/logic_cap2.gd:114
+msgid "A balança equilibrada. A gavetinha da base está aberta e vazia."
+msgstr "天平平衡了。底座的小抽屉开着，空空的。"
+
+#: scripts/game/logic_cap2.gd:126
+msgid "O prato do frasco desce."
+msgstr "药瓶那边的秤盘沉下去了。"
+
+#: scripts/game/logic_cap2.gd:126
+msgid "O prato dos pesos desce."
+msgstr "砝码那边的秤盘沉下去了。"
+
+#: scripts/game/logic_cap2.gd:129
+msgid "Com 37 gramas, a balança equilibrou e a gavetinha da base se abriu: a chave da escrivaninha."
+msgstr "放上37克，天平平衡了，底座的小抽屉弹开：书桌钥匙。"
+
+#: scripts/game/logic_cap2.gd:131
+msgid "Os pratos param no mesmo nível. Na base, uma gavetinha se abre com um clique."
+msgstr "两边秤盘停在同一高度。底座上，一个小抽屉咔哒一声弹开了。"
+
+#: scripts/game/logic_cap2.gd:139
+msgid "Gavetinhas sem cadeado. Cada etiqueta, em latim, na letra caprichada de Augusto."
+msgstr "没有挂锁的小抽屉。每张标签都是拉丁文，是 Augusto 工整的字迹。"
+
+#: scripts/game/logic_cap2.gd:142
+msgid "As gavetinhas abertas: Lactuca, Passiflora, Erythrina, Melissa, Tilia, Humulus, Eschscholzia, Valeriana."
+msgstr "打开的小抽屉：Lactuca、Passiflora、Erythrina、Melissa、Tilia、Humulus、Eschscholzia、Valeriana。"
+
+#: scripts/game/logic_cap2.gd:145
+msgid "Cadeado de letras · \"Fale a língua das plantas\""
+msgstr "字母挂锁 · “说植物的语言”"
+
+#: scripts/game/logic_cap2.gd:151
+msgid "As letras giram em falso. O cadeado não cede."
+msgstr "字母空转。挂锁纹丝不动。"
+
+#: scripts/game/logic_cap2.gd:154
+msgid "LETE abriu o armário do herbário. Dentro, um atestado em branco já assinado por Augusto."
+msgstr "LETE 打开了植物标本柜。里面有一份 Augusto 已经签好字的空白证明。"
+
+#: scripts/game/logic_cap2.gd:156
+msgid "L-E-T-E. O cadeado abre. Entre as gavetinhas de ervas, um papel dobrado."
+msgstr "L-E-T-E。挂锁开了。草药小抽屉之间，有一张折起来的纸。"
+
+#: scripts/game/logic_cap2.gd:164
+msgid "A tinta ainda está fresca. Sobre a escrivaninha, uma pilha de papéis iguais, já assinados."
+msgstr "墨迹还没干。书桌上有一摞一模一样的纸，都已签好字。"
+
+#: scripts/game/logic_cap2.gd:167
+msgid "A gaveta da escrivaninha, vazia. Só o cheiro de tinta."
+msgstr "书桌的抽屉空了。只剩墨水的气味。"
+
+#: scripts/game/logic_cap2.gd:172
+msgid "Na escrivaninha: 31 atestados de óbito de 14/08/1899, todos \"febre\", todos assinados por Augusto. E a mão de pilão."
+msgstr "书桌里：31份1899年8月14日的死亡证明，全都写着“发烧”，全都由 Augusto 签字。还有那根杵。"
+
+#: scripts/game/logic_cap2.gd:174
+msgid "A gaveta abre. Um maço amarrado com barbante preto... e, rolando no fundo, uma mão de pilão."
+msgstr "抽屉打开了。一沓用黑绳捆着的文件……还有一根杵在抽屉深处滚动。"
+
+#: scripts/game/logic_cap2.gd:180
+msgid "Trancada. Pela fresta, vejo papéis: muitos, iguais."
+msgstr "锁着。从缝隙里能看见纸：很多，一模一样。"
+
+#: scripts/game/logic_cap2.gd:186
+msgid "No almofariz, ervas recém-moídas. O cheiro me dá vertigem."
+msgstr "研钵里是刚磨好的草药。那股味道让我头晕。"
+
+#: scripts/game/logic_cap2.gd:189
+msgid "O chá esfria no almofariz. Não vou beber."
+msgstr "茶在研钵里慢慢变凉。我不会喝的。"
+
+#: scripts/game/logic_cap2.gd:197
+msgid "Um almofariz de bronze, sem a mão de pilão."
+msgstr "一只青铜研钵，没有杵。"
+
+#: scripts/game/logic_cap2.gd:200
+msgid "O almofariz está pronto, mas as ervas estão trancadas no armário."
+msgstr "研钵准备好了，但草药锁在柜子里。"
+
+#: scripts/game/logic_cap2.gd:208
+msgid "O cheiro sai errado, amargo. Jogo fora e recomeço."
+msgstr "味道不对，发苦。我倒掉重来。"
+
+#: scripts/game/logic_cap2.gd:211
+msgid "As ervas estão certas, mas a dose não. \"A dose, pela idade.\""
+msgstr "草药对了，但剂量不对。“剂量按年龄。”"
+
+#: scripts/game/logic_cap2.gd:214
+msgid "Refiz o chá do esquecimento. Eu conheço este cheiro."
+msgstr "我重新调出了遗忘之茶。我认得这个味道。"
+
+#: scripts/game/logic_prologo.gd:28
+msgid "A mala está vazia. Só cheiro de viagem."
+msgstr "手提箱空了。只剩旅途的气味。"
+
+#: scripts/game/logic_prologo.gd:30
+msgid "Cadeado da mala"
+msgstr "手提箱挂锁"
+
+#: scripts/game/logic_prologo.gd:33
+msgid "Funciona. O ponteiro anda devagar, como se hesitasse."
+msgstr "它在走。指针走得很慢，像在犹豫。"
+
+#: scripts/game/logic_prologo.gd:37
+msgid "O relógio da plataforma parou às 3h17."
+msgstr "站台的钟停在3点17分。"
+
+#: scripts/game/logic_prologo.gd:40
+msgid "Os ponteiros pararam às 3h17. Uma pena amarela presa sob o aro."
+msgstr "指针停在3点17分。钟框下卡着一根黄色的羽毛。"
+
+#: scripts/game/logic_prologo.gd:48
+msgid "O mesmo retrato, novo. Uma menina de vestido claro olha direto para a câmera."
+msgstr "同一幅肖像，还是新的。一个穿浅色裙子的女孩直直地看着镜头。"
+
+#: scripts/game/logic_prologo.gd:49
+msgid "Um retrato desbotado da família que inaugurou a estação. No canto: 1899."
+msgstr "一幅褪色的肖像，是车站落成时的那一家人。角落里写着：1899。"
+
+#: scripts/game/logic_prologo.gd:54
+msgid "A torre da igreja matriz. O sino não toca há anos."
+msgstr "教堂的钟楼。那口钟已经多年没响过了。"
+
+#: scripts/game/logic_prologo.gd:59
+msgid "O sino da matriz, em 1899, tocou fora de hora: longo, curto, curto, longo."
+msgstr "1899年，教堂的钟在不该响的时候响了：长、短、短、长。"
+
+#: scripts/game/logic_prologo.gd:61
+msgid "Dlém... dlim, dlim... dlém. Longo, curto, curto, longo. O sino toca fora de hora, como um sinal."
+msgstr "当……叮、叮……当。长、短、短、长。钟声在不该响的时候响起，像一个信号。"
+
+#: scripts/game/logic_prologo.gd:64
+msgid "Os escaninhos estão cheios de cartas, todas lacradas com o mesmo brasão: um M."
+msgstr "信格里塞满了信，全都用同一个纹章封着：一个 M。"
+
+#: scripts/game/logic_prologo.gd:67
+msgid "Oito nichos vazios. Só poeira e teia agora."
+msgstr "八个空格子。现在只有灰尘和蛛网。"
+
+#: scripts/game/logic_prologo.gd:69
+msgid "Escaninhos da bilheteria"
+msgstr "售票处的信格"
+
+#: scripts/game/logic_prologo.gd:70
+msgid "Oito escaninhos, de XI a XVIII. Toque no escaninho onde quer procurar."
+msgstr "八个信格，从 XI 到 XVIII。点击你想翻找的那一格。"
+
+#: scripts/game/logic_prologo.gd:74
+msgid "Curto ou longo? O telegrama diz que o apito repete o sino da matriz."
+msgstr "短还是长？电报说哨声要重复教堂的钟声。"
+
+#: scripts/game/logic_prologo.gd:76
+msgid "Na curva da estrada, a carruagem espera, com a lanterna acesa."
+msgstr "在路的拐弯处，马车点着灯笼在等候。"
+
+#: scripts/game/logic_prologo.gd:78
+msgid "Os trilhos somem no mato. Nenhum trem passa aqui há anos."
+msgstr "铁轨消失在灌木丛里。这里已经多年没有火车经过了。"
+
+#: scripts/game/logic_prologo.gd:80
+msgid "Pela janela, a plataforma nova em folha. O relógio anda."
+msgstr "窗外是崭新的站台。钟在走。"
+
+#: scripts/game/logic_prologo.gd:81
+msgid "Pela janela, a plataforma. O relógio lá fora parou numa hora estranha."
+msgstr "窗外是站台。外面的钟停在一个奇怪的时间。"
+
+#: scripts/game/logic_prologo.gd:83
+msgid "A bilheteria, recém-pintada. Alguém lá dentro cantarola."
+msgstr "售票处刚刷过漆。里面有人在哼歌。"
+
+#: scripts/game/logic_prologo.gd:84
+msgid "A bilheteria onde deixei minha mala. A porta range com o vento."
+msgstr "我放下手提箱的售票处。门在风中吱呀作响。"
+
+#: scripts/game/logic_prologo.gd:91
+msgid "Frio. Nas cinzas, nada: o telegrama que queimava está comigo."
+msgstr "冷的。灰烬里什么也没有：那封正在燃烧的电报在我这里。"
+
+#: scripts/game/logic_prologo.gd:93
+msgid "Frio há muitos anos. Nas cinzas, um canto de papel: \"...SINAL DE SEMPRE...\""
+msgstr "冷了很多年。灰烬里有一角纸：“……老规矩的信号……”"
+
+#: scripts/game/logic_prologo.gd:96
+msgid "O fogo come o que sobrou da lenha."
+msgstr "火吞噬着剩下的木柴。"
+
+#: scripts/game/logic_prologo.gd:101 scripts/game/logic_prologo.gd:244
+msgid "Tirei do fogo de 1899 um telegrama do coronel: o carro do casarão só vem ao sinal; o apito repete o sino da matriz."
+msgstr "我从1899年的火里抽出一封上校的电报：庄园马车只认信号；哨声要重复教堂的钟声。"
+
+#: scripts/game/logic_prologo.gd:103
+msgid "Com a pinça, puxo o papel das brasas. As bordas ainda fumegam."
+msgstr "我用夹子把纸从炭火里夹了出来。边缘还在冒烟。"
+
+#: scripts/game/logic_prologo.gd:108
+msgid "No fogo, um telegrama começa a queimar. Quente demais para os dedos."
+msgstr "火里有一封电报正开始燃烧。太烫了，手指拿不了。"
+
+#: scripts/game/logic_prologo.gd:116
+msgid "No escaninho XIV, o do meu assento, estava o apito do chefe da estação."
+msgstr "在 XIV 号信格——我的座位号——里，有站长的哨子。"
+
+#: scripts/game/logic_prologo.gd:123
+msgid "No escaninho XII, um envelope sem selo, endereçado a:"
+msgstr "在 XII 号信格里，有一个没贴邮票的信封，收件人是："
+
+#: scripts/game/logic_prologo.gd:125
+msgid "Escaninho %s: vazio. Só poeira."
+msgstr "%s 号信格：空的。只有灰尘。"
+
+#: scripts/game/logic_prologo.gd:132
+msgid "O apito ecoa no vale. Nada responde."
+msgstr "哨声在山谷间回荡。没有回应。"
+
+#: scripts/game/logic_prologo.gd:136
+msgid "Apitei o sinal do sino. Ao longe, cascos de cavalo: a carruagem do casarão."
+msgstr "我吹出了钟声的信号。远处传来马蹄声：是庄园的马车。"
+
+#: scripts/game/logic_prologo.gd:139
+msgid "Longo, curto, curto, longo. Ao longe, cascos de cavalo."
+msgstr "长、短、短、长。远处传来马蹄声。"
+
+#: scripts/game/logic_prologo.gd:141
+msgid "Ao longe, cascos de cavalo. A carruagem para na curva... e espera. Ainda há algo trancado na bilheteria."
+msgstr "远处传来马蹄声。马车停在拐弯处……等着。售票处里还有东西锁着。"
+
+#: scripts/game/logic_prologo.gd:148
+msgid "Madeira podre. Alguém esperou muito tempo aqui."
+msgstr "腐朽的木头。曾有人在这里等了很久。"
+
+#: scripts/game/logic_prologo.gd:151
+msgid "Só o banco, ainda com cheiro de verniz."
+msgstr "只有长椅，还带着清漆味。"
+
+#: scripts/game/logic_prologo.gd:154 scripts/game/logic_prologo.gd:242
+msgid "Bilhete de 1899 com o meu nome: Lúcia Vaz, 7 anos."
+msgstr "一张1899年的车票，上面是我的名字：Lúcia Vaz，7岁。"
+
+#: scripts/game/logic_prologo.gd:164
+msgid "A gaveta está aberta e vazia."
+msgstr "抽屉开着，空空的。"
+
+#: scripts/game/logic_prologo.gd:167
+msgid "Em 1899 havia uma chave sobre o balcão da bilheteria."
+msgstr "1899年，售票处的柜台上有一把钥匙。"
+
+#: scripts/game/logic_prologo.gd:173
+msgid "A gaveta está vazia agora."
+msgstr "抽屉现在空了。"
+
+#: scripts/game/logic_prologo.gd:178 scripts/game/logic_prologo.gd:243
+msgid "Carta bordada em linha amarela: \"O bem-te-vi viu. Volte para casa. — C.\""
+msgstr "一封用黄线绣成的信：“Bem-te-vi 看见了。回家吧。— C.”"
+
+#: scripts/game/logic_prologo.gd:180
+msgid "A chave de 1899 serviu."
+msgstr "1899年的钥匙能用。"
+
+#: scripts/game/logic_prologo.gd:185
+msgid "Trancada. A fechadura está tomada de ferrugem."
+msgstr "锁着。锁眼里塞满了铁锈。"
+
+#: scripts/game/logic_prologo.gd:192
+msgid "O cadeado não cede."
+msgstr "挂锁纹丝不动。"
+
+#: scripts/game/logic_prologo.gd:195
+msgid "Na mala: a câmera de fole, 3 chapas de vidro e a pinça da câmara escura."
+msgstr "手提箱里：折叠式相机、3块玻璃底片和暗房用的夹子。"
+
+#: scripts/game/logic_prologo.gd:197
+msgid "A mala abriu. Minha câmera de fole, três chapas de vidro e a pinça da câmara escura."
+msgstr "手提箱打开了。我的折叠式相机、三块玻璃底片和暗房用的夹子。"
+
+#: scripts/game/names.gd:15
+msgid "Nome %d de 31: %s."
+msgstr "第 %d 个名字，共31个：%s。"
+
+#: scripts/main.gd:129 scripts/ui/menus.gd:80
+msgid "Caderno"
+msgstr "笔记本"
+
+#: scripts/main.gd:130
+msgid "Dica"
+msgstr "提示"
+
+#: scripts/main.gd:137 scripts/ui/menus.gd:175 scripts/ui/menus.gd:187
+msgid "Menu"
+msgstr "菜单"
+
+#: scripts/main.gd:172
+msgid "Fotografar"
+msgstr "拍照"
+
+#: scripts/main.gd:173
+msgid "Álbum"
+msgstr "相册"
+
+#: scripts/main.gd:174
+msgid "Sair da foto"
+msgstr "离开照片"
+
+#: scripts/main.gd:214
+msgid "1899, dentro da foto"
+msgstr "1899年，照片之中"
+
+#: scripts/main.gd:218
+msgid "Fotografar (%d)"
+msgstr "拍照（%d）"
+
+#: scripts/main.gd:344
+msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
+msgstr "%s已拿在手上。点击场景使用，或再次点击物品查看。"
+
+#: scripts/ui/menus.gd:65
+msgid "Começar de novo?"
+msgstr "重新开始？"
+
+#: scripts/ui/menus.gd:65
+msgid "Sim, apagar o jogo salvo"
+msgstr "是，删除存档"
+
+#: scripts/ui/menus.gd:65 scripts/ui/panels/balance_panel.gd:63 scripts/ui/panels/choice_panel.gd:70
+msgid "Voltar"
+msgstr "返回"
+
+#: scripts/ui/menus.gd:66
+msgid "O jogo salvo (%s) será substituído."
+msgstr "存档（%s）将被覆盖。"
+
+#: scripts/ui/menus.gd:80
+msgid "Pausa"
+msgstr "暂停"
+
+#: scripts/ui/menus.gd:80 scripts/ui/panels/item_panel.gd:63 scripts/ui/panels/title_screen.gd:10
+msgid "Continuar"
+msgstr "继续"
+
+#: scripts/ui/menus.gd:80 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:65
+msgid "Configurações"
+msgstr "设置"
+
+#: scripts/ui/menus.gd:80
+msgid "Menu principal"
+msgstr "主菜单"
+
+#: scripts/ui/menus.gd:118
+msgid "Jogar"
+msgstr "开始"
+
+#: scripts/ui/menus.gd:118
+msgid "Em breve"
+msgstr "敬请期待"
+
+#: scripts/ui/menus.gd:118
+msgid "Bloqueado"
+msgstr "未解锁"
+
+#: scripts/ui/menus.gd:121
+msgid " · termine o capítulo anterior"
+msgstr " · 请先完成上一章"
+
+#: scripts/ui/menus.gd:124 scripts/ui/panels/title_screen.gd:65
+msgid "Capítulos"
+msgstr "章节"
+
+#: scripts/ui/menus.gd:139 scripts/ui/panels/title_screen.gd:65
+msgid "Créditos"
+msgstr "制作人员"
+
+#: scripts/ui/menus.gd:149
+msgid "De volta a %s."
+msgstr "回到了%s。"
+
+#: scripts/ui/menus.gd:159
+msgid "Uma estação vazia. Minha mala. Lá fora, um pássaro insiste: bem-te-vi."
+msgstr "一座空荡荡的车站。我的手提箱。外面，一只鸟执拗地叫着：bem-te-vi。"
+
+#: scripts/ui/menus.gd:170
+msgid "Um apito corta a noite. Uma carruagem para diante da estação."
+msgstr "一声汽笛划破夜空。一辆马车停在车站前。"
+
+#: scripts/ui/menus.gd:171
+msgid "O cocheiro tira o chapéu, sem surpresa nenhuma:"
+msgstr "车夫摘下帽子，丝毫不感到意外："
+
+#: scripts/ui/menus.gd:172
+msgid "— Dona Lúcia. Faz vinte e cinco anos que esperamos a senhora."
+msgstr "— Lúcia 小姐。我们等您等了二十五年。"
+
+#: scripts/ui/menus.gd:173
+msgid "No alto do relógio parado, o bem-te-vi canta uma vez."
+msgstr "在停摆的钟顶上，bem-te-vi 叫了一声。"
+
+#: scripts/ui/menus.gd:174
+msgid "Fim do prólogo"
+msgstr "序章完"
+
+#: scripts/ui/menus.gd:174 scripts/ui/menus.gd:186
+msgid "Nomes dos mineiros encontrados: %d de 31."
+msgstr "找到的矿工名字：%d / 31。"
+
+#: scripts/ui/menus.gd:175
+msgid "Seguir para o casarão"
+msgstr "前往庄园"
+
+#: scripts/ui/menus.gd:180
+msgid "O fecho cede. A tampa range."
+msgstr "锁扣松开了。棺盖吱呀作响。"
+
+#: scripts/ui/menus.gd:181
+msgid "Dentro, o coronel de terno preto. Da boca entreaberta escorre terra escura — terra da mina."
+msgstr "里面是穿着黑西装的上校。从他半张的嘴里流出黑色的土——矿井的土。"
+
+#: scripts/ui/menus.gd:182
+msgid "No meio dela, brilha uma pepita de ouro."
+msgstr "土中间，闪着一块金块。"
+
+#: scripts/ui/menus.gd:183
+msgid "Atrás de mim, a voz de Dona Ester:"
+msgstr "我身后传来 Ester 夫人的声音："
+
+#: scripts/ui/menus.gd:184
+msgid "— Agora a senhora sabe por que todos os relógios param às 3h17."
+msgstr "— 现在您知道，为什么所有的钟都停在3点17分了。"
+
+#: scripts/ui/menus.gd:185
+msgid "Quando me viro, ela já não está. A porta do corredor ficou aberta. Lá dentro, cheiro de álcool e ervas."
+msgstr "等我转过身，她已经不在了。走廊的门开着。里面飘出酒精和草药的气味。"
+
+#: scripts/ui/menus.gd:186
+msgid "Fim do Capítulo 1"
+msgstr "第一章完"
+
+#: scripts/ui/menus.gd:187
+msgid "Seguir para a botica"
+msgstr "前往药房"
+
+#: scripts/ui/menus.gd:191
+msgid "O vapor sobe do almofariz. Eu conheço este cheiro."
+msgstr "研钵里升起蒸汽。我认得这个味道。"
+
+#: scripts/ui/menus.gd:192
+msgid "Uma xícara pequena. Uma mão de homem. Uma voz calma, perto demais:"
+msgstr "一只小杯子。一只男人的手。一个平静的声音，近得过分："
+
+#: scripts/ui/menus.gd:193
+msgid "— Beba, menina. Amanhã você não vai lembrar de nada."
+msgstr "— 喝吧，小姑娘。明天你什么都不会记得了。"
+
+#: scripts/ui/menus.gd:194
+msgid "Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto."
+msgstr "抽屉里，三十一份证明。全都是8月14日。全都写着“发烧”。全都由 Augusto 签字。"
+
+#: scripts/ui/menus.gd:195
+msgid "No corredor, alguém pedala uma máquina de costura no escuro."
+msgstr "走廊里，有人在黑暗中踩着缝纫机。"
+
+#: scripts/ui/menus.gd:196
+msgid "Fim do Capítulo 2"
+msgstr "第二章完"
+
+#: scripts/ui/menus.gd:196
+msgid "Capítulo 3 — O Quarto de Costura: em breve. Nomes dos mineiros encontrados: %d de 31."
+msgstr "第三章 — 缝纫室：敬请期待。找到的矿工名字：%d / 31。"
+
+#: scripts/ui/menus.gd:197
+msgid "Jogar o capítulo de novo"
+msgstr "再玩一次本章"
+
+#: scripts/ui/modals.gd:53
+msgid "%s pronto para usar. Toque no lugar certo da cena."
+msgstr "%s可以使用了。点击场景中正确的位置。"
+
+#: scripts/ui/modals.gd:175
+msgid "%s · revelada"
+msgstr "%s · 已冲洗"
+
+#: scripts/ui/modals.gd:175
+msgid "%s · não revelada"
+msgstr "%s · 未冲洗"
+
+#: scripts/ui/modals.gd:176
+msgid "Entrar na foto"
+msgstr "走进照片"
+
+#: scripts/ui/modals.gd:176
+msgid "Revelar"
+msgstr "冲洗"
+
+#: scripts/ui/modals.gd:181
+msgid "Álbum · %d chapa(s) livre(s)"
+msgstr "相册 · 剩余底片 %d 块"
+
+#: scripts/ui/modals.gd:181
+msgid "Nenhuma foto ainda."
+msgstr "还没有照片。"
+
+#: scripts/ui/modals.gd:207
+msgid "Caderno de Lúcia · nomes encontrados: %d de 31"
+msgstr "Lúcia 的笔记本 · 已找到名字：%d / 31"
+
+#: scripts/ui/modals.gd:207
+msgid "Ainda não anotei nada."
+msgstr "我还什么都没记下。"
+
+#: scripts/ui/panels/balance_panel.gd:48
+msgid "Balança de pratos"
+msgstr "托盘天平"
+
+#: scripts/ui/panels/balance_panel.gd:49
+msgid "Na base: \"Peso certo, gaveta aberta.\" Toque nos pesos para pô-los no prato."
+msgstr "底座上写着：“重量对了，抽屉就开。”点击砝码把它们放到秤盘上。"
+
+#: scripts/ui/panels/balance_panel.gd:56
+msgid "%d g"
+msgstr "%d 克"
+
+#: scripts/ui/panels/balance_panel.gd:65
+msgid "Soltar o travessão"
+msgstr "松开横梁"
+
+#: scripts/ui/panels/balance_panel.gd:118
+msgid "Equilibrada."
+msgstr "平衡了。"
+
+#: scripts/ui/panels/balance_panel.gd:118
+msgid "Pende para o frasco."
+msgstr "偏向药瓶一边。"
+
+#: scripts/ui/panels/balance_panel.gd:118
+msgid "Pende para os pesos."
+msgstr "偏向砝码一边。"
+
+#: scripts/ui/panels/clock_set_panel.gd:45
+msgid "Na base, gravado: \"Marque a hora oficial.\""
+msgstr "钟座上刻着：“拨到官方时间。”"
+
+#: scripts/ui/panels/clock_set_panel.gd:48
+msgid "Horas"
+msgstr "时"
+
+#: scripts/ui/panels/clock_set_panel.gd:49
+msgid "Minutos"
+msgstr "分"
+
+#: scripts/ui/panels/clock_set_panel.gd:56
+msgid "Soltar o pêndulo"
+msgstr "放开钟摆"
+
+#: scripts/ui/panels/darkroom_panel.gd:16
+msgid "Retire a chapa quando o marcador estiver na faixa clara."
+msgstr "当指针停在亮带上时取出底片。"
+
+#: scripts/ui/panels/darkroom_panel.gd:40
+msgid "Câmara escura · %s"
+msgstr "暗房 · %s"
+
+#: scripts/ui/panels/darkroom_panel.gd:81
+msgid "Tentar de novo"
+msgstr "再试一次"
+
+#: scripts/ui/panels/darkroom_panel.gd:84
+msgid "Retirar"
+msgstr "取出"
+
+#: scripts/ui/panels/darkroom_panel.gd:98
+msgid "Escureceu demais. A imagem se perdeu no preto."
+msgstr "太暗了。影像消失在一片漆黑中。"
+
+#: scripts/ui/panels/darkroom_panel.gd:116
+msgid "A imagem surge na chapa."
+msgstr "影像在底片上浮现。"
+
+#: scripts/ui/panels/darkroom_panel.gd:121
+msgid "Cedo demais. A chapa ainda está quase branca."
+msgstr "太早了。底片几乎还是白的。"
+
+#: scripts/ui/panels/darkroom_panel.gd:123
+msgid "Tarde demais. A chapa escureceu."
+msgstr "太晚了。底片变黑了。"
+
+#: scripts/ui/panels/item_panel.gd:56 scripts/ui/panels/item_panel.gd:161
+msgid "Virar"
+msgstr "翻面"
+
+#: scripts/ui/panels/item_panel.gd:60
+msgid "Usar"
+msgstr "使用"
+
+#: scripts/ui/panels/item_panel.gd:63
+msgid "Fechar"
+msgstr "关闭"
+
+#: scripts/ui/panels/item_panel.gd:69
+msgid "Novo item"
+msgstr "新物品"
+
+#: scripts/ui/panels/item_panel.gd:69
+msgid "Examinar"
+msgstr "查看"
+
+#: scripts/ui/panels/item_panel.gd:82
+msgid "Para usar, toque em Usar e depois no lugar certo da cena."
+msgstr "要使用它，先点“使用”，再点场景中正确的位置。"
+
+#: scripts/ui/panels/item_panel.gd:86
+msgid "Nome %d de 31"
+msgstr "第 %d 个名字，共31个"
+
+#: scripts/ui/panels/item_panel.gd:92
+msgid "Um dos 31 mortos da Mina da Aurora. Anotado no caderno."
+msgstr "曙光矿的31名死者之一。已记入笔记本。"
+
+#: scripts/ui/panels/item_panel.gd:161
+msgid "Frente"
+msgstr "正面"
+
+#: scripts/ui/panels/lock_panel.gd:11
+msgid "Cadeado"
+msgstr "挂锁"
+
+#: scripts/ui/panels/lock_panel.gd:64
+msgid "Abrir"
+msgstr "打开"
+
+#: scripts/ui/panels/mortar_panel.gd:29
+msgid "Tire as ervas das gavetinhas, na ordem em que vão ao pilão."
+msgstr "按放进研钵的顺序，从小抽屉里取出草药。"
+
+#: scripts/ui/panels/mortar_panel.gd:49
+msgid "Colheres de chá:"
+msgstr "茶匙数："
+
+#: scripts/ui/panels/mortar_panel.gd:70
+msgid "Esvaziar"
+msgstr "清空"
+
+#: scripts/ui/panels/mortar_panel.gd:76
+msgid "Moer e servir"
+msgstr "研磨并冲泡"
+
+#: scripts/ui/panels/mortar_panel.gd:99
+msgid "No pilão: %s"
+msgstr "研钵里：%s"
+
+#: scripts/ui/panels/mortar_panel.gd:99
+msgid "nada ainda"
+msgstr "还没有"
+
+#: scripts/ui/panels/sequence_panel.gd:39
+msgid "Curto"
+msgstr "短"
+
+#: scripts/ui/panels/sequence_panel.gd:41
+msgid "Longo"
+msgstr "长"
+
+#: scripts/ui/panels/sequence_panel.gd:50
+msgid "Apagar"
+msgstr "清除"
+
+#: scripts/ui/panels/sequence_panel.gd:56
+msgid "Apitar o sinal"
+msgstr "吹出信号"
+
+#: scripts/ui/panels/settings_panel.gd:22
+msgid "Música e ambiente"
+msgstr "音乐与环境音"
+
+#: scripts/ui/panels/settings_panel.gd:23
+msgid "Efeitos"
+msgstr "音效"
+
+#: scripts/ui/panels/settings_panel.gd:26
+msgid "Texto grande"
+msgstr "大字体"
+
+#: scripts/ui/panels/settings_panel.gd:27
+msgid "Mostrar áreas de toque"
+msgstr "显示可点击区域"
+
+#: scripts/ui/panels/settings_panel.gd:28
+msgid "Contorna discretamente tudo o que pode ser tocado. Útil no celular."
+msgstr "用淡淡的轮廓标出所有可点击的东西。在手机上很有用。"
+
+#: scripts/ui/panels/settings_panel.gd:33
+msgid "Apagar progresso"
+msgstr "删除进度"
+
+#: scripts/ui/panels/settings_panel.gd:68
+msgid "Sim"
+msgstr "开"
+
+#: scripts/ui/panels/settings_panel.gd:68
+msgid "Não"
+msgstr "关"
+
+#: scripts/ui/panels/settings_panel.gd:86
+msgid "Idioma"
+msgstr "语言"
+
+#: scripts/ui/panels/settings_panel.gd:101
+msgid "Toque de novo para apagar"
+msgstr "再点一次以删除"
+
+#: scripts/ui/panels/title_screen.gd:16
+msgid "Continuar · %s"
+msgstr "继续 · %s"
+
+#: scripts/ui/panels/title_screen.gd:54
+msgid "O pássaro viu tudo"
+msgstr "鸟儿看见了一切"
+
+#: scripts/ui/panels/title_screen.gd:65
+msgid "Novo jogo"
+msgstr "新游戏"
+
+#: scripts/ui/panels/title_screen.gd:67
+msgid "Sair"
+msgstr "退出"
+
+#: scripts/ui/panels/title_screen.gd:77
+msgid "Protótipo %s · Bentevi Apps"
+msgstr "原型 %s · Bentevi Apps"
+
+#: scripts/ui/panels/zoom_panel.gd:128
+msgid "Saudades eternas — Ester, Augusto e Celeste"
+msgstr "Forever missed — Ester, Augusto and Celeste"
