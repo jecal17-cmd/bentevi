@@ -16,6 +16,8 @@ const Art := preload("res://scripts/ui/art.gd")
 const VIEW_SIZE := Vector2(1100, 620)
 ## Linha central da fita em coroa_zoom (coordenadas da imagem 1920x1080), curva cúbica.
 const RIBBON_CURVE := [Vector2(625, 694), Vector2(830, 694), Vector2(1120, 542), Vector2(1325, 542)]
+const COFFIN_SLOTS := [Vector2(676, 690), Vector2(962, 690), Vector2(1248, 690)]
+const COFFIN_SLOT_DIAMETER := 198.0
 ## Nomes das plaquinhas da parede, na ordem de Hotspots.WALL_CLOCKS.
 const CLOCK_NAMES := ["Joaquim", "Ester", "Augusto", "Celeste", "L."]
 
@@ -132,18 +134,18 @@ func _draw_slots(size: Vector2, has_art: bool) -> void:
 	var keys := ["torre", "muleta", "sol"]
 	if has_art:
 		# Os encaixes vazios estão na arte; desenhamos só as medalhas já colocadas.
-		var centers := [Vector2(388, 410), Vector2(551, 410), Vector2(715, 410)]
 		for i in 3:
 			if not data.get(keys[i], false):
 				continue
-			# Mesma imagem da medalha no inventário, encaixada no buraco.
+			# Mesma imagem da medalha do inventário, só o disco (sem a argola), do tamanho
+			# exato da abertura de latão. Centros e diâmetro medidos em caixao_zoom (1920x1080).
 			var icon: Texture2D = _medal_icons.get(keys[i])
-			var c: Vector2 = centers[i]
-			var d := 132.0
+			var c := _art_point(COFFIN_SLOTS[i])
+			var d := COFFIN_SLOT_DIAMETER * _art_scale()
 			if icon != null:
 				var s := icon.get_size()
-				var fit := d / maxf(s.x, s.y)
-				_canvas.draw_texture_rect(icon, Rect2(c - s * fit * 0.5, s * fit), false)
+				var disc := Rect2(0, maxf(0.0, s.y - s.x), s.x, minf(s.x, s.y))
+				_canvas.draw_texture_rect_region(icon, Rect2(c - Vector2(d, d) * 0.5, Vector2(d, d)), disc)
 			else:
 				_canvas.draw_circle(c, d * 0.48, Color(0.76, 0.78, 0.8))
 				_draw_symbol(keys[i], c, Color("2b221b"))
@@ -272,11 +274,21 @@ func _art_scale() -> float:
 ## pontos da cena, convertidos para o recorte; aqui a plaquinha mostra o nome.
 func _draw_wall_clocks() -> void:
 	var times: Array = params.get("data", {}).get("times", [])
-	var region: Rect2 = params["region"]
-	var size := _canvas.size
-	var k := maxf(size.x / region.size.x, size.y / region.size.y)
-	var offset := (size - region.size * k) * 0.5
-	var to_canvas := func(p: Vector2) -> Vector2: return (p - region.position) * k + offset
+	var to_canvas: Callable
+	var k: float
+	if params.has("region"):
+		# Recorte da cena ampliado (1899, e 1924 sem a arte própria).
+		var region: Rect2 = params["region"]
+		var size := _canvas.size
+		k = maxf(size.x / region.size.x, size.y / region.size.y)
+		var offset := (size - region.size * k) * 0.5
+		to_canvas = func(p: Vector2) -> Vector2: return (p - region.position) * k + offset
+	else:
+		# parede_zoom: o mesmo recorte redesenhado em 1920x1080 (alinhado com tools/alinhar_variante.py).
+		var scene: Rect2 = params["data"]["scene_region"]
+		var r := 1920.0 / scene.size.x
+		k = r * _art_scale()
+		to_canvas = func(p: Vector2) -> Vector2: return _art_point((p - scene.position) * r)
 	for i in mini(times.size(), Hotspots.WALL_CLOCKS.size()):
 		var c: Vector3 = Hotspots.WALL_CLOCKS[i]
 		ClockFace.draw_clock(_canvas, to_canvas.call(Vector2(c.x, c.y)), c.z * k, times[i][0], times[i][1], Color.WHITE, false)

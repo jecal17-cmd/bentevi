@@ -230,11 +230,14 @@ static func grandfather_time(gs) -> Array:
 
 static func _parede(past: bool) -> Dictionary:
 	# O zoom é um recorte da própria cena, para os relógios serem os mesmos nos dois.
-	var result := {
-		"open": "zoom", "art": "relogios_1899" if past else "relogios_1924",
-		"region": preload("res://scripts/game/hotspots.gd").WALL_REGION,
-		"overlay": "wall", "data": {"times": wall_times(past)},
-	}
+	var region: Rect2 = preload("res://scripts/game/hotspots.gd").WALL_REGION
+	var result := {"overlay": "wall", "open": "zoom", "data": {"times": wall_times(past), "scene_region": region}}
+	if past:
+		result["art"] = "relogios_1899"
+		result["region"] = region
+	else:
+		# Em 1924 há uma arte própria, mais nítida, com os relógios nos mesmos lugares.
+		result["art"] = "parede_zoom"
 	if past:
 		result["caption"] = "Em 1899, cada um marca uma hora. Só o de Celeste e o da plaquinha \"L.\" já estão em 3h17."
 	else:

@@ -21,6 +21,8 @@ func _ready() -> void:
 
 	var face := Control.new()
 	face.custom_minimum_size = Vector2(520, 520)
+	# Quadrado fixo: esticado na vertical, o mostrador era cortado dos lados.
+	face.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	row.add_child(face)
 	var dial := Art.load_art("pendulo_zoom")
 	if dial != null:
