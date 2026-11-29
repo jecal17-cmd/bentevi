@@ -34,7 +34,7 @@
 - [x] Variantes 32–48, exceto 36, 39, 40 e 44 (0.5.2).
 - [x] Variantes 36, 39, 40 e 44; mostrador do pêndulo (55) e parede nítida (57) (0.5.3).
 - [x] Zoom do relógio da plataforma (56) e ícones novos do bilhete, carta, recado e atestado (58–61) (0.5.4).
-- [x] Recorte de todos os ícones refeito (`tools/recortar_icone.py`; fontes em `assets_src/items/`) (0.5.4).
+- [x] Ícones refeitos sobre fundo verde, em 4 folhas (`assets_src/folhas/`), recortados por cor com `tools/recortar_icone.py` (0.5.5).
 - [ ] Versões em inglês das imagens com texto (coroa e frasco).
 - [ ] Imagens para os cadeados (mala, cômoda, aparador, armário) e para a balança.
 

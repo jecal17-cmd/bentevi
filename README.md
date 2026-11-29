@@ -6,9 +6,12 @@ Protótipo jogável do **prólogo**, do **Capítulo 1** e do **Capítulo 2** de 
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.5.4)
+## O que tem nesta versão (0.5.5)
 
-- Recorte de todos os ícones refeito: buracos de verdade transparentes (argola da chave, furo do bilhete), papel sólido, sem sombra e sem halo branco. Imagens originais em `assets_src/items/`; para recortar de novo: `python3 tools/recortar_icone.py`.
+- Os 22 ícones gerados no Nano Banana sobre fundo verde, em 4 folhas (`assets_src/folhas/`), e recortados pela cor: argolas e furos vazios, papel sólido, sem sombra nem borda branca. Para recortar de novo: `python3 tools/recortar_icone.py` (a ordem dos ícones de cada folha está no próprio script).
+
+## Versão 0.5.4
+
 - Ícones novos do bilhete, carta, recado e atestado; zoom do relógio da plataforma igual ao da cena.
 
 ## Versão 0.5.3
