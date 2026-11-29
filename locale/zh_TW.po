@@ -1000,8 +1000,8 @@ msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
 msgstr "劇本、程式和臨時音效：Bentevi Apps 與 Claude。"
 
 #: scripts/game/content.gd:202
-msgid "Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão."
-msgstr "原型美術由 Nano Banana 生成。最終美術將全部手繪。"
+msgid "Arte gerada com inteligência artificial (Nano Banana)."
+msgstr "美術由人工智慧生成（Nano Banana）。"
 
 #: scripts/game/content.gd:203
 msgid "Fonte: Crimson Text (SIL Open Font License)."
@@ -2743,11 +2743,11 @@ msgstr "再點一次以刪除"
 msgid "Encaixe um carretel sob cada desenho da tampa, da esquerda para a direita."
 msgstr "在盒蓋的每個圖案下放一個線軸，從左到右。"
 
-#: scripts/ui/panels/spool_panel.gd:67
+#: scripts/ui/panels/spool_panel.gd:68
 msgid "Tirar todos"
 msgstr "全部取出"
 
-#: scripts/ui/panels/spool_panel.gd:73
+#: scripts/ui/panels/spool_panel.gd:74
 msgid "Fechar a tampa"
 msgstr "合上盒蓋"
 
@@ -2774,6 +2774,9 @@ msgstr "原型 %s · Bentevi Apps"
 #: scripts/ui/panels/zoom_panel.gd:132
 msgid "Saudades eternas — Ester, Augusto e Celeste"
 msgstr "Forever missed — Ester, Augusto and Celeste"
+
+#~ msgid "Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão."
+#~ msgstr "原型美術由 Nano Banana 生成。最終美術將全部手繪。"
 
 #~ msgid "Capítulo 3 — O Quarto de Costura: em breve. Nomes dos mineiros encontrados: %d de 31."
 #~ msgstr "第三章 — 縫紉室：敬請期待。找到的礦工名字：%d / 31。"

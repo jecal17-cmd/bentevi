@@ -199,7 +199,7 @@ const CREDITS := [
 	"BENTEVI — O pássaro viu tudo",
 	"Uma produção Bentevi Apps.",
 	"Roteiro, programação e sons provisórios: Bentevi Apps com Claude.",
-	"Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão.",
+	"Arte gerada com inteligência artificial (Nano Banana).",
 	"Fonte: Crimson Text (SIL Open Font License).",
 	"Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License).",
 	"Feito com o motor Godot.",

@@ -10,7 +10,7 @@ Protótipo jogável do **prólogo** e dos **Capítulos 1, 2 e 3** de BENTEVI, um
 
 - Arte do Nano Banana em todo o Capítulo 3: 6 cenas, 4 variantes, 7 zooms e 5 ícones (folha 5), com as áreas de toque remedidas.
 - Correções nas imagens recebidas em `tools/corrigir_cap3.py` (inicial "L" no lencinho; carretéis de 1899 em sépia).
-- Imagens em WebP 65% para o APK caber em 35 MiB (34,55 MiB).
+- Imagens em WebP 65% (decidido na 0.6.1, quando a meta do APK era 35 MiB). Desde a 0.6.3 a meta é 80 MB.
 
 ## Versão 0.6.0
 
@@ -160,7 +160,7 @@ docs/            briefing e backlog
 
 ## Sobre a arte
 
-As imagens atuais foram geradas com IA para prototipagem. Onde ainda não há imagem (Capítulo 1), o jogo desenha uma arte provisória em código. Os sons são provisórios, gerados por síntese em `tools/gen_audio.py`. A fonte é a Crimson Text (SIL Open Font License, `assets/fonts/OFL.txt`). O plano do jogo prevê arte final desenhada à mão; a Steam exige declarar conteúdo gerado por IA que o jogador vê.
+As imagens atuais foram geradas com IA para prototipagem. Onde ainda não há imagem (Capítulo 1), o jogo desenha uma arte provisória em código. Os sons são provisórios, gerados por síntese em `tools/gen_audio.py`. A fonte é a Crimson Text (SIL Open Font License, `assets/fonts/OFL.txt`). A arte do jogo é gerada por IA, sem previsão de troca por arte desenhada à mão (fica no backlog para quando houver orçamento); a Steam exige declarar conteúdo gerado por IA que o jogador vê.
 
 Código, história e personagens © Bentevi Apps. Todos os direitos reservados.
 

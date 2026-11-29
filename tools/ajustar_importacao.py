@@ -1,6 +1,6 @@
 # Ferramenta da 0.5.2: garante a compressão certa nas imagens (o padrão do project.godot
 # não foi aplicado pelo Godot às imagens novas). Rodar depois de "godot --headless --import"
-# e importar de novo. Cenas: WebP 78% (85% passou do limite de 35 MiB na 0.5.2). Zooms e ilustrações de painel: no máximo 1280 px.
+# e importar de novo. Cenas: WebP 65% (era 78%; baixou para caber nos 35 MiB, meta que subiu para 80 MB na 0.6.3). Zooms e ilustrações de painel: no máximo 1280 px.
 import glob, re, pathlib
 ART = pathlib.Path(__file__).resolve().parent.parent / "assets/art"
 ZOOMS = ("_zoom", "fim_", "frasco_zoom", "registro_zoom", "herbario_livro", "menina_")

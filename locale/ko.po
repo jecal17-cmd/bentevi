@@ -1000,8 +1000,8 @@ msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
 msgstr "시나리오, 프로그래밍, 임시 효과음: Bentevi Apps와 Claude."
 
 #: scripts/game/content.gd:202
-msgid "Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão."
-msgstr "시제품 그림은 Nano Banana로 생성했습니다. 최종 그림은 손으로 그립니다."
+msgid "Arte gerada com inteligência artificial (Nano Banana)."
+msgstr "그림은 인공지능으로 생성(Nano Banana)."
 
 #: scripts/game/content.gd:203
 msgid "Fonte: Crimson Text (SIL Open Font License)."
@@ -2743,11 +2743,11 @@ msgstr "한 번 더 누르면 삭제"
 msgid "Encaixe um carretel sob cada desenho da tampa, da esquerda para a direita."
 msgstr "뚜껑의 그림마다 아래에 실패를 하나씩, 왼쪽부터 끼우자."
 
-#: scripts/ui/panels/spool_panel.gd:67
+#: scripts/ui/panels/spool_panel.gd:68
 msgid "Tirar todos"
 msgstr "모두 빼기"
 
-#: scripts/ui/panels/spool_panel.gd:73
+#: scripts/ui/panels/spool_panel.gd:74
 msgid "Fechar a tampa"
 msgstr "뚜껑 닫기"
 
@@ -2774,6 +2774,9 @@ msgstr "시제품 %s · Bentevi Apps"
 #: scripts/ui/panels/zoom_panel.gd:132
 msgid "Saudades eternas — Ester, Augusto e Celeste"
 msgstr "Forever missed — Ester, Augusto and Celeste"
+
+#~ msgid "Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão."
+#~ msgstr "시제품 그림은 Nano Banana로 생성했습니다. 최종 그림은 손으로 그립니다."
 
 #~ msgid "Capítulo 3 — O Quarto de Costura: em breve. Nomes dos mineiros encontrados: %d de 31."
 #~ msgstr "3장 — 바느질 방: 곧 공개. 찾은 광부 이름: %d / 31."

@@ -1000,8 +1000,8 @@ msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
 msgstr "脚本・プログラム・仮の効果音：Bentevi Apps と Claude。"
 
 #: scripts/game/content.gd:202
-msgid "Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão."
-msgstr "試作用の絵は Nano Banana で生成。最終版の絵は手描きです。"
+msgid "Arte gerada com inteligência artificial (Nano Banana)."
+msgstr "絵は人工知能で生成（Nano Banana）。"
 
 #: scripts/game/content.gd:203
 msgid "Fonte: Crimson Text (SIL Open Font License)."
@@ -2743,11 +2743,11 @@ msgstr "もう一度タップで消去"
 msgid "Encaixe um carretel sob cada desenho da tampa, da esquerda para a direita."
 msgstr "ふたの図柄の下に、左から順に糸巻きを一つずつはめよう。"
 
-#: scripts/ui/panels/spool_panel.gd:67
+#: scripts/ui/panels/spool_panel.gd:68
 msgid "Tirar todos"
 msgstr "全部外す"
 
-#: scripts/ui/panels/spool_panel.gd:73
+#: scripts/ui/panels/spool_panel.gd:74
 msgid "Fechar a tampa"
 msgstr "ふたを閉める"
 
@@ -2774,6 +2774,9 @@ msgstr "試作版 %s · Bentevi Apps"
 #: scripts/ui/panels/zoom_panel.gd:132
 msgid "Saudades eternas — Ester, Augusto e Celeste"
 msgstr "Forever missed — Ester, Augusto and Celeste"
+
+#~ msgid "Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão."
+#~ msgstr "試作用の絵は Nano Banana で生成。最終版の絵は手描きです。"
 
 #~ msgid "Capítulo 3 — O Quarto de Costura: em breve. Nomes dos mineiros encontrados: %d de 31."
 #~ msgstr "第3章 — 裁縫部屋：近日公開。見つけた鉱夫の名前：%d / 31。"

@@ -19,7 +19,8 @@
 - [ ] Testar o APK em aparelho Android simples (desempenho e toque).
 - [ ] Trilha sonora composta e efeitos gravados no lugar dos sons sintetizados.
 - [ ] Mais 15 nomes de mineiros nos capítulos seguintes (16 de 31 na 0.6.0).
-- [ ] Inglês.
+- [x] Inglês, chinês (simplificado e tradicional), japonês e coreano (0.6.2).
+- [ ] **Arte final desenhada à mão** no lugar da arte gerada por IA. Sem orçamento em 29/11/2026: reavaliar a cada nova versão. Ao trocar, voltar a citar a arte à mão nos créditos (`content.gd`, `CREDITS`) e no README.
 
 ## Capítulo 2 — A Botica
 
@@ -35,7 +36,7 @@
 - [x] Variantes 36, 39, 40 e 44; mostrador do pêndulo (55) e parede nítida (57) (0.5.3).
 - [x] Zoom do relógio da plataforma (56) e ícones novos do bilhete, carta, recado e atestado (58–61) (0.5.4).
 - [x] Ícones refeitos sobre fundo verde, em 4 folhas (`assets_src/folhas/`), recortados por cor com `tools/recortar_icone.py` (0.5.5).
-- [ ] Versões em inglês das imagens com texto (coroa e frasco).
+- [x] Versões em inglês das imagens com texto (coroa e frasco) (0.6.2).
 - [ ] Imagens para os cadeados (mala, cômoda, aparador, armário) e para a balança.
 
 ## Capítulo 3 — O Quarto de Costura
@@ -48,13 +49,17 @@
 
 ## Tamanho
 
-- [ ] **Antes do Capítulo 4:** APK em 34,55 MiB com WebP 65% (0.6.1). Decidir a meta (proposta: jogo completo ≤ 80 MB como App Bundle; web só com a demo).
+- [x] Meta do APK: **80 MB** (decidido em 29/11/2026, 0.6.3). APK em 35,5 MiB.
+- [ ] Opcional: voltar as cenas a WebP 78% (mais nitidez; cerca de +2,5 MiB), agora que há folga.
+- [ ] Web: meta de 8 MB por capítulo mantida; decidir se a web fica só com a demo.
 
 ## Antes da loja
 
 - [ ] Desbloqueio pago ao seguir do Capítulo 1 para o 2 (hoje o Capítulo 2 está liberado no APK de teste).
 - [ ] Build da demo da Steam com o Capítulo 2 travado.
-- [ ] Tabela de tradução para o inglês (nenhum texto tem versão em inglês ainda).
+- [x] Traduções em `locale/*.po` (0.6.2).
+- [ ] Revisão das traduções por falantes nativos (começar por japonês e chinês).
+- [ ] Aprovar a tradução escrita junto do acróstico SOB A MESA.
 
 ## Depois
 

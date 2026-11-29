@@ -1000,8 +1000,8 @@ msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
 msgstr "Script, programming and placeholder sounds: Bentevi Apps with Claude."
 
 #: scripts/game/content.gd:202
-msgid "Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão."
-msgstr "Prototype art generated with Nano Banana. The final art will be drawn by hand."
+msgid "Arte gerada com inteligência artificial (Nano Banana)."
+msgstr "Art generated with artificial intelligence (Nano Banana)."
 
 #: scripts/game/content.gd:203
 msgid "Fonte: Crimson Text (SIL Open Font License)."
@@ -2743,11 +2743,11 @@ msgstr "Tap again to delete"
 msgid "Encaixe um carretel sob cada desenho da tampa, da esquerda para a direita."
 msgstr "Fit one spool under each design on the lid, from left to right."
 
-#: scripts/ui/panels/spool_panel.gd:67
+#: scripts/ui/panels/spool_panel.gd:68
 msgid "Tirar todos"
 msgstr "Remove all"
 
-#: scripts/ui/panels/spool_panel.gd:73
+#: scripts/ui/panels/spool_panel.gd:74
 msgid "Fechar a tampa"
 msgstr "Close the lid"
 
@@ -2774,6 +2774,9 @@ msgstr "Prototype %s · Bentevi Apps"
 #: scripts/ui/panels/zoom_panel.gd:132
 msgid "Saudades eternas — Ester, Augusto e Celeste"
 msgstr "Forever missed — Ester, Augusto and Celeste"
+
+#~ msgid "Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão."
+#~ msgstr "Prototype art generated with Nano Banana. The final art will be drawn by hand."
 
 #~ msgid "Capítulo 3 — O Quarto de Costura: em breve. Nomes dos mineiros encontrados: %d de 31."
 #~ msgstr "Chapter 3 — The Sewing Room: coming soon. Miners' names found: %d of 31."

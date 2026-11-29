@@ -999,7 +999,7 @@ msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
 msgstr ""
 
 #: scripts/game/content.gd:202
-msgid "Arte de protótipo gerada com Nano Banana. A arte final será desenhada à mão."
+msgid "Arte gerada com inteligência artificial (Nano Banana)."
 msgstr ""
 
 #: scripts/game/content.gd:203
@@ -2742,11 +2742,11 @@ msgstr ""
 msgid "Encaixe um carretel sob cada desenho da tampa, da esquerda para a direita."
 msgstr ""
 
-#: scripts/ui/panels/spool_panel.gd:67
+#: scripts/ui/panels/spool_panel.gd:68
 msgid "Tirar todos"
 msgstr ""
 
-#: scripts/ui/panels/spool_panel.gd:73
+#: scripts/ui/panels/spool_panel.gd:74
 msgid "Fechar a tampa"
 msgstr ""
 
