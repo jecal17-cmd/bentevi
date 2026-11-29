@@ -74,6 +74,30 @@ const HOTSPOTS := {
 		{"id": "registro", "label": "Livro de registro", "rect": Rect2(1110, 505, 330, 120), "shape": "rect", "only": 1899},
 		{"id": "xicara", "label": "Xícara", "rect": Rect2(980, 470, 140, 120), "shape": "circle", "only": 1899},
 	],
+	# Capítulo 3: provisório até a arte chegar (os prompts pedem estas mesmas posições).
+	# Pontos de nome com 112 px de altura (≈ 48 dp), como os botões.
+	"costura": [
+		{"id": "janela", "label": "Janela", "rect": Rect2(860, 40, 360, 380), "shape": "rect"},
+		{"id": "maquina", "label": "Máquina de costura", "rect": Rect2(130, 300, 640, 600), "shape": "rect"},
+		{"id": "nome_maquina", "label": "", "rect": Rect2(300, 720, 280, 112), "shape": "hidden", "only": 1924},
+		{"id": "nome_pedal", "label": "", "rect": Rect2(300, 798, 300, 112), "shape": "hidden", "only": 1899},
+		{"id": "sob_mesa", "label": "Toalha da mesa", "rect": Rect2(940, 640, 860, 270), "shape": "rect"},
+		{"id": "caixa_carreteis", "label": "Caixa de carretéis", "rect": Rect2(1120, 470, 300, 150), "shape": "rect"},
+		{"id": "cesto", "label": "Cesto", "rect": Rect2(1480, 450, 260, 170), "shape": "circle"},
+	],
+	"manequim": [
+		{"id": "molde", "label": "Molde", "rect": Rect2(220, 120, 360, 440), "shape": "rect"},
+		{"id": "nome_molde", "label": "", "rect": Rect2(230, 448, 340, 112), "shape": "hidden", "only": 1899},
+		{"id": "manequim", "label": "Manequim", "rect": Rect2(700, 100, 520, 810), "shape": "rect"},
+		{"id": "gaveteiro", "label": "Gaveteiro", "rect": Rect2(1360, 420, 440, 490), "shape": "rect"},
+	],
+	"bastidor": [
+		{"id": "dechado", "label": "Dechado", "rect": Rect2(100, 90, 330, 400), "shape": "rect"},
+		{"id": "manto", "label": "Manto", "rect": Rect2(520, 60, 880, 640), "shape": "rect"},
+		{"id": "bau", "label": "Baú", "rect": Rect2(60, 640, 540, 270), "shape": "rect"},
+		{"id": "cadeira", "label": "Cadeira", "rect": Rect2(1460, 360, 380, 550), "shape": "rect"},
+		{"id": "nome_cadeira", "label": "", "rect": Rect2(1500, 620, 300, 112), "shape": "hidden", "only": 1924},
+	],
 }
 
 ## Arte alternativa quando algo muda na cena (ex.: item pego). Vale a primeira da
@@ -106,6 +130,11 @@ const ART_VARIANTS := [
 	{"view": "laboratorio", "era": 1924, "flag": "pilao_no_lugar", "art": "laboratorio_1924_pilao"},
 	{"view": "laboratorio", "era": 1924, "flag": "escrivaninha_aberta", "art": "laboratorio_1924_escrivaninha"},
 	{"view": "laboratorio", "era": 1924, "flag": "receita_pega", "art": "laboratorio_1924_sem_receita"},
+	# Mesa da máquina: a caixa só abre depois do bolso, que pede a tesoura; a imagem da caixa aberta já vem sem a tesoura.
+	{"view": "costura", "era": 1924, "flag": "carreteis_ok", "art": "costura_1924_caixa_aberta"},
+	{"view": "costura", "era": 1924, "flag": "tesoura_pega", "art": "costura_1924_sem_tesoura"},
+	{"view": "manequim", "era": 1924, "flag": "bolso_aberto", "art": "manequim_1924_descosturado"},
+	{"view": "bastidor", "era": 1924, "flag": "bau_aberto", "art": "bastidor_1924_bau_aberto"},
 ]
 
 ## Efeitos desenhados por cima da cena. flag = só com a marca; unless = só sem ela;

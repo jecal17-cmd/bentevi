@@ -8,9 +8,12 @@ const CHAPTERS := {
 	0: {"title": "Prólogo — A Estação", "start_view": "bilheteria", "plates": 3},
 	1: {"title": "Capítulo 1 — O Velório", "start_view": "salao", "plates": 3},
 	2: {"title": "Capítulo 2 — A Botica", "start_view": "balcao", "plates": 3},
-	3: {"title": "Capítulo 3 — O Quarto de Costura", "start_view": "", "plates": 3},
+	3: {"title": "Capítulo 3 — O Quarto de Costura", "start_view": "costura", "plates": 3},
+	4: {"title": "Capítulo 4 — A Capela", "start_view": "", "plates": 3},
+	5: {"title": "Capítulo 5 — A Mina da Aurora", "start_view": "", "plates": 3},
+	6: {"title": "Epílogo — A Gaiola", "start_view": "", "plates": 0},
 }
-const LAST_PLAYABLE_CHAPTER := 2
+const LAST_PLAYABLE_CHAPTER := 3
 
 ## Vistas de cada capítulo formam um anel: as setas giram entre elas.
 const VIEWS := {
@@ -22,6 +25,9 @@ const VIEWS := {
 	"balcao": {"chapter": 2, "title": "Balcão da botica", "next": "herbario", "prev": "laboratorio"},
 	"herbario": {"chapter": 2, "title": "Armário do herbário", "next": "laboratorio", "prev": "balcao"},
 	"laboratorio": {"chapter": 2, "title": "Bancada de Augusto", "next": "balcao", "prev": "herbario"},
+	"costura": {"chapter": 3, "title": "Mesa da máquina", "next": "manequim", "prev": "bastidor"},
+	"manequim": {"chapter": 3, "title": "Manequim", "next": "bastidor", "prev": "costura"},
+	"bastidor": {"chapter": 3, "title": "Manto dos nomes", "next": "costura", "prev": "manequim"},
 }
 
 ## doc: true = documento, mostrado como papel. back = o que há no verso.
@@ -78,6 +84,19 @@ const ITEMS := {
 		"back": "No último, a mesma letra tremida do atestado do coronel:\n\"Não foi febre.\"",
 	},
 	"mao_pilao": {"name": "Mão de pilão", "short": "Pilão", "desc": "Mão de pilão de bronze, gasta de tanto moer. Cheira a ervas amargas."},
+	"tesoura": {"name": "Tesoura de costureira", "short": "Tesoura", "desc": "Tesoura de ferro, pesada, de cabos pretos. Ainda corta fino."},
+	"carretel_amarelo": {"name": "Carretel amarelo", "short": "Amarelo", "desc": "Um carretel de linha amarela, quase no fim. A mesma linha da carta que me trouxe até aqui."},
+	"passagem": {
+		"name": "Passagem de trem", "short": "Passagem", "doc": true,
+		"desc": "Estrada de Ferro Oeste de Minas.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança.",
+		"back": "No verso, a lápis, na letra de Celeste:\n\"Rua do Catete, 112.\nQue não volte nunca.\"",
+	},
+	"chave_bau": {"name": "Chave do baú", "short": "Baú", "desc": "Chave redonda, de baú de viagem. Estava enrolada em linha amarela no fundo da caixa de carretéis."},
+	"vestido_menina": {
+		"name": "Vestidinho de viagem", "short": "Vestido", "doc": true,
+		"desc": "Um vestido de viagem de criança, de lã escura.\nNunca foi usado: a barra está só alinhavada.\nNão deu tempo de terminar.",
+		"back": "Na gola, bordado em linha amarela:\nL. V.",
+	},
 }
 
 ## Onde cada item pode ser usado (id do ponto de toque).
@@ -94,6 +113,9 @@ const ITEM_TARGETS := {
 	"chave_porta": ["porta"],
 	"chave_escrivaninha": ["escrivaninha"],
 	"mao_pilao": ["almofariz"],
+	"tesoura": ["manequim"],
+	"carretel_amarelo": ["caixa_carreteis"],
+	"chave_bau": ["bau"],
 }
 
 ## Os 31 mineiros da Mina da Aurora (fictícios). O jogo completo esconde todos.
@@ -127,6 +149,10 @@ const NAME_SPOTS := {
 	"nome_balcao": [8, "Riscado no tampo do balcão, sob a poeira:"],
 	"nome_herbario": [9, "Numa etiqueta de gavetinha, no lugar do nome da erva:"],
 	"nome_laboratorio": [10, "Na parede, a lápis, entre contas de cabeça:"],
+	"nome_molde": [11, "A lápis, na borda do molde, entre as medidas:"],
+	"nome_maquina": [12, "Gravado na base de ferro da máquina de costura:"],
+	"nome_cadeira": [13, "Bordado por baixo do assento da cadeira de Celeste:"],
+	"nome_pedal": [15, "Riscado no pedal da máquina, gasto por muitos pés:"],
 }
 
 ## Três níveis por etapa: um empurrão, uma direção, a solução.
@@ -157,6 +183,14 @@ const HINTS := {
 	"c2_escrivaninha": ["Uma gavetinha se abriu na base da balança.", "A chave tem uma etiqueta: \"Escr.\".", "Use a chave na escrivaninha do laboratório."],
 	"c2_dose": ["A receita diz: \"A dose, pela idade.\"", "Augusto anotava as doses. Em 1899, o livro dele estava aberto na bancada.", "Fotografe a bancada, entre na foto e leia o livro de registro: três colheres."],
 	"c2_cha": ["Está tudo aqui para refazer o chá.", "Ponha a mão de pilão no almofariz e moa as ervas do armário na ordem da receita.", "Lactuca, Erythrina, Tilia, Eschscholzia — três colheres."],
+	"c3_tesoura": ["Uma costureira nunca guarda a tesoura longe da mesa.", "Procure no cesto de costura, sobre a mesa da máquina.", "Toque no cesto e pegue a tesoura."],
+	"c3_molde": ["Celeste repete os próprios hábitos. Em 1899, ela deixava tudo anotado no papel.", "Na parede do manequim ficou a marca de um molde. Fotografe o manequim e entre na foto.", "Em 1899, toque no molde pregado ao lado do manequim e leia a margem."],
+	"c3_bolso": ["O molde diz onde Celeste sempre põe o bolso secreto.", "\"Do lado do coração de quem veste.\" O manequim está de frente para você: o lado dele é o contrário do seu.", "Com a tesoura, descosture o peito, à direita."],
+	"c3_dechado": ["Os carretéis precisam conversar com os desenhos da tampa.", "O dechado da parede perdeu as etiquetas. Em 1899, elas ainda estavam lá.", "Fotografe o manto dos nomes, entre na foto e leia o dechado: cada motivo tem a sua linha."],
+	"c3_carreteis": ["Lua, flor, pássaro, folha, estrela: cada desenho tem a sua cor.", "Pelo dechado: lua = marfim, flor = carmim, pássaro = amarelo, folha = musgo, estrela = anil.", "Ponha na caixa: marfim, carmim, amarelo, musgo e anil."],
+	"c3_bau": ["Uma chave redonda para uma fechadura redonda.", "O baú fica aos pés do manto.", "Selecione a chave do baú e toque no baú."],
+	"c3_manto": ["Celeste não fala. Ela borda — e a linha amarela é a voz dela.", "No manto, algumas letras dos nomes são amarelas. Leia só essas, na ordem.", "As letras amarelas dizem: SOB A MESA."],
+	"c3_menina": ["\"Sob a mesa.\" Mas qual mesa, e quando?", "Debaixo da mesa de 1924 só há riscos de unha. Em 1899, havia alguém ali.", "Fotografe a mesa da máquina, entre na foto e toque embaixo da toalha."],
 	"fim": ["Bem-te-vi! Escute...", "Bem-te-vi! Alguém está vindo.", "Bem-te-vi! Não há mais nada aqui."],
 }
 

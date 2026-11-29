@@ -185,7 +185,7 @@ func show_chapter_end() -> void:
 			"Quando me viro, ela já não está. A porta do corredor ficou aberta. Lá dentro, cheiro de álcool e ervas.",
 		], "Fim do Capítulo 1", "Nomes dos mineiros encontrados: %d de 31." % names,
 			[["Menu", "title"], ["Seguir para a botica", "next"]], "fim_velorio")
-	else:
+	elif GameState.chapter == 2:
 		Settings.unlock(3)
 		panel.setup([
 			"O vapor sobe do almofariz. Eu conheço este cheiro.",
@@ -193,8 +193,19 @@ func show_chapter_end() -> void:
 			"— Beba, menina. Amanhã você não vai lembrar de nada.",
 			"Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto.",
 			"No corredor, alguém pedala uma máquina de costura no escuro.",
-		], "Fim do Capítulo 2", "Capítulo 3 — O Quarto de Costura: em breve. Nomes dos mineiros encontrados: %d de 31." % names,
-			[["Menu", "title"], ["Jogar o capítulo de novo", "replay"]], "fim_botica")
+		], "Fim do Capítulo 2", "Nomes dos mineiros encontrados: %d de 31." % names,
+			[["Menu", "title"], ["Seguir para o quarto de costura", "next"]], "fim_botica")
+	else:
+		Settings.unlock(4)
+		panel.setup([
+			"Debaixo da mesa, a menina aperta as duas mãos contra a boca. Em cima, a máquina começa a correr — alto, mais alto, para cobrir o choro.",
+			"Passos no corredor. A voz de Augusto: — Onde está a filha do Vaz?",
+			"Celeste não responde. Celeste nunca mais respondeu.",
+			"De madrugada, uma mão me tira debaixo da mesa e me põe num trem. Na plataforma, um bem-te-vi canta.",
+			"O vestidinho do baú é do meu tamanho de então. Na gola, em linha amarela: L. V.",
+			"A menina sou eu.",
+		], "Fim do Capítulo 3", "Capítulo 4 — A Capela: em breve. Nomes dos mineiros encontrados: %d de 31." % names,
+			[["Menu", "title"], ["Jogar o capítulo de novo", "replay"]], "fim_costura")
 	panel.chosen.connect(_on_chapter_end_choice)
 	main.open_modal(panel, "chapter_end")
 	Audio.bed("music_menu")

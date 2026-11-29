@@ -1,7 +1,7 @@
 extends RefCounted
 ## Regras comuns a todos os capítulos. Funções estáticas que recebem o estado (`gs`),
 ## para serem testadas sem interface. As regras de cada capítulo ficam em
-## logic_prologo.gd e logic_cap1.gd.
+## logic_prologo.gd e logic_capN.gd.
 ##
 ## interact() devolve {} ou um pedido para a interface, por exemplo:
 ##   {"open": "lock", "id": "mala", "digits": 3, "title": "..."}
@@ -9,13 +9,14 @@ extends RefCounted
 ##   {"open": "name", "index": 14, "where": "..."}
 ##   {"open": "clock_set"} · {"open": "hint"}
 ##   {"open": "choice", "id", "title", "options", "caption"} · {"open": "sequence", "id", "title", "caption"}
-##   {"open": "balance"} · {"open": "mortar"}
+##   {"open": "balance"} · {"open": "mortar"} · {"open": "spools"}
 
 const Content := preload("res://scripts/game/content.gd")
 const Hotspots := preload("res://scripts/game/hotspots.gd")
 const Prologo := preload("res://scripts/game/logic_prologo.gd")
 const Cap1 := preload("res://scripts/game/logic_cap1.gd")
 const Cap2 := preload("res://scripts/game/logic_cap2.gd")
+const Cap3 := preload("res://scripts/game/logic_cap3.gd")
 const Names := preload("res://scripts/game/names.gd")
 
 
@@ -35,7 +36,9 @@ static func interact(gs, id: String) -> Dictionary:
 			return Prologo.interact(gs, id)
 		1:
 			return Cap1.interact(gs, id)
-	return Cap2.interact(gs, id)
+		2:
+			return Cap2.interact(gs, id)
+	return Cap3.interact(gs, id)
 
 
 static func try_code(gs, lock_id: String, code: String) -> bool:
@@ -50,6 +53,9 @@ static func try_code(gs, lock_id: String, code: String) -> bool:
 
 
 static func zoom_action(gs, action_id: String) -> void:
+	if action_id.begins_with("c3_"):
+		Cap3.zoom_action(gs, action_id)
+		return
 	Cap1.zoom_action(gs, action_id)
 
 
@@ -57,6 +63,8 @@ static func zoom_action(gs, action_id: String) -> void:
 static func choose(gs, choice_id: String, option: String) -> Dictionary:
 	if choice_id == "escaninhos":
 		return Prologo.choose(gs, option)
+	if choice_id == "bolsos":
+		return Cap3.choose(gs, option)
 	return {}
 
 
@@ -72,6 +80,10 @@ static func try_balance(gs, weights: Array) -> int:
 
 static func try_mortar(gs, herbs: Array, spoons: int) -> bool:
 	return Cap2.try_mortar(gs, herbs, spoons)
+
+
+static func try_spools(gs, order: Array) -> bool:
+	return Cap3.try_spools(gs, order)
 
 
 static func set_clock(gs, hour: int, minute: int) -> bool:
@@ -160,6 +172,8 @@ static func start_chapter(gs, chapter: int) -> void:
 		Prologo.apply_completed(gs)
 	if chapter >= 2:
 		Cap1.apply_completed(gs)
+	if chapter >= 3:
+		Cap2.apply_completed(gs)
 	gs.chapter = chapter
 	gs.view = Content.CHAPTERS[chapter]["start_view"]
 	gs.era = 1924
@@ -172,6 +186,8 @@ static func start_chapter(gs, chapter: int) -> void:
 		Cap1.on_start(gs)
 	elif chapter == 2:
 		Cap2.on_start(gs)
+	elif chapter == 3:
+		Cap3.on_start(gs)
 	gs.commit()
 
 
@@ -181,7 +197,9 @@ static func stage(gs) -> String:
 			return Prologo.stage(gs)
 		1:
 			return Cap1.stage(gs)
-	return Cap2.stage(gs)
+		2:
+			return Cap2.stage(gs)
+	return Cap3.stage(gs)
 
 
 ## Cada pedido na mesma etapa sobe um nível (até a solução).
@@ -206,7 +224,9 @@ static func chapter_complete(gs) -> bool:
 			return Prologo.complete(gs)
 		1:
 			return Cap1.complete(gs)
-	return Cap2.complete(gs)
+		2:
+			return Cap2.complete(gs)
+	return Cap3.complete(gs)
 
 
 static func _chapter_of_view(view: String) -> int:

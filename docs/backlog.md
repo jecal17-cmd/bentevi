@@ -18,7 +18,7 @@
 
 - [ ] Testar o APK em aparelho Android simples (desempenho e toque).
 - [ ] Trilha sonora composta e efeitos gravados no lugar dos sons sintetizados.
-- [ ] Mais 19 nomes de mineiros nos capítulos seguintes (12 de 31 na 0.5.0).
+- [ ] Mais 15 nomes de mineiros nos capítulos seguintes (16 de 31 na 0.6.0).
 - [ ] Inglês.
 
 ## Capítulo 2 — A Botica
@@ -37,6 +37,13 @@
 - [x] Ícones refeitos sobre fundo verde, em 4 folhas (`assets_src/folhas/`), recortados por cor com `tools/recortar_icone.py` (0.5.5).
 - [ ] Versões em inglês das imagens com texto (coroa e frasco).
 - [ ] Imagens para os cadeados (mala, cômoda, aparador, armário) e para a balança.
+
+## Capítulo 3 — O Quarto de Costura
+
+- [x] Desenho do capítulo (`docs/cap3-quarto-de-costura.md`): 8 etapas, 4 nomes, dicas e caderno (0.6.0).
+- [x] Jogável com arte provisória, testes de regra e de interface (0.6.0).
+- [ ] Arte: prompts 62–79 de `docs/prompts-arte-v0.6.0.md`; depois alinhar variantes, recortar a folha 5 e remedir as áreas de toque.
+- [ ] Aprovação dos detalhes de enredo novos (passagem de 15/08/1899, vestidinho no baú, a máquina que abafa o choro).
 
 ## Tamanho
 

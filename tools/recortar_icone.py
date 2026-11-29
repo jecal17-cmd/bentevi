@@ -21,6 +21,8 @@ FOLHAS = {
     "folha3_objetos.jpg": ["apito", "chave_escrivaninha", "chave_porta", "chavinha", "mao_pilao", "pinca"],
     "folha4_papeis.jpg": ["atestado", "atestado_branco", "atestados", "bilhete",
                           "bilhete_ester", "carta", "receita", "telegrama"],
+    # Capítulo 3 (prompt 79 de docs/prompts-arte-v0.6.0.md).
+    "folha5_costura.jpg": ["tesoura", "carretel_amarelo", "passagem", "chave_bau", "vestido_menina"],
 }
 ## Excesso de verde (G - max(R, B)) a partir do qual o pixel é fundo puro, e até onde é objeto.
 GREEN_BG = 150.0
@@ -78,6 +80,9 @@ def save(rgb, a, region, name):
 
 if __name__ == "__main__":
     for sheet, names in FOLHAS.items():
+        if not (SRC / sheet).exists():
+            print(sheet, "-> ainda não chegou; pulando")
+            continue
         rgb, a = key(np.asarray(Image.open(SRC / sheet).convert("RGB")))
         for region, name in zip(split(a, len(names)), names):
             save(rgb, a, region, name)

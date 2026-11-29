@@ -1,11 +1,12 @@
 extends RefCounted
 ## Painéis que abrem por cima da cena: item, nome, cadeado, zoom, relógio, álbum,
-## câmara escura, caderno, escolha, apito, balança e almofariz.
+## câmara escura, caderno, escolha, apito, balança, almofariz e carretéis.
 ## Separado de main.gd para cada arquivo ter uma responsabilidade.
 
 const Content := preload("res://scripts/game/content.gd")
 const Logic := preload("res://scripts/game/logic.gd")
 const Cap2 := preload("res://scripts/game/logic_cap2.gd")
+const Cap3 := preload("res://scripts/game/logic_cap3.gd")
 const LockPanel := preload("res://scripts/ui/panels/lock_panel.gd")
 const DarkroomPanel := preload("res://scripts/ui/panels/darkroom_panel.gd")
 const ListPanel := preload("res://scripts/ui/panels/list_panel.gd")
@@ -16,6 +17,7 @@ const ChoicePanel := preload("res://scripts/ui/panels/choice_panel.gd")
 const SequencePanel := preload("res://scripts/ui/panels/sequence_panel.gd")
 const BalancePanel := preload("res://scripts/ui/panels/balance_panel.gd")
 const MortarPanel := preload("res://scripts/ui/panels/mortar_panel.gd")
+const SpoolPanel := preload("res://scripts/ui/panels/spool_panel.gd")
 
 var main
 
@@ -162,6 +164,16 @@ func open_mortar() -> void:
 			main.close_modal()
 			main.check_chapter_end())
 	main.open_modal(panel, "mortar")
+
+
+func open_spools() -> void:
+	var panel := SpoolPanel.new()
+	panel.setup(Cap3.LID, Cap3.spools_available(GameState))
+	panel.closed.connect(main.close_modal)
+	panel.submitted.connect(func(order):
+		if Logic.try_spools(GameState, order) and main.modal_kind == "spools":
+			main.close_modal())
+	main.open_modal(panel, "spools")
 
 
 # --- Fotos e caderno ------------------------------------------------------

@@ -331,6 +331,8 @@ func handle_result(result: Dictionary) -> void:
 			modals.open_balance()
 		"mortar":
 			modals.open_mortar()
+		"spools":
+			modals.open_spools()
 		"hint":
 			ask_hint()
 	check_chapter_end()

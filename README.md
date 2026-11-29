@@ -1,12 +1,19 @@
 # BENTEVI — O pássaro viu tudo
 
-Protótipo jogável do **prólogo**, do **Capítulo 1** e do **Capítulo 2** de BENTEVI, um jogo de quebra-cabeças e suspense em estilo *escape room*, da Bentevi Apps.
+Protótipo jogável do **prólogo** e dos **Capítulos 1, 2 e 3** de BENTEVI, um jogo de quebra-cabeças e suspense em estilo *escape room*, da Bentevi Apps.
 
 > Minas Gerais, 1924. Lúcia Vaz, perita de seguros, chega a uma estação vazia. Toda foto que ela revela mostra o lugar como era em 14 de agosto de 1899 — e ela pode entrar nelas.
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.5.5)
+## O que tem nesta versão (0.6.0)
+
+- **Capítulo 3 — O Quarto de Costura** jogável, com arte provisória: tesoura do cesto, molde de 1899 e o bolso secreto do vestido de luto, dechado de 1899 e a caixa de carretéis por cor, o baú com o vestidinho "L. V.", o manto dos 31 nomes com um recado em linha amarela e a menina debaixo da mesa, em 1899.
+- Novo painel da caixa de carretéis; zoom do manto com as letras amarelas contornadas (legíveis sobre o linho claro).
+- O fim do Capítulo 2 agora segue para o Capítulo 3. Mais 4 nomes de mineiros (16 de 31).
+- Desenho do capítulo em `docs/cap3-quarto-de-costura.md`; prompts de arte em `docs/prompts-arte-v0.6.0.md`.
+
+## Versão 0.5.5
 
 - Os 22 ícones gerados no Nano Banana sobre fundo verde, em 4 folhas (`assets_src/folhas/`), e recortados pela cor: argolas e furos vazios, papel sólido, sem sombra nem borda branca. Para recortar de novo: `python3 tools/recortar_icone.py` (a ordem dos ícones de cada folha está no próprio script).
 

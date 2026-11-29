@@ -234,3 +234,14 @@ static func stage(gs) -> String:
 
 static func complete(gs) -> bool:
 	return gs.has_flag("cha_pronto")
+
+
+## Estado de quem terminou o Capítulo 2 (usado ao começar o Capítulo 3 pelo menu).
+static func apply_completed(gs) -> void:
+	for flag in ["receita_pega", "leu_herbario", "armario_aberto", "viu_rotulo", "balanca_ok", "escrivaninha_aberta",
+			"pilao_no_lugar", "viu_registro", "passado_resiste", "cha_pronto"]:
+		gs.set_flag(flag)
+	# Documentos da botica ficam no caderno; para o quarto de costura só segue a câmera.
+	for item in ["receita", "atestado_branco", "chave_escrivaninha", "atestados", "mao_pilao"]:
+		gs.remove_item(item)
+	gs.add_note("Augusto assinou 31 atestados de 14/08/1899, todos \"febre\". E deu o chá do esquecimento a uma menina de 7 anos.")

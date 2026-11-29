@@ -1,7 +1,7 @@
 extends PanelContainer
 ## Detalhe ampliado. Mostra a arte (ou um recorte dela) e, por cima, o que precisa
 ## ser legível ou mudar com o estado, desenhado em código: a fita da coroa, os
-## encaixes do caixão, o número espelhado e os cinco relógios.
+## encaixes do caixão, o número espelhado, os cinco relógios e o manto dos nomes.
 ## params: art, region (Rect2), caption, clock [h, m], overlay, data, action {label, id}
 
 signal closed
@@ -20,6 +20,8 @@ const COFFIN_SLOTS := [Vector2(676, 690), Vector2(962, 690), Vector2(1248, 690)]
 const COFFIN_SLOT_DIAMETER := 198.0
 ## Nomes das plaquinhas da parede, na ordem de Hotspots.WALL_CLOCKS.
 const CLOCK_NAMES := ["Joaquim", "Ester", "Augusto", "Celeste", "L."]
+## Área lisa do tecido em manto_zoom (1920x1080) onde os nomes são bordados em código.
+const MANTLE_AREA := Rect2(260, 170, 1400, 760)
 
 var params: Dictionary = {}
 ## Ícones das medalhas carregados antes do primeiro desenho (carregar dentro do
@@ -105,6 +107,8 @@ func _draw_canvas(has_art: bool) -> void:
 			_draw_mirror(size, has_art)
 		"paper":
 			_draw_paper(size, has_art)
+		"mantle":
+			_draw_mantle(size, has_art)
 		"wall":
 			if has_art:
 				_draw_wall_clocks()
@@ -225,6 +229,43 @@ func _draw_paper(size: Vector2, has_art: bool) -> void:
 		var pos := Vector2(card.position.x + 20 + c * col_w, card.position.y + 30 + (r + 0.75) * line_h)
 		_canvas.draw_string(font, pos, str(lines[i]), HORIZONTAL_ALIGNMENT_CENTER if columns == 1 else HORIZONTAL_ALIGNMENT_LEFT,
 			col_w, fs, ThemeFactory.INK_DARK)
+
+
+## Manto dos 31 nomes: linha escura, com as letras do recado de Celeste em amarelo
+## (e em negrito, para não depender só da cor). Com arte, o tecido vem liso em MANTLE_AREA.
+func _draw_mantle(size: Vector2, has_art: bool) -> void:
+	var data: Dictionary = params.get("data", {})
+	var names: Array = data.get("names", [])
+	var marked := {}
+	for m in data.get("marks", []):
+		marked[m[0]] = m[1]
+	var area := Rect2(_art_point(MANTLE_AREA.position), MANTLE_AREA.size * _art_scale()) if has_art else Rect2(Vector2(40, 30), size - Vector2(80, 60))
+	if not has_art:
+		_canvas.draw_rect(Rect2(Vector2.ZERO, size), Color("d8ccb2"))
+		_canvas.draw_rect(area.grow(10), Color(0.35, 0.25, 0.15, 0.7), false, 4.0)
+	var columns := 4
+	var rows := ceili(names.size() / float(columns))
+	var cell := Vector2(area.size.x / columns, area.size.y / rows)
+	var fs := int(minf(cell.y * 0.62, cell.x * 0.2))
+	var ink := Color(0.2, 0.12, 0.07, 0.92)
+	for i in names.size():
+		var text: String = names[i]
+		var col := int(i / rows)
+		var row := i % rows
+		var font: Font = ThemeFactory.FONT_ITALIC
+		var bold: Font = ThemeFactory.FONT_SEMIBOLD
+		var width := font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+		var x := area.position.x + cell.x * col + (cell.x - width) * 0.5
+		var y := area.position.y + cell.y * (row + 0.5) + fs * 0.35
+		for c in text.length():
+			var ch := text[c]
+			var is_mark: bool = marked.get(i, -1) == c
+			var f: Font = bold if is_mark else font
+			if is_mark:
+				# Contorno escuro: amarelo direto sobre linho claro quase some.
+				_canvas.draw_char_outline(f, Vector2(x, y), ch, fs, maxi(4, int(fs * 0.14)), ink)
+			_canvas.draw_char(f, Vector2(x, y), ch, fs, ThemeFactory.ACCENT if is_mark else ink)
+			x += f.get_char_size(ch.unicode_at(0), fs).x
 
 
 func _draw_on_art(lines: Array, rects: Array, max_size: int) -> void:

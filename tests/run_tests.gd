@@ -6,6 +6,7 @@ const GameStateScript := preload("res://scripts/game/game_state.gd")
 const Logic := preload("res://scripts/game/logic.gd")
 const Content := preload("res://scripts/game/content.gd")
 const Hotspots := preload("res://scripts/game/hotspots.gd")
+const Cap3 := preload("res://scripts/game/logic_cap3.gd")
 
 var failures := 0
 var passed := 0
@@ -19,6 +20,8 @@ func _init() -> void:
 	test_hints()
 	test_chapter1_walkthrough()
 	test_chapter2_walkthrough()
+	test_chapter3_walkthrough()
+	test_chapter3_rules()
 	test_save_roundtrip()
 	test_content()
 	print("%d testes ok, %d falhas" % [passed, failures])
@@ -276,6 +279,96 @@ func test_chapter2_walkthrough() -> void:
 	gs.free()
 
 
+func test_chapter3_walkthrough() -> void:
+	var gs = fresh()
+	Logic.start_chapter(gs, 3)
+	check(gs.chapter == 3 and gs.view == "costura" and gs.plates == 3, "capítulo 3 começa na mesa da máquina com 3 chapas")
+	check(gs.inventory == ["camera"], "só a câmera segue para o quarto de costura")
+	check(gs.has_flag("cha_pronto") and gs.has_flag("caixao_aberto"), "começar pelo menu conta os capítulos anteriores")
+	check(Logic.stage(gs) == "c3_tesoura", "primeira etapa: tesoura")
+
+	Logic.interact(gs, "cesto")
+	check(gs.has_item("tesoura"), "tesoura no cesto")
+	check(Logic.interact(gs, "caixa_carreteis").get("open") == "zoom" and gs.has_flag("viu_tampa"), "sem o carretel amarelo, a caixa só mostra a tampa")
+	Logic.go_next_view(gs)
+	check(gs.view == "manequim", "seta leva ao manequim")
+	check(Logic.interact(gs, "manequim").is_empty(), "sem a tesoura, o vestido não abre")
+	Logic.take_photo(gs)
+	Logic.develop(gs, "manequim")
+	Logic.enter_photo(gs, "manequim")
+	check(Logic.interact(gs, "molde").get("overlay") == "paper" and gs.has_flag("viu_molde"), "molde de 1899")
+	Logic.leave_photo(gs)
+	Logic.select_item(gs, "tesoura")
+	var pockets: Dictionary = Logic.interact(gs, "manequim")
+	check(pockets.get("open") == "choice" and pockets.get("options").size() == 6, "tesoura no vestido abre as seis costuras")
+	check(Logic.choose(gs, "bolsos", "Peito, à esquerda").is_empty() and not gs.has_flag("bolso_aberto"), "o lado de quem olha não é o do coração")
+	check(not Logic.choose(gs, "bolsos", "Peito, à direita").is_empty(), "peito, à direita: bolso secreto")
+	check(gs.has_item("carretel_amarelo") and gs.has_item("passagem") and not gs.has_item("tesoura"), "carretel amarelo e passagem; tesoura sai")
+
+	Logic.go_next_view(gs)
+	check(gs.view == "bastidor", "seta leva ao manto")
+	Logic.interact(gs, "bau")
+	check(not gs.has_flag("bau_aberto"), "baú trancado")
+	Logic.take_photo(gs)
+	Logic.develop(gs, "bastidor")
+	Logic.enter_photo(gs, "bastidor")
+	check(Logic.interact(gs, "dechado").get("overlay") == "paper" and gs.has_flag("viu_dechado"), "dechado de 1899 com as etiquetas")
+	Logic.leave_photo(gs)
+
+	gs.view = "costura"
+	check(Logic.interact(gs, "caixa_carreteis").get("open") == "spools", "com o carretel amarelo, a caixa abre o painel")
+	check(Cap3.spools_available(gs).has("Amarelo"), "o amarelo aparece entre os carretéis")
+	check(not Logic.try_spools(gs, ["Marfim", "Carmim"]), "faltando carretéis não abre")
+	check(not Logic.try_spools(gs, ["Carmim", "Marfim", "Amarelo", "Musgo", "Anil"]), "ordem errada não abre")
+	check(Logic.try_spools(gs, ["Marfim", "Carmim", "Amarelo", "Musgo", "Anil"]) and gs.has_item("chave_bau"), "ordem do dechado dá a chave do baú")
+	check(not gs.has_item("carretel_amarelo"), "carretel amarelo fica na caixa")
+
+	gs.view = "bastidor"
+	Logic.select_item(gs, "chave_bau")
+	Logic.interact(gs, "bau")
+	check(gs.has_flag("bau_aberto") and gs.has_item("vestido_menina"), "chave abre o baú: vestidinho")
+	check(not Logic.chapter_complete(gs) and Logic.stage(gs) == "c3_manto", "falta o manto")
+	var mantle: Dictionary = Logic.interact(gs, "manto")
+	check(mantle.get("overlay") == "mantle" and gs.has_flag("leu_manto"), "manto com as letras amarelas")
+
+	gs.view = "costura"
+	Logic.take_photo(gs)
+	Logic.develop(gs, "costura")
+	Logic.enter_photo(gs, "costura")
+	var girl: Dictionary = Logic.interact(gs, "sob_mesa")
+	check(girl.get("open") == "zoom" and gs.has_flag("viu_menina"), "debaixo da mesa de 1899: a menina")
+	Logic.zoom_action(gs, "c3_mao")
+	check(gs.has_flag("passado_resiste_menina"), "a mão atravessa a toalha: o passado resiste")
+	check(not Logic.chapter_complete(gs), "dentro da foto o capítulo não termina")
+	Logic.leave_photo(gs)
+	check(Logic.chapter_complete(gs) and Logic.stage(gs) == "fim", "capítulo 3 completo")
+	gs.free()
+
+
+func test_chapter3_rules() -> void:
+	var gs = fresh()
+	Logic.start_chapter(gs, 3)
+	Logic.enter_photo(gs, "costura")
+	gs.photos["costura"] = "developed"
+	Logic.enter_photo(gs, "costura")
+	Logic.interact(gs, "sob_mesa")
+	check(not gs.has_flag("viu_menina"), "antes de ler o manto, a toalha só se mexe")
+	gs.free()
+	var names: Array = Cap3.first_names()
+	check(names.size() == 31 and names[0] == "José" and names[30] == "Cândido", "31 primeiros nomes no manto")
+	var marks: Array = Cap3.mantle_marks()
+	var message := ""
+	var last := -1
+	var increasing := true
+	for m in marks:
+		message += names[m[0]][m[1]].to_upper()
+		increasing = increasing and m[0] > last
+		last = m[0]
+	check(message == "SOBAMESA" and increasing, "letras amarelas, na ordem dos nomes, dizem SOB A MESA")
+	check(Cap3.spool_solution() == ["Marfim", "Carmim", "Amarelo", "Musgo", "Anil"], "tampa + dechado = marfim, carmim, amarelo, musgo, anil")
+	check(Cap3.POCKETS.has(Cap3.SECRET_POCKET) and Cap3.POCKET_CELLS.size() == Cap3.POCKETS.size(), "seis costuras, cada uma com a sua área")
+
+
 func test_save_roundtrip() -> void:
 	var gs = fresh()
 	gs.save_enabled = true
@@ -294,7 +387,8 @@ func test_save_roundtrip() -> void:
 func test_content() -> void:
 	var stages := ["mala", "fotografar", "revelar", "bilhete", "chave", "gaveta", "escaninho", "telegrama", "sino", "apito",
 		"c1_coroa", "c1_aparador", "c1_fosforos", "c1_velas", "c1_espelho", "c1_comoda", "c1_corda", "c1_pendulo", "c1_caixao",
-		"c1_porta", "c2_receita", "c2_herbario", "c2_balanca", "c2_escrivaninha", "c2_dose", "c2_cha", "fim"]
+		"c1_porta", "c2_receita", "c2_herbario", "c2_balanca", "c2_escrivaninha", "c2_dose", "c2_cha",
+		"c3_tesoura", "c3_molde", "c3_bolso", "c3_dechado", "c3_carreteis", "c3_bau", "c3_manto", "c3_menina", "fim"]
 	for s in stages:
 		check(Content.HINTS.has(s) and Content.HINTS[s].size() == 3, "3 dicas para " + s)
 	var ids := {}
