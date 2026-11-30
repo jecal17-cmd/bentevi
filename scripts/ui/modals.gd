@@ -33,7 +33,8 @@ func on_item_added(id: String) -> void:
 	main.item_queue.append(id)
 	if main.modal_kind == "balance":
 		# Primeiro o jogador vê os pratos parados; depois, o item.
-		await main.get_tree().create_timer(0.9).timeout
+		# Espera o balanço do travessão (BalancePanel.SWING_TIME) e um instante parado.
+		await main.get_tree().create_timer(1.1).timeout
 	if main.modal_kind != "item":
 		_show_next_item.call_deferred()
 
@@ -146,8 +147,8 @@ func open_balance() -> void:
 		var tilt: int = Logic.try_balance(GameState, weights)
 		panel.show_result(tilt)
 		if tilt == 0:
-			# Deixa ver os pratos parados antes de mostrar a chave.
-			await main.get_tree().create_timer(0.8).timeout
+			# Deixa ver o travessão assentar (BalancePanel.SWING_TIME) antes de mostrar a chave.
+			await main.get_tree().create_timer(1.2).timeout
 			if main.modal_kind == "balance":
 				main.close_modal())
 	main.open_modal(panel, "balance")

@@ -1631,131 +1631,131 @@ msgstr "死亡診断書：31。"
 msgid "Causa: febre."
 msgstr "死因：熱病。"
 
-#: scripts/game/logic_cap2.gd:92
+#: scripts/game/logic_cap2.gd:94
 msgid "Livro de registro, 14 de agosto de 1899: \"Chá para a menina, 7 anos: três colheres rasas. Atestados de óbito: 31. Causa: febre.\""
 msgstr "記録帳、1899年8月14日：「女の子にお茶、7歳：すりきり三さじ。死亡診断書：31。死因：熱病」"
 
-#: scripts/game/logic_cap2.gd:95
+#: scripts/game/logic_cap2.gd:97
 msgid "Em 1899, derramei o chá da xícara de criança. Quando olhei de novo, ela estava cheia. O passado resiste."
 msgstr "1899年で、子ども用のカップのお茶をこぼした。もう一度見ると、また満ちていた。過去は抗う。"
 
-#: scripts/game/logic_cap2.gd:97
+#: scripts/game/logic_cap2.gd:99
 msgid "Uma xícara de criança, cheia de chá morno. Eu a derramo... e, quando olho de novo, ela está cheia."
 msgstr "子ども用のティーカップに、ぬるいお茶がいっぱい。こぼしてみる……もう一度見ると、また満ちている。"
 
-#: scripts/game/logic_cap2.gd:99
+#: scripts/game/logic_cap2.gd:101
 msgid "O alambique ferve. Uma gota por segundo, como um relógio."
 msgstr "蒸留器が沸いている。一秒に一滴、時計のように。"
 
-#: scripts/game/logic_cap2.gd:100
+#: scripts/game/logic_cap2.gd:102
 msgid "O alambique, frio. No vidro, a marca de muitas fervuras."
 msgstr "冷えた蒸留器。ガラスに、何度も沸かした跡。"
 
-#: scripts/game/logic_cap2.gd:108
+#: scripts/game/logic_cap2.gd:110
 msgid "Em 1899, o frasco escuro da balança tinha rótulo: \"Xarope de mulungu — 37 gr.\""
 msgstr "1899年、天秤の上の黒い瓶にはラベルがあった：「Mulungu syrup — 37 gr.」（ムルングのシロップ）"
 
-#: scripts/game/logic_cap2.gd:111
+#: scripts/game/logic_cap2.gd:113
 msgid "Xarope de mulungu"
 msgstr "ムルングのシロップ"
 
-#: scripts/game/logic_cap2.gd:112
+#: scripts/game/logic_cap2.gd:114
 msgid "Sobre o prato, o mesmo frasco escuro, com o rótulo novo: \"Xarope de mulungu — 37 gr.\""
 msgstr "皿の上に同じ黒い瓶。新しいラベル：「Mulungu syrup — 37 gr.」（ムルングのシロップ）"
 
-#: scripts/game/logic_cap2.gd:114
+#: scripts/game/logic_cap2.gd:116
 msgid "A balança equilibrada. A gavetinha da base está aberta e vazia."
 msgstr "天秤はつり合っている。台座の小引き出しは開いていて、空っぽだ。"
 
-#: scripts/game/logic_cap2.gd:126
+#: scripts/game/logic_cap2.gd:128
 msgid "O prato do frasco desce."
 msgstr "瓶の皿が下がる。"
 
-#: scripts/game/logic_cap2.gd:126
+#: scripts/game/logic_cap2.gd:128
 msgid "O prato dos pesos desce."
 msgstr "分銅の皿が下がる。"
 
-#: scripts/game/logic_cap2.gd:129
+#: scripts/game/logic_cap2.gd:131
 msgid "Com 37 gramas, a balança equilibrou e a gavetinha da base se abriu: a chave da escrivaninha."
 msgstr "37グラムで天秤がつり合い、台座の小引き出しが開いた：机の鍵。"
 
-#: scripts/game/logic_cap2.gd:131
+#: scripts/game/logic_cap2.gd:133
 msgid "Os pratos param no mesmo nível. Na base, uma gavetinha se abre com um clique."
 msgstr "皿が同じ高さで止まる。台座で、小さな引き出しがカチリと開く。"
 
-#: scripts/game/logic_cap2.gd:139
+#: scripts/game/logic_cap2.gd:141
 msgid "Gavetinhas sem cadeado. Cada etiqueta, em latim, na letra caprichada de Augusto."
 msgstr "南京錠のない小引き出し。ラベルはどれもラテン語、Augusto の几帳面な字。"
 
-#: scripts/game/logic_cap2.gd:142
+#: scripts/game/logic_cap2.gd:144
 msgid "As gavetinhas abertas: Lactuca, Passiflora, Erythrina, Melissa, Tilia, Humulus, Eschscholzia, Valeriana."
 msgstr "開いた小引き出し：Lactuca、Passiflora、Erythrina、Melissa、Tilia、Humulus、Eschscholzia、Valeriana。"
 
-#: scripts/game/logic_cap2.gd:145
+#: scripts/game/logic_cap2.gd:147
 msgid "Cadeado de letras · \"Fale a língua das plantas\""
 msgstr "文字の南京錠 · 「植物の言葉で話せ」"
 
-#: scripts/game/logic_cap2.gd:151
+#: scripts/game/logic_cap2.gd:153
 msgid "As letras giram em falso. O cadeado não cede."
 msgstr "文字が空回りする。南京錠は開かない。"
 
-#: scripts/game/logic_cap2.gd:154
+#: scripts/game/logic_cap2.gd:156
 msgid "LETE abriu o armário do herbário. Dentro, um atestado em branco já assinado por Augusto."
 msgstr "LETE で標本棚が開いた。中に、Augusto の署名がすでにある白紙の診断書。"
 
-#: scripts/game/logic_cap2.gd:156
+#: scripts/game/logic_cap2.gd:158
 msgid "L-E-T-E. O cadeado abre. Entre as gavetinhas de ervas, um papel dobrado."
 msgstr "L-E-T-E。南京錠が開く。薬草の小引き出しのあいだに、折りたたまれた紙。"
 
-#: scripts/game/logic_cap2.gd:164
+#: scripts/game/logic_cap2.gd:166
 msgid "A tinta ainda está fresca. Sobre a escrivaninha, uma pilha de papéis iguais, já assinados."
 msgstr "インクはまだ乾いていない。机の上に、署名済みの同じ紙の山。"
 
-#: scripts/game/logic_cap2.gd:167
+#: scripts/game/logic_cap2.gd:169
 msgid "A gaveta da escrivaninha, vazia. Só o cheiro de tinta."
 msgstr "机の引き出しは空っぽ。インクの匂いだけ。"
 
-#: scripts/game/logic_cap2.gd:172
+#: scripts/game/logic_cap2.gd:174
 msgid "Na escrivaninha: 31 atestados de óbito de 14/08/1899, todos \"febre\", todos assinados por Augusto. E a mão de pilão."
 msgstr "机の中：1899年8月14日付の死亡診断書が31枚、すべて「熱病」、すべて Augusto の署名。そして乳棒。"
 
-#: scripts/game/logic_cap2.gd:174
+#: scripts/game/logic_cap2.gd:176
 msgid "A gaveta abre. Um maço amarrado com barbante preto... e, rolando no fundo, uma mão de pilão."
 msgstr "引き出しが開く。黒い紐で束ねた紙……奥で転がる、乳棒。"
 
-#: scripts/game/logic_cap2.gd:180
+#: scripts/game/logic_cap2.gd:182
 msgid "Trancada. Pela fresta, vejo papéis: muitos, iguais."
 msgstr "鍵がかかっている。隙間から紙が見える：たくさんの、同じ紙。"
 
-#: scripts/game/logic_cap2.gd:186
+#: scripts/game/logic_cap2.gd:188
 msgid "No almofariz, ervas recém-moídas. O cheiro me dá vertigem."
 msgstr "乳鉢に、すりつぶしたばかりの薬草。その匂いにめまいがする。"
 
-#: scripts/game/logic_cap2.gd:189
+#: scripts/game/logic_cap2.gd:191
 msgid "O chá esfria no almofariz. Não vou beber."
 msgstr "お茶は乳鉢の中で冷めていく。私は飲まない。"
 
-#: scripts/game/logic_cap2.gd:197
+#: scripts/game/logic_cap2.gd:199
 msgid "Um almofariz de bronze, sem a mão de pilão."
 msgstr "乳棒のない、青銅の乳鉢。"
 
-#: scripts/game/logic_cap2.gd:200
+#: scripts/game/logic_cap2.gd:202
 msgid "O almofariz está pronto, mas as ervas estão trancadas no armário."
 msgstr "乳鉢は用意できているが、薬草は棚にしまわれて鍵がかかっている。"
 
-#: scripts/game/logic_cap2.gd:208
+#: scripts/game/logic_cap2.gd:210
 msgid "O cheiro sai errado, amargo. Jogo fora e recomeço."
 msgstr "匂いがおかしい、苦い。捨てて、やり直す。"
 
-#: scripts/game/logic_cap2.gd:211
+#: scripts/game/logic_cap2.gd:213
 msgid "As ervas estão certas, mas a dose não. \"A dose, pela idade.\""
 msgstr "薬草は合っているが、量が違う。「量は年齢に応じて」"
 
-#: scripts/game/logic_cap2.gd:214
+#: scripts/game/logic_cap2.gd:216
 msgid "Refiz o chá do esquecimento. Eu conheço este cheiro."
 msgstr "忘却のお茶をもう一度つくった。私はこの匂いを知っている。"
 
-#: scripts/game/logic_cap2.gd:248
+#: scripts/game/logic_cap2.gd:250
 msgid "Augusto assinou 31 atestados de 14/08/1899, todos \"febre\". E deu o chá do esquecimento a uma menina de 7 anos."
 msgstr "Augusto は1899年8月14日付の診断書を31枚、すべて「熱病」として署名した。そして7歳の女の子に忘却のお茶を飲ませた。"
 
@@ -2323,7 +2323,7 @@ msgstr "最初からやり直す？"
 msgid "Sim, apagar o jogo salvo"
 msgstr "はい、セーブデータを消す"
 
-#: scripts/ui/menus.gd:65 scripts/ui/panels/balance_panel.gd:63 scripts/ui/panels/choice_panel.gd:70
+#: scripts/ui/menus.gd:65 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:70
 msgid "Voltar"
 msgstr "戻る"
 
@@ -2503,67 +2503,67 @@ msgstr "第4章 — 礼拝堂：近日公開。見つけた鉱夫の名前：%d 
 msgid "Jogar o capítulo de novo"
 msgstr "この章をもう一度遊ぶ"
 
-#: scripts/ui/modals.gd:55
+#: scripts/ui/modals.gd:56
 msgid "%s pronto para usar. Toque no lugar certo da cena."
 msgstr "%sを使う準備ができた。シーンの正しい場所をタップしよう。"
 
-#: scripts/ui/modals.gd:187
+#: scripts/ui/modals.gd:188
 msgid "%s · revelada"
 msgstr "%s · 現像済み"
 
-#: scripts/ui/modals.gd:187
+#: scripts/ui/modals.gd:188
 msgid "%s · não revelada"
 msgstr "%s · 未現像"
 
-#: scripts/ui/modals.gd:188
+#: scripts/ui/modals.gd:189
 msgid "Entrar na foto"
 msgstr "写真に入る"
 
-#: scripts/ui/modals.gd:188
+#: scripts/ui/modals.gd:189
 msgid "Revelar"
 msgstr "現像"
 
-#: scripts/ui/modals.gd:193
+#: scripts/ui/modals.gd:194
 msgid "Álbum · %d chapa(s) livre(s)"
 msgstr "アルバム · 残りの乾板 %d 枚"
 
-#: scripts/ui/modals.gd:193
+#: scripts/ui/modals.gd:194
 msgid "Nenhuma foto ainda."
 msgstr "まだ写真はない。"
 
-#: scripts/ui/modals.gd:219
+#: scripts/ui/modals.gd:220
 msgid "Caderno de Lúcia · nomes encontrados: %d de 31"
 msgstr "Lúcia の手帳 · 見つけた名前：%d / 31"
 
-#: scripts/ui/modals.gd:219
+#: scripts/ui/modals.gd:220
 msgid "Ainda não anotei nada."
 msgstr "まだ何も書き留めていない。"
 
-#: scripts/ui/panels/balance_panel.gd:48
+#: scripts/ui/panels/balance_panel.gd:76
 msgid "Balança de pratos"
 msgstr "天秤"
 
-#: scripts/ui/panels/balance_panel.gd:49
+#: scripts/ui/panels/balance_panel.gd:77
 msgid "Na base: \"Peso certo, gaveta aberta.\" Toque nos pesos para pô-los no prato."
 msgstr "台座に：「正しい重さで、引き出しが開く」。分銅をタップして皿にのせよう。"
 
-#: scripts/ui/panels/balance_panel.gd:56
+#: scripts/ui/panels/balance_panel.gd:84
 msgid "%d g"
 msgstr "%d g"
 
-#: scripts/ui/panels/balance_panel.gd:65
+#: scripts/ui/panels/balance_panel.gd:93
 msgid "Soltar o travessão"
 msgstr "さおを放す"
 
-#: scripts/ui/panels/balance_panel.gd:118
+#: scripts/ui/panels/balance_panel.gd:153
 msgid "Equilibrada."
 msgstr "つり合った。"
 
-#: scripts/ui/panels/balance_panel.gd:118
+#: scripts/ui/panels/balance_panel.gd:153
 msgid "Pende para o frasco."
 msgstr "瓶のほうに傾く。"
 
-#: scripts/ui/panels/balance_panel.gd:118
+#: scripts/ui/panels/balance_panel.gd:153
 msgid "Pende para os pesos."
 msgstr "分銅のほうに傾く。"
 
@@ -2771,7 +2771,7 @@ msgstr "終了"
 msgid "Protótipo %s · Bentevi Apps"
 msgstr "試作版 %s · Bentevi Apps"
 
-#: scripts/ui/panels/zoom_panel.gd:132
+#: scripts/ui/panels/zoom_panel.gd:136
 msgid "Saudades eternas — Ester, Augusto e Celeste"
 msgstr "Forever missed — Ester, Augusto and Celeste"
 

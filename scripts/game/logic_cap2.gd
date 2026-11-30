@@ -88,7 +88,9 @@ static func interact(gs, id: String) -> Dictionary:
 				gs.commit()
 			return {"open": "zoom", "art": "registro_zoom_1899", "overlay": "paper",
 				"data": {"lines": ["14 de agosto de 1899", "Chá para a menina, 7 anos:", "três colheres rasas.", "Atestados de óbito: 31.", "Causa: febre."],
-					"rects": [Rect2(300, 220, 720, 520)], "max_size": 50},
+					# Página esquerda (data e chá) e direita (atestados), medidas em registro_zoom_1899
+					# da 0.6.4 (livro visto de cima); mesma altura de linha nas duas páginas.
+					"rects": [Rect2(485, 250, 465, 330), Rect2(1000, 250, 580, 220)], "max_size": 44},
 				"caption": "Livro de registro, 14 de agosto de 1899: \"Chá para a menina, 7 anos: três colheres rasas. Atestados de óbito: 31. Causa: febre.\""}
 		"xicara":
 			gs.set_flag("passado_resiste")

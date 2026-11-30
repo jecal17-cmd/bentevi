@@ -384,7 +384,9 @@ static func _chapter2(main: Node) -> void:
 	await _frames()
 	await _shot(main, "23_balanca")
 	scale.release_beam()
-	await tree.create_timer(1.2).timeout
+	await tree.create_timer(0.85).timeout
+	await _shot(main, "23b_balanca_equilibrada")
+	await tree.create_timer(0.6).timeout
 	await _dismiss_items(main)
 	_expect(GameState.has_item("chave_escrivaninha"), "37 g dá a chave da escrivaninha")
 
@@ -398,6 +400,7 @@ static func _chapter2(main: Node) -> void:
 	await _develop_and_enter(main, "laboratorio")
 	main.on_hotspot("registro")
 	await _frames()
+	await _shot(main, "24a_registro_1899")
 	_find(main, ZoomPanel).closed.emit()
 	main.on_hotspot("xicara")
 	await _frames()
@@ -465,12 +468,14 @@ static func _chapter3(main: Node) -> void:
 	await _frames()
 	main.photo_button.pressed.emit()
 	await _develop_and_enter(main, "bastidor")
+	await _shot(main, "35a_bastidor_1899")
 	main.on_hotspot("dechado")
 	await _frames()
 	await _shot(main, "35_dechado_1899")
 	_find(main, ZoomPanel).closed.emit()
 	main.leave_button.pressed.emit()
 	await _frames()
+	await _shot(main, "35c_bastidor_1924")
 	main.on_hotspot("manto")
 	await _frames()
 	await _shot(main, "36_manto")

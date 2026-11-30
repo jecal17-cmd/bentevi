@@ -24,6 +24,13 @@ FOLHAS = {
     # Capítulo 3 (prompt 79 de docs/prompts-arte-v0.6.0.md).
     "folha5_costura.jpg": ["tesoura", "carretel_amarelo", "passagem", "chave_bau", "vestido_menina"],
 }
+## Folhas de peças de painel (não ícones): mesma escala para todas as peças da folha,
+## para manter o tamanho de uma em relação à outra. Saem em assets/art/<pasta>/.
+PECAS = {
+    # Balança da botica (prompt 86 de docs/prompts-arte-v0.6.4.md).
+    "folha6_balanca.jpg": ("balanca", 0.772, ["travessao", "prato", "frasco",
+                                              "peso_1", "peso_2", "peso_5", "peso_10", "peso_20", "peso_50"]),
+}
 ## Excesso de verde (G - max(R, B)) a partir do qual o pixel é fundo puro, e até onde é objeto.
 GREEN_BG = 150.0
 GREEN_FG = 25.0
@@ -65,7 +72,7 @@ def split(a, count):
     return [(lab == i) for i in ordered]
 
 
-def save(rgb, a, region, name):
+def save(rgb, a, region, name, out=OUT, scale=None):
     alpha = np.where(region, a, 0)
     ys, xs = np.where(alpha > 0.1)
     pad = 6
@@ -74,8 +81,8 @@ def save(rgb, a, region, name):
     x0, x1 = max(xs.min() - pad, 0), min(xs.max() + pad, w)
     rgba = np.dstack([rgb, (alpha * 255).astype(np.uint8)])[y0:y1, x0:x1]
     img = Image.fromarray(rgba, "RGBA")
-    s = SIZE / max(img.size)
-    img.resize((round(img.size[0] * s), round(img.size[1] * s)), Image.LANCZOS).save(OUT / f"{name}.png")
+    s = scale if scale else SIZE / max(img.size)
+    img.resize((round(img.size[0] * s), round(img.size[1] * s)), Image.LANCZOS).save(out / f"{name}.png")
 
 
 if __name__ == "__main__":
@@ -87,3 +94,13 @@ if __name__ == "__main__":
         for region, name in zip(split(a, len(names)), names):
             save(rgb, a, region, name)
             print(sheet, "->", name)
+    for sheet, (folder, scale, names) in PECAS.items():
+        if not (SRC / sheet).exists():
+            print(sheet, "-> ainda não chegou; pulando")
+            continue
+        out = ROOT / "assets/art" / folder
+        out.mkdir(exist_ok=True)
+        rgb, a = key(np.asarray(Image.open(SRC / sheet).convert("RGB")))
+        for region, name in zip(split(a, len(names)), names):
+            save(rgb, a, region, name, out, scale)
+            print(sheet, "->", folder + "/" + name)

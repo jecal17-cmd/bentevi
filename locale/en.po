@@ -1631,131 +1631,131 @@ msgstr "Death certificates: 31."
 msgid "Causa: febre."
 msgstr "Cause: fever."
 
-#: scripts/game/logic_cap2.gd:92
+#: scripts/game/logic_cap2.gd:94
 msgid "Livro de registro, 14 de agosto de 1899: \"Chá para a menina, 7 anos: três colheres rasas. Atestados de óbito: 31. Causa: febre.\""
 msgstr "Ledger, 14 August 1899: “Tea for the girl, aged 7: three level spoonfuls. Death certificates: 31. Cause: fever.”"
 
-#: scripts/game/logic_cap2.gd:95
+#: scripts/game/logic_cap2.gd:97
 msgid "Em 1899, derramei o chá da xícara de criança. Quando olhei de novo, ela estava cheia. O passado resiste."
 msgstr "In 1899, I spilled the tea from the child's cup. When I looked again, it was full. The past resists."
 
-#: scripts/game/logic_cap2.gd:97
+#: scripts/game/logic_cap2.gd:99
 msgid "Uma xícara de criança, cheia de chá morno. Eu a derramo... e, quando olho de novo, ela está cheia."
 msgstr "A child's teacup, full of lukewarm tea. I spill it... and when I look again, it is full."
 
-#: scripts/game/logic_cap2.gd:99
+#: scripts/game/logic_cap2.gd:101
 msgid "O alambique ferve. Uma gota por segundo, como um relógio."
 msgstr "The still is boiling. One drop a second, like a clock."
 
-#: scripts/game/logic_cap2.gd:100
+#: scripts/game/logic_cap2.gd:102
 msgid "O alambique, frio. No vidro, a marca de muitas fervuras."
 msgstr "The still, cold. On the glass, the marks of many boilings."
 
-#: scripts/game/logic_cap2.gd:108
+#: scripts/game/logic_cap2.gd:110
 msgid "Em 1899, o frasco escuro da balança tinha rótulo: \"Xarope de mulungu — 37 gr.\""
 msgstr "In 1899, the dark bottle on the scales had a label: “Mulungu syrup — 37 gr.”"
 
-#: scripts/game/logic_cap2.gd:111
+#: scripts/game/logic_cap2.gd:113
 msgid "Xarope de mulungu"
 msgstr "Mulungu syrup"
 
-#: scripts/game/logic_cap2.gd:112
+#: scripts/game/logic_cap2.gd:114
 msgid "Sobre o prato, o mesmo frasco escuro, com o rótulo novo: \"Xarope de mulungu — 37 gr.\""
 msgstr "On the pan, the same dark bottle, with its new label: “Mulungu syrup — 37 gr.”"
 
-#: scripts/game/logic_cap2.gd:114
+#: scripts/game/logic_cap2.gd:116
 msgid "A balança equilibrada. A gavetinha da base está aberta e vazia."
 msgstr "The scales are balanced. The little drawer in the base is open and empty."
 
-#: scripts/game/logic_cap2.gd:126
+#: scripts/game/logic_cap2.gd:128
 msgid "O prato do frasco desce."
 msgstr "The bottle's pan goes down."
 
-#: scripts/game/logic_cap2.gd:126
+#: scripts/game/logic_cap2.gd:128
 msgid "O prato dos pesos desce."
 msgstr "The weights' pan goes down."
 
-#: scripts/game/logic_cap2.gd:129
+#: scripts/game/logic_cap2.gd:131
 msgid "Com 37 gramas, a balança equilibrou e a gavetinha da base se abriu: a chave da escrivaninha."
 msgstr "With 37 grams, the scales balanced and the little drawer in the base opened: the desk key."
 
-#: scripts/game/logic_cap2.gd:131
+#: scripts/game/logic_cap2.gd:133
 msgid "Os pratos param no mesmo nível. Na base, uma gavetinha se abre com um clique."
 msgstr "The pans stop level. In the base, a little drawer opens with a click."
 
-#: scripts/game/logic_cap2.gd:139
+#: scripts/game/logic_cap2.gd:141
 msgid "Gavetinhas sem cadeado. Cada etiqueta, em latim, na letra caprichada de Augusto."
 msgstr "Little drawers with no padlock. Each label in Latin, in Augusto's careful hand."
 
-#: scripts/game/logic_cap2.gd:142
+#: scripts/game/logic_cap2.gd:144
 msgid "As gavetinhas abertas: Lactuca, Passiflora, Erythrina, Melissa, Tilia, Humulus, Eschscholzia, Valeriana."
 msgstr "The open drawers: Lactuca, Passiflora, Erythrina, Melissa, Tilia, Humulus, Eschscholzia, Valeriana."
 
-#: scripts/game/logic_cap2.gd:145
+#: scripts/game/logic_cap2.gd:147
 msgid "Cadeado de letras · \"Fale a língua das plantas\""
 msgstr "Letter padlock · “Speak the language of plants”"
 
-#: scripts/game/logic_cap2.gd:151
+#: scripts/game/logic_cap2.gd:153
 msgid "As letras giram em falso. O cadeado não cede."
 msgstr "The letters spin uselessly. The padlock won't give."
 
-#: scripts/game/logic_cap2.gd:154
+#: scripts/game/logic_cap2.gd:156
 msgid "LETE abriu o armário do herbário. Dentro, um atestado em branco já assinado por Augusto."
 msgstr "LETE opened the herbarium cabinet. Inside, a blank certificate already signed by Augusto."
 
-#: scripts/game/logic_cap2.gd:156
+#: scripts/game/logic_cap2.gd:158
 msgid "L-E-T-E. O cadeado abre. Entre as gavetinhas de ervas, um papel dobrado."
 msgstr "L-E-T-E. The padlock opens. Among the herb drawers, a folded paper."
 
-#: scripts/game/logic_cap2.gd:164
+#: scripts/game/logic_cap2.gd:166
 msgid "A tinta ainda está fresca. Sobre a escrivaninha, uma pilha de papéis iguais, já assinados."
 msgstr "The ink is still fresh. On the desk, a pile of identical papers, already signed."
 
-#: scripts/game/logic_cap2.gd:167
+#: scripts/game/logic_cap2.gd:169
 msgid "A gaveta da escrivaninha, vazia. Só o cheiro de tinta."
 msgstr "The desk drawer, empty. Only the smell of ink."
 
-#: scripts/game/logic_cap2.gd:172
+#: scripts/game/logic_cap2.gd:174
 msgid "Na escrivaninha: 31 atestados de óbito de 14/08/1899, todos \"febre\", todos assinados por Augusto. E a mão de pilão."
 msgstr "In the desk: 31 death certificates dated 14/08/1899, all “fever”, all signed by Augusto. And the pestle."
 
-#: scripts/game/logic_cap2.gd:174
+#: scripts/game/logic_cap2.gd:176
 msgid "A gaveta abre. Um maço amarrado com barbante preto... e, rolando no fundo, uma mão de pilão."
 msgstr "The drawer opens. A bundle tied with black string... and, rolling at the back, a pestle."
 
-#: scripts/game/logic_cap2.gd:180
+#: scripts/game/logic_cap2.gd:182
 msgid "Trancada. Pela fresta, vejo papéis: muitos, iguais."
 msgstr "Locked. Through the gap I can see papers: many, all alike."
 
-#: scripts/game/logic_cap2.gd:186
+#: scripts/game/logic_cap2.gd:188
 msgid "No almofariz, ervas recém-moídas. O cheiro me dá vertigem."
 msgstr "In the mortar, freshly ground herbs. The smell makes me dizzy."
 
-#: scripts/game/logic_cap2.gd:189
+#: scripts/game/logic_cap2.gd:191
 msgid "O chá esfria no almofariz. Não vou beber."
 msgstr "The tea is cooling in the mortar. I won't drink it."
 
-#: scripts/game/logic_cap2.gd:197
+#: scripts/game/logic_cap2.gd:199
 msgid "Um almofariz de bronze, sem a mão de pilão."
 msgstr "A bronze mortar, without its pestle."
 
-#: scripts/game/logic_cap2.gd:200
+#: scripts/game/logic_cap2.gd:202
 msgid "O almofariz está pronto, mas as ervas estão trancadas no armário."
 msgstr "The mortar is ready, but the herbs are locked in the cabinet."
 
-#: scripts/game/logic_cap2.gd:208
+#: scripts/game/logic_cap2.gd:210
 msgid "O cheiro sai errado, amargo. Jogo fora e recomeço."
 msgstr "The smell comes out wrong, bitter. I throw it away and start again."
 
-#: scripts/game/logic_cap2.gd:211
+#: scripts/game/logic_cap2.gd:213
 msgid "As ervas estão certas, mas a dose não. \"A dose, pela idade.\""
 msgstr "The herbs are right, but the dose is not. “The dose, by age.”"
 
-#: scripts/game/logic_cap2.gd:214
+#: scripts/game/logic_cap2.gd:216
 msgid "Refiz o chá do esquecimento. Eu conheço este cheiro."
 msgstr "I made the tea of forgetting again. I know this smell."
 
-#: scripts/game/logic_cap2.gd:248
+#: scripts/game/logic_cap2.gd:250
 msgid "Augusto assinou 31 atestados de 14/08/1899, todos \"febre\". E deu o chá do esquecimento a uma menina de 7 anos."
 msgstr "Augusto signed 31 certificates dated 14/08/1899, all “fever”. And gave the tea of forgetting to a 7-year-old girl."
 
@@ -2323,7 +2323,7 @@ msgstr "Start over?"
 msgid "Sim, apagar o jogo salvo"
 msgstr "Yes, delete the saved game"
 
-#: scripts/ui/menus.gd:65 scripts/ui/panels/balance_panel.gd:63 scripts/ui/panels/choice_panel.gd:70
+#: scripts/ui/menus.gd:65 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:70
 msgid "Voltar"
 msgstr "Back"
 
@@ -2503,67 +2503,67 @@ msgstr "Chapter 4 — The Chapel: coming soon. Miners' names found: %d of 31."
 msgid "Jogar o capítulo de novo"
 msgstr "Play the chapter again"
 
-#: scripts/ui/modals.gd:55
+#: scripts/ui/modals.gd:56
 msgid "%s pronto para usar. Toque no lugar certo da cena."
 msgstr "%s ready to use. Tap the right place in the scene."
 
-#: scripts/ui/modals.gd:187
+#: scripts/ui/modals.gd:188
 msgid "%s · revelada"
 msgstr "%s · developed"
 
-#: scripts/ui/modals.gd:187
+#: scripts/ui/modals.gd:188
 msgid "%s · não revelada"
 msgstr "%s · not developed"
 
-#: scripts/ui/modals.gd:188
+#: scripts/ui/modals.gd:189
 msgid "Entrar na foto"
 msgstr "Step into the photo"
 
-#: scripts/ui/modals.gd:188
+#: scripts/ui/modals.gd:189
 msgid "Revelar"
 msgstr "Develop"
 
-#: scripts/ui/modals.gd:193
+#: scripts/ui/modals.gd:194
 msgid "Álbum · %d chapa(s) livre(s)"
 msgstr "Album · %d plate(s) left"
 
-#: scripts/ui/modals.gd:193
+#: scripts/ui/modals.gd:194
 msgid "Nenhuma foto ainda."
 msgstr "No photos yet."
 
-#: scripts/ui/modals.gd:219
+#: scripts/ui/modals.gd:220
 msgid "Caderno de Lúcia · nomes encontrados: %d de 31"
 msgstr "Lúcia's notebook · names found: %d of 31"
 
-#: scripts/ui/modals.gd:219
+#: scripts/ui/modals.gd:220
 msgid "Ainda não anotei nada."
 msgstr "I haven't written anything down yet."
 
-#: scripts/ui/panels/balance_panel.gd:48
+#: scripts/ui/panels/balance_panel.gd:76
 msgid "Balança de pratos"
 msgstr "Balance scales"
 
-#: scripts/ui/panels/balance_panel.gd:49
+#: scripts/ui/panels/balance_panel.gd:77
 msgid "Na base: \"Peso certo, gaveta aberta.\" Toque nos pesos para pô-los no prato."
 msgstr "On the base: “Right weight, open drawer.” Tap the weights to put them on the pan."
 
-#: scripts/ui/panels/balance_panel.gd:56
+#: scripts/ui/panels/balance_panel.gd:84
 msgid "%d g"
 msgstr "%d g"
 
-#: scripts/ui/panels/balance_panel.gd:65
+#: scripts/ui/panels/balance_panel.gd:93
 msgid "Soltar o travessão"
 msgstr "Release the beam"
 
-#: scripts/ui/panels/balance_panel.gd:118
+#: scripts/ui/panels/balance_panel.gd:153
 msgid "Equilibrada."
 msgstr "Balanced."
 
-#: scripts/ui/panels/balance_panel.gd:118
+#: scripts/ui/panels/balance_panel.gd:153
 msgid "Pende para o frasco."
 msgstr "Tips towards the bottle."
 
-#: scripts/ui/panels/balance_panel.gd:118
+#: scripts/ui/panels/balance_panel.gd:153
 msgid "Pende para os pesos."
 msgstr "Tips towards the weights."
 
@@ -2771,7 +2771,7 @@ msgstr "Quit"
 msgid "Protótipo %s · Bentevi Apps"
 msgstr "Prototype %s · Bentevi Apps"
 
-#: scripts/ui/panels/zoom_panel.gd:132
+#: scripts/ui/panels/zoom_panel.gd:136
 msgid "Saudades eternas — Ester, Augusto e Celeste"
 msgstr "Forever missed — Ester, Augusto and Celeste"
 

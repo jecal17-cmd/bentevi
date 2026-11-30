@@ -1631,131 +1631,131 @@ msgstr "死亡证明：31份。"
 msgid "Causa: febre."
 msgstr "死因：发烧。"
 
-#: scripts/game/logic_cap2.gd:92
+#: scripts/game/logic_cap2.gd:94
 msgid "Livro de registro, 14 de agosto de 1899: \"Chá para a menina, 7 anos: três colheres rasas. Atestados de óbito: 31. Causa: febre.\""
 msgstr "记录簿，1899年8月14日：“给女孩的茶，7岁：三平勺。死亡证明：31份。死因：发烧。”"
 
-#: scripts/game/logic_cap2.gd:95
+#: scripts/game/logic_cap2.gd:97
 msgid "Em 1899, derramei o chá da xícara de criança. Quando olhei de novo, ela estava cheia. O passado resiste."
 msgstr "在1899年，我把孩子茶杯里的茶倒掉了。再看时，它又是满的。过去在抗拒。"
 
-#: scripts/game/logic_cap2.gd:97
+#: scripts/game/logic_cap2.gd:99
 msgid "Uma xícara de criança, cheia de chá morno. Eu a derramo... e, quando olho de novo, ela está cheia."
 msgstr "一只孩子用的茶杯，盛满温茶。我把它倒掉……再看时，它又满了。"
 
-#: scripts/game/logic_cap2.gd:99
+#: scripts/game/logic_cap2.gd:101
 msgid "O alambique ferve. Uma gota por segundo, como um relógio."
 msgstr "蒸馏器在沸腾。一秒一滴，像钟一样。"
 
-#: scripts/game/logic_cap2.gd:100
+#: scripts/game/logic_cap2.gd:102
 msgid "O alambique, frio. No vidro, a marca de muitas fervuras."
 msgstr "蒸馏器是冷的。玻璃上留着多次煮沸的痕迹。"
 
-#: scripts/game/logic_cap2.gd:108
+#: scripts/game/logic_cap2.gd:110
 msgid "Em 1899, o frasco escuro da balança tinha rótulo: \"Xarope de mulungu — 37 gr.\""
 msgstr "1899年，天平上那只深色药瓶贴着标签：“Mulungu syrup — 37 gr.”（刺桐糖浆）"
 
-#: scripts/game/logic_cap2.gd:111
+#: scripts/game/logic_cap2.gd:113
 msgid "Xarope de mulungu"
 msgstr "刺桐糖浆"
 
-#: scripts/game/logic_cap2.gd:112
+#: scripts/game/logic_cap2.gd:114
 msgid "Sobre o prato, o mesmo frasco escuro, com o rótulo novo: \"Xarope de mulungu — 37 gr.\""
 msgstr "秤盘上是同一只深色药瓶，贴着新标签：“Mulungu syrup — 37 gr.”（刺桐糖浆）"
 
-#: scripts/game/logic_cap2.gd:114
+#: scripts/game/logic_cap2.gd:116
 msgid "A balança equilibrada. A gavetinha da base está aberta e vazia."
 msgstr "天平平衡了。底座的小抽屉开着，空空的。"
 
-#: scripts/game/logic_cap2.gd:126
+#: scripts/game/logic_cap2.gd:128
 msgid "O prato do frasco desce."
 msgstr "药瓶那边的秤盘沉下去了。"
 
-#: scripts/game/logic_cap2.gd:126
+#: scripts/game/logic_cap2.gd:128
 msgid "O prato dos pesos desce."
 msgstr "砝码那边的秤盘沉下去了。"
 
-#: scripts/game/logic_cap2.gd:129
+#: scripts/game/logic_cap2.gd:131
 msgid "Com 37 gramas, a balança equilibrou e a gavetinha da base se abriu: a chave da escrivaninha."
 msgstr "放上37克，天平平衡了，底座的小抽屉弹开：书桌钥匙。"
 
-#: scripts/game/logic_cap2.gd:131
+#: scripts/game/logic_cap2.gd:133
 msgid "Os pratos param no mesmo nível. Na base, uma gavetinha se abre com um clique."
 msgstr "两边秤盘停在同一高度。底座上，一个小抽屉咔哒一声弹开了。"
 
-#: scripts/game/logic_cap2.gd:139
+#: scripts/game/logic_cap2.gd:141
 msgid "Gavetinhas sem cadeado. Cada etiqueta, em latim, na letra caprichada de Augusto."
 msgstr "没有挂锁的小抽屉。每张标签都是拉丁文，是 Augusto 工整的字迹。"
 
-#: scripts/game/logic_cap2.gd:142
+#: scripts/game/logic_cap2.gd:144
 msgid "As gavetinhas abertas: Lactuca, Passiflora, Erythrina, Melissa, Tilia, Humulus, Eschscholzia, Valeriana."
 msgstr "打开的小抽屉：Lactuca、Passiflora、Erythrina、Melissa、Tilia、Humulus、Eschscholzia、Valeriana。"
 
-#: scripts/game/logic_cap2.gd:145
+#: scripts/game/logic_cap2.gd:147
 msgid "Cadeado de letras · \"Fale a língua das plantas\""
 msgstr "字母挂锁 · “说植物的语言”"
 
-#: scripts/game/logic_cap2.gd:151
+#: scripts/game/logic_cap2.gd:153
 msgid "As letras giram em falso. O cadeado não cede."
 msgstr "字母空转。挂锁纹丝不动。"
 
-#: scripts/game/logic_cap2.gd:154
+#: scripts/game/logic_cap2.gd:156
 msgid "LETE abriu o armário do herbário. Dentro, um atestado em branco já assinado por Augusto."
 msgstr "LETE 打开了植物标本柜。里面有一份 Augusto 已经签好字的空白证明。"
 
-#: scripts/game/logic_cap2.gd:156
+#: scripts/game/logic_cap2.gd:158
 msgid "L-E-T-E. O cadeado abre. Entre as gavetinhas de ervas, um papel dobrado."
 msgstr "L-E-T-E。挂锁开了。草药小抽屉之间，有一张折起来的纸。"
 
-#: scripts/game/logic_cap2.gd:164
+#: scripts/game/logic_cap2.gd:166
 msgid "A tinta ainda está fresca. Sobre a escrivaninha, uma pilha de papéis iguais, já assinados."
 msgstr "墨迹还没干。书桌上有一摞一模一样的纸，都已签好字。"
 
-#: scripts/game/logic_cap2.gd:167
+#: scripts/game/logic_cap2.gd:169
 msgid "A gaveta da escrivaninha, vazia. Só o cheiro de tinta."
 msgstr "书桌的抽屉空了。只剩墨水的气味。"
 
-#: scripts/game/logic_cap2.gd:172
+#: scripts/game/logic_cap2.gd:174
 msgid "Na escrivaninha: 31 atestados de óbito de 14/08/1899, todos \"febre\", todos assinados por Augusto. E a mão de pilão."
 msgstr "书桌里：31份1899年8月14日的死亡证明，全都写着“发烧”，全都由 Augusto 签字。还有那根杵。"
 
-#: scripts/game/logic_cap2.gd:174
+#: scripts/game/logic_cap2.gd:176
 msgid "A gaveta abre. Um maço amarrado com barbante preto... e, rolando no fundo, uma mão de pilão."
 msgstr "抽屉打开了。一沓用黑绳捆着的文件……还有一根杵在抽屉深处滚动。"
 
-#: scripts/game/logic_cap2.gd:180
+#: scripts/game/logic_cap2.gd:182
 msgid "Trancada. Pela fresta, vejo papéis: muitos, iguais."
 msgstr "锁着。从缝隙里能看见纸：很多，一模一样。"
 
-#: scripts/game/logic_cap2.gd:186
+#: scripts/game/logic_cap2.gd:188
 msgid "No almofariz, ervas recém-moídas. O cheiro me dá vertigem."
 msgstr "研钵里是刚磨好的草药。那股味道让我头晕。"
 
-#: scripts/game/logic_cap2.gd:189
+#: scripts/game/logic_cap2.gd:191
 msgid "O chá esfria no almofariz. Não vou beber."
 msgstr "茶在研钵里慢慢变凉。我不会喝的。"
 
-#: scripts/game/logic_cap2.gd:197
+#: scripts/game/logic_cap2.gd:199
 msgid "Um almofariz de bronze, sem a mão de pilão."
 msgstr "一只青铜研钵，没有杵。"
 
-#: scripts/game/logic_cap2.gd:200
+#: scripts/game/logic_cap2.gd:202
 msgid "O almofariz está pronto, mas as ervas estão trancadas no armário."
 msgstr "研钵准备好了，但草药锁在柜子里。"
 
-#: scripts/game/logic_cap2.gd:208
+#: scripts/game/logic_cap2.gd:210
 msgid "O cheiro sai errado, amargo. Jogo fora e recomeço."
 msgstr "味道不对，发苦。我倒掉重来。"
 
-#: scripts/game/logic_cap2.gd:211
+#: scripts/game/logic_cap2.gd:213
 msgid "As ervas estão certas, mas a dose não. \"A dose, pela idade.\""
 msgstr "草药对了，但剂量不对。“剂量按年龄。”"
 
-#: scripts/game/logic_cap2.gd:214
+#: scripts/game/logic_cap2.gd:216
 msgid "Refiz o chá do esquecimento. Eu conheço este cheiro."
 msgstr "我重新调出了遗忘之茶。我认得这个味道。"
 
-#: scripts/game/logic_cap2.gd:248
+#: scripts/game/logic_cap2.gd:250
 msgid "Augusto assinou 31 atestados de 14/08/1899, todos \"febre\". E deu o chá do esquecimento a uma menina de 7 anos."
 msgstr "Augusto 签了31份1899年8月14日的死亡证明，全都写着“发烧”。他还给一个7岁的女孩喝了遗忘之茶。"
 
@@ -2323,7 +2323,7 @@ msgstr "重新开始？"
 msgid "Sim, apagar o jogo salvo"
 msgstr "是，删除存档"
 
-#: scripts/ui/menus.gd:65 scripts/ui/panels/balance_panel.gd:63 scripts/ui/panels/choice_panel.gd:70
+#: scripts/ui/menus.gd:65 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:70
 msgid "Voltar"
 msgstr "返回"
 
@@ -2503,67 +2503,67 @@ msgstr "第四章 — 小礼拜堂：敬请期待。找到的矿工名字：%d /
 msgid "Jogar o capítulo de novo"
 msgstr "再玩一次本章"
 
-#: scripts/ui/modals.gd:55
+#: scripts/ui/modals.gd:56
 msgid "%s pronto para usar. Toque no lugar certo da cena."
 msgstr "%s可以使用了。点击场景中正确的位置。"
 
-#: scripts/ui/modals.gd:187
+#: scripts/ui/modals.gd:188
 msgid "%s · revelada"
 msgstr "%s · 已冲洗"
 
-#: scripts/ui/modals.gd:187
+#: scripts/ui/modals.gd:188
 msgid "%s · não revelada"
 msgstr "%s · 未冲洗"
 
-#: scripts/ui/modals.gd:188
+#: scripts/ui/modals.gd:189
 msgid "Entrar na foto"
 msgstr "走进照片"
 
-#: scripts/ui/modals.gd:188
+#: scripts/ui/modals.gd:189
 msgid "Revelar"
 msgstr "冲洗"
 
-#: scripts/ui/modals.gd:193
+#: scripts/ui/modals.gd:194
 msgid "Álbum · %d chapa(s) livre(s)"
 msgstr "相册 · 剩余底片 %d 块"
 
-#: scripts/ui/modals.gd:193
+#: scripts/ui/modals.gd:194
 msgid "Nenhuma foto ainda."
 msgstr "还没有照片。"
 
-#: scripts/ui/modals.gd:219
+#: scripts/ui/modals.gd:220
 msgid "Caderno de Lúcia · nomes encontrados: %d de 31"
 msgstr "Lúcia 的笔记本 · 已找到名字：%d / 31"
 
-#: scripts/ui/modals.gd:219
+#: scripts/ui/modals.gd:220
 msgid "Ainda não anotei nada."
 msgstr "我还什么都没记下。"
 
-#: scripts/ui/panels/balance_panel.gd:48
+#: scripts/ui/panels/balance_panel.gd:76
 msgid "Balança de pratos"
 msgstr "托盘天平"
 
-#: scripts/ui/panels/balance_panel.gd:49
+#: scripts/ui/panels/balance_panel.gd:77
 msgid "Na base: \"Peso certo, gaveta aberta.\" Toque nos pesos para pô-los no prato."
 msgstr "底座上写着：“重量对了，抽屉就开。”点击砝码把它们放到秤盘上。"
 
-#: scripts/ui/panels/balance_panel.gd:56
+#: scripts/ui/panels/balance_panel.gd:84
 msgid "%d g"
 msgstr "%d 克"
 
-#: scripts/ui/panels/balance_panel.gd:65
+#: scripts/ui/panels/balance_panel.gd:93
 msgid "Soltar o travessão"
 msgstr "松开横梁"
 
-#: scripts/ui/panels/balance_panel.gd:118
+#: scripts/ui/panels/balance_panel.gd:153
 msgid "Equilibrada."
 msgstr "平衡了。"
 
-#: scripts/ui/panels/balance_panel.gd:118
+#: scripts/ui/panels/balance_panel.gd:153
 msgid "Pende para o frasco."
 msgstr "偏向药瓶一边。"
 
-#: scripts/ui/panels/balance_panel.gd:118
+#: scripts/ui/panels/balance_panel.gd:153
 msgid "Pende para os pesos."
 msgstr "偏向砝码一边。"
 
@@ -2771,7 +2771,7 @@ msgstr "退出"
 msgid "Protótipo %s · Bentevi Apps"
 msgstr "原型 %s · Bentevi Apps"
 
-#: scripts/ui/panels/zoom_panel.gd:132
+#: scripts/ui/panels/zoom_panel.gd:136
 msgid "Saudades eternas — Ester, Augusto e Celeste"
 msgstr "Forever missed — Ester, Augusto and Celeste"
 
