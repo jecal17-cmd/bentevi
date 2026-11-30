@@ -22,10 +22,7 @@ const COFFIN_SLOT_DIAMETER := 198.0
 const CLOCK_NAMES := ["Joaquim", "Ester", "Augusto", "Celeste", "L."]
 ## Área lisa do tecido em manto_zoom (1920x1080) onde os nomes são bordados em código.
 const MANTLE_AREA := Rect2(290, 190, 1340, 600)
-## Linha amarela de bordado: um pouco mais fechada que o acento da interface, para ter
-## contraste no linho claro sem precisar de contorno grosso. A cena do bastidor usa a mesma
-## cor (tools/corrigir_bastidor_v064.py, THREAD_YELLOW).
-const THREAD_YELLOW := Color("d6a026")
+const MantleNames := preload("res://scripts/ui/mantle_names.gd")
 
 var params: Dictionary = {}
 ## Ícones das medalhas carregados antes do primeiro desenho (carregar dentro do
@@ -235,47 +232,15 @@ func _draw_paper(size: Vector2, has_art: bool) -> void:
 			col_w, fs, ThemeFactory.INK_DARK)
 
 
-## Manto dos 31 nomes: linha escura, com as letras do recado de Celeste em linha amarela.
-## Para não depender só da cor, cada letra amarela tem um contorno fino (o ponto atrás
-## que contorna o bordado) e três pontinhos amarelos embaixo. Com arte, o tecido vem liso
-## em MANTLE_AREA.
+## Manto dos 31 nomes (MantleNames, o mesmo desenho da cena). Com arte, o tecido vem
+## liso em MANTLE_AREA.
 func _draw_mantle(size: Vector2, has_art: bool) -> void:
 	var data: Dictionary = params.get("data", {})
-	var names: Array = data.get("names", [])
-	var marked := {}
-	for m in data.get("marks", []):
-		marked[m[0]] = m[1]
 	var area := Rect2(_art_point(MANTLE_AREA.position), MANTLE_AREA.size * _art_scale()) if has_art else Rect2(Vector2(40, 30), size - Vector2(80, 60))
 	if not has_art:
 		_canvas.draw_rect(Rect2(Vector2.ZERO, size), Color("d8ccb2"))
 		_canvas.draw_rect(area.grow(10), Color(0.35, 0.25, 0.15, 0.7), false, 4.0)
-	var columns := 4
-	var rows := ceili(names.size() / float(columns))
-	var cell := Vector2(area.size.x / columns, area.size.y / rows)
-	var fs := int(minf(cell.y * 0.66, cell.x * 0.21))
-	var ink := Color(0.2, 0.12, 0.07, 0.92)
-	var font: Font = ThemeFactory.FONT_ITALIC
-	var outline := maxi(2, int(fs * 0.06))
-	for i in names.size():
-		var text: String = names[i]
-		var col := int(i / rows)
-		var row := i % rows
-		var width := font.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
-		var x := area.position.x + cell.x * col + (cell.x - width) * 0.5
-		var y := area.position.y + cell.y * (row + 0.5) + fs * 0.35
-		for c in text.length():
-			var ch := text[c]
-			var cw := font.get_char_size(ch.unicode_at(0), fs).x
-			if marked.get(i, -1) == c:
-				_canvas.draw_char_outline(font, Vector2(x, y), ch, fs, outline, Color(ink, 0.75))
-				_canvas.draw_char(font, Vector2(x, y), ch, fs, THREAD_YELLOW)
-				var dash := maxf(cw / 5.0, 2.0)
-				for d in 3:
-					var dx := x + cw * 0.5 + (d - 1) * dash * 1.6 - dash * 0.5
-					_canvas.draw_line(Vector2(dx, y + fs * 0.2), Vector2(dx + dash, y + fs * 0.2), THREAD_YELLOW, float(outline))
-			else:
-				_canvas.draw_char(font, Vector2(x, y), ch, fs, ink)
-			x += cw
+	MantleNames.draw(_canvas, area, data.get("names", []), data.get("marks", []), true)
 
 
 func _draw_on_art(lines: Array, rects: Array, max_size: int) -> void:

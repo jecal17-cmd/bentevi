@@ -146,6 +146,8 @@ const OVERLAYS := [
 	{"view": "relogios", "era": 1924, "type": "wall_clocks"},
 	{"view": "relogios", "era": 1899, "type": "wall_clocks"},
 	{"view": "salao", "era": 1924, "flag": "caixao_aberto", "type": "open_coffin", "painted": ["salao_1924_caixao_aberto"], "rect": Rect2(620, 615, 840, 120)},
+	# A arte do bastidor (0.6.5) traz o manto liso; os nomes são os mesmos do zoom.
+	{"view": "bastidor", "era": 1924, "type": "mantle_names"},
 ]
 
 ## Relógios da cena "relogios" (iguais em 1924 e 1899): centro e raio do mostrador.

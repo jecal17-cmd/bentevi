@@ -8,6 +8,7 @@ const Hotspots := preload("res://scripts/game/hotspots.gd")
 const ClockFace := preload("res://scripts/ui/clock_face.gd")
 const ThemeFactory := preload("res://scripts/ui/theme_factory.gd")
 const Art := preload("res://scripts/ui/art.gd")
+const MantleNames := preload("res://scripts/ui/mantle_names.gd")
 
 const BG := {1924: Color("2b221b"), 1899: Color("6b5236")}
 const FLOOR := {1924: Color("221a14"), 1899: Color("5a4430")}
@@ -104,6 +105,9 @@ func _draw_overlays() -> void:
 					_overlay_layer.draw_circle(p, 7, Color(1.0, 0.9, 0.6, 0.95))
 			"wall_clocks":
 				_draw_wall_clocks(o)
+			"mantle_names":
+				if _texture_rect.visible:
+					MantleNames.draw(_overlay_layer, MantleNames.SCENE_AREA, o["names"], o["marks"], false)
 			"open_coffin":
 				var r: Rect2 = o["rect"]
 				_overlay_layer.draw_rect(Rect2(r.position + Vector2(40, 20), Vector2(r.size.x - 80, r.size.y * 0.45)), Color(0.05, 0.03, 0.02, 0.85))

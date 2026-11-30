@@ -468,6 +468,8 @@ static func _chapter3(main: Node) -> void:
 	await _frames()
 	main.photo_button.pressed.emit()
 	await _develop_and_enter(main, "bastidor")
+	# Espera o clarão de entrar na foto passar, para a captura mostrar a cena.
+	await tree.create_timer(1.0).timeout
 	await _shot(main, "35a_bastidor_1899")
 	main.on_hotspot("dechado")
 	await _frames()
@@ -475,6 +477,7 @@ static func _chapter3(main: Node) -> void:
 	_find(main, ZoomPanel).closed.emit()
 	main.leave_button.pressed.emit()
 	await _frames()
+	await tree.create_timer(1.0).timeout
 	await _shot(main, "35c_bastidor_1924")
 	main.on_hotspot("manto")
 	await _frames()

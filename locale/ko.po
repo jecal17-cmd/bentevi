@@ -2311,7 +2311,7 @@ msgstr "1899년, 사진 속"
 msgid "Fotografar (%d)"
 msgstr "촬영 (%d)"
 
-#: scripts/main.gd:346
+#: scripts/main.gd:350
 msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
 msgstr "%s을(를) 손에 들었다. 장면을 눌러 사용하거나, 아이템을 다시 눌러 살펴보자."
 
@@ -2771,7 +2771,7 @@ msgstr "종료"
 msgid "Protótipo %s · Bentevi Apps"
 msgstr "시제품 %s · Bentevi Apps"
 
-#: scripts/ui/panels/zoom_panel.gd:136
+#: scripts/ui/panels/zoom_panel.gd:133
 msgid "Saudades eternas — Ester, Augusto e Celeste"
 msgstr "Forever missed — Ester, Augusto and Celeste"
 

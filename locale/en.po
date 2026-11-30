@@ -2311,7 +2311,7 @@ msgstr "1899, inside the photo"
 msgid "Fotografar (%d)"
 msgstr "Photograph (%d)"
 
-#: scripts/main.gd:346
+#: scripts/main.gd:350
 msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
 msgstr "%s in hand. Tap the scene to use it, or tap the item again to examine it."
 
@@ -2771,7 +2771,7 @@ msgstr "Quit"
 msgid "Protótipo %s · Bentevi Apps"
 msgstr "Prototype %s · Bentevi Apps"
 
-#: scripts/ui/panels/zoom_panel.gd:136
+#: scripts/ui/panels/zoom_panel.gd:133
 msgid "Saudades eternas — Ester, Augusto e Celeste"
 msgstr "Forever missed — Ester, Augusto and Celeste"
 

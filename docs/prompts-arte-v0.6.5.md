@@ -10,6 +10,8 @@
 | 92 | `bastidor_1899.jpg` | Dechado com 7 motivos e etiquetas dentro do quadro, igual ao zoom |
 | 93 | `bastidor_1899.jpg` | Baú com uma tampa só (hoje parece ter duas: a aberta e a frente de uma tampa fechada) |
 
+**Situação:** 89–93 recebidos e no jogo na 0.6.5 (usados: 90, 91 e 93; o 89 e o 92 foram etapas intermediárias).
+
 **Uma mudança por edição:** quando o pedido junta duas mudanças, o Nano Banana costuma fazer só uma. Por isso cada prompt muda uma coisa, e o seguinte edita o resultado do anterior.
 
 **Ordem:** 89 → 90 → 91 (cada um edita o resultado do anterior). 92 → 93.

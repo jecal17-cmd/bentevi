@@ -260,6 +260,10 @@ func _overlays() -> Array:
 			o = o.duplicate()
 			o["times"] = Logic.Cap1.wall_times(GameState.is_past())
 			o["grandfather"] = Logic.Cap1.grandfather_time(GameState)
+		elif o["type"] == "mantle_names":
+			o = o.duplicate()
+			o["names"] = Logic.Cap3.first_names()
+			o["marks"] = Logic.Cap3.mantle_marks()
 		result.append(o)
 	return result
 
