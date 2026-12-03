@@ -18,7 +18,7 @@
 
 - [ ] Testar o APK em aparelho Android simples (desempenho e toque).
 - [ ] Trilha sonora composta e efeitos gravados no lugar dos sons sintetizados.
-- [ ] Mais 15 nomes de mineiros nos capítulos seguintes (16 de 31 na 0.6.0).
+- [ ] Mais 10 nomes de mineiros no Capítulo 5 e no Epílogo (21 de 31 na 0.7.0).
 - [x] Inglês, chinês (simplificado e tradicional), japonês e coreano (0.6.2).
 - [ ] **Arte final desenhada à mão** no lugar da arte gerada por IA. Sem orçamento em 29/11/2026: reavaliar a cada nova versão. Ao trocar, voltar a citar a arte à mão nos créditos (`content.gd`, `CREDITS`) e no README.
 
@@ -46,6 +46,15 @@
 - [x] Arte: prompts 62–79, variantes alinhadas, folha 5 recortada, áreas de toque remedidas (0.6.1).
 - [ ] Opcional: prompts 80–83 (dechado e molde das cenas iguais aos zooms).
 - [ ] Aprovação dos detalhes de enredo novos (passagem de 15/08/1899, vestidinho no baú, a máquina que abafa o choro).
+
+## Capítulo 4 — A Capela
+
+- [x] Roteiro ampliado e aprovado (29 e 30/11/2026): 13 etapas, 9 puzzles, 3 ramos (`docs/cap4-capela.md`).
+- [x] Jogável com arte provisória, testes de regra, de idiomas e de interface (0.7.0).
+- [x] Ajustes da revisão: dicas do Cap. 1 com o espelho cedo; menina do Cap. 3 só depois do baú; canhoto da passagem (0.7.0).
+- [ ] Arte: prompts 94–117 (`docs/prompts-arte-v0.7.0.md`); depois alinhar variantes, recortar a folha 7, remedir áreas de toque e posicionar os textos sobre as folhas em branco.
+- [ ] Parede dos milagres de 1924 com arte e células de toque (zoom 112), no lugar da grade de botões.
+- [ ] Manter ou trocar o sobrenome do mineiro Manoel Bento (mesmo nome do Padre Bento): decisão do Jean em aberto.
 
 ## Tamanho
 

@@ -10,11 +10,11 @@ const CHAPTERS := {
 	1: {"title": "Capítulo 1 — O Velório", "start_view": "salao", "plates": 3},
 	2: {"title": "Capítulo 2 — A Botica", "start_view": "balcao", "plates": 3},
 	3: {"title": "Capítulo 3 — O Quarto de Costura", "start_view": "costura", "plates": 3},
-	4: {"title": "Capítulo 4 — A Capela", "start_view": "", "plates": 3},
+	4: {"title": "Capítulo 4 — A Capela", "start_view": "nave", "plates": 3},
 	5: {"title": "Capítulo 5 — A Mina da Aurora", "start_view": "", "plates": 3},
 	6: {"title": "Epílogo — A Gaiola", "start_view": "", "plates": 0},
 }
-const LAST_PLAYABLE_CHAPTER := 3
+const LAST_PLAYABLE_CHAPTER := 4
 
 ## Vistas de cada capítulo formam um anel: as setas giram entre elas.
 const VIEWS := {
@@ -29,7 +29,13 @@ const VIEWS := {
 	"costura": {"chapter": 3, "title": "Mesa da máquina", "next": "manequim", "prev": "bastidor"},
 	"manequim": {"chapter": 3, "title": "Manequim", "next": "bastidor", "prev": "costura"},
 	"bastidor": {"chapter": 3, "title": "Manto dos nomes", "next": "costura", "prev": "manequim"},
+	"nave": {"chapter": 4, "title": "Altar", "next": "confessionario", "prev": "coro"},
+	"confessionario": {"chapter": 4, "title": "Confessionário", "next": "coro", "prev": "nave"},
+	"coro": {"chapter": 4, "title": "Campanário", "next": "nave", "prev": "confessionario"},
 }
+
+## Vistas trancadas até a marca: a seta não entra (o campanário só abre com a chave de dentro).
+const VIEW_LOCKS := {"coro": ["campanario_aberto", "A porta do campanário está trancada."]}
 
 ## doc: true = documento, mostrado como papel. back = o que há no verso.
 const ITEMS := {
@@ -87,9 +93,11 @@ const ITEMS := {
 	"mao_pilao": {"name": "Mão de pilão", "short": "Pilão", "desc": "Mão de pilão de bronze, gasta de tanto moer. Cheira a ervas amargas."},
 	"tesoura": {"name": "Tesoura de costureira", "short": "Tesoura", "desc": "Tesoura de ferro, pesada, de cabos pretos. Ainda corta fino."},
 	"carretel_amarelo": {"name": "Carretel amarelo", "short": "Amarelo", "desc": "Um carretel de linha amarela, quase no fim. A mesma linha da carta que me trouxe até aqui."},
+	# Canhoto, e não a passagem inteira: a menina viajou com a passagem; Celeste guardou o
+	# canhoto. A passagem de volta do aparador (Cap. 1) é a da própria Celeste, nunca usada.
 	"passagem": {
-		"name": "Passagem de trem", "short": "Passagem", "doc": true,
-		"desc": "Estrada de Ferro Oeste de Minas.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança.",
+		"name": "Canhoto da passagem", "short": "Canhoto", "doc": true,
+		"desc": "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança.",
 		"back": "No verso, a lápis, na letra de Celeste:\n\"Rua do Catete, 112.\nQue não volte nunca.\"",
 	},
 	"chave_bau": {"name": "Chave do baú", "short": "Baú", "desc": "Chave redonda, de baú de viagem. Estava enrolada em linha amarela no fundo da caixa de carretéis."},
@@ -97,6 +105,25 @@ const ITEMS := {
 		"name": "Vestidinho de viagem", "short": "Vestido", "doc": true,
 		"desc": "Um vestido de viagem de criança, de lã escura.\nNunca foi usado: a barra está só alinhavada.\nNão deu tempo de terminar.",
 		"back": "Na gola, bordado em linha amarela:\nL. V.",
+	},
+	"folheto": {
+		"name": "Folheto da missa", "short": "Folheto", "doc": true,
+		"desc": "Missa de sétimo dia pela alma do\nCel. Joaquim Monteverde.\nCapela de Santa Bárbara.",
+	},
+	"apagador": {"name": "Apagador de velas", "short": "Apagador", "desc": "Um apagador de velas de latão, de haste comprida e fina. Cabe num buraco de fechadura."},
+	"cabeca": {"name": "Cabeça de madeira", "short": "Cabeça", "desc": "A cabeça de um mineiro de madeira, de chapéu e lamparina. Estava enrolada num pano, dentro do sino grande."},
+	"chave_cruz": {"name": "Chave da cruz", "short": "Chave", "desc": "Chave de ferro com uma cruz no anel. Estava no peito oco do mineiro de madeira."},
+	"boneca": {
+		"name": "Boneca de madeira", "short": "Boneca", "doc": true,
+		"desc": "Uma boneca de madeira, do tamanho de uma mão.\nNo pescoço, uma volta de linha amarela.",
+		"back": "Na base, entalhado:\n\"L., nascida no dia da santa.\nQue viva longe.\"",
+	},
+	"chave_fecho": {"name": "Chave do fecho", "short": "Fecho", "desc": "Chavinha de latão, de fecho de livro. Estava na gaveta do genuflexório."},
+	"grade": {"name": "Grade do confessionário", "short": "Grade", "desc": "A grade de madeira que separa o padre de quem se confessa. Furos irregulares. Numa borda, uma cruz de duas travessas entalhada."},
+	"carta_coronel": {
+		"name": "Carta do coronel", "short": "Carta", "doc": true,
+		"desc": "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na noite de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde",
+		"back": "Embaixo, outra letra:\n\"Não o absolvi. Guardei até a morte dele. A cabeça do mineiro de madeira ficou no sino grande: só a acha quem dobrar por eles. Que alguém de fora veja. — B.\"\n\nO lacre foi rompido uma vez e colado de novo com linha amarela.",
 	},
 }
 
@@ -117,6 +144,12 @@ const ITEM_TARGETS := {
 	"tesoura": ["manequim"],
 	"carretel_amarelo": ["caixa_carreteis"],
 	"chave_bau": ["bau"],
+	"folheto": ["porta_campanario"],
+	"apagador": ["porta_campanario"],
+	"cabeca": ["mineiro"],
+	"chave_cruz": ["portinhola"],
+	"chave_fecho": ["estante"],
+	"grade": ["estante"],
 }
 
 ## Os 31 mineiros da Mina da Aurora (fictícios). O jogo completo esconde todos.
@@ -154,6 +187,10 @@ const NAME_SPOTS := {
 	"nome_maquina": [12, "Gravado na base de ferro da máquina de costura:"],
 	"nome_cadeira": [13, "Bordado por baixo do assento da cadeira de Celeste:"],
 	"nome_pedal": [15, "Riscado na roda de ferro do pedal, gasta de tanto girar:"],
+	"nome_perna": [16, "Na sola de uma perna de cera: \"Por Expedito, que volte inteiro\":"],
+	"nome_corrimao": [17, "Riscado a canivete no corrimão da escada do campanário:"],
+	"nome_proclamas": [18, "Nos proclamas da porta: \"Querem casar-se Severino Matos e Ana do Carmo\":"],
+	"nome_vela": [20, "No cartãozinho de uma vela aos pés da santa: \"Pela saúde de Lázaro Santana\":"],
 }
 
 ## Três níveis por etapa: um empurrão, uma direção, a solução.
@@ -192,6 +229,19 @@ const HINTS := {
 	"c3_bau": ["Uma chave redonda para uma fechadura redonda.", "O baú fica aos pés do manto.", "Selecione a chave do baú e toque no baú."],
 	"c3_manto": ["Celeste não fala. Ela borda — e a linha amarela é a voz dela.", "No manto, algumas letras dos nomes são amarelas. Leia só essas, na ordem.", "As letras amarelas dizem: SOB A MESA."],
 	"c3_menina": ["\"Sob a mesa.\" Mas qual mesa, e quando?", "Debaixo da mesa de 1924 só há riscos de unha. Em 1899, havia alguém ali.", "Fotografe a mesa da máquina, entre na foto e toque embaixo da toalha."],
+	"c4_porta": ["A chave está na fechadura, do lado errado.", "Algo fino empurra a chave; algo largo, passado por baixo da porta, a recebe.", "Folheto sob a porta, apagador de velas na fechadura, depois toque na porta para puxar o folheto."],
+	"c4_tabela": ["Os sinos desta casa não tocam há 25 anos. Em 1899 havia regras para eles.", "Fotografe o campanário, revele e entre na foto.", "Em 1899, leia a tabela de sinais na parede do campanário."],
+	"c4_cordas": ["Três cordas, três sinos. Qual é qual?", "Olhe a viga de perto e siga cada corda até o seu sino.", "Esquerda: grande. Meio: pequeno. Direita: médio."],
+	"c4_dobre": ["Ninguém dobrou os sinos por eles.", "O grande conta as dezenas, o pequeno as unidades, o médio fecha. Quantos morreram? Está no caderno.", "Grande, grande, grande, pequeno, médio."],
+	"c4_mineiro": ["O mineiro de madeira ao pé do altar está incompleto.", "Em 1899 ele estava inteiro. Compare com as partes soltas ao pé da parede.", "Cabeça do sino, braço erguendo a picareta, perna com a botina remendada."],
+	"c4_exvoto": ["A parede dos milagres mudou em 25 anos.", "Compare a parede de hoje com a da foto de 1899.", "A boneca de madeira não estava lá em 1899. Pegue-a."],
+	"c4_batismo": ["\"Nascida no dia da santa.\" Que dia é esse?", "A tabela de sinais diz a festa de Santa Bárbara. O bilhete do prólogo diz a idade de Lúcia em 1899.", "No Livro de Batismos, abra dezembro de 1891."],
+	"c4_voz": ["Em 1899, o confessionário não estava vazio.", "Fotografe o confessionário, revele e entre na foto.", "Em 1899, toque na cortina do penitente."],
+	"c4_exame": ["A gaveta do genuflexório pede um exame de consciência.", "Você ouviu as culpas dele em 1899. \"O que ele fez, não o que desejou.\"", "Abas V, VII e VIII."],
+	"c4_tombo": ["O Livro de Tombo está fechado por um fecho de latão.", "A chave saiu da gaveta do genuflexório.", "Use a chave do fecho na estante do campanário e leia a página de 15 de agosto de 1899."],
+	"c4_portinhola": ["A portinhola do padre tem uma fechadura em forma de cruz.", "A chave saiu do peito do mineiro de madeira.", "Use a chave da cruz na portinhola e pegue a grade."],
+	"c4_grade": ["\"O que ouvi pela grade, só pela grade se lê.\"", "Ponha a grade sobre a página do Livro de Tombo.", "Gire até a cruz de duas travessas ficar em cima, como a da página."],
+	"c4_cruz": ["Há quatro cruzes nesta capela.", "A grade tem a marca do padre: uma cruz de duas travessas.", "Toque na cruz de duas travessas, no alto do confessionário."],
 	"fim": ["Bem-te-vi! Escute...", "Bem-te-vi! Alguém está vindo.", "Bem-te-vi! Não há mais nada aqui."],
 }
 
@@ -243,6 +293,13 @@ static func hotspots_for(view: String, era: int) -> Array:
 			continue
 		result.append(h)
 	return result
+
+
+## Texto que explica por que a vista está trancada, ou "" se ela está livre.
+static func view_lock(gs, view: String) -> String:
+	if not VIEW_LOCKS.has(view) or gs.has_flag(VIEW_LOCKS[view][0]):
+		return ""
+	return VIEW_LOCKS[view][1]
 
 
 static func can_use_on(item: String, target: String) -> bool:

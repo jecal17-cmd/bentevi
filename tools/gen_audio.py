@@ -340,6 +340,27 @@ def music_menu():
     return normalize(loopable(s, 2.0), 0.5)
 
 
+def _sino(freq, seconds, rate):
+    # Sino da capela: um toque só, com a cauda longa dos sinos de bronze.
+    s = silence(seconds + 0.3)
+    s = place(s, bell(freq, seconds, rate), 0.0)
+    return normalize(s, 0.7)
+
+
+def sfx_sino_grande():
+    return _sino(98, 3.2, 0.9)
+
+
+def sfx_sino_medio():
+    return _sino(147, 2.6, 1.3)
+
+
+def sfx_sino_pequeno():
+    return _sino(262, 1.8, 2.0)
+
+
+CAP4_FX = [("sino_grande", sfx_sino_grande), ("sino_medio", sfx_sino_medio), ("sino_pequeno", sfx_sino_pequeno)]
+
 NEW_FX = [
     ("sino_sinal", sfx_sino_sinal), ("apito_curto", sfx_apito_curto), ("apito_longo", sfx_apito_longo),
     ("balanca", sfx_balanca), ("pilao", sfx_pilao),
@@ -350,6 +371,11 @@ if __name__ == "__main__":
     # "python3 tools/gen_audio.py novos" gera só os sons da 0.5, sem mexer nos anteriores.
     if sys.argv[1:] == ["novos"]:
         for name, fn in NEW_FX:
+            save(name, fn())
+        sys.exit(0)
+    # "python3 tools/gen_audio.py cap4" gera só os sinos da capela (0.7).
+    if sys.argv[1:] == ["cap4"]:
+        for name, fn in CAP4_FX:
             save(name, fn())
         sys.exit(0)
     for name, fn in NEW_FX + [

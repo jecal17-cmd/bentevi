@@ -1,7 +1,7 @@
 extends RefCounted
 ## Regras do Capítulo 3 — O Quarto de Costura.
 ## Cadeia: cesto → tesoura · molde de 1899 (bolso do lado do coração de quem veste) →
-## tesoura no vestido do manequim → carretel amarelo + passagem · dechado de 1899
+## tesoura no vestido do manequim → carretel amarelo + canhoto da passagem · dechado de 1899
 ## (motivo → cor) + tampa da caixa → carretéis na ordem → chave do baú → vestidinho.
 ## Em paralelo: letras em amarelo no manto = SOB A MESA → a menina, em 1899.
 ## Desenho completo em docs/cap3-quarto-de-costura.md.
@@ -161,6 +161,10 @@ static func _sob_mesa(gs, past: bool) -> Dictionary:
 	if not gs.has_flag("leu_manto"):
 		gs.say("A toalha de crochê vai até o chão. Por um instante, acho que ela se mexe.")
 		return {}
+	# A menina fecha o capítulo: só aparece depois do baú, para as iniciais "L. V." virem antes.
+	if not gs.has_flag("bau_aberto"):
+		gs.say("A toalha se mexe. Antes de olhar, quero abrir o que Celeste trancou neste quarto.")
+		return {}
 	if not gs.has_flag("viu_menina"):
 		gs.set_flag("viu_menina")
 		gs.add_note("Debaixo da mesa, em 1899: uma menina de uns sete anos, com as duas mãos sobre a boca. Ela tem os meus olhos.")
@@ -204,7 +208,7 @@ static func choose(gs, option: String) -> Dictionary:
 	gs.set_flag("bolso_aberto")
 	gs.selected_item = ""
 	gs.remove_item("tesoura")
-	gs.add_note("O bolso secreto do vestido de luto, do lado do coração de Celeste: um carretel de linha amarela e uma passagem de trem de 1899.")
+	gs.add_note("O bolso secreto do vestido de luto, do lado do coração de Celeste: um carretel de linha amarela e o canhoto de uma passagem de trem de 1899.")
 	gs.play("pickup")
 	gs.say("A costura cede. Do lado do coração, um bolso secreto: um carretel de linha amarela e um papel dobrado muitas vezes.")
 	gs.add_item("carretel_amarelo")
@@ -326,3 +330,13 @@ static func stage(gs) -> String:
 
 static func complete(gs) -> bool:
 	return gs.has_flag("bau_aberto") and gs.has_flag("viu_menina")
+
+
+## Estado de quem terminou o Capítulo 3 (usado ao começar o Capítulo 4 pelo menu).
+static func apply_completed(gs) -> void:
+	for flag in ["tesoura_pega", "viu_tampa", "viu_molde", "bolso_aberto", "viu_dechado", "carreteis_ok", "bau_aberto",
+			"leu_manto", "viu_menina", "passado_resiste_menina"]:
+		gs.set_flag(flag)
+	for item in ["tesoura", "carretel_amarelo", "passagem", "chave_bau", "vestido_menina"]:
+		gs.remove_item(item)
+	gs.add_note("Em 1899, Celeste me escondeu debaixo da mesa e me mandou para o Rio no trem das 5h10. A menina era eu.")

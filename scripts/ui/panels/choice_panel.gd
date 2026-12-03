@@ -17,14 +17,17 @@ var options: Array = []
 ## coordenadas da arte 1920x1080), toca-se direto na imagem; sem arquivo, fica a grade.
 var art_name := ""
 var cells: Array = []
+var columns := COLUMNS
 
 
-func setup(new_title: String, new_caption: String, new_options: Array, new_art: String = "", new_cells: Array = []) -> void:
+func setup(new_title: String, new_caption: String, new_options: Array, new_art: String = "", new_cells: Array = [], new_columns: int = 0) -> void:
 	title_text = new_title
 	caption = new_caption
 	options = new_options
 	art_name = new_art
 	cells = new_cells
+	if new_columns > 0:
+		columns = new_columns
 
 
 func _ready() -> void:
@@ -51,13 +54,19 @@ func _ready() -> void:
 	if caption != "":
 		v.add_child(ThemeFactory.label(caption, 0, ThemeFactory.INK_QUIET))
 	var grid := GridContainer.new()
-	grid.columns = COLUMNS
+	grid.columns = columns
+	# Rótulos longos (ex.: "Perna com a botina remendada") em letra menor, para a grade
+	# caber na tela em qualquer idioma; números e palavras curtas seguem grandes.
+	var longest := 0
+	for option in options:
+		longest = maxi(longest, tr(str(option)).length())
+	var font_size := 52 if longest <= 12 else 36
 	grid.add_theme_constant_override("h_separation", 18)
 	grid.add_theme_constant_override("v_separation", 18)
 	v.add_child(grid)
 	for option in options:
 		var b := ThemeFactory.button(str(option), Vector2(250, 130))
-		b.add_theme_font_size_override("font_size", 52)
+		b.add_theme_font_size_override("font_size", font_size)
 		b.pressed.connect(chosen.emit.bind(str(option)))
 		grid.add_child(b)
 	_add_back(v)

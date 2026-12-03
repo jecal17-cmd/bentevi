@@ -337,6 +337,10 @@ func handle_result(result: Dictionary) -> void:
 			modals.open_mortar()
 		"spools":
 			modals.open_spools()
+		"tabs":
+			modals.open_tabs(result)
+		"grade":
+			modals.open_grade(result)
 		"hint":
 			ask_hint()
 	check_chapter_end()

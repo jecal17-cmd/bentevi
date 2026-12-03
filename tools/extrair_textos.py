@@ -32,6 +32,8 @@ IGNORAR = {
     "Joaquim", "Ester", "Augusto", "Celeste", "L.", "A. M.", "37 gr.", "† 14 · VIII · 1899",
     "Lírio-Cravo-Rosa", "SOBAMESA", "linha ", "— C.", "Lactuca", "Passiflora", "Erythrina", "Melissa", "Tilia", "Humulus", "Eschscholzia",
     "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII",
+    # Capítulo 4: números romanos das abas do genuflexório, código das cordas e a assinatura do bilhete.
+    "II", "III", "IV", "VI", "VII", "VIII", "IX", "X", "Grande-Pequeno-Médio", "— J. M.",
 }
 IGNORAR |= set("ABCDEFGHIJLMNOPRSTUV")
 STRING = re.compile(r'"((?:[^"\\\n]|\\.)*)"')

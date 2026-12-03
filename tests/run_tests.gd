@@ -7,6 +7,8 @@ const Logic := preload("res://scripts/game/logic.gd")
 const Content := preload("res://scripts/game/content.gd")
 const Hotspots := preload("res://scripts/game/hotspots.gd")
 const Cap3 := preload("res://scripts/game/logic_cap3.gd")
+const Cap4 := preload("res://scripts/game/logic_cap4.gd")
+const Cardan := preload("res://scripts/game/cardan.gd")
 const Art := preload("res://scripts/ui/art.gd")
 const I18n := preload("res://scripts/game/i18n.gd")
 
@@ -26,6 +28,9 @@ func _init() -> void:
 	test_chapter2_walkthrough()
 	test_chapter3_walkthrough()
 	test_chapter3_rules()
+	test_chapter4_walkthrough()
+	test_chapter4_rules()
+	test_review_adjustments()
 	test_save_roundtrip()
 	test_content()
 	test_languages()
@@ -374,6 +379,160 @@ func test_chapter3_rules() -> void:
 	check(Cap3.POCKETS.has(Cap3.SECRET_POCKET) and Cap3.POCKET_CELLS.size() == Cap3.POCKETS.size(), "seis costuras, cada uma com a sua área")
 
 
+func test_chapter4_walkthrough() -> void:
+	var gs = fresh()
+	Logic.start_chapter(gs, 4)
+	check(gs.chapter == 4 and gs.view == "nave" and gs.plates == 3, "capítulo 4 começa no altar com 3 chapas")
+	check(gs.inventory == ["camera"], "só a câmera segue para a capela")
+	check(gs.has_flag("viu_menina") and gs.has_flag("cha_pronto"), "começar pelo menu conta os capítulos anteriores")
+	check(Logic.stage(gs) == "c4_porta", "primeira etapa: porta do campanário")
+
+	# Porta do campanário: vista travada até a chave sair por baixo da porta.
+	Logic.go_view(gs, "prev")
+	check(gs.view == "nave", "campanário trancado: a seta não entra")
+	Logic.interact(gs, "bancos")
+	Logic.interact(gs, "castical_nave")
+	check(gs.has_item("folheto") and gs.has_item("apagador"), "folheto e apagador no altar")
+	Logic.select_item(gs, "apagador")
+	Logic.interact(gs, "porta_campanario")
+	check(gs.has_item("apagador") and not gs.has_flag("chave_no_papel"), "sem o papel embaixo, Lúcia não empurra a chave")
+	Logic.select_item(gs, "folheto")
+	Logic.interact(gs, "porta_campanario")
+	Logic.select_item(gs, "apagador")
+	Logic.interact(gs, "porta_campanario")
+	check(gs.has_flag("chave_no_papel"), "a chave cai no folheto")
+	Logic.interact(gs, "porta_campanario")
+	check(gs.has_flag("campanario_aberto") and Logic.stage(gs) == "c4_tabela", "puxar o folheto abre o campanário")
+	Logic.go_view(gs, "prev")
+	check(gs.view == "coro", "a seta agora entra no campanário")
+
+	# Ramo A: tabela, cordas, dobre, mineiro.
+	Logic.interact(gs, "tabela")
+	check(not gs.has_flag("leu_tabela"), "em 1924 a tabela está mofada")
+	check(Logic.take_photo(gs), "fotografa o campanário")
+	Logic.develop(gs, "coro")
+	Logic.enter_photo(gs, "coro")
+	check(Logic.interact(gs, "tabela").get("overlay") == "paper" and gs.has_flag("leu_tabela"), "tabela de sinais de 1899")
+	check(Logic.interact(gs, "cordas").get("open") == "zoom" and gs.has_flag("leu_bilhete_cordas"), "em 1899 as cordas estão amarradas, com o bilhete do coronel")
+	Logic.leave_photo(gs)
+	check(Logic.interact(gs, "viga").get("overlay") == "ropes", "a viga mostra o caminho das cordas")
+	var ropes: Dictionary = Logic.interact(gs, "cordas")
+	check(ropes.get("open") == "lock" and ropes.get("symbols") == Cap4.BELLS, "antes de saber qual é qual, as cordas pedem os sinos")
+	check(not Logic.try_code(gs, "cordas", "Grande-Médio-Pequeno"), "sem seguir as cordas, a ordem óbvia está errada")
+	check(Logic.try_code(gs, "cordas", "Grande-Pequeno-Médio"), "esquerda grande, meio pequeno, direita médio")
+	check(Logic.interact(gs, "cordas").get("open") == "sequence", "com as cordas marcadas, os sinos abrem")
+	check(not Logic.try_sequence(gs, "sinos", ["Grande", "Grande", "Grande", "Médio", "Pequeno"]), "médio antes do pequeno não é o dobre")
+	check(Logic.try_sequence(gs, "sinos", Cap4.DOBRE) and gs.has_item("cabeca"), "dobre pelos 31: a cabeça cai do sino")
+
+	gs.view = "nave"
+	check(Logic.interact(gs, "mineiro").get("open") == "choice", "o mineiro abre os encaixes")
+	check(Logic.choose(gs, "mineiro", "Bota com espora").is_empty() and not gs.has_flag("perna_posta"), "a bota com espora não é dele")
+	Logic.take_photo(gs)
+	Logic.develop(gs, "nave")
+	Logic.enter_photo(gs, "nave")
+	check(Logic.interact(gs, "mineiro").get("overlay") == "paper" and gs.has_flag("viu_mineiro_1899"), "o mineiro inteiro em 1899")
+	check(Logic.interact(gs, "tabua_votiva").get("overlay") == "paper" and gs.has_flag("leu_tabua"), "tábua votiva de Tomás Vaz")
+	check(Logic.interact(gs, "parede_milagres").get("data", {}).get("lines", []).size() == 7, "a parede de 1899 tem sete ex-votos")
+	Logic.leave_photo(gs)
+	Logic.choose(gs, "mineiro", "Braço erguendo a picareta")
+	Logic.choose(gs, "mineiro", "Perna com a botina remendada")
+	check(not gs.has_flag("mineiro_montado"), "sem a cabeça, o mineiro não fica de pé")
+	Logic.select_item(gs, "cabeca")
+	Logic.interact(gs, "mineiro")
+	check(gs.has_flag("mineiro_montado") and gs.has_item("chave_cruz") and not gs.has_item("cabeca"), "mineiro inteiro: chave da cruz")
+
+	# Ramo C: o ex-voto novo e o batismo.
+	var wall: Dictionary = Logic.interact(gs, "parede_milagres")
+	check(wall.get("open") == "choice" and wall.get("options").size() == 8, "a parede de 1924 tem oito ex-votos")
+	check(Logic.choose(gs, "ex_votos", "Casinha de madeira").is_empty(), "a casinha já estava lá")
+	check(not Logic.choose(gs, "ex_votos", "Boneca de madeira").is_empty() and gs.has_item("boneca"), "a boneca não estava lá em 1899")
+	gs.view = "confessionario"
+	var years: Dictionary = Logic.interact(gs, "comoda_paramentos")
+	check(years.get("open") == "choice" and years.get("options").has("1891"), "Livro de Batismos: escolhe o ano")
+	var months: Dictionary = Logic.choose(gs, "batismo_ano", "1892")
+	check(months.get("id") == "batismo_mes_1892", "o ano leva aos meses")
+	check(Logic.choose(gs, "batismo_mes_1892", "Dezembro").is_empty(), "dezembro de 1892: ela teria 6 anos")
+	check(Logic.choose(gs, "batismo_mes_1891", "Novembro").is_empty(), "novembro de 1891 não é o dia da santa")
+	check(Logic.choose(gs, "batismo_mes_1891", "Dezembro").get("overlay") == "paper" and gs.has_flag("batismo_lido"), "dezembro de 1891: o batismo de Lúcia")
+
+	# Ramo B: voz, exame, tombo, portinhola, grade, cruz.
+	Logic.take_photo(gs)
+	check(gs.plates == 0, "três vistas, três chapas")
+	Logic.develop(gs, "confessionario")
+	Logic.enter_photo(gs, "confessionario")
+	var voice: Dictionary = Logic.interact(gs, "cortina")
+	check(voice.has("action") and gs.has_flag("ouviu_voz"), "a voz do coronel em 1899")
+	Logic.zoom_action(gs, "c4_cortina")
+	check(gs.has_flag("passado_resiste_cortina"), "a cortina não se move: o passado resiste")
+	check(Logic.interact(gs, "nome_proclamas").get("index") == 18, "proclamas de Severino Matos")
+	Logic.leave_photo(gs)
+	check(Logic.interact(gs, "genuflexorio").get("open") == "tabs", "genuflexório abre as abas")
+	check(not Logic.try_tabs(gs, "exame", ["V", "X", "VIII"]), "cobiçar é desejo, não feito")
+	check(Logic.try_tabs(gs, "exame", ["VIII", "V", "VII"]) and gs.has_item("chave_fecho"), "V, VII e VIII em qualquer ordem")
+	gs.view = "coro"
+	Logic.interact(gs, "estante")
+	check(not gs.has_flag("tombo_aberto"), "Livro de Tombo fechado sem a chave")
+	Logic.select_item(gs, "chave_fecho")
+	var page: Dictionary = Logic.interact(gs, "estante")
+	check(page.get("overlay") == "paper" and gs.has_flag("leu_tombo"), "a chave do fecho abre o Livro de Tombo")
+	gs.view = "confessionario"
+	Logic.interact(gs, "portinhola")
+	check(not gs.has_flag("portinhola_aberta"), "portinhola trancada")
+	Logic.select_item(gs, "chave_cruz")
+	Logic.interact(gs, "portinhola")
+	check(gs.has_flag("portinhola_aberta") and gs.has_item("grade"), "a chave da cruz abre a portinhola: a grade")
+	check(Logic.interact(gs, "portinhola").get("index") == 19, "Belmiro Castro por dentro da portinhola")
+	gs.view = "coro"
+	Logic.select_item(gs, "grade")
+	check(Logic.interact(gs, "estante").get("open") == "grade", "grade sobre a página")
+	check(not Logic.try_grade(gs, 1), "com a cruz de lado, só palavras soltas")
+	check(Logic.try_grade(gs, 4) and gs.has_flag("leu_grade"), "cruz para cima: a frase aparece")
+	gs.view = "nave"
+	Logic.interact(gs, "cruz_altar")
+	check(not gs.has_flag("nicho_aberto"), "a cruz do altar não cede")
+	gs.view = "confessionario"
+	check(not Logic.chapter_complete(gs), "sem a carta, o capítulo não termina")
+	Logic.interact(gs, "cruz_lorena")
+	check(gs.has_flag("nicho_aberto") and gs.has_item("carta_coronel"), "a cruz de duas travessas: a carta do coronel")
+	check(Logic.chapter_complete(gs) and Logic.stage(gs) == "fim", "capítulo 4 completo")
+	gs.free()
+
+
+func test_chapter4_rules() -> void:
+	check(Cap4.DOBRE.count("Grande") == 3 and Cap4.DOBRE.count("Pequeno") == 1 and Cap4.DOBRE.back() == "Médio", "dobre: 3 dezenas, 1 unidade, o médio fecha")
+	check(Cap4.BAPTISM_YEAR == 1899 - 8 and Cap4.BAPTISM_MONTH == "Dezembro", "nascida em 4/12, tinha 7 anos em 14/08/1899: dezembro de 1891")
+	check(Cap4.EXAME == ["V", "VII", "VIII"] and Cap4.COMMANDMENTS.size() == 10, "dez mandamentos, três culpas")
+	check(Cap4.EX_VOTOS.has(Cap4.NEW_EX_VOTO) and Cap4.MINER_PARTS.has(Cap4.RIGHT_ARM) and Cap4.MINER_PARTS.has(Cap4.RIGHT_LEG), "respostas estão entre as opções")
+	# A grade, com a cruz para cima, mostra a frase na ordem de leitura; girada, não.
+	var grille = Cardan.new(Cap4.TOMBO_PAGE)
+	check(grille.holes.size() == 8, "oito furos na grade")
+	check(" ".join(grille.visible_words(0)).to_upper().replace(".", "") == Cap4.GRADE_MESSAGE.replace(".", ""), "cruz para cima: A ORDEM FOI DELE ESTÁ ATRÁS DA CRUZ")
+	for k in [1, 2, 3]:
+		check(grille.visible_words(k) != grille.visible_words(0), "girada %d vez(es), a grade mostra outras palavras" % k)
+	var gs = fresh()
+	Logic.start_chapter(gs, 4)
+	check(Logic.next_hint(gs).contains("1/3"), "dicas do capítulo 4")
+	gs.free()
+
+
+## Ajustes aprovados na revisão de 29/11/2026.
+func test_review_adjustments() -> void:
+	var gs = fresh()
+	Logic.start_chapter(gs, 1)
+	Logic.zoom_action(gs, "pegar_medalha")
+	check(Logic.stage(gs) == "c1_espelho", "Cap. 1: depois da coroa, as dicas levam ao espelho")
+	gs.free()
+	gs = fresh()
+	Logic.start_chapter(gs, 3)
+	gs.set_flag("leu_manto")
+	gs.photos["costura"] = "developed"
+	Logic.enter_photo(gs, "costura")
+	Logic.interact(gs, "sob_mesa")
+	check(not gs.has_flag("viu_menina"), "Cap. 3: sem o baú aberto, a menina ainda não aparece")
+	gs.free()
+	check(Content.item_name("passagem") == "Canhoto da passagem", "no bolso de Celeste fica o canhoto")
+
+
 func test_save_roundtrip() -> void:
 	var gs = fresh()
 	gs.save_enabled = true
@@ -393,7 +552,9 @@ func test_content() -> void:
 	var stages := ["mala", "fotografar", "revelar", "bilhete", "chave", "gaveta", "escaninho", "telegrama", "sino", "apito",
 		"c1_coroa", "c1_aparador", "c1_fosforos", "c1_velas", "c1_espelho", "c1_comoda", "c1_corda", "c1_pendulo", "c1_caixao",
 		"c1_porta", "c2_receita", "c2_herbario", "c2_balanca", "c2_escrivaninha", "c2_dose", "c2_cha",
-		"c3_tesoura", "c3_molde", "c3_bolso", "c3_dechado", "c3_carreteis", "c3_bau", "c3_manto", "c3_menina", "fim"]
+		"c3_tesoura", "c3_molde", "c3_bolso", "c3_dechado", "c3_carreteis", "c3_bau", "c3_manto", "c3_menina",
+		"c4_porta", "c4_tabela", "c4_cordas", "c4_dobre", "c4_mineiro", "c4_exvoto", "c4_batismo", "c4_voz", "c4_exame",
+		"c4_tombo", "c4_portinhola", "c4_grade", "c4_cruz", "fim"]
 	for s in stages:
 		check(Content.HINTS.has(s) and Content.HINTS[s].size() == 3, "3 dicas para " + s)
 	var ids := {}
@@ -433,7 +594,7 @@ func test_languages() -> void:
 	for spot in Content.NAME_SPOTS:
 		texts.append(Content.NAME_SPOTS[spot][1])
 	# Iguais ao português por natureza (nome de planta, nome próprio).
-	var same_ok := ["Mulungu"]
+	var same_ok := ["Mulungu", "Altar"]
 	for l in I18n.LANGUAGES:
 		var code: String = l[0]
 		if code == "pt_BR":
@@ -452,6 +613,14 @@ func test_languages() -> void:
 		var art := Art.load_art("coroa_zoom")
 		check(art != null and art.resource_path.ends_with("coroa_zoom_en.jpg"), "%s: coroa com fita em inglês" % code)
 		check(I18n.is_cjk(code) == (I18n.cjk_font(code) != null), "%s: fonte de apoio" % code)
+		# A grade do Cap. 4: as palavras marcadas na tradução da página formam a frase traduzida.
+		var grade = Cardan.new(TranslationServer.translate(Cap4.TOMBO_PAGE))
+		var seen := "".join(grade.visible_words(0))
+		var wanted := TranslationServer.translate(Cap4.GRADE_MESSAGE)
+		for mark in [" ", ".", "。", "、", "，", ",", ";"]:
+			seen = seen.replace(mark, "")
+			wanted = wanted.replace(mark, "")
+		check(seen.to_upper() == wanted.to_upper(), "%s: a grade mostra a frase traduzida" % code)
 	TranslationServer.set_locale("pt_BR")
 	check(Content.item_name("camera") == "Câmera", "português volta ao original")
 	check(Art.load_art("coroa_zoom").resource_path.ends_with("coroa_zoom.jpg"), "coroa em português")

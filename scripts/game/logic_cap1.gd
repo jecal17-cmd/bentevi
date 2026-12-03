@@ -71,7 +71,7 @@ static func interact(gs, id: String) -> Dictionary:
 			return _espelho(gs, past)
 		"aparador":
 			if past:
-				gs.say("Sobre o aparador, uma passagem de volta nunca usada: Rio de Janeiro, 15 de agosto de 1899.")
+				gs.say("Sobre o aparador, uma passagem de volta para o Rio, 15 de agosto de 1899, em nome de C. Monteverde. Celeste nunca a usou.")
 				return {}
 			if gs.has_flag("aparador_aberto"):
 				gs.say("O livro de condolências, com só três assinaturas. A família recebeu poucas visitas.")
@@ -340,8 +340,10 @@ static func _espelho(gs, past: bool) -> Dictionary:
 
 static func stage(gs) -> String:
 	for pair in [
-		["medalha_torre_pega", "c1_coroa"], ["aparador_aberto", "c1_aparador"], ["fosforos_pegos", "c1_fosforos"],
-		["velas_acesas", "c1_velas"], ["viu_reflexo", "c1_espelho"], ["comoda_aberta", "c1_comoda"],
+		# Espelho e cômoda logo depois da coroa: o espelho não precisa de luz, e assim quem
+		# segue as dicas entra em 1899 cedo, em vez de resolver quatro puzzles antes da primeira foto.
+		["medalha_torre_pega", "c1_coroa"], ["viu_reflexo", "c1_espelho"], ["comoda_aberta", "c1_comoda"],
+		["aparador_aberto", "c1_aparador"], ["fosforos_pegos", "c1_fosforos"], ["velas_acesas", "c1_velas"],
 		["chave_corda_pega", "c1_corda"], ["pendulo_aberto", "c1_pendulo"], ["caixao_aberto", "c1_caixao"],
 		["porta_aberta", "c1_porta"],
 	]:

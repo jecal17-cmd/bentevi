@@ -10,6 +10,7 @@ extends RefCounted
 ##   {"open": "clock_set"} · {"open": "hint"}
 ##   {"open": "choice", "id", "title", "options", "caption"} · {"open": "sequence", "id", "title", "caption"}
 ##   {"open": "balance"} · {"open": "mortar"} · {"open": "spools"}
+##   {"open": "tabs", "id", "options", "lines"} · {"open": "grade", "page"}
 
 const I18n := preload("res://scripts/game/i18n.gd")
 const Content := preload("res://scripts/game/content.gd")
@@ -18,6 +19,7 @@ const Prologo := preload("res://scripts/game/logic_prologo.gd")
 const Cap1 := preload("res://scripts/game/logic_cap1.gd")
 const Cap2 := preload("res://scripts/game/logic_cap2.gd")
 const Cap3 := preload("res://scripts/game/logic_cap3.gd")
+const Cap4 := preload("res://scripts/game/logic_cap4.gd")
 const Names := preload("res://scripts/game/names.gd")
 
 
@@ -39,7 +41,9 @@ static func interact(gs, id: String) -> Dictionary:
 			return Cap1.interact(gs, id)
 		2:
 			return Cap2.interact(gs, id)
-	return Cap3.interact(gs, id)
+		3:
+			return Cap3.interact(gs, id)
+	return Cap4.interact(gs, id)
 
 
 static func try_code(gs, lock_id: String, code: String) -> bool:
@@ -50,12 +54,17 @@ static func try_code(gs, lock_id: String, code: String) -> bool:
 			return Cap1.try_code(gs, lock_id, code)
 		"armario":
 			return Cap2.try_code(gs, code)
+		"cordas":
+			return Cap4.try_ropes(gs, code)
 	return false
 
 
 static func zoom_action(gs, action_id: String) -> void:
 	if action_id.begins_with("c3_"):
 		Cap3.zoom_action(gs, action_id)
+		return
+	if action_id.begins_with("c4_"):
+		Cap4.zoom_action(gs, action_id)
 		return
 	Cap1.zoom_action(gs, action_id)
 
@@ -66,13 +75,33 @@ static func choose(gs, choice_id: String, option: String) -> Dictionary:
 		return Prologo.choose(gs, option)
 	if choice_id == "bolsos":
 		return Cap3.choose(gs, option)
+	if choice_id == "mineiro":
+		return Cap4.choose_part(gs, option)
+	if choice_id == "ex_votos":
+		return Cap4.choose_ex_voto(gs, option)
+	if choice_id == "batismo_ano":
+		return Cap4.choose_year(gs, option)
+	if choice_id.begins_with("batismo_mes_"):
+		return Cap4.choose_month(gs, choice_id.trim_prefix("batismo_mes_"), option)
 	return {}
 
 
 static func try_sequence(gs, sequence_id: String, sequence: Array) -> bool:
 	if sequence_id == "apito":
 		return Prologo.try_sequence(gs, sequence)
+	if sequence_id == "sinos":
+		return Cap4.try_dobre(gs, sequence)
 	return false
+
+
+static func try_tabs(gs, tabs_id: String, chosen: Array) -> bool:
+	if tabs_id == "exame":
+		return Cap4.try_exame(gs, chosen)
+	return false
+
+
+static func try_grade(gs, quarter_turns: int) -> bool:
+	return Cap4.try_grade(gs, quarter_turns)
 
 
 static func try_balance(gs, weights: Array) -> int:
@@ -157,7 +186,13 @@ static func leave_photo(gs) -> void:
 static func go_view(gs, direction: String) -> void:
 	if gs.is_past():
 		return
-	gs.view = Content.VIEWS[gs.view][direction]
+	var target: String = Content.VIEWS[gs.view][direction]
+	var locked := Content.view_lock(gs, target)
+	if locked != "":
+		gs.play("lock_fail")
+		gs.say(locked)
+		return
+	gs.view = target
 	gs.selected_item = ""
 	gs.play("click")
 	gs.commit()
@@ -175,6 +210,8 @@ static func start_chapter(gs, chapter: int) -> void:
 		Cap1.apply_completed(gs)
 	if chapter >= 3:
 		Cap2.apply_completed(gs)
+	if chapter >= 4:
+		Cap3.apply_completed(gs)
 	gs.chapter = chapter
 	gs.view = Content.CHAPTERS[chapter]["start_view"]
 	gs.era = 1924
@@ -189,6 +226,8 @@ static func start_chapter(gs, chapter: int) -> void:
 		Cap2.on_start(gs)
 	elif chapter == 3:
 		Cap3.on_start(gs)
+	elif chapter == 4:
+		Cap4.on_start(gs)
 	gs.commit()
 
 
@@ -200,7 +239,9 @@ static func stage(gs) -> String:
 			return Cap1.stage(gs)
 		2:
 			return Cap2.stage(gs)
-	return Cap3.stage(gs)
+		3:
+			return Cap3.stage(gs)
+	return Cap4.stage(gs)
 
 
 ## Cada pedido na mesma etapa sobe um nível (até a solução).
@@ -227,7 +268,9 @@ static func chapter_complete(gs) -> bool:
 			return Cap1.complete(gs)
 		2:
 			return Cap2.complete(gs)
-	return Cap3.complete(gs)
+		3:
+			return Cap3.complete(gs)
+	return Cap4.complete(gs)
 
 
 static func _chapter_of_view(view: String) -> int:

@@ -1,23 +1,34 @@
 extends PanelContainer
-## Sequência de toques curtos e longos (o apito do chefe da estação).
-## L = longo, C = curto. Cada toque já soa, para o jogador comparar com o sino.
+## Sequência de toques: por padrão, curtos e longos (o apito do chefe da estação,
+## L = longo, C = curto); com "buttons", qualquer conjunto (os três sinos da capela).
+## Cada toque já soa, para o jogador comparar com o que ouviu ou calculou.
 
 signal submitted(sequence: Array)
 signal closed
 
 const ThemeFactory := preload("res://scripts/ui/theme_factory.gd")
 
-const MAX_LENGTH := 6
+const APITO_BUTTONS := [["Curto", "C", "apito_curto"], ["Longo", "L", "apito_longo"]]
 
 var title_text := ""
 var caption := ""
 var sequence: Array = []
+## [rótulo, valor enviado, som] de cada botão.
+var buttons: Array = APITO_BUTTONS
+var submit_text := "Apitar o sinal"
+var max_length := 6
 var _display: Label
 
 
-func setup(new_title: String, new_caption: String) -> void:
+func setup(new_title: String, new_caption: String, new_buttons: Array = [], new_submit: String = "", new_max: int = 0) -> void:
 	title_text = new_title
 	caption = new_caption
+	if not new_buttons.is_empty():
+		buttons = new_buttons
+	if new_submit != "":
+		submit_text = new_submit
+	if new_max > 0:
+		max_length = new_max
 
 
 func _ready() -> void:
@@ -36,12 +47,10 @@ func _ready() -> void:
 	row.alignment = BoxContainer.ALIGNMENT_CENTER
 	row.add_theme_constant_override("separation", 24)
 	v.add_child(row)
-	var short := ThemeFactory.button("Curto", Vector2(300, 130))
-	short.pressed.connect(add.bind("C"))
-	var long := ThemeFactory.button("Longo", Vector2(300, 130))
-	long.pressed.connect(add.bind("L"))
-	row.add_child(short)
-	row.add_child(long)
+	for spec in buttons:
+		var b := ThemeFactory.button(spec[0], Vector2(300, 130))
+		b.pressed.connect(add.bind(spec[1]))
+		row.add_child(b)
 
 	var actions := HBoxContainer.new()
 	actions.alignment = BoxContainer.ALIGNMENT_END
@@ -53,7 +62,7 @@ func _ready() -> void:
 		_update())
 	var back := ThemeFactory.button("Voltar", Vector2(220, 96))
 	back.pressed.connect(closed.emit)
-	var blow := ThemeFactory.button("Apitar o sinal", Vector2(320, 96))
+	var blow := ThemeFactory.button(submit_text, Vector2(320, 96))
 	blow.pressed.connect(func():
 		submitted.emit(sequence.duplicate())
 		sequence.clear()
@@ -65,16 +74,24 @@ func _ready() -> void:
 
 
 func add(kind: String) -> void:
-	if sequence.size() >= MAX_LENGTH:
+	if sequence.size() >= max_length:
 		return
 	sequence.append(kind)
-	GameState.play("apito_longo" if kind == "L" else "apito_curto")
+	for spec in buttons:
+		if spec[1] == kind:
+			GameState.play(spec[2])
 	_update()
 
 
 func _update() -> void:
 	# Traço para longo, ponto para curto: o mesmo desenho para quem joga sem som.
+	# Nos sinos, o nome de cada um, para não depender de ouvir a diferença.
 	var marks: Array[String] = []
 	for k in sequence:
-		marks.append("—" if k == "L" else "•")
-	_display.text = "  ".join(marks) if not marks.is_empty() else "…"
+		if buttons == APITO_BUTTONS:
+			marks.append("—" if k == "L" else "•")
+		else:
+			marks.append(tr(str(k)))
+	_display.text = ("  " if buttons == APITO_BUTTONS else " · ").join(marks) if not marks.is_empty() else "…"
+	if buttons != APITO_BUTTONS:
+		_display.add_theme_font_size_override("font_size", 44)

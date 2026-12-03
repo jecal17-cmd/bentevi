@@ -110,6 +110,8 @@ func _draw_canvas(has_art: bool) -> void:
 			_draw_paper(size, has_art)
 		"mantle":
 			_draw_mantle(size, has_art)
+		"ropes":
+			_draw_ropes(size, has_art)
 		"wall":
 			if has_art:
 				_draw_wall_clocks()
@@ -241,6 +243,45 @@ func _draw_mantle(size: Vector2, has_art: bool) -> void:
 		_canvas.draw_rect(Rect2(Vector2.ZERO, size), Color("d8ccb2"))
 		_canvas.draw_rect(area.grow(10), Color(0.35, 0.25, 0.15, 0.7), false, 4.0)
 	MantleNames.draw(_canvas, area, data.get("names", []), data.get("marks", []), true)
+
+
+## Viga do campanário: as três cordas sobem e se cruzam até os sinos. As cordas são
+## sempre desenhadas em código (a arte traz só a viga e os sinos), para o caminho de
+## cada uma ser exato. Ponta da esquerda → grande, do meio → pequeno, da direita → médio.
+const ROPE_BELLS := [[0.27, 0.55], [0.5, 0.75], [0.73, 0.38]]
+const ROPE_ENDS := [[0.27, 0.5], [0.5, 0.73], [0.73, 0.27]]
+
+
+func _draw_ropes(size: Vector2, has_art: bool) -> void:
+	var beam_y := size.y * 0.42
+	if not has_art:
+		_canvas.draw_rect(Rect2(Vector2.ZERO, size), Color("2e241b"))
+		_canvas.draw_rect(Rect2(0, beam_y - 22, size.x, 44), Color("5a4430"))
+		# Sinos: x e raio (tamanho) — o grande no meio, o médio à esquerda, o pequeno à direita.
+		for b in ROPE_BELLS:
+			var c := Vector2(size.x * b[0], size.y * 0.16)
+			var r: float = size.y * 0.16 * b[1]
+			_canvas.draw_colored_polygon(PackedVector2Array([c + Vector2(-r * 0.55, -r * 0.7), c + Vector2(r * 0.55, -r * 0.7),
+				c + Vector2(r, r * 0.6), c + Vector2(-r, r * 0.6)]), Color("8c7350"))
+			_canvas.draw_circle(c + Vector2(0, r * 0.75), r * 0.14, Color("6b5236"))
+	var rope := Color(0.86, 0.78, 0.6)
+	for pair in ROPE_ENDS:
+		var start := Vector2(size.x * pair[0], size.y * 0.97)
+		var end := Vector2(size.x * pair[1], size.y * 0.24)
+		var c1 := Vector2(start.x, beam_y + size.y * 0.25)
+		var c2 := Vector2(end.x, beam_y - size.y * 0.05)
+		var points := PackedVector2Array()
+		for i in 41:
+			var t := i / 40.0
+			var u := 1.0 - t
+			points.append(start * u * u * u + c1 * 3.0 * u * u * t + c2 * 3.0 * u * t * t + end * t * t * t)
+		_canvas.draw_polyline(points, Color(0.1, 0.07, 0.04), 13.0)
+		_canvas.draw_polyline(points, rope, 8.0)
+	var font := ThemeFactory.FONT_SEMIBOLD
+	var labels := [tr("Esquerda"), tr("Meio"), tr("Direita")]
+	for i in 3:
+		_canvas.draw_string(font, Vector2(size.x * ROPE_ENDS[i][0] - 140, size.y * 0.97 - 12), labels[i],
+			HORIZONTAL_ALIGNMENT_CENTER, 280, 30, ThemeFactory.INK)
 
 
 func _draw_on_art(lines: Array, rects: Array, max_size: int) -> void:

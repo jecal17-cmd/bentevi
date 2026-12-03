@@ -1,12 +1,20 @@
 # BENTEVI — O pássaro viu tudo
 
-Protótipo jogável do **prólogo** e dos **Capítulos 1, 2 e 3** de BENTEVI, um jogo de quebra-cabeças e suspense em estilo *escape room*, da Bentevi Apps.
+Protótipo jogável do **prólogo** e dos **Capítulos 1 a 4** de BENTEVI, um jogo de quebra-cabeças e suspense em estilo *escape room*, da Bentevi Apps.
 
 > Minas Gerais, 1924. Lúcia Vaz, perita de seguros, chega a uma estação vazia. Toda foto que ela revela mostra o lugar como era em 14 de agosto de 1899 — e ela pode entrar nelas.
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.6.1)
+## O que tem nesta versão (0.7.0)
+
+- **Capítulo 4 — A Capela** jogável, com arte provisória: 13 etapas e 9 puzzles de dedução, de 9 tipos diferentes. Porta do campanário (folheto + apagador), cordas cruzadas, dobre pelos 31, mineiro de madeira de Tomás Vaz, o ex-voto que não estava lá em 1899, Livro de Batismos (Celeste é a madrinha), exame de consciência, grade do confessionário sobre o Livro de Tombo e a cruz de duas travessas que guarda a carta do coronel.
+- Mais 5 nomes de mineiros (21 de 31). Sinos sintetizados (`tools/gen_audio.py cap4`). Textos nos 6 idiomas; a grade funciona em todos, porque cada tradução marca as próprias palavras.
+- Ajustes da revisão de 29/11: no Cap. 1, as dicas levam ao espelho logo depois da coroa; no Cap. 3, a menina só aparece depois do baú; a passagem do aparador é a volta de Celeste e no bolso dela fica o canhoto.
+- Desenho em `docs/cap4-capela.md`; prompts de arte 94 a 117 em `docs/prompts-arte-v0.7.0.md`; análise em `docs/analise-v0.7.0.md`.
+
+## Versão 0.6.1
+
 
 - Arte do Nano Banana em todo o Capítulo 3: 6 cenas, 4 variantes, 7 zooms e 5 ícones (folha 5), com as áreas de toque remedidas.
 - Correções nas imagens recebidas em `tools/corrigir_cap3.py` (inicial "L" no lencinho; carretéis de 1899 em sépia).

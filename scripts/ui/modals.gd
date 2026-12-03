@@ -1,6 +1,7 @@
 extends RefCounted
 ## Painéis que abrem por cima da cena: item, nome, cadeado, zoom, relógio, álbum,
-## câmara escura, caderno, escolha, apito, balança, almofariz e carretéis.
+## câmara escura, caderno, escolha, apito/sinos, balança, almofariz, carretéis,
+## abas (exame de consciência) e a grade do confessionário.
 ## Separado de main.gd para cada arquivo ter uma responsabilidade.
 
 const I18n := preload("res://scripts/game/i18n.gd")
@@ -19,6 +20,8 @@ const SequencePanel := preload("res://scripts/ui/panels/sequence_panel.gd")
 const BalancePanel := preload("res://scripts/ui/panels/balance_panel.gd")
 const MortarPanel := preload("res://scripts/ui/panels/mortar_panel.gd")
 const SpoolPanel := preload("res://scripts/ui/panels/spool_panel.gd")
+const TabsPanel := preload("res://scripts/ui/panels/tabs_panel.gd")
+const GradePanel := preload("res://scripts/ui/panels/grade_panel.gd")
 
 var main
 
@@ -116,7 +119,7 @@ func open_clock_set() -> void:
 
 func open_choice(params: Dictionary) -> void:
 	var panel := ChoicePanel.new()
-	panel.setup(params["title"], params.get("caption", ""), params["options"], params.get("art", ""), params.get("cells", []))
+	panel.setup(params["title"], params.get("caption", ""), params["options"], params.get("art", ""), params.get("cells", []), params.get("columns", 0))
 	panel.closed.connect(main.close_modal)
 	panel.chosen.connect(func(option):
 		var result: Dictionary = Logic.choose(GameState, params["id"], option)
@@ -130,7 +133,7 @@ func open_choice(params: Dictionary) -> void:
 
 func open_sequence(params: Dictionary) -> void:
 	var panel := SequencePanel.new()
-	panel.setup(params["title"], params.get("caption", ""))
+	panel.setup(params["title"], params.get("caption", ""), params.get("buttons", []), params.get("submit", ""), params.get("max", 0))
 	panel.closed.connect(main.close_modal)
 	panel.submitted.connect(func(sequence):
 		if Logic.try_sequence(GameState, params["id"], sequence):
@@ -176,6 +179,27 @@ func open_spools() -> void:
 		if Logic.try_spools(GameState, order) and main.modal_kind == "spools":
 			main.close_modal())
 	main.open_modal(panel, "spools")
+
+
+func open_tabs(params: Dictionary) -> void:
+	var panel := TabsPanel.new()
+	panel.setup(params["title"], params.get("caption", ""), params["options"], params.get("lines", []))
+	panel.closed.connect(main.close_modal)
+	panel.submitted.connect(func(chosen):
+		if Logic.try_tabs(GameState, params["id"], chosen) and main.modal_kind == "tabs":
+			main.close_modal())
+	main.open_modal(panel, "tabs")
+
+
+func open_grade(params: Dictionary) -> void:
+	var panel := GradePanel.new()
+	panel.setup(params["page"])
+	panel.closed.connect(main.close_modal)
+	panel.submitted.connect(func(turns):
+		if Logic.try_grade(GameState, turns) and main.modal_kind == "grade":
+			main.close_modal()
+			main.check_chapter_end())
+	main.open_modal(panel, "grade")
 
 
 # --- Fotos e caderno ------------------------------------------------------

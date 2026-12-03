@@ -195,7 +195,7 @@ func show_chapter_end() -> void:
 			"No corredor, alguém pedala uma máquina de costura no escuro.",
 		], "Fim do Capítulo 2", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
 			[["Menu", "title"], ["Seguir para o quarto de costura", "next"]], "fim_botica")
-	else:
+	elif GameState.chapter == 3:
 		Settings.unlock(4)
 		panel.setup([
 			"Debaixo da mesa, a menina aperta as duas mãos contra a boca. Em cima, a máquina começa a correr — alto, mais alto, para cobrir o choro.",
@@ -204,8 +204,19 @@ func show_chapter_end() -> void:
 			"De madrugada, uma mão me tira debaixo da mesa e me põe num trem. Na plataforma, um bem-te-vi canta.",
 			"O vestidinho do baú é do meu tamanho de então. Na gola, em linha amarela: L. V.",
 			"A menina sou eu.",
-		], "Fim do Capítulo 3", tr("Capítulo 4 — A Capela: em breve. Nomes dos mineiros encontrados: %d de 31.") % names,
-			[["Menu", "title"], ["Jogar o capítulo de novo", "replay"]], "fim_costura")
+		], "Fim do Capítulo 3", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
+			[["Menu", "title"], ["Seguir para a capela", "next"]], "fim_costura")
+	else:
+		Settings.unlock(5)
+		panel.setup([
+			"A cruz de duas travessas range e gira. A carta pesa mais do que o papel.",
+			"\"Bento, abrir só depois da minha morte.\" A dinamite foi ordem dele. Ele sabia que os homens estavam lá dentro.",
+			"No pé da página, a letra do padre: \"Que alguém de fora veja.\"",
+			"Eu sou de fora. E sou daqui: afilhada dos dois que guardaram o segredo.",
+			"Do nicho vem um vento frio, com cheiro de terra molhada. A mina passa por baixo desta casa.",
+			"Lá no alto, o sino grande ainda vibra pelos 31.",
+		], "Fim do Capítulo 4", tr("Capítulo 5 — A Mina da Aurora: em breve. Nomes dos mineiros encontrados: %d de 31.") % names,
+			[["Menu", "title"], ["Jogar o capítulo de novo", "replay"]], "fim_capela")
 	panel.chosen.connect(_on_chapter_end_choice)
 	main.open_modal(panel, "chapter_end")
 	Audio.bed("music_menu")
