@@ -24,20 +24,25 @@ OUT = ART / "remendos"
 POS = ROOT / "scripts/ui/remendos_pos.gd"
 
 # nome do remendo: (cena base, área onde a mudança pode estar: x, y, largura, altura)
+# nome do remendo: (cena base, áreas onde a mudança pode estar: lista de x, y, largura, altura).
+# Áreas justas de propósito: a IA às vezes muda mais do que o pedido (0.7.5: a cabeça veio com
+# camisa e botas), e só o que está dentro da área entra no remendo.
 REMENDOS = {
-	"nave_1924_sem_boneca": ("nave_1924", (400, 320, 180, 280)),
-	# Provisório (arte da 0.7.1): sai quando chegarem cabeça, braço, perna e peito aberto (prompts 132–135).
-	"nave_1924_mineiro_montado": ("nave_1924", (1180, 380, 360, 600)),
-	"nave_1924_sem_folheto": ("nave_1924", (100, 760, 700, 320)),
-	"nave_1924_sem_apagador": ("nave_1924", (800, 300, 220, 480)),
-	"nave_1924_campanario_aberto": ("nave_1924", (1680, 40, 240, 1040)),
-	"nave_1924_cabeca": ("nave_1924", (1180, 380, 360, 300)),
-	# Braço e perna: a peça sai da parede (fileira de baixo) e aparece no mineiro.
-	"nave_1924_braco": ("nave_1924", (0, 380, 1920, 560)),
-	"nave_1924_perna": ("nave_1924", (0, 560, 1920, 440)),
-	"nave_1924_peito_aberto": ("nave_1924", (1180, 500, 360, 260)),
-	"coro_1924_cabeca_caida": ("coro_1924", (560, 740, 900, 240)),
-	"coro_1924_tombo_aberto": ("coro_1924", (1300, 450, 620, 470)),
+	"nave_1924_sem_boneca": ("nave_1924", [(445, 335, 95, 225)]),
+	"nave_1924_sem_folheto": ("nave_1924", [(100, 760, 700, 320)]),
+	# O apagador sem as velas: a edição acendeu as velas do castiçal ao lado.
+	"nave_1924_sem_apagador": ("nave_1924", [(850, 280, 110, 400)]),
+	"nave_1924_campanario_aberto": ("nave_1924", [(1680, 40, 240, 1040)]),
+	"nave_1924_cabeca": ("nave_1924", [(1260, 480, 160, 150)]),
+	# Braço: sai da parede (fileira de baixo, à esquerda) e aparece erguido no mineiro.
+	"nave_1924_braco": ("nave_1924", [(40, 460, 330, 320), (1365, 460, 170, 230)]),
+	# Perna: só a da direita do mineiro (a edição calçou as duas e tirou a bota errada da parede).
+	"nave_1924_perna": ("nave_1924", [(1322, 700, 100, 270)]),
+	"nave_1924_peito_aberto": ("nave_1924", [(1190, 640, 150, 190)]),
+	# Prompt 142: a perna da botina remendada no prego vazio da parede (aparece até ser encaixada).
+	"nave_1924_perna_na_parede": ("nave_1924", [(420, 500, 200, 300)]),
+	"coro_1924_cabeca_caida": ("coro_1924", [(560, 740, 900, 240)]),
+	"coro_1924_tombo_aberto": ("coro_1924", [(1300, 450, 620, 470)]),
 }
 
 LIMIAR = 28      # diferença mínima (0-255) para contar como mudança; abaixo é ruído do JPEG
@@ -46,7 +51,7 @@ MARGEM = 10      # px a mais em volta da mudança
 SUAVE = 4        # desfoque da borda
 
 
-def gerar(nome: str, base: str, area) -> str | None:
+def gerar(nome: str, base: str, areas) -> str | None:
 	src = SRC / (nome + ".jpg")
 	if not src.exists():
 		return None
@@ -56,9 +61,9 @@ def gerar(nome: str, base: str, area) -> str | None:
 		b_img = b_img.resize((a.shape[1], a.shape[0]), Image.LANCZOS)
 	b = np.asarray(b_img).astype(int)
 	diff = np.abs(a - b).max(axis=2) > LIMIAR
-	x, y, w, h = area
 	limite = np.zeros_like(diff)
-	limite[y:y + h, x:x + w] = True
+	for x, y, w, h in areas:
+		limite[y:y + h, x:x + w] = True
 	diff &= limite
 	diff = ndimage.binary_opening(diff, iterations=1)
 	lab, n = ndimage.label(ndimage.binary_dilation(diff, iterations=3))
@@ -67,7 +72,7 @@ def gerar(nome: str, base: str, area) -> str | None:
 	if not keep.any():
 		print(f"{nome}: nenhuma mudança encontrada")
 		return None
-	mask = ndimage.binary_fill_holes(ndimage.binary_dilation(keep, iterations=MARGEM))
+	mask = ndimage.binary_fill_holes(ndimage.binary_dilation(keep, iterations=MARGEM)) & ndimage.binary_dilation(limite, iterations=MARGEM)
 	ys, xs = np.where(mask)
 	x0, y0, x1, y1 = xs.min(), ys.min(), xs.max() + 1, ys.max() + 1
 	alpha = Image.fromarray((mask[y0:y1, x0:x1] * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(SUAVE))

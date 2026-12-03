@@ -1,5 +1,30 @@
 # BENTEVI — prompts de coerência das cenas (0.7.5)
 
+## Situação (03/12/2026, 19h)
+
+Recebidas e no jogo: 129 a 141. Ajustes feitos ao aplicar:
+- **129** (nova base): o mineiro veio com as duas pernas, e a parede veio sem a perna da botina remendada. Na base, o mineiro voltou a ser o de antes (sem a perna). A perna na parede ficou para o **142**.
+- **131**: a tampa do apagador ficou na parede, parecendo um sino. Foi apagada em código. As velas acesas por engano ficaram de fora do remendo.
+- **133 e 134**: a IA vestiu o mineiro inteiro (camisa e botas). Do 133 entrou só a cabeça; do 134, só o braço e a saída dele da parede.
+- **135**: a IA tirou da parede a bota com espora, não a perna remendada. Do 135 entrou só a perna no mineiro.
+- **141**: a pauta do zoom novo inclina −5° à esquerda e −6,5° à direita, e o texto acompanha.
+
+Falta só o **142**, abaixo.
+
+### 142. `nave_1924_perna_na_parede` — a perna da botina remendada no prego vazio · Remendo · EDITAR `base142_nave_1924.jpg` · 1920×1080, 16:9
+
+Motivo: o encaixe pede "perna com a botina remendada", mas a parede não tem essa peça. No jogo, ela aparece pendurada até ser encaixada no mineiro.
+
+Anexe: `base142_nave_1924.jpg` (a editar) e `ref133_mineiro_inteiro_1899.jpg` (referência).
+
+```
+Edit the first attached image (a small chapel at night in 1924). Keep everything exactly the same, pixel for pixel. Change only one thing: on the left wall, in the lowest row of loose votive pieces, there is an empty nail with a small cobweb between the wax leg with a bare foot and the tall riding boot. Hang on that empty nail one carved wooden leg wearing a worn work boot patched with an X of stitches, the same pale, old, dusty wood as the miner statue in the second attached image, the same size as the other pieces in the row. Do not touch the miner statue or anything else. Hand-drawn 2D illustration, sepia ink lines with soft watercolor wash, muted brown, cream and charcoal palette, cold moonlight. No people, no text, no letters, no numbers. Full-bleed, no paper margin, no white border, no frame. 16:9, 1920x1080.
+```
+
+Ao entrar: salvo em `assets_src/remendos/nave_1924_perna_na_parede.jpg` e rodo `tools/gerar_remendos.py`. O jogo já está pronto para ele (`"unless": "perna_posta"` em `ART_PATCHES`).
+
+---
+
 Revisão de coerência visual de todas as cenas (prólogo ao Cap. 4), feita sobre a arte e as capturas da 0.7.4. Do prólogo ao Cap. 3, cada item pego some da arte e cada gaveta ou porta aberta aparece aberta. **Os problemas estão no Capítulo 4.**
 
 ## O que muda na forma de montar a cena: remendos

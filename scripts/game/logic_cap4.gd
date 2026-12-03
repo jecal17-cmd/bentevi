@@ -66,8 +66,8 @@ const MINEIRO_RECT := Rect2(1080, 300, 760, 480)
 ## O livro está visto de lado: o texto gira junto com as linhas pautadas de cada página.
 const TOMBO_RECTS := [Rect2(400, 275, 430, 375), Rect2(1045, 215, 400, 320)]
 const BATISMO_RECTS := [Rect2(350, 320, 580, 520), Rect2(1030, 330, 590, 470)]
-## Inclinação da pauta de cada página na arte do batismo (medida nas linhas pautadas, 0.7.5).
-const BATISMO_ANGLES := [-5.5, -3.0]
+## Inclinação da pauta de cada página na arte do batismo (medida nas linhas pautadas da arte 141, 0.7.5).
+const BATISMO_ANGLES := [-5.0, -6.5]
 const EX_VOTO_CELLS := [Rect2(270, 90, 280, 420), Rect2(690, 100, 230, 400), Rect2(1050, 100, 230, 520),
 	Rect2(1420, 130, 260, 340), Rect2(680, 620, 250, 260), Rect2(300, 620, 220, 350), Rect2(1050, 620, 260, 300),
 	Rect2(1430, 620, 240, 350)]

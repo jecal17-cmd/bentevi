@@ -4,6 +4,13 @@ extends RefCounted
 
 const POS := {
 	"nave_1924_sem_boneca": Vector2(435, 341),
-	"nave_1924_mineiro_montado": Vector2(1203, 408),
+	"nave_1924_sem_folheto": Vector2(352, 894),
+	"nave_1924_sem_apagador": Vector2(840, 300),
+	"nave_1924_campanario_aberto": Vector2(1675, 103),
+	"nave_1924_cabeca": Vector2(1250, 496),
+	"nave_1924_braco": Vector2(32, 450),
+	"nave_1924_perna": Vector2(1312, 814),
+	"nave_1924_peito_aberto": Vector2(1181, 630),
 	"coro_1924_cabeca_caida": Vector2(682, 772),
+	"coro_1924_tombo_aberto": Vector2(1290, 488),
 }

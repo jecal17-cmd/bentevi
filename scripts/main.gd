@@ -238,8 +238,13 @@ func _art_name() -> String:
 func _patches() -> Array:
 	var result: Array = []
 	for p in Hotspots.ART_PATCHES:
-		if p["view"] == GameState.view and p["era"] == GameState.era and GameState.has_flag(p["flag"]):
-			result.append(p["patch"])
+		if p["view"] != GameState.view or p["era"] != GameState.era:
+			continue
+		if p.has("flag") and not GameState.has_flag(p["flag"]):
+			continue
+		if p.has("unless") and GameState.has_flag(p["unless"]):
+			continue
+		result.append(p["patch"])
 	return result
 
 

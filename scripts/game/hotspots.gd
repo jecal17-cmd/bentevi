@@ -103,7 +103,7 @@ const HOTSPOTS := {
 	# Capítulo 4: medido sobre a arte da 0.7.1 (as cenas de 1899 e as variantes foram alinhadas à de 1924).
 	"nave": [
 		{"id": "parede_milagres", "label": "Parede dos milagres", "rect": Rect2(60, 90, 540, 600), "shape": "rect"},
-		{"id": "nome_perna", "label": "", "rect": Rect2(250, 600, 180, 112), "shape": "hidden", "only": 1924},
+		{"id": "nome_perna", "label": "", "rect": Rect2(425, 600, 130, 112), "shape": "hidden", "only": 1924},
 		{"id": "bancos", "label": "Bancos", "rect": Rect2(0, 700, 760, 220), "shape": "rect"},
 		{"id": "castical_nave", "label": "Castiçal", "rect": Rect2(740, 270, 185, 640), "shape": "rect"},
 		{"id": "cruz_altar", "label": "Cruz", "rect": Rect2(1150, 85, 135, 175), "shape": "rect"},
@@ -114,8 +114,8 @@ const HOTSPOTS := {
 		# A pia fica quase toda atrás da barra de inventário: o toque pega a borda e a parede acima.
 		{"id": "pia", "label": "Pia", "rect": Rect2(1500, 800, 330, 120), "shape": "rect"},
 		{"id": "porta_campanario", "label": "Porta", "rect": Rect2(1730, 100, 190, 740), "shape": "rect"},
-		# Em 1899 a porta está aberta: a cruz pintada fica virada para dentro, fora da vista.
-		{"id": "cruz_tau", "label": "", "rect": Rect2(1805, 250, 115, 225), "shape": "rect", "only": 1924},
+		# Com a porta aberta (1899, e 1924 depois do campanário) a cruz pintada fica virada para dentro, fora da vista.
+		{"id": "cruz_tau", "label": "", "rect": Rect2(1805, 250, 115, 225), "shape": "rect", "only": 1924, "unless": "campanario_aberto"},
 	],
 	"coro": [
 		{"id": "tabela", "label": "Tabela de sinais", "rect": Rect2(100, 90, 390, 810), "shape": "rect"},
@@ -180,6 +180,7 @@ const ART_VARIANTS := [
 ## Servem para mudanças que acontecem em qualquer ordem na mesma cena: cada uma vem de uma
 ## edição da base com só aquela mudança (tools/gerar_remendos.py), e todas se combinam.
 ## Ordem da lista = ordem de desenho (o de baixo primeiro). Sem a imagem, o remendo é ignorado.
+## flag: aparece com a marca; unless: aparece enquanto a marca NÃO estiver ativa (algo que some).
 const ART_PATCHES := [
 	{"view": "nave", "era": 1924, "flag": "folheto_pego", "patch": "nave_1924_sem_folheto"},
 	{"view": "nave", "era": 1924, "flag": "apagador_pego", "patch": "nave_1924_sem_apagador"},
@@ -189,7 +190,9 @@ const ART_PATCHES := [
 	{"view": "nave", "era": 1924, "flag": "cabeca_posta", "patch": "nave_1924_cabeca"},
 	{"view": "nave", "era": 1924, "flag": "braco_posto", "patch": "nave_1924_braco"},
 	{"view": "nave", "era": 1924, "flag": "perna_posta", "patch": "nave_1924_perna"},
-	{"view": "nave", "era": 1924, "flag": "mineiro_montado", "patch": "nave_1924_mineiro_montado"},
+	{"view": "nave", "era": 1924, "flag": "mineiro_montado", "patch": "nave_1924_peito_aberto"},
+	# A perna da botina remendada pendurada na parede até ser encaixada (a base 129 veio sem ela; prompt 142).
+	{"view": "nave", "era": 1924, "unless": "perna_posta", "patch": "nave_1924_perna_na_parede"},
 	{"view": "coro", "era": 1924, "flag": "dobre_ok", "patch": "coro_1924_cabeca_caida"},
 	{"view": "coro", "era": 1924, "flag": "tombo_aberto", "patch": "coro_1924_tombo_aberto"},
 ]

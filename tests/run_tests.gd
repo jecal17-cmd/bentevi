@@ -582,16 +582,22 @@ func test_content() -> void:
 func test_art_patches() -> void:
 	var PatchPos = load("res://scripts/ui/remendos_pos.gd")
 	for p in Hotspots.ART_PATCHES:
-		check(p.has("flag") and p.has("patch") and Content.VIEWS.has(p["view"]), "remendo %s bem formado" % p["patch"])
+		check((p.has("flag") or p.has("unless")) and p.has("patch") and Content.VIEWS.has(p["view"]), "remendo %s bem formado" % p["patch"])
 		var png := "res://assets/art/remendos/%s.png" % p["patch"]
 		check(ResourceLoader.exists(png) == PatchPos.POS.has(p["patch"]), "remendo %s: imagem e posição andam juntas" % p["patch"])
-	for n in ["nave_1924_sem_boneca", "nave_1924_mineiro_montado", "coro_1924_cabeca_caida"]:
+	for n in ["nave_1924_sem_boneca", "nave_1924_sem_folheto", "nave_1924_sem_apagador", "nave_1924_campanario_aberto",
+			"nave_1924_cabeca", "nave_1924_braco", "nave_1924_perna", "nave_1924_peito_aberto",
+			"coro_1924_cabeca_caida", "coro_1924_tombo_aberto"]:
 		check(PatchPos.POS.has(n), "remendo %s gerado" % n)
 	var gs = fresh()
 	var ids := func(): return Content.hotspots_for("espelho", 1924, gs).map(func(h): return h["id"])
 	check(ids.call().has("bilhete_ester"), "recado tocável com a porta fechada")
 	gs.set_flag("porta_aberta")
 	check(not ids.call().has("bilhete_ester"), "recado some com a porta aberta (a arte não o tem)")
+	var tau := func(): return Content.hotspots_for("nave", 1924, gs).map(func(h): return h["id"]).has("cruz_tau")
+	check(tau.call(), "cruz em T tocável com a porta fechada")
+	gs.set_flag("campanario_aberto")
+	check(not tau.call(), "cruz em T some com a porta do campanário aberta")
 
 
 ## Todo texto de jogo (itens, dicas, vistas, mineiros) tem tradução em cada idioma,
