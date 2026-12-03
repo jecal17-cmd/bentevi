@@ -49,8 +49,8 @@ const HOTSPOTS := {
 		{"id": "retrato", "label": "Retrato", "rect": Rect2(170, 155, 290, 375), "shape": "rect"},
 		{"id": "espelho", "label": "Espelho", "rect": Rect2(620, 40, 475, 550), "shape": "rect"},
 		{"id": "aparador", "label": "Aparador", "rect": Rect2(470, 615, 785, 265), "shape": "rect"},
-		# A arte da porta aberta vem sem o recado: com a porta aberta, ele some (é opcional).
-		{"id": "bilhete_ester", "label": "Recado", "rect": Rect2(780, 600, 140, 70), "shape": "rect", "only": 1924, "unless": "porta_aberta"},
+		# Desde a 0.7.7 a porta aberta é um remendo só da porta: o recado continua na arte até ser pego.
+		{"id": "bilhete_ester", "label": "Recado", "rect": Rect2(780, 600, 140, 70), "shape": "rect", "only": 1924},
 		{"id": "porta", "label": "Porta", "rect": Rect2(1320, 110, 460, 770), "shape": "rect"},
 	],
 	# Capítulo 2: medido sobre a arte da 0.5.1 (as cenas de 1899 têm o mesmo enquadramento).
@@ -147,25 +147,11 @@ const ART_VARIANTS := [
 	{"view": "bilheteria", "era": 1899, "flag": "telegrama_pego", "art": "bilheteria_1899_sem_telegrama"},
 	{"view": "estacao", "era": 1924, "flag": "carruagem_chamada", "art": "estacao_1924_carruagem"},
 	{"view": "estacao", "era": 1899, "flag": "bilhete_pego", "art": "estacao_1899_sem_bilhete"},
-	{"view": "salao", "era": 1924, "flag": "caixao_aberto", "art": "salao_1924_caixao_aberto"},
 	{"view": "salao", "era": 1924, "flag": "velas_acesas", "art": "salao_1924_velas"},
-	# Relógios: as gavetas abrem nesta ordem (cima → meio → pêndulo); cada imagem inclui as anteriores.
-	{"view": "relogios", "era": 1924, "flag": "pendulo_aberto", "art": "relogios_1924_pendulo_aberto"},
-	{"view": "relogios", "era": 1924, "flag": "comoda_aberta", "art": "relogios_1924_comoda_aberta"},
-	{"view": "relogios", "era": 1924, "flag": "fosforos_pegos", "art": "relogios_1924_gaveta_cima"},
 	{"view": "relogios", "era": 1899, "flag": "chave_corda_pega", "art": "relogios_1899_sem_chave"},
-	# A porta só abre depois do aparador (fósforos → luz → foto do espelho → chave de 1899).
-	{"view": "espelho", "era": 1924, "flag": "porta_aberta", "art": "espelho_1924_porta_aberta"},
-	{"view": "espelho", "era": 1924, "flags": ["aparador_aberto", "recado_pego"], "art": "espelho_1924_aparador_sem_recado"},
-	{"view": "espelho", "era": 1924, "flag": "aparador_aberto", "art": "espelho_1924_aparador_aberto"},
-	{"view": "espelho", "era": 1924, "flag": "recado_pego", "art": "espelho_1924_sem_recado"},
 	{"view": "espelho", "era": 1899, "flag": "chave_porta_pega", "art": "espelho_1899_sem_chave"},
 	{"view": "balcao", "era": 1924, "flag": "balanca_ok", "art": "balcao_1924_balanca"},
 	{"view": "herbario", "era": 1924, "flag": "armario_aberto", "art": "herbario_1924_aberto"},
-	# Laboratório: a receita é a primeira coisa pega; o pilão só existe depois da escrivaninha.
-	{"view": "laboratorio", "era": 1924, "flag": "pilao_no_lugar", "art": "laboratorio_1924_pilao"},
-	{"view": "laboratorio", "era": 1924, "flag": "escrivaninha_aberta", "art": "laboratorio_1924_escrivaninha"},
-	{"view": "laboratorio", "era": 1924, "flag": "receita_pega", "art": "laboratorio_1924_sem_receita"},
 	# Mesa da máquina: a caixa só abre depois do bolso, que pede a tesoura; a imagem da caixa aberta já vem sem a tesoura.
 	{"view": "costura", "era": 1924, "flag": "carreteis_ok", "art": "costura_1924_caixa_aberta"},
 	{"view": "costura", "era": 1924, "flag": "tesoura_pega", "art": "costura_1924_sem_tesoura"},
@@ -182,6 +168,18 @@ const ART_VARIANTS := [
 ## Ordem da lista = ordem de desenho (o de baixo primeiro). Sem a imagem, o remendo é ignorado.
 ## flag: aparece com a marca; unless: aparece enquanto a marca NÃO estiver ativa (algo que some).
 const ART_PATCHES := [
+	# Cap. 1 (0.7.7): antes eram imagens inteiras que supunham uma ordem (ex.: a gaveta do
+	# código só depois da de cima), mas o jogador pode abrir em outra ordem.
+	{"view": "salao", "era": 1924, "flag": "caixao_aberto", "patch": "salao_1924_caixao_aberto"},
+	{"view": "relogios", "era": 1924, "flag": "fosforos_pegos", "patch": "relogios_1924_gaveta_cima"},
+	{"view": "relogios", "era": 1924, "flag": "comoda_aberta", "patch": "relogios_1924_comoda_aberta"},
+	{"view": "relogios", "era": 1924, "flag": "pendulo_aberto", "patch": "relogios_1924_pendulo_aberto"},
+	{"view": "espelho", "era": 1924, "flag": "recado_pego", "patch": "espelho_1924_sem_recado"},
+	{"view": "espelho", "era": 1924, "flag": "aparador_aberto", "patch": "espelho_1924_aparador_aberto"},
+	{"view": "espelho", "era": 1924, "flag": "porta_aberta", "patch": "espelho_1924_porta_aberta"},
+	{"view": "laboratorio", "era": 1924, "flag": "receita_pega", "patch": "laboratorio_1924_sem_receita"},
+	{"view": "laboratorio", "era": 1924, "flag": "escrivaninha_aberta", "patch": "laboratorio_1924_escrivaninha"},
+	{"view": "laboratorio", "era": 1924, "flag": "pilao_no_lugar", "patch": "laboratorio_1924_pilao"},
 	{"view": "nave", "era": 1924, "flag": "folheto_pego", "patch": "nave_1924_sem_folheto"},
 	{"view": "nave", "era": 1924, "flag": "apagador_pego", "patch": "nave_1924_sem_apagador"},
 	{"view": "nave", "era": 1924, "flag": "campanario_aberto", "patch": "nave_1924_campanario_aberto"},
@@ -198,10 +196,10 @@ const ART_PATCHES := [
 ]
 
 ## Efeitos desenhados por cima da cena. flag = só com a marca; unless = só sem ela;
-## painted = some quando a cena usa uma dessas variantes de arte (o efeito já vem pintado nela).
+## painted = some quando a cena usa uma dessas variantes de arte ou remendos (o efeito já vem pintado nela).
 const OVERLAYS := [
 	{"view": "salao", "era": 1924, "unless": "velas_acesas", "type": "dark"},
-	{"view": "salao", "era": 1924, "flag": "velas_acesas", "type": "glow", "painted": ["salao_1924_velas", "salao_1924_caixao_aberto"],
+	{"view": "salao", "era": 1924, "flag": "velas_acesas", "type": "glow", "painted": ["salao_1924_velas"],
 		"points": [Vector2(1533, 330), Vector2(1580, 322), Vector2(1633, 288), Vector2(1693, 330), Vector2(1733, 325)]},
 	{"view": "relogios", "era": 1924, "type": "wall_clocks"},
 	{"view": "relogios", "era": 1899, "type": "wall_clocks"},

@@ -580,7 +580,7 @@ func test_content() -> void:
 	check(used.size() == Content.NAME_SPOTS.size(), "cada ponto de nome guarda um mineiro diferente")
 
 
-## Remendos (0.7.5): cada um tem marca, posição gravada e imagem; o recado some com a porta aberta.
+## Remendos (0.7.5): cada um tem marca, posição gravada e imagem.
 func test_art_patches() -> void:
 	var PatchPos = load("res://scripts/ui/remendos_pos.gd")
 	for p in Hotspots.ART_PATCHES:
@@ -595,7 +595,7 @@ func test_art_patches() -> void:
 	var ids := func(): return Content.hotspots_for("espelho", 1924, gs).map(func(h): return h["id"])
 	check(ids.call().has("bilhete_ester"), "recado tocável com a porta fechada")
 	gs.set_flag("porta_aberta")
-	check(not ids.call().has("bilhete_ester"), "recado some com a porta aberta (a arte não o tem)")
+	check(ids.call().has("bilhete_ester"), "recado continua com a porta aberta (o remendo da porta não o apaga)")
 	var tau := func(): return Content.hotspots_for("nave", 1924, gs).map(func(h): return h["id"]).has("cruz_tau")
 	check(tau.call(), "cruz em T tocável com a porta fechada")
 	gs.set_flag("campanario_aberto")

@@ -14,6 +14,10 @@ const Art := preload("res://scripts/ui/art.gd")
 
 const AREA := Vector2(1240, 620)
 const HEADER := 120.0
+const MARGIN := 72.0
+## Distância do centro da plaquinha da cruz até a borda da grade.
+const MARK_OFFSET := 34.0
+const MARK_HEIGHT := 60.0
 const WOOD := Color(0.24, 0.15, 0.08, 1.0)
 const WOOD_EDGE := Color(0.42, 0.28, 0.15, 1.0)
 
@@ -81,8 +85,9 @@ func _draw_page() -> void:
 		_canvas.draw_rect(Rect2(Vector2.ZERO, AREA), Color(0.93, 0.88, 0.77))
 	_canvas.draw_rect(Rect2(Vector2.ZERO, AREA), Color(0.42, 0.3, 0.18), false, 3.0)
 	# A marca do Padre Bento no alto da página: a cruz de duas travessas.
-	_draw_lorena(_canvas, Vector2(AREA.x * 0.5, 44.0), 30.0, Color(0.25, 0.15, 0.08))
-	var area := Rect2(40, HEADER, AREA.x - 80, AREA.y - HEADER - 30)
+	_draw_lorena(_canvas, Vector2(AREA.x * 0.5, 36.0), 24.0, Color(0.25, 0.15, 0.08))
+	# Margem em volta da grade para a plaquinha da cruz caber em qualquer lado, depois de girar.
+	var area := Rect2(MARGIN, HEADER, AREA.x - 2 * MARGIN, AREA.y - HEADER - MARGIN)
 	var n: int = grid.size
 	var cell := area.size / n
 	for i in grid.tokens.size():
@@ -117,12 +122,14 @@ func _draw_page() -> void:
 		_draw_wood(strip, frame)
 	_canvas.draw_rect(frame, WOOD_EDGE, false, 4.0)
 	# A cruz entalhada numa borda da grade gira junto com ela.
-	var marks := [Vector2(area.get_center().x, area.position.y - 22), Vector2(area.end.x + 22, area.get_center().y),
-		Vector2(area.get_center().x, area.end.y + 22), Vector2(area.position.x - 22, area.get_center().y)]
+	var o := MARK_OFFSET
+	var marks := [Vector2(area.get_center().x, area.position.y - o), Vector2(area.end.x + o, area.get_center().y),
+		Vector2(area.get_center().x, area.end.y + o), Vector2(area.position.x - o, area.get_center().y)]
 	if _cross_tex != null:
-		var s := 64.0
+		# A plaquinha é mais alta que larga; a base dela encosta na moldura e gira junto.
+		var ts := _cross_tex.get_size() * (MARK_HEIGHT / _cross_tex.get_size().y)
 		_canvas.draw_set_transform(marks[quarter_turns], quarter_turns * PI * 0.5, Vector2.ONE)
-		_canvas.draw_texture_rect(_cross_tex, Rect2(Vector2(-s, -s) * 0.5, Vector2(s, s)), false)
+		_canvas.draw_texture_rect(_cross_tex, Rect2(-ts * 0.5, ts), false)
 		_canvas.draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 		return
 	_canvas.draw_circle(marks[quarter_turns], 22, WOOD)

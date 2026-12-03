@@ -2,22 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://wa8a45bp0vn2"
-path="res://.godot/imported/laboratorio_1924_escrivaninha.jpg-0f2ff4969166e211badbee126ca4fbf2.ctex"
+uid="uid://u1k5ylylnoac"
+path="res://.godot/imported/espelho_1924_sem_recado.png-fa43bd44df51bb9f943ba1054331275e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/laboratorio_1924_escrivaninha.jpg"
-dest_files=["res://.godot/imported/laboratorio_1924_escrivaninha.jpg-0f2ff4969166e211badbee126ca4fbf2.ctex"]
+source_file="res://assets/art/remendos/espelho_1924_sem_recado.png"
+dest_files=["res://.godot/imported/espelho_1924_sem_recado.png-fa43bd44df51bb9f943ba1054331275e.ctex"]
 
 [params]
 
-compress/mode=1
+compress/mode=0
 compress/high_quality=false
-compress/lossy_quality=0.65
+compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

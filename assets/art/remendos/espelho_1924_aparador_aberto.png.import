@@ -2,22 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2p5wu7stgo3c"
-path="res://.godot/imported/espelho_1924_sem_recado.jpg-bd5a272c812016afd60d1c05f98a7c4a.ctex"
+uid="uid://df6beuy2wh2rv"
+path="res://.godot/imported/espelho_1924_aparador_aberto.png-0c2ce8bb4abff16e0fb13ed11685dc68.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/espelho_1924_sem_recado.jpg"
-dest_files=["res://.godot/imported/espelho_1924_sem_recado.jpg-bd5a272c812016afd60d1c05f98a7c4a.ctex"]
+source_file="res://assets/art/remendos/espelho_1924_aparador_aberto.png"
+dest_files=["res://.godot/imported/espelho_1924_aparador_aberto.png-0c2ce8bb4abff16e0fb13ed11685dc68.ctex"]
 
 [params]
 
-compress/mode=1
+compress/mode=0
 compress/high_quality=false
-compress/lossy_quality=0.65
+compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

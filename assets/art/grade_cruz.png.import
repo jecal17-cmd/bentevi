@@ -2,22 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ce4v2q7mwugnm"
-path="res://.godot/imported/laboratorio_1924_pilao.jpg-1b68333c73b32d09ac21be230829a1b8.ctex"
+uid="uid://xop22v53syw0"
+path="res://.godot/imported/grade_cruz.png-952b445ecd212ace698682f06be0218a.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/laboratorio_1924_pilao.jpg"
-dest_files=["res://.godot/imported/laboratorio_1924_pilao.jpg-1b68333c73b32d09ac21be230829a1b8.ctex"]
+source_file="res://assets/art/grade_cruz.png"
+dest_files=["res://.godot/imported/grade_cruz.png-952b445ecd212ace698682f06be0218a.ctex"]
 
 [params]
 
-compress/mode=1
+compress/mode=0
 compress/high_quality=false
-compress/lossy_quality=0.65
+compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

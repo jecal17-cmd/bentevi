@@ -2,22 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drki7q30scftt"
-path="res://.godot/imported/salao_1924_caixao_aberto.jpg-0cd807b030ba58544254b2d645a0b05c.ctex"
+uid="uid://c0q2njgymn2se"
+path="res://.godot/imported/salao_1924_caixao_aberto.png-8a19b03081e8bb9a5fb0f642d7a5f3c6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/salao_1924_caixao_aberto.jpg"
-dest_files=["res://.godot/imported/salao_1924_caixao_aberto.jpg-0cd807b030ba58544254b2d645a0b05c.ctex"]
+source_file="res://assets/art/remendos/salao_1924_caixao_aberto.png"
+dest_files=["res://.godot/imported/salao_1924_caixao_aberto.png-8a19b03081e8bb9a5fb0f642d7a5f3c6.ctex"]
 
 [params]
 
-compress/mode=1
+compress/mode=0
 compress/high_quality=false
-compress/lossy_quality=0.65
+compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

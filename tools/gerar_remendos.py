@@ -43,6 +43,18 @@ REMENDOS = {
 	# Recorte só da peça (contorno escuro sobre a parede) e levada para a direita da bota com espora.
 	"nave_1924_perna_na_parede": ("nave_1924", [(245, 530, 110, 205)], {"peca": True, "desloca": (412, -30)}),
 	"coro_1924_cabeca_caida": ("coro_1924", [(560, 740, 900, 240)]),
+	# Cap. 1 (0.7.7): gavetas, aparador, recado, porta e caixão abrem em qualquer ordem.
+	"relogios_1924_gaveta_cima": ("relogios_1924", [(0, 600, 640, 158)]),
+	"relogios_1924_comoda_aberta": ("relogios_1924", [(0, 760, 640, 220)]),
+	"relogios_1924_pendulo_aberto": ("relogios_1924", [(1360, 760, 520, 220)]),
+	"espelho_1924_sem_recado": ("espelho_1924", [(700, 560, 300, 140)]),
+	"espelho_1924_aparador_aberto": ("espelho_1924", [(440, 640, 840, 300)]),
+	"espelho_1924_porta_aberta": ("espelho_1924", [(1290, 60, 560, 900)]),
+	"salao_1924_caixao_aberto": ("salao_1924_velas", [(560, 560, 960, 330)]),
+	# Cap. 2: a receita pode ficar na bancada depois de abrir a escrivaninha.
+	"laboratorio_1924_sem_receita": ("laboratorio_1924", [(1000, 480, 400, 180)]),
+	"laboratorio_1924_escrivaninha": ("laboratorio_1924", [(0, 380, 700, 540)]),
+	"laboratorio_1924_pilao": ("laboratorio_1924", [(740, 340, 280, 280)]),
 	"coro_1924_tombo_aberto": ("coro_1924", [(1300, 450, 620, 470)]),
 }
 

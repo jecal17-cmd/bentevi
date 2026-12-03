@@ -2,22 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://drw6gbnayjujh"
-path="res://.godot/imported/relogios_1924_comoda_aberta.jpg-a608ce000e4e071cefb3f5f5529cd970.ctex"
+uid="uid://i7gxd4kvonnk"
+path="res://.godot/imported/relogios_1924_comoda_aberta.png-f96623727da16f913a79f2a33d856ea6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/relogios_1924_comoda_aberta.jpg"
-dest_files=["res://.godot/imported/relogios_1924_comoda_aberta.jpg-a608ce000e4e071cefb3f5f5529cd970.ctex"]
+source_file="res://assets/art/remendos/relogios_1924_comoda_aberta.png"
+dest_files=["res://.godot/imported/relogios_1924_comoda_aberta.png-f96623727da16f913a79f2a33d856ea6.ctex"]
 
 [params]
 
-compress/mode=1
+compress/mode=0
 compress/high_quality=false
-compress/lossy_quality=0.65
+compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6tjglemv6xvd"
-path="res://.godot/imported/relogios_1924_gaveta_cima.jpg-5e5ed4694218ebfb40f9b78c030c1070.ctex"
+uid="uid://c0u77hcbbiwjj"
+path="res://.godot/imported/grade_madeira.jpg-1a9f1b62b76a11d81ed9c6b7d13fcfc7.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/relogios_1924_gaveta_cima.jpg"
-dest_files=["res://.godot/imported/relogios_1924_gaveta_cima.jpg-5e5ed4694218ebfb40f9b78c030c1070.ctex"]
+source_file="res://assets/art/grade_madeira.jpg"
+dest_files=["res://.godot/imported/grade_madeira.jpg-1a9f1b62b76a11d81ed9c6b7d13fcfc7.ctex"]
 
 [params]
 

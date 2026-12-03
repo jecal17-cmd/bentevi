@@ -2,22 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://3osfvcn6m1ax"
-path="res://.godot/imported/laboratorio_1924_sem_receita.jpg-0c6dbd92905c7c500ef094bbcd7bad8d.ctex"
+uid="uid://cc80qblyjpe3i"
+path="res://.godot/imported/relogios_1924_pendulo_aberto.png-e1b33698df5c4c102e9a0a9b63146d8e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/laboratorio_1924_sem_receita.jpg"
-dest_files=["res://.godot/imported/laboratorio_1924_sem_receita.jpg-0c6dbd92905c7c500ef094bbcd7bad8d.ctex"]
+source_file="res://assets/art/remendos/relogios_1924_pendulo_aberto.png"
+dest_files=["res://.godot/imported/relogios_1924_pendulo_aberto.png-e1b33698df5c4c102e9a0a9b63146d8e.ctex"]
 
 [params]
 
-compress/mode=1
+compress/mode=0
 compress/high_quality=false
-compress/lossy_quality=0.65
+compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

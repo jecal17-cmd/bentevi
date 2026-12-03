@@ -2,22 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b87emval1w7bd"
-path="res://.godot/imported/espelho_1924_porta_aberta.jpg-4aab6b08afd926a159d965b6a00c7e43.ctex"
+uid="uid://b84a3jh10p8hu"
+path="res://.godot/imported/laboratorio_1924_sem_receita.png-dc7d18928d2375a0f949d348dad63545.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/espelho_1924_porta_aberta.jpg"
-dest_files=["res://.godot/imported/espelho_1924_porta_aberta.jpg-4aab6b08afd926a159d965b6a00c7e43.ctex"]
+source_file="res://assets/art/remendos/laboratorio_1924_sem_receita.png"
+dest_files=["res://.godot/imported/laboratorio_1924_sem_receita.png-dc7d18928d2375a0f949d348dad63545.ctex"]
 
 [params]
 
-compress/mode=1
+compress/mode=0
 compress/high_quality=false
-compress/lossy_quality=0.65
+compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

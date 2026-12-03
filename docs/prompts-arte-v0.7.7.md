@@ -1,5 +1,7 @@
 # BENTEVI — prompts da grade de Cardano em arte (0.7.7)
 
+**Situação:** 143, 144 e 145 recebidas e no jogo (03/12/2026).
+
 Hoje a grade sobre a página do Livro de Tombo é feita de retângulos lisos (`ref143_grade_hoje.jpg`) e destoa do resto do jogo. O painel já está pronto para usar arte em três peças. Enquanto as imagens não chegam, ele continua com o desenho liso.
 
 **Por que três peças, e não uma imagem da grade com furos:** os furos ficam sobre palavras diferentes em cada idioma (cada tradução marca as suas), e a grade gira. Por isso o jogo:

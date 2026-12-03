@@ -268,7 +268,7 @@ func _overlays() -> Array:
 			continue
 		if o.has("unless") and GameState.has_flag(o["unless"]):
 			continue
-		if o.has("painted") and o["painted"].has(_art_name()):
+		if o.has("painted") and (o["painted"].has(_art_name()) or o["painted"].any(func(n): return _patches().has(n))):
 			continue
 		if o["type"] == "wall_clocks":
 			o = o.duplicate()
