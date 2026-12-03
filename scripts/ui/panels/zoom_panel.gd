@@ -83,6 +83,15 @@ func _texture() -> Texture2D:
 	if art_name == "":
 		return null
 	var tex := Art.load_art(art_name)
+	# Sem a arte do zoom, um recorte da cena serve de reserva (params.fallback: art + region).
+	if tex == null and params.has("fallback"):
+		var fb: Dictionary = params["fallback"]
+		tex = Art.load_art(fb["art"])
+		if tex != null:
+			var crop := AtlasTexture.new()
+			crop.atlas = tex
+			crop.region = fb["region"]
+			return crop
 	if tex == null or not params.has("region"):
 		return tex
 	var atlas := AtlasTexture.new()
@@ -214,7 +223,11 @@ func _draw_paper(size: Vector2, has_art: bool) -> void:
 	if has_art and data.get("painted", false):
 		return
 	if has_art and data.has("rects"):
-		_draw_on_art(data.get("art_lines", lines), data["rects"], data.get("max_size", 46))
+		var ink := Color(0.93, 0.87, 0.74, 0.95) if data.get("ink", "") == "light" else Color(0.2, 0.12, 0.07, 0.92)
+		if data.get("wrap", false):
+			_draw_wrapped_on_art(data.get("art_lines", lines), data["rects"], data.get("max_size", 46), ink, data.get("angle", 0.0), data.get("angles", []))
+		else:
+			_draw_on_art(data.get("art_lines", lines), data["rects"], data.get("max_size", 46), ink)
 		return
 	var columns: int = data.get("columns", 1)
 	var rows := ceili(lines.size() / float(columns))
@@ -250,6 +263,10 @@ func _draw_mantle(size: Vector2, has_art: bool) -> void:
 ## cada uma ser exato. Ponta da esquerda → grande, do meio → pequeno, da direita → médio.
 const ROPE_BELLS := [[0.27, 0.55], [0.5, 0.75], [0.73, 0.38]]
 const ROPE_ENDS := [[0.27, 0.5], [0.5, 0.73], [0.73, 0.27]]
+## Badalo de cada sino em viga_zoom (x, y relativos), na ordem das pontas de baixo
+## (esquerda, meio, direita). Na arte da 0.7.2 os sinos vão do grande (esquerda) ao
+## pequeno (direita), como na cena; a corda da esquerda sobe reta e as outras duas se cruzam.
+const ROPE_ENDS_ART := [[0.305, 0.452], [0.754, 0.372], [0.567, 0.403]]
 
 
 func _draw_ropes(size: Vector2, has_art: bool) -> void:
@@ -265,9 +282,12 @@ func _draw_ropes(size: Vector2, has_art: bool) -> void:
 				c + Vector2(r, r * 0.6), c + Vector2(-r, r * 0.6)]), Color("8c7350"))
 			_canvas.draw_circle(c + Vector2(0, r * 0.75), r * 0.14, Color("6b5236"))
 	var rope := Color(0.86, 0.78, 0.6)
-	for pair in ROPE_ENDS:
+	if has_art:
+		beam_y = size.y * 0.6  # meio da viga pintada
+	for ri in ROPE_ENDS.size():
+		var pair: Array = ROPE_ENDS[ri]
 		var start := Vector2(size.x * pair[0], size.y * 0.97)
-		var end := Vector2(size.x * pair[1], size.y * 0.24)
+		var end := Vector2(size.x * ROPE_ENDS_ART[ri][0], size.y * ROPE_ENDS_ART[ri][1]) if has_art else Vector2(size.x * pair[1], size.y * 0.24)
 		var c1 := Vector2(start.x, beam_y + size.y * 0.25)
 		var c2 := Vector2(end.x, beam_y - size.y * 0.05)
 		var points := PackedVector2Array()
@@ -280,14 +300,15 @@ func _draw_ropes(size: Vector2, has_art: bool) -> void:
 	var font := ThemeFactory.FONT_SEMIBOLD
 	var labels := [tr("Esquerda"), tr("Meio"), tr("Direita")]
 	for i in 3:
-		_canvas.draw_string(font, Vector2(size.x * ROPE_ENDS[i][0] - 140, size.y * 0.97 - 12), labels[i],
-			HORIZONTAL_ALIGNMENT_CENTER, 280, 30, ThemeFactory.INK)
+		# Contorno escuro: sobre a arte, o rótulo cruza a corda e a madeira clara.
+		var at := Vector2(size.x * ROPE_ENDS[i][0] - 140, size.y * 0.97 - 12)
+		_canvas.draw_string_outline(font, at, labels[i], HORIZONTAL_ALIGNMENT_CENTER, 280, 30, 8, Color(0.08, 0.05, 0.03, 0.9))
+		_canvas.draw_string(font, at, labels[i], HORIZONTAL_ALIGNMENT_CENTER, 280, 30, ThemeFactory.INK)
 
 
-func _draw_on_art(lines: Array, rects: Array, max_size: int) -> void:
+func _draw_on_art(lines: Array, rects: Array, max_size: int, ink: Color) -> void:
 	var k := _art_scale()
 	var per := ceili(lines.size() / float(rects.size()))
-	var ink := Color(0.2, 0.12, 0.07, 0.92)
 	for ri in rects.size():
 		var r: Rect2 = rects[ri]
 		var sub := lines.slice(ri * per, (ri + 1) * per)
@@ -306,6 +327,50 @@ func _draw_on_art(lines: Array, rects: Array, max_size: int) -> void:
 				line_fs = maxi(int(fs * w * 0.94 / text_w), 10)
 			var y := top.y + line_h * (i + 0.5) + line_fs * 0.35
 			_canvas.draw_string(ThemeFactory.FONT_ITALIC, Vector2(top.x, y), text, HORIZONTAL_ALIGNMENT_CENTER, w, line_fs, ink)
+
+
+## Como _draw_on_art, mas para papéis estreitos ou tortos (bilhete, faixa da tábua): cada
+## frase quebra em quantas linhas precisar, e a letra diminui até tudo caber no retângulo.
+## Encolher sem quebrar deixava a letra ilegível no celular.
+## angle (graus), ou angles (um por retângulo): para papel torto na arte, o texto gira em
+## torno do centro do retângulo e acompanha as linhas pautadas.
+func _draw_wrapped_on_art(lines: Array, rects: Array, max_size: int, ink: Color, angle: float = 0.0, angles: Array = []) -> void:
+	var k := _art_scale()
+	var font := ThemeFactory.FONT_ITALIC
+	var per := ceili(lines.size() / float(rects.size()))
+	var brk := TextServer.BREAK_MANDATORY | TextServer.BREAK_WORD_BOUND | TextServer.BREAK_ADAPTIVE
+	for ri in rects.size():
+		var r: Rect2 = rects[ri]
+		var sub := lines.slice(ri * per, (ri + 1) * per)
+		if sub.is_empty():
+			continue
+		var top := _art_point(r.position)
+		var box := r.size * k
+		var a: float = angles[ri] if ri < angles.size() else angle
+		if a != 0.0:
+			_canvas.draw_set_transform(top + box * 0.5, deg_to_rad(a), Vector2.ONE)
+			top = -box * 0.5
+		var fs := int(max_size * k)
+		var heights: Array = []
+		while true:
+			heights.clear()
+			var total := 0.0
+			for t in sub:
+				var h := font.get_multiline_string_size(tr(str(t)), HORIZONTAL_ALIGNMENT_CENTER, box.x, fs, -1, brk).y
+				heights.append(h)
+				total += h
+			if total <= box.y or fs <= 12:
+				break
+			fs -= 1
+		var used := 0.0
+		for h in heights:
+			used += h
+		var y := top.y + (box.y - used) * 0.5 + fs
+		for i in sub.size():
+			_canvas.draw_multiline_string(font, Vector2(top.x, y), tr(str(sub[i])), HORIZONTAL_ALIGNMENT_CENTER, box.x, fs, -1, ink, brk)
+			y += heights[i]
+		if a != 0.0:
+			_canvas.draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 
 
 func _draw_clocks(size: Vector2) -> void:

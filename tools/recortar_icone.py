@@ -23,6 +23,8 @@ FOLHAS = {
                           "bilhete_ester", "carta", "receita", "telegrama"],
     # Capítulo 3 (prompt 79 de docs/prompts-arte-v0.6.0.md).
     "folha5_costura.jpg": ["tesoura", "carretel_amarelo", "passagem", "chave_bau", "vestido_menina"],
+    # Capítulo 4 (prompt 117 de docs/prompts-arte-v0.7.0.md).
+    "folha7_capela.jpg": ["folheto", "apagador", "cabeca", "chave_cruz", "boneca", "chave_fecho", "grade", "carta_coronel"],
 }
 ## Folhas de peças de painel (não ícones): mesma escala para todas as peças da folha,
 ## para manter o tamanho de uma em relação à outra. Saem em assets/art/<pasta>/.

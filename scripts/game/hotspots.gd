@@ -98,36 +98,39 @@ const HOTSPOTS := {
 		{"id": "cadeira", "label": "Cadeira", "rect": Rect2(1340, 430, 540, 490), "shape": "rect"},
 		{"id": "nome_cadeira", "label": "", "rect": Rect2(1380, 740, 300, 112), "shape": "hidden", "only": 1924},
 	],
-	# Capítulo 4: arte provisória (0.7.0). Remedir sobre a arte do Nano Banana (prompts 94 em diante).
+	# Capítulo 4: medido sobre a arte da 0.7.1 (as cenas de 1899 e as variantes foram alinhadas à de 1924).
 	"nave": [
-		{"id": "parede_milagres", "label": "Parede dos milagres", "rect": Rect2(40, 60, 560, 480), "shape": "rect"},
-		{"id": "nome_perna", "label": "", "rect": Rect2(380, 420, 200, 112), "shape": "hidden", "only": 1924},
-		{"id": "bancos", "label": "Bancos", "rect": Rect2(40, 640, 600, 270), "shape": "rect"},
-		{"id": "castical_nave", "label": "Castiçal", "rect": Rect2(660, 380, 120, 420), "shape": "rect"},
-		{"id": "cruz_altar", "label": "Cruz", "rect": Rect2(870, 20, 180, 140), "shape": "rect"},
-		{"id": "santa", "label": "Santa Bárbara", "rect": Rect2(800, 170, 320, 430), "shape": "rect"},
-		{"id": "nome_vela", "label": "", "rect": Rect2(900, 610, 160, 112), "shape": "hidden", "only": 1899},
-		{"id": "mineiro", "label": "Mineiro de madeira", "rect": Rect2(1150, 300, 240, 520), "shape": "rect"},
-		{"id": "tabua_votiva", "label": "Tábua votiva", "rect": Rect2(1420, 80, 260, 220), "shape": "rect"},
-		{"id": "pia", "label": "Pia", "rect": Rect2(1430, 560, 220, 300), "shape": "rect"},
-		{"id": "porta_campanario", "label": "Porta", "rect": Rect2(1700, 140, 210, 760), "shape": "rect"},
-		{"id": "cruz_tau", "label": "", "rect": Rect2(1735, 200, 140, 130), "shape": "rect"},
+		{"id": "parede_milagres", "label": "Parede dos milagres", "rect": Rect2(60, 90, 540, 600), "shape": "rect"},
+		{"id": "nome_perna", "label": "", "rect": Rect2(250, 600, 180, 112), "shape": "hidden", "only": 1924},
+		{"id": "bancos", "label": "Bancos", "rect": Rect2(0, 700, 760, 220), "shape": "rect"},
+		{"id": "castical_nave", "label": "Castiçal", "rect": Rect2(740, 270, 185, 640), "shape": "rect"},
+		{"id": "cruz_altar", "label": "Cruz", "rect": Rect2(1150, 85, 135, 175), "shape": "rect"},
+		{"id": "santa", "label": "Santa Bárbara", "rect": Rect2(1100, 280, 250, 310), "shape": "rect"},
+		{"id": "nome_vela", "label": "", "rect": Rect2(1120, 545, 140, 112), "shape": "hidden", "only": 1899},
+		{"id": "mineiro", "label": "Mineiro de madeira", "rect": Rect2(1215, 590, 290, 330), "shape": "rect"},
+		{"id": "tabua_votiva", "label": "Tábua votiva", "rect": Rect2(1465, 185, 190, 270), "shape": "rect"},
+		# A pia fica quase toda atrás da barra de inventário: o toque pega a borda e a parede acima.
+		{"id": "pia", "label": "Pia", "rect": Rect2(1500, 800, 330, 120), "shape": "rect"},
+		{"id": "porta_campanario", "label": "Porta", "rect": Rect2(1730, 100, 190, 740), "shape": "rect"},
+		# Em 1899 a porta está aberta: a cruz pintada fica virada para dentro, fora da vista.
+		{"id": "cruz_tau", "label": "", "rect": Rect2(1805, 250, 115, 225), "shape": "rect", "only": 1924},
 	],
 	"coro": [
-		{"id": "tabela", "label": "Tabela de sinais", "rect": Rect2(60, 80, 480, 560), "shape": "rect"},
-		{"id": "viga", "label": "Viga", "rect": Rect2(640, 0, 640, 260), "shape": "rect"},
-		{"id": "cordas", "label": "Cordas", "rect": Rect2(720, 280, 480, 600), "shape": "rect"},
-		{"id": "estante", "label": "Livro de Tombo", "rect": Rect2(1300, 420, 400, 480), "shape": "rect"},
-		{"id": "escada", "label": "Escada", "rect": Rect2(1560, 0, 340, 400), "shape": "rect"},
-		{"id": "nome_corrimao", "label": "", "rect": Rect2(1600, 280, 280, 112), "shape": "hidden", "only": 1924},
+		{"id": "tabela", "label": "Tabela de sinais", "rect": Rect2(100, 90, 390, 810), "shape": "rect"},
+		{"id": "viga", "label": "Viga", "rect": Rect2(630, 0, 840, 300), "shape": "rect"},
+		{"id": "cordas", "label": "Cordas", "rect": Rect2(760, 310, 500, 610), "shape": "rect"},
+		{"id": "estante", "label": "Livro de Tombo", "rect": Rect2(1310, 500, 520, 420), "shape": "rect"},
+		{"id": "escada", "label": "Escada", "rect": Rect2(1480, 40, 440, 440), "shape": "rect"},
+		{"id": "nome_corrimao", "label": "", "rect": Rect2(1600, 150, 240, 112), "shape": "hidden", "only": 1924},
 	],
 	"confessionario": [
-		{"id": "comoda_paramentos", "label": "Cômoda", "rect": Rect2(40, 400, 460, 500), "shape": "rect"},
-		{"id": "cortina", "label": "Cortina", "rect": Rect2(560, 260, 300, 620), "shape": "rect"},
-		{"id": "portinhola", "label": "Portinhola", "rect": Rect2(880, 260, 320, 620), "shape": "rect"},
-		{"id": "cruz_lorena", "label": "Cruz", "rect": Rect2(820, 40, 280, 180), "shape": "rect"},
-		{"id": "genuflexorio", "label": "Genuflexório", "rect": Rect2(1300, 560, 440, 340), "shape": "rect"},
-		{"id": "nome_proclamas", "label": "Proclamas", "rect": Rect2(1380, 80, 320, 320), "shape": "rect", "only": 1899},
+		{"id": "comoda_paramentos", "label": "Cômoda", "rect": Rect2(0, 600, 550, 320), "shape": "rect"},
+		{"id": "cortina", "label": "Cortina", "rect": Rect2(720, 320, 215, 600), "shape": "rect"},
+		{"id": "portinhola", "label": "Portinhola", "rect": Rect2(1000, 320, 210, 600), "shape": "rect"},
+		{"id": "cruz_lorena", "label": "Cruz", "rect": Rect2(890, 40, 140, 170), "shape": "rect"},
+		# Começa depois da portinhola aberta (que vai até x 1420), para os toques não se misturarem.
+		{"id": "genuflexorio", "label": "Genuflexório", "rect": Rect2(1420, 595, 460, 325), "shape": "rect"},
+		{"id": "nome_proclamas", "label": "Proclamas", "rect": Rect2(1500, 205, 225, 300), "shape": "rect", "only": 1899},
 	],
 }
 
@@ -166,7 +169,7 @@ const ART_VARIANTS := [
 	{"view": "costura", "era": 1924, "flag": "tesoura_pega", "art": "costura_1924_sem_tesoura"},
 	{"view": "manequim", "era": 1924, "flag": "bolso_aberto", "art": "manequim_1924_descosturado"},
 	{"view": "bastidor", "era": 1924, "flag": "bau_aberto", "art": "bastidor_1924_bau_aberto"},
-	# Capítulo 4: entram quando a arte existir (prompts 94 em diante).
+	# Capítulo 4 (arte da 0.7.1).
 	{"view": "nave", "era": 1924, "flags": ["mineiro_montado", "boneca_pega"], "art": "nave_1924_mineiro_sem_boneca"},
 	{"view": "nave", "era": 1924, "flag": "mineiro_montado", "art": "nave_1924_mineiro_montado"},
 	{"view": "nave", "era": 1924, "flag": "boneca_pega", "art": "nave_1924_sem_boneca"},

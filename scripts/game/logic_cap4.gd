@@ -54,6 +54,22 @@ const GRADE_MESSAGE := "A ORDEM FOI DELE. ESTÁ ATRÁS DA CRUZ."
 ## Quatro cruzes na capela; só a do confessionário tem duas travessas, como a da grade.
 const CROSSES := {"cruz_altar": "latina", "pia": "grega", "cruz_tau": "tau", "cruz_lorena": "lorena"}
 
+## Áreas em branco das artes de zoom (coordenadas 1920x1080) onde o jogo escreve o texto,
+## nos 6 idiomas. Células da parede de 1924: uma por ex-voto, na ordem de EX_VOTOS (na arte,
+## a fileira de baixo é menino, olhos, casinha e boneca, igual à cena).
+const TABELA_RECT := Rect2(300, 170, 1330, 740)
+## O bilhete preso no nó está inclinado na arte: o texto gira junto (angle em _cordas).
+const BILHETE_RECT := Rect2(1100, 300, 400, 520)
+const TABUA_RECTS := [Rect2(70, 912, 870, 150), Rect2(980, 912, 870, 150)]
+const MINEIRO_RECT := Rect2(1080, 300, 760, 480)
+## Páginas do Livro de Tombo em tombo_zoom (a lombada é inclinada: as áreas ficam longe dela).
+## O livro está visto de lado: o texto gira junto com as linhas pautadas de cada página.
+const TOMBO_RECTS := [Rect2(400, 275, 430, 375), Rect2(1045, 215, 400, 320)]
+const BATISMO_RECTS := [Rect2(350, 320, 580, 520), Rect2(1030, 330, 590, 470)]
+const EX_VOTO_CELLS := [Rect2(270, 90, 280, 420), Rect2(690, 100, 230, 400), Rect2(1050, 100, 230, 520),
+	Rect2(1420, 130, 260, 340), Rect2(680, 620, 250, 260), Rect2(300, 620, 220, 350), Rect2(1050, 620, 260, 300),
+	Rect2(1430, 620, 240, 350)]
+
 const SIGNALS_TABLE := ["Missa: o médio, três vezes.", "Ângelus: o pequeno, três vezes três.",
 	"Festa de Santa Bárbara, 4 de dezembro: todos os sinos, ao meio-dia.",
 	"Morte na mina: conte os mortos.", "O grande, uma vez por dezena;", "o pequeno, uma vez por unidade.",
@@ -193,7 +209,7 @@ static func _tabela(gs, past: bool) -> Dictionary:
 		gs.add_note("Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: o sino grande uma vez por dezena de mortos, o pequeno uma vez por unidade; o médio fecha o dobre.")
 		gs.commit()
 	return {"open": "zoom", "art": "tabela_zoom_1899", "overlay": "paper",
-		"data": {"lines": ["Sinais da Capela de Santa Bárbara"] + SIGNALS_TABLE},
+		"data": {"lines": ["Sinais da Capela de Santa Bárbara"] + SIGNALS_TABLE, "rects": [TABELA_RECT], "wrap": true, "max_size": 64},
 		"caption": "A tabela de sinais, nova, na letra do sacristão."}
 
 
@@ -215,7 +231,7 @@ static func _cordas(gs, past: bool) -> Dictionary:
 			gs.add_note("Em 1899, as cordas dos sinos estavam amarradas com um bilhete: \"Por ordem do Coronel, nenhum sino hoje. — J. M.\" Ninguém dobrou pelos 31.")
 			gs.commit()
 		return {"open": "zoom", "art": "cordas_zoom_1899", "overlay": "paper",
-			"data": {"lines": ["Por ordem do Coronel,", "nenhum sino hoje.", "— J. M."]},
+			"data": {"lines": ["Por ordem do Coronel,", "nenhum sino hoje.", "— J. M."], "rects": [BILHETE_RECT], "wrap": true, "max_size": 64, "angle": -22.0},
 			"caption": "As cordas, amarradas juntas. Preso no nó, um bilhete."}
 	if gs.has_flag("dobre_ok"):
 		gs.say("As cordas ainda balançam. O silêncio depois do dobre é maior que antes.")
@@ -266,7 +282,7 @@ static func _tabua(gs, past: bool) -> Dictionary:
 		gs.commit()
 	return {"open": "zoom", "art": "tabua_zoom_1899", "overlay": "paper",
 		"data": {"lines": ["Milagre que fez Santa Bárbara", "a Tomás Vaz, perfurador, que saiu com vida", "do desmoronamento de 1897.",
-			"Oferece o ex-voto do seu corpo.", "São Lázaro, 1898."]},
+			"Oferece o ex-voto do seu corpo.", "São Lázaro, 1898."], "rects": TABUA_RECTS, "wrap": true, "max_size": 56},
 		"caption": "A tábua votiva, nova. Um mineiro de joelhos e, ao lado dele, uma menina pequena. Meu pai. A santa o devolveu uma vez."}
 
 
@@ -274,10 +290,11 @@ static func _mineiro(gs, past: bool) -> Dictionary:
 	if past:
 		if not gs.has_flag("viu_mineiro_1899"):
 			gs.set_flag("viu_mineiro_1899")
-			gs.add_note("O mineiro de madeira inteiro, em 1899: chapéu com lamparina, o braço direito erguendo a picareta, a perna esquerda com uma botina remendada em cruz.")
+			gs.add_note("O mineiro de madeira inteiro, em 1899: chapéu com lamparina, um braço erguendo a picareta, uma perna com a botina remendada em cruz.")
 			gs.commit()
 		return {"open": "zoom", "art": "mineiro_zoom_1899", "overlay": "paper",
-			"data": {"lines": ["Chapéu com lamparina", "Braço direito erguendo a picareta", "Perna esquerda com a botina remendada em cruz"]},
+			"data": {"lines": ["Chapéu com lamparina", "Um braço erguendo a picareta", "Uma perna com a botina remendada em cruz"],
+				"rects": [MINEIRO_RECT], "wrap": true, "ink": "light", "max_size": 64},
 			"caption": "O mineiro de madeira, inteiro, de pé ao lado da santa."}
 	if gs.has_flag("mineiro_montado"):
 		gs.say("O mineiro de madeira, inteiro de novo. O peito aberto está vazio.")
@@ -292,7 +309,7 @@ static func _mineiro(gs, past: bool) -> Dictionary:
 		if _finish_miner(gs):
 			return {}
 	return {"open": "choice", "id": "mineiro", "title": "Encaixes do mineiro", "options": MINER_PARTS, "columns": 3,
-		"caption": "Ao pé da parede, braços e pernas soltos de outros ex-votos. Só um braço e uma perna são deste mineiro."}
+		"caption": "Na parede, mais abaixo, braços e pernas soltos de outros ex-votos. Só um braço e uma perna são deste mineiro."}
 
 
 static func choose_part(gs, option: String) -> Dictionary:
@@ -334,12 +351,13 @@ static func _parede(gs, past: bool) -> Dictionary:
 			gs.set_flag("viu_parede_1899")
 			gs.add_note("A parede dos milagres em 1899: cabeça de cera, mão de cera, perna de cera, coração de lata, par de olhos de prata, menino de cera e casinha de madeira.")
 			gs.commit()
-		return {"open": "zoom", "art": "parede_zoom_1899", "overlay": "paper", "data": {"lines": list, "columns": 2},
+		return {"open": "zoom", "art": "parede_zoom_1899", "overlay": "paper", "data": {"lines": list, "columns": 2, "painted": true},
 			"caption": "A parede dos milagres em 1899. Sete ex-votos, cada um com o seu prego."}
 	if gs.has_flag("boneca_pega"):
 		gs.say("A parede dos milagres. Ficou um prego vazio, onde estava a boneca.")
 		return {}
 	return {"open": "choice", "id": "ex_votos", "title": "A parede dos milagres", "options": list,
+		"art": "parede_zoom_1924", "cells": EX_VOTO_CELLS,
 		"caption": "Ex-votos de cera e de madeira, um por prego. Algum deles chegou depois de 1899?"}
 
 
@@ -399,7 +417,8 @@ static func choose_month(gs, year: String, month: String) -> Dictionary:
 static func baptism_record() -> Dictionary:
 	return {"open": "zoom", "art": "batismo_zoom", "overlay": "paper",
 		"data": {"lines": ["Aos oito dias de dezembro de 1891,", "nesta capela, batizei Lúcia,", "nascida a quatro do mesmo mês,",
-			"filha legítima de Tomás Vaz, perfurador.", "Padrinhos: Bento Monteverde, presbítero,", "e Celeste Monteverde."]},
+			"filha legítima de Tomás Vaz, perfurador.", "Padrinhos: Bento Monteverde, presbítero,", "e Celeste Monteverde."],
+			"rects": BATISMO_RECTS, "wrap": true, "max_size": 56},
 		"caption": "Entre as páginas, um santinho de Santa Bárbara. Minha madrinha. Ela não me levou para longe por acaso."}
 
 
@@ -413,7 +432,7 @@ static func _cortina(gs, past: bool) -> Dictionary:
 		gs.set_flag("ouviu_voz")
 		gs.add_note("Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\"")
 		gs.commit()
-	return {"open": "zoom", "art": "confessionario_zoom_1899",
+	return {"open": "zoom", "art": "confessionario_zoom_1899", "fallback": {"art": "confessionario_1899", "region": Rect2(500, 470, 1000, 565)},
 		"caption": "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\"",
 		"action": {"label": "Abrir a cortina", "id": "c4_cortina"}}
 
@@ -480,8 +499,23 @@ static func _estante(gs, past: bool) -> Dictionary:
 		gs.add_note("Livro de Tombo, 15 de agosto de 1899, na letra do Padre Bento: \"Foi a febre, disse o médico.\" Na margem: \"O que ouvi pela grade, só pela grade se lê.\"")
 		gs.commit()
 	return {"open": "zoom", "art": "tombo_zoom", "overlay": "paper",
-		"data": {"lines": _page_lines(I18n.t(TOMBO_PAGE).replace("[", "").replace("]", "")), "columns": 1},
+		"data": {"lines": _page_lines(I18n.t(TOMBO_PAGE).replace("[", "").replace("]", "")), "columns": 1,
+			"art_lines": _two_pages(I18n.t(TOMBO_PAGE).replace("[", "").replace("]", "")),
+			"rects": TOMBO_RECTS, "wrap": true, "max_size": 52, "angles": [-12.0, -6.0]},
 		"caption": TOMBO_MARGIN}
+
+
+## Divide a página em duas metades, uma por página do livro aberto. Cada metade é um
+## texto corrido que o painel quebra na largura da página; com as linhas curtas do cartão,
+## cada linha quebrava de novo e a letra ficava miúda. Sem espaços (chinês, japonês),
+## divide pelos caracteres.
+static func _two_pages(text: String) -> Array:
+	if text.contains(" "):
+		var words := text.split(" ")
+		var half := words.size() / 2
+		return [" ".join(words.slice(0, half)), " ".join(words.slice(half))]
+	var mid := text.length() / 2
+	return [text.substr(0, mid), text.substr(mid)]
 
 
 ## Quebra a página em linhas curtas para o cartão do zoom.

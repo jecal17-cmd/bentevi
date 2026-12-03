@@ -6,7 +6,13 @@ Protótipo jogável do **prólogo** e dos **Capítulos 1 a 4** de BENTEVI, um jo
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.7.0)
+## O que tem nesta versão (0.7.4)
+
+- Arte do Nano Banana em todo o Capítulo 4: 25 imagens (cenas, variantes, zooms e o fim) e a folha 7 de ícones, com as áreas de toque remedidas. A parede dos milagres de 1924 é tocada na própria arte, e cena e zooms mostram os ex-votos na mesma ordem.
+- Os textos dos zooms (tabela, bilhete, tábua, mineiro, Livro de Batismos, Livro de Tombo) são escritos pelo jogo sobre a arte, nos 6 idiomas, com quebra de linha e girando junto com o papel inclinado.
+- Prompts 118–128 em `docs/prompts-arte-v0.7.1.md` e `docs/prompts-arte-v0.7.2.md`; análises em `docs/analise-v0.7.2.md` a `docs/analise-v0.7.4.md`.
+
+## Versão 0.7.0
 
 - **Capítulo 4 — A Capela** jogável, com arte provisória: 13 etapas e 9 puzzles de dedução, de 9 tipos diferentes. Porta do campanário (folheto + apagador), cordas cruzadas, dobre pelos 31, mineiro de madeira de Tomás Vaz, o ex-voto que não estava lá em 1899, Livro de Batismos (Celeste é a madrinha), exame de consciência, grade do confessionário sobre o Livro de Tombo e a cruz de duas travessas que guarda a carta do coronel.
 - Mais 5 nomes de mineiros (21 de 31). Sinos sintetizados (`tools/gen_audio.py cap4`). Textos nos 6 idiomas; a grade funciona em todos, porque cada tradução marca as próprias palavras.
