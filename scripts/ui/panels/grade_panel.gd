@@ -10,6 +10,7 @@ signal closed
 
 const ThemeFactory := preload("res://scripts/ui/theme_factory.gd")
 const Cardan := preload("res://scripts/game/cardan.gd")
+const Art := preload("res://scripts/ui/art.gd")
 
 const AREA := Vector2(1240, 620)
 const HEADER := 120.0
@@ -20,6 +21,12 @@ var page_key := ""
 var quarter_turns := 0
 var grid: Cardan
 var _canvas: Control
+## Arte da grade (0.7.6): página lisa, madeira da grade e o medalhão com a cruz.
+## Os furos dependem das palavras de cada idioma, então a madeira é recortada em código
+## célula a célula. Sem a arte, fica o desenho em cores lisas.
+var _page_tex: Texture2D
+var _wood_tex: Texture2D
+var _cross_tex: Texture2D
 
 
 func setup(new_page_key: String) -> void:
@@ -28,6 +35,9 @@ func setup(new_page_key: String) -> void:
 
 func _ready() -> void:
 	grid = Cardan.new(tr(page_key))
+	_page_tex = Art.load_art("grade_pagina")
+	_wood_tex = Art.load_art("grade_madeira")
+	_cross_tex = Art.load_art("grade_cruz")
 	var v := VBoxContainer.new()
 	v.add_theme_constant_override("separation", 16)
 	add_child(v)
@@ -65,7 +75,10 @@ func visible_words() -> Array:
 
 func _draw_page() -> void:
 	var font := ThemeFactory.FONT_ITALIC
-	_canvas.draw_rect(Rect2(Vector2.ZERO, AREA), Color(0.93, 0.88, 0.77))
+	if _page_tex != null:
+		_canvas.draw_texture_rect(_page_tex, Rect2(Vector2.ZERO, AREA), false)
+	else:
+		_canvas.draw_rect(Rect2(Vector2.ZERO, AREA), Color(0.93, 0.88, 0.77))
 	_canvas.draw_rect(Rect2(Vector2.ZERO, AREA), Color(0.42, 0.3, 0.18), false, 3.0)
 	# A marca do Padre Bento no alto da página: a cruz de duas travessas.
 	_draw_lorena(_canvas, Vector2(AREA.x * 0.5, 44.0), 30.0, Color(0.25, 0.15, 0.08))
@@ -86,18 +99,46 @@ func _draw_page() -> void:
 	var open: Dictionary = {}
 	for h in grid.hole_cells(quarter_turns):
 		open[h] = true
+	var frame := area.grow(14)
 	for r in n:
 		for c in n:
+			var box := Rect2(area.position + Vector2(c, r) * cell, cell)
 			if open.has(Vector2i(c, r)):
-				_canvas.draw_rect(Rect2(area.position + Vector2(c, r) * cell, cell), WOOD_EDGE, false, 3.0)
+				# Borda do furo: sombra por dentro, como um corte na madeira.
+				_canvas.draw_rect(box, Color(0.1, 0.06, 0.03, 0.85), false, 5.0)
+				_canvas.draw_rect(box.grow(-4), Color(0.1, 0.06, 0.03, 0.25), false, 3.0)
 				continue
-			_canvas.draw_rect(Rect2(area.position + Vector2(c, r) * cell, cell), WOOD)
-	_canvas.draw_rect(area.grow(6), WOOD_EDGE, false, 10.0)
+			_draw_wood(box, frame)
+	# Moldura da grade, do mesmo pedaço de madeira (o grão continua sem emenda).
+	for strip in [Rect2(frame.position, Vector2(frame.size.x, area.position.y - frame.position.y)),
+			Rect2(Vector2(frame.position.x, area.end.y), Vector2(frame.size.x, frame.end.y - area.end.y)),
+			Rect2(Vector2(frame.position.x, area.position.y), Vector2(area.position.x - frame.position.x, area.size.y)),
+			Rect2(Vector2(area.end.x, area.position.y), Vector2(frame.end.x - area.end.x, area.size.y))]:
+		_draw_wood(strip, frame)
+	_canvas.draw_rect(frame, WOOD_EDGE, false, 4.0)
 	# A cruz entalhada numa borda da grade gira junto com ela.
 	var marks := [Vector2(area.get_center().x, area.position.y - 22), Vector2(area.end.x + 22, area.get_center().y),
 		Vector2(area.get_center().x, area.end.y + 22), Vector2(area.position.x - 22, area.get_center().y)]
+	if _cross_tex != null:
+		var s := 64.0
+		_canvas.draw_set_transform(marks[quarter_turns], quarter_turns * PI * 0.5, Vector2.ONE)
+		_canvas.draw_texture_rect(_cross_tex, Rect2(Vector2(-s, -s) * 0.5, Vector2(s, s)), false)
+		_canvas.draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
+		return
 	_canvas.draw_circle(marks[quarter_turns], 22, WOOD)
 	_draw_lorena(_canvas, marks[quarter_turns], 14.0, Color(0.93, 0.85, 0.65), quarter_turns * PI * 0.5)
+
+
+## Um pedaço da grade: com a arte, recorta da textura a parte que cai sob o retângulo
+## (a textura cobre a moldura inteira); sem ela, cor lisa.
+func _draw_wood(box: Rect2, frame: Rect2) -> void:
+	if _wood_tex == null:
+		_canvas.draw_rect(box, WOOD)
+		return
+	var tex_size := _wood_tex.get_size()
+	var k := tex_size / frame.size
+	var src := Rect2((box.position - frame.position) * k, box.size * k)
+	_canvas.draw_texture_rect_region(_wood_tex, box, src)
 
 
 ## Cruz de Lorena (duas travessas), girada pelo ângulo dado.

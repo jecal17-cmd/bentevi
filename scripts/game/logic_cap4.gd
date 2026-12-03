@@ -61,7 +61,6 @@ const TABELA_RECT := Rect2(300, 170, 1330, 740)
 ## O bilhete preso no nó está inclinado na arte: o texto gira junto (angle em _cordas).
 const BILHETE_RECT := Rect2(1100, 300, 400, 520)
 const TABUA_RECTS := [Rect2(70, 912, 870, 150), Rect2(980, 912, 870, 150)]
-const MINEIRO_RECT := Rect2(1080, 300, 760, 480)
 ## Páginas do Livro de Tombo em tombo_zoom (a lombada é inclinada: as áreas ficam longe dela).
 ## O livro está visto de lado: o texto gira junto com as linhas pautadas de cada página.
 const TOMBO_RECTS := [Rect2(400, 275, 430, 375), Rect2(1045, 215, 400, 320)]
@@ -294,10 +293,10 @@ static func _mineiro(gs, past: bool) -> Dictionary:
 			gs.set_flag("viu_mineiro_1899")
 			gs.add_note("O mineiro de madeira inteiro, em 1899: chapéu com lamparina, um braço erguendo a picareta, uma perna com a botina remendada em cruz.")
 			gs.commit()
-		return {"open": "zoom", "art": "mineiro_zoom_1899", "overlay": "paper",
-			"data": {"lines": ["Chapéu com lamparina", "Um braço erguendo a picareta", "Uma perna com a botina remendada em cruz"],
-				"rects": [MINEIRO_RECT], "wrap": true, "ink": "light", "max_size": 64},
-			"caption": "O mineiro de madeira, inteiro, de pé ao lado da santa."}
+		# A lista vai na legenda (0.7.6): escrita solta na parede, era o único texto do jogo sem papel.
+		var parts: Array = ["Chapéu com lamparina", "Um braço erguendo a picareta", "Uma perna com a botina remendada em cruz"]
+		return {"open": "zoom", "art": "mineiro_zoom_1899",
+			"caption": I18n.t("O mineiro de madeira, inteiro, de pé ao lado da santa.") + "\n" + " · ".join(parts.map(func(t): return I18n.t(t)))}
 	if gs.has_flag("mineiro_montado"):
 		gs.say("O mineiro de madeira, inteiro de novo. O peito aberto está vazio.")
 		return {}
