@@ -39,8 +39,9 @@ REMENDOS = {
 	# Perna: só a da direita do mineiro (a edição calçou as duas e tirou a bota errada da parede).
 	"nave_1924_perna": ("nave_1924", [(1322, 700, 100, 270)]),
 	"nave_1924_peito_aberto": ("nave_1924", [(1190, 640, 150, 190)]),
-	# Prompt 142: a perna da botina remendada no prego vazio da parede (aparece até ser encaixada).
-	"nave_1924_perna_na_parede": ("nave_1924", [(420, 500, 200, 300)]),
+	# Prompt 142: a IA pôs a perna remendada no lugar do braço com o terço, e não no prego vazio.
+	# Recorte só da peça (contorno escuro sobre a parede) e levada para a direita da bota com espora.
+	"nave_1924_perna_na_parede": ("nave_1924", [(245, 530, 110, 205)], {"peca": True, "desloca": (412, -30)}),
 	"coro_1924_cabeca_caida": ("coro_1924", [(560, 740, 900, 240)]),
 	"coro_1924_tombo_aberto": ("coro_1924", [(1300, 450, 620, 470)]),
 }
@@ -51,7 +52,44 @@ MARGEM = 10      # px a mais em volta da mudança
 SUAVE = 4        # desfoque da borda
 
 
-def gerar(nome: str, base: str, areas) -> str | None:
+def recortar_peca(nome: str, areas, opcoes) -> str | None:
+	"""Recorta uma peça desenhada sobre parede lisa e a desenha em outro lugar.
+
+	Serve quando a IA pôs a peça no lugar errado: a máscara vem do contraste com a parede
+	(não da diferença com a base), e "desloca" muda a posição.
+	"""
+	src = SRC / (nome + ".jpg")
+	if not src.exists():
+		return None
+	img = Image.open(src).convert("RGB")
+	x, y, w, h = areas[0]
+	crop = img.crop((x, y, x + w, y + h))
+	lum = np.asarray(crop.convert("L")).astype(int)
+	fundo = np.median(np.concatenate([lum[:, :4].ravel(), lum[:, -4:].ravel()]))
+	m = lum < fundo - 18
+	m = ndimage.binary_closing(m, iterations=3)
+	m = ndimage.binary_fill_holes(m)
+	lab, n = ndimage.label(m)
+	if n == 0:
+		print(f"{nome}: peça não encontrada")
+		return None
+	sizes = ndimage.sum(np.ones_like(lab), lab, range(1, n + 1))
+	m = lab == (int(np.argmax(sizes)) + 1)
+	# Sem margem: a parede de origem é mais clara que a de destino e faria um halo.
+	m = ndimage.binary_erosion(m, iterations=1)
+	alpha = Image.fromarray((m * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
+	rgba = crop.convert("RGBA")
+	rgba.putalpha(alpha)
+	OUT.mkdir(exist_ok=True)
+	rgba.save(OUT / (nome + ".png"), optimize=True)
+	dx, dy = opcoes.get("desloca", (0, 0))
+	print(f"{nome}: peça {w}x{h} levada para ({x + dx}, {y + dy})")
+	return f'\t"{nome}": Vector2({x + dx}, {y + dy}),'
+
+
+def gerar(nome: str, base: str, areas, opcoes=None) -> str | None:
+	if opcoes and opcoes.get("peca"):
+		return recortar_peca(nome, areas, opcoes)
 	src = SRC / (nome + ".jpg")
 	if not src.exists():
 		return None

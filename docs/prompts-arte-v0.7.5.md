@@ -9,7 +9,7 @@ Recebidas e no jogo: 129 a 141. Ajustes feitos ao aplicar:
 - **135**: a IA tirou da parede a bota com espora, não a perna remendada. Do 135 entrou só a perna no mineiro.
 - **141**: a pauta do zoom novo inclina −5° à esquerda e −6,5° à direita, e o texto acompanha.
 
-Falta só o **142**, abaixo.
+**142** recebido e no jogo na 0.7.6. A IA pôs a perna no lugar do braço com o terço. Entrou só a peça, recortada e pendurada à direita da bota com espora; o braço com o terço continua na parede.
 
 ### 142. `nave_1924_perna_na_parede` — a perna da botina remendada no prego vazio · Remendo · EDITAR `base142_nave_1924.jpg` · 1920×1080, 16:9
 

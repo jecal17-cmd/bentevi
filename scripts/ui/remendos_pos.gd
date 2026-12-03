@@ -11,6 +11,7 @@ const POS := {
 	"nave_1924_braco": Vector2(32, 450),
 	"nave_1924_perna": Vector2(1312, 814),
 	"nave_1924_peito_aberto": Vector2(1181, 630),
+	"nave_1924_perna_na_parede": Vector2(657, 500),
 	"coro_1924_cabeca_caida": Vector2(682, 772),
 	"coro_1924_tombo_aberto": Vector2(1290, 488),
 }
