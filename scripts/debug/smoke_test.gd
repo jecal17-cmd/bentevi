@@ -636,6 +636,8 @@ static func _chapter4(main: Node) -> void:
 	await _frames()
 	await _dismiss_items(main)
 	_expect(GameState.has_item("boneca"), "a boneca que não estava lá")
+	# Remendos (0.7.5): mineiro montado e boneca pega, juntos na mesma cena.
+	await _shot(main, "58b_nave_remendos")
 
 	main.right_button.pressed.emit()
 	await _frames()

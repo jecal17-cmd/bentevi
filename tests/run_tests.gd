@@ -33,6 +33,7 @@ func _init() -> void:
 	test_review_adjustments()
 	test_save_roundtrip()
 	test_content()
+	test_art_patches()
 	test_languages()
 	print("%d testes ok, %d falhas" % [passed, failures])
 	quit(1 if failures > 0 else 0)
@@ -575,6 +576,22 @@ func test_content() -> void:
 	for spot in Content.NAME_SPOTS:
 		used[Content.NAME_SPOTS[spot][0]] = true
 	check(used.size() == Content.NAME_SPOTS.size(), "cada ponto de nome guarda um mineiro diferente")
+
+
+## Remendos (0.7.5): cada um tem marca, posição gravada e imagem; o recado some com a porta aberta.
+func test_art_patches() -> void:
+	var PatchPos = load("res://scripts/ui/remendos_pos.gd")
+	for p in Hotspots.ART_PATCHES:
+		check(p.has("flag") and p.has("patch") and Content.VIEWS.has(p["view"]), "remendo %s bem formado" % p["patch"])
+		var png := "res://assets/art/remendos/%s.png" % p["patch"]
+		check(ResourceLoader.exists(png) == PatchPos.POS.has(p["patch"]), "remendo %s: imagem e posição andam juntas" % p["patch"])
+	for n in ["nave_1924_sem_boneca", "nave_1924_mineiro_montado", "coro_1924_cabeca_caida"]:
+		check(PatchPos.POS.has(n), "remendo %s gerado" % n)
+	var gs = fresh()
+	var ids := func(): return Content.hotspots_for("espelho", 1924, gs).map(func(h): return h["id"])
+	check(ids.call().has("bilhete_ester"), "recado tocável com a porta fechada")
+	gs.set_flag("porta_aberta")
+	check(not ids.call().has("bilhete_ester"), "recado some com a porta aberta (a arte não o tem)")
 
 
 ## Todo texto de jogo (itens, dicas, vistas, mineiros) tem tradução em cada idioma,

@@ -9,6 +9,7 @@ const ClockFace := preload("res://scripts/ui/clock_face.gd")
 const ThemeFactory := preload("res://scripts/ui/theme_factory.gd")
 const Art := preload("res://scripts/ui/art.gd")
 const MantleNames := preload("res://scripts/ui/mantle_names.gd")
+const PatchPos := preload("res://scripts/ui/remendos_pos.gd")
 
 const BG := {1924: Color("2b221b"), 1899: Color("6b5236")}
 const FLOOR := {1924: Color("221a14"), 1899: Color("5a4430")}
@@ -22,6 +23,9 @@ var extras: Array = []
 ## Efeitos de Hotspots.OVERLAYS ativos agora.
 var overlays: Array = []
 var _texture_rect: TextureRect
+## Remendos (Hotspots.ART_PATCHES): textura e canto, entre a arte e os efeitos.
+var _patches: Array = []
+var _patch_layer: Control
 var _overlay_layer: Control
 
 
@@ -33,6 +37,11 @@ func _ready() -> void:
 	_texture_rect.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
 	_texture_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(_texture_rect)
+	_patch_layer = Control.new()
+	_patch_layer.set_anchors_preset(Control.PRESET_FULL_RECT)
+	_patch_layer.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_patch_layer.draw.connect(_draw_patches)
+	add_child(_patch_layer)
 	_overlay_layer = Control.new()
 	_overlay_layer.set_anchors_preset(Control.PRESET_FULL_RECT)
 	_overlay_layer.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -40,13 +49,20 @@ func _ready() -> void:
 	add_child(_overlay_layer)
 
 
-func show_view(art_name: String, new_view: String, new_era: int, new_extras: Array, new_overlays: Array) -> void:
+func show_view(art_name: String, new_view: String, new_era: int, new_extras: Array, new_overlays: Array, patch_names: Array = []) -> void:
 	view = new_view
 	era = new_era
 	extras = new_extras
 	overlays = new_overlays
 	_texture_rect.texture = Art.load_art(art_name)
 	_texture_rect.visible = _texture_rect.texture != null
+	_patches.clear()
+	if _texture_rect.visible:
+		for n in patch_names:
+			var tex := Art.load_art("remendos/" + n)
+			if tex != null and PatchPos.POS.has(n):
+				_patches.append([tex, PatchPos.POS[n]])
+	_patch_layer.queue_redraw()
 	queue_redraw()
 	_overlay_layer.queue_redraw()
 
@@ -88,6 +104,13 @@ func _draw() -> void:
 	if extras.has("chave"):
 		draw_circle(Vector2(1070, 625), 18, Color("c9a86a"))
 		draw_rect(Rect2(1086, 619, 50, 12), Color("c9a86a"))
+
+
+## A arte cobre a tela com a mesma escala da referência 1920x1080 (as áreas de toque
+## usam essas coordenadas), então o remendo vai direto na posição gravada.
+func _draw_patches() -> void:
+	for p in _patches:
+		_patch_layer.draw_texture(p[0], p[1])
 
 
 func _draw_overlays() -> void:

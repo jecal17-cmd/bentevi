@@ -286,10 +286,13 @@ static func chapter_title(chapter: int) -> String:
 	return I18n.t(CHAPTERS.get(chapter, {}).get("title", ""))
 
 
-static func hotspots_for(view: String, era: int) -> Array:
+## gs (opcional): com ele, some o ponto cujo "unless" está marcado.
+static func hotspots_for(view: String, era: int, gs = null) -> Array:
 	var result: Array = []
 	for h in Hotspots.HOTSPOTS.get(view, []):
 		if h.has("only") and h["only"] != era:
+			continue
+		if gs != null and h.has("unless") and gs.has_flag(h["unless"]):
 			continue
 		result.append(h)
 	return result

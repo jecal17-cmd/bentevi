@@ -2,22 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://brvvxekwvg0v8"
-path="res://.godot/imported/coro_1924_cabeca_caida.jpg-a834b8b7bd2b7a19e1bf6286185a28db.ctex"
+uid="uid://cmswf0gm4q8yt"
+path="res://.godot/imported/coro_1924_cabeca_caida.png-d4dfe6e795f7e2c24eb936bee79734c2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/coro_1924_cabeca_caida.jpg"
-dest_files=["res://.godot/imported/coro_1924_cabeca_caida.jpg-a834b8b7bd2b7a19e1bf6286185a28db.ctex"]
+source_file="res://assets/art/remendos/coro_1924_cabeca_caida.png"
+dest_files=["res://.godot/imported/coro_1924_cabeca_caida.png-d4dfe6e795f7e2c24eb936bee79734c2.ctex"]
 
 [params]
 
-compress/mode=1
+compress/mode=0
 compress/high_quality=false
-compress/lossy_quality=0.65
+compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

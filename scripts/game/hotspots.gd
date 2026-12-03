@@ -2,7 +2,8 @@ extends RefCounted
 ## Áreas de toque, variantes de arte e efeitos por estado.
 ## Coordenadas em pixels da tela de referência 1920x1080, sobre a arte da cena.
 ## shape ("rect", "circle", "bird") só afeta a arte provisória.
-## only: o ponto só existe nesse ano. Itens posteriores ficam por cima dos anteriores.
+## only: o ponto só existe nesse ano. unless: some quando a marca está ativa (o objeto
+## saiu da arte). Itens posteriores ficam por cima dos anteriores.
 
 const HOTSPOTS := {
 	"bilheteria": [
@@ -48,7 +49,8 @@ const HOTSPOTS := {
 		{"id": "retrato", "label": "Retrato", "rect": Rect2(170, 155, 290, 375), "shape": "rect"},
 		{"id": "espelho", "label": "Espelho", "rect": Rect2(620, 40, 475, 550), "shape": "rect"},
 		{"id": "aparador", "label": "Aparador", "rect": Rect2(470, 615, 785, 265), "shape": "rect"},
-		{"id": "bilhete_ester", "label": "Recado", "rect": Rect2(780, 600, 140, 70), "shape": "rect", "only": 1924},
+		# A arte da porta aberta vem sem o recado: com a porta aberta, ele some (é opcional).
+		{"id": "bilhete_ester", "label": "Recado", "rect": Rect2(780, 600, 140, 70), "shape": "rect", "only": 1924, "unless": "porta_aberta"},
 		{"id": "porta", "label": "Porta", "rect": Rect2(1320, 110, 460, 770), "shape": "rect"},
 	],
 	# Capítulo 2: medido sobre a arte da 0.5.1 (as cenas de 1899 têm o mesmo enquadramento).
@@ -169,13 +171,27 @@ const ART_VARIANTS := [
 	{"view": "costura", "era": 1924, "flag": "tesoura_pega", "art": "costura_1924_sem_tesoura"},
 	{"view": "manequim", "era": 1924, "flag": "bolso_aberto", "art": "manequim_1924_descosturado"},
 	{"view": "bastidor", "era": 1924, "flag": "bau_aberto", "art": "bastidor_1924_bau_aberto"},
-	# Capítulo 4 (arte da 0.7.1).
-	{"view": "nave", "era": 1924, "flags": ["mineiro_montado", "boneca_pega"], "art": "nave_1924_mineiro_sem_boneca"},
-	{"view": "nave", "era": 1924, "flag": "mineiro_montado", "art": "nave_1924_mineiro_montado"},
-	{"view": "nave", "era": 1924, "flag": "boneca_pega", "art": "nave_1924_sem_boneca"},
-	{"view": "coro", "era": 1924, "flag": "dobre_ok", "art": "coro_1924_cabeca_caida"},
+	# Capítulo 4: a nave e o campanário de 1924 usam remendos (ART_PATCHES), não variantes inteiras.
 	{"view": "confessionario", "era": 1924, "flag": "nicho_aberto", "art": "confessionario_1924_nicho"},
 	{"view": "confessionario", "era": 1924, "flag": "portinhola_aberta", "art": "confessionario_1924_portinhola"},
+]
+
+## Remendos: pedaços de arte desenhados sobre a cena quando a marca está ativa (0.7.5).
+## Servem para mudanças que acontecem em qualquer ordem na mesma cena: cada uma vem de uma
+## edição da base com só aquela mudança (tools/gerar_remendos.py), e todas se combinam.
+## Ordem da lista = ordem de desenho (o de baixo primeiro). Sem a imagem, o remendo é ignorado.
+const ART_PATCHES := [
+	{"view": "nave", "era": 1924, "flag": "folheto_pego", "patch": "nave_1924_sem_folheto"},
+	{"view": "nave", "era": 1924, "flag": "apagador_pego", "patch": "nave_1924_sem_apagador"},
+	{"view": "nave", "era": 1924, "flag": "campanario_aberto", "patch": "nave_1924_campanario_aberto"},
+	{"view": "nave", "era": 1924, "flag": "boneca_pega", "patch": "nave_1924_sem_boneca"},
+	# Mineiro: cada peça encaixada aparece na hora; o montado (com o peito aberto) cobre tudo.
+	{"view": "nave", "era": 1924, "flag": "cabeca_posta", "patch": "nave_1924_cabeca"},
+	{"view": "nave", "era": 1924, "flag": "braco_posto", "patch": "nave_1924_braco"},
+	{"view": "nave", "era": 1924, "flag": "perna_posta", "patch": "nave_1924_perna"},
+	{"view": "nave", "era": 1924, "flag": "mineiro_montado", "patch": "nave_1924_mineiro_montado"},
+	{"view": "coro", "era": 1924, "flag": "dobre_ok", "patch": "coro_1924_cabeca_caida"},
+	{"view": "coro", "era": 1924, "flag": "tombo_aberto", "patch": "coro_1924_tombo_aberto"},
 ]
 
 ## Efeitos desenhados por cima da cena. flag = só com a marca; unless = só sem ela;

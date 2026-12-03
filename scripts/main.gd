@@ -206,7 +206,7 @@ func _arrow_button(text: String, direction: String) -> Button:
 func refresh() -> void:
 	var gs := GameState
 	var past := gs.is_past()
-	art.show_view(_art_name(), gs.view, gs.era, _scene_extras(), _overlays())
+	art.show_view(_art_name(), gs.view, gs.era, _scene_extras(), _overlays(), _patches())
 	_rebuild_hotspots()
 	_transition()
 	era_label.text = "%s · %s · %s" % [
@@ -232,6 +232,15 @@ func _art_name() -> String:
 		if needed.all(func(f): return GameState.has_flag(f)) and Art.load_art(v["art"]) != null:
 			return v["art"]
 	return "%s_%d" % [GameState.view, GameState.era]
+
+
+## Remendos de arte ativos agora, na ordem de desenho.
+func _patches() -> Array:
+	var result: Array = []
+	for p in Hotspots.ART_PATCHES:
+		if p["view"] == GameState.view and p["era"] == GameState.era and GameState.has_flag(p["flag"]):
+			result.append(p["patch"])
+	return result
 
 
 func _scene_extras() -> Array:
@@ -283,7 +292,7 @@ func _transition() -> void:
 func _rebuild_hotspots() -> void:
 	for child in hotspot_layer.get_children():
 		child.queue_free()
-	for h in Content.hotspots_for(GameState.view, GameState.era):
+	for h in Content.hotspots_for(GameState.view, GameState.era, GameState):
 		var b := Button.new()
 		b.theme_type_variation = "Hotspot"
 		b.focus_mode = Control.FOCUS_NONE

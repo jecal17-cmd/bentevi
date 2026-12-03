@@ -2,22 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bpbjwjcqel61g"
-path="res://.godot/imported/nave_1924_mineiro_sem_boneca.jpg-e3914cf8fc693065c8d474fc7f8c9e73.ctex"
+uid="uid://ctlg6db1k8hn"
+path="res://.godot/imported/nave_1924_sem_boneca.png-97208757f69d9e2e728f71bd07a4cf06.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/art/nave_1924_mineiro_sem_boneca.jpg"
-dest_files=["res://.godot/imported/nave_1924_mineiro_sem_boneca.jpg-e3914cf8fc693065c8d474fc7f8c9e73.ctex"]
+source_file="res://assets/art/remendos/nave_1924_sem_boneca.png"
+dest_files=["res://.godot/imported/nave_1924_sem_boneca.png-97208757f69d9e2e728f71bd07a4cf06.ctex"]
 
 [params]
 
-compress/mode=1
+compress/mode=0
 compress/high_quality=false
-compress/lossy_quality=0.65
+compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
