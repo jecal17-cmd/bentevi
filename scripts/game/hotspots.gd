@@ -15,7 +15,11 @@ const HOTSPOTS := {
 		{"id": "gaveta", "label": "Gaveta", "rect": Rect2(993, 500, 406, 192), "shape": "rect", "only": 1899},
 		{"id": "mala", "label": "Mala", "rect": Rect2(50, 763, 576, 154), "shape": "rect", "only": 1924},
 		{"id": "nome_peitoril", "label": "", "rect": Rect2(116, 505, 252, 66), "shape": "hidden", "only": 1924},
-		{"id": "nome_fogao", "label": "", "rect": Rect2(1596, 610, 164, 143), "shape": "hidden", "only": 1899},
+		# Nome na portinhola de baixo (cinzeiro): a de cima, aberta, fica livre para o telegrama.
+		{"id": "nome_fogao", "label": "", "rect": Rect2(1590, 840, 140, 80), "shape": "hidden", "only": 1899},
+		# 1899: o telegrama no fogo fica à esquerda do fogão (porta aberta). Por cima de tudo, para o toque
+		# na carta abrir o fogão, e não o nome escondido.
+		{"id": "fogao", "label": "Fogão", "rect": Rect2(1495, 615, 215, 195), "shape": "rect", "only": 1899},
 	],
 	"estacao": [
 		{"id": "igreja", "label": "Igreja", "rect": Rect2(255, 255, 168, 190), "shape": "rect"},

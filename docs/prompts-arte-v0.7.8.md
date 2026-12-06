@@ -149,3 +149,34 @@ Edit the attached image. Change only the wooden pigeonhole shelf on the back wal
 ---
 
 **Ao receber:** recortar a 16:9 e reduzir a 1920×1080; `tools/ajustar_importacao.py`. 146–149 substituem as quatro imagens da coroa (o texto da fita continua pintado; a faixa do texto no zoom não muda). 150: conferir as áreas dos encaixes (`overlay: "slots"`). 151: remedir o retângulo do texto (`Rect2(1060, 160, 760, 720)` em `logic_cap3.gd`) sobre a faixa lisa. 152: remedir a faixa da legenda. 153: medir de novo `TABELA_RULES` e `TABELA_RECT`. 154 e 155: alinhar à base atual (`tools/alinhar_variante.py`), para `BATISMO_RECTS` e `TOMBO_RECTS` continuarem valendo. 159 e 160 entram como remendos (`ART_PATCHES`), só na área da prateleira.
+
+---
+
+## Ícone das lojas (pedido de 06/12/2026)
+
+Ideia: o ícone é visto em 1 cm de tela, ao lado de dezenas de outros coloridos. O que faz parar o dedo aqui é o **contraste**: um quadro quase todo escuro em sépia e carvão, com um único ponto amarelo vivo (o peito do bem-te-vi), mais um detalhe estranho que levanta uma pergunta. O pássaro olha direto para quem vê ("o pássaro viu tudo").
+
+**161 gera 4 propostas numa imagem só** (economiza o limite). Você escolhe uma e o **162** gera a escolhida em tamanho final.
+
+### 161. Folha com 4 propostas de ícone · 2048×2048, 1:1
+
+Anexe: `ref161_capa.jpg` (referência de estilo).
+
+```
+A 2x2 grid of four separate square app icon concepts for a dark mystery puzzle game, each in its own square with a thin gap of plain dark background between them. Same style in all four as the attached image: hand-drawn 2D illustration, sepia ink lines with soft watercolor wash, charcoal and deep brown palette, almost everything dark and desaturated. The ONLY color in each icon is the bright yellow breast of a great kiskadee bird (black head, white eyebrow stripe, yellow belly). Each icon is a bold, simple composition readable at very small size, with one large central subject:
+1. top left: close-up of the kiskadee's head and yellow breast, staring straight at the viewer with one intense eye, a faint reflection of a small girl's silhouette in its eye;
+2. top right: the kiskadee perched on top of an old round pocket watch stopped at 3:17, cracked glass;
+3. bottom left: the kiskadee perched on the corner of an old sepia photograph whose edges are burning away into darkness;
+4. bottom right: the kiskadee inside an open antique birdcage, the cage door hanging open, dark empty room behind.
+No text, no letters, no numbers other than the watch dial, no logos, no rounded-corner frame, no border, no white background. 1:1, 2048x2048.
+```
+
+### 162. `icone_loja.png` — a proposta escolhida, final · 1024×1024, 1:1
+
+Anexe: a folha do 161 (referência). Troque **[N]** pelo número da proposta escolhida.
+
+```
+Recreate icon concept number [N] from the attached 2x2 grid as a single, finished square app icon, filling the whole canvas edge to edge. Hand-drawn 2D illustration, sepia ink lines with soft watercolor wash, charcoal and deep brown palette; the only color is the bright yellow breast of the great kiskadee. Keep the main subject large and centered, with a clear silhouette and strong contrast so it reads at 48 pixels. Keep the important parts inside the central 80% of the canvas, because stores round the corners. No text, no letters, no logos, no frame, no border, no rounded corners, no white background, no vignette to the edges. 1:1, 1024x1024.
+```
+
+**Ao receber o 162:** gero a partir dele o ícone do Android (adaptativo, com o pássaro na zona segura), o da web e o de 512 px da Google Play; o da Steam (capsule) é outro formato e fica para depois.

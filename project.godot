@@ -12,12 +12,12 @@ config_version=5
 
 config/name="BENTEVI"
 config/description="Protótipo do prólogo de BENTEVI — O pássaro viu tudo."
-config/version="0.7.7"
+config/version="0.7.8"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 boot_splash/bg_color=Color(0.105882, 0.0784314, 0.0588235, 1)
 boot_splash/show_image=false
-config/icon="res://icon.svg"
+config/icon="res://assets/icon/icone_512.png"
 config/quit_on_go_back=false
 
 [autoload]

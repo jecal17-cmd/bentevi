@@ -31,7 +31,7 @@ msgstr "Chapter 5 — The Aurora Mine"
 msgid "Epílogo — A Gaiola"
 msgstr "Epilogue — The Cage"
 
-#: scripts/game/content.gd:21 scripts/game/hotspots.gd:24
+#: scripts/game/content.gd:21 scripts/game/hotspots.gd:28
 msgid "Bilheteria"
 msgstr "Ticket office"
 
@@ -47,7 +47,7 @@ msgstr "Wake parlour"
 msgid "Parede dos relógios"
 msgstr "Wall of clocks"
 
-#: scripts/game/content.gd:25 scripts/game/hotspots.gd:50
+#: scripts/game/content.gd:25 scripts/game/hotspots.gd:54
 msgid "Espelho"
 msgstr "Mirror"
 
@@ -67,7 +67,7 @@ msgstr "Augusto's workbench"
 msgid "Mesa da máquina"
 msgstr "Sewing table"
 
-#: scripts/game/content.gd:30 scripts/game/hotspots.gd:93
+#: scripts/game/content.gd:30 scripts/game/hotspots.gd:97
 msgid "Manequim"
 msgstr "Dress form"
 
@@ -171,7 +171,7 @@ msgstr "On the back of the embroidery, a small bird with a yellow breast... and 
 msgid "Recado de Ester"
 msgstr "Ester's note"
 
-#: scripts/game/content.gd:62 scripts/game/hotspots.gd:53
+#: scripts/game/content.gd:62 scripts/game/hotspots.gd:57
 msgid "Recado"
 msgstr "Note"
 
@@ -267,7 +267,7 @@ msgstr "A tiny chest-of-drawers key. It smells of lavender sachets."
 msgid "Chave da porta"
 msgstr "Door key"
 
-#: scripts/game/content.gd:77 scripts/game/hotspots.gd:54 scripts/game/hotspots.gd:62
+#: scripts/game/content.gd:77 scripts/game/hotspots.gd:58 scripts/game/hotspots.gd:66
 msgid "Porta"
 msgstr "Door"
 
@@ -383,7 +383,7 @@ msgstr "On the back, in pencil, in Celeste's hand:\n“Rua do Catete, 112.\nMay 
 msgid "Chave do baú"
 msgstr "Trunk key"
 
-#: scripts/game/content.gd:103 scripts/game/hotspots.gd:99
+#: scripts/game/content.gd:103 scripts/game/hotspots.gd:103
 msgid "Baú"
 msgstr "Trunk"
 
@@ -1303,15 +1303,15 @@ msgstr "Made with the Godot engine."
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr "In memory of the mine workers of Minas Gerais."
 
-#: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:31 scripts/game/hotspots.gd:65
+#: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:35 scripts/game/hotspots.gd:69
 msgid "Janela"
 msgstr "Window"
 
-#: scripts/game/hotspots.gd:11 scripts/game/hotspots.gd:49
+#: scripts/game/hotspots.gd:11 scripts/game/hotspots.gd:53
 msgid "Retrato"
 msgstr "Portrait"
 
-#: scripts/game/hotspots.gd:12
+#: scripts/game/hotspots.gd:12 scripts/game/hotspots.gd:22
 msgid "Fogão"
 msgstr "Stove"
 
@@ -1327,207 +1327,207 @@ msgstr "Drawer"
 msgid "Mala"
 msgstr "Suitcase"
 
-#: scripts/game/hotspots.gd:21
+#: scripts/game/hotspots.gd:25
 msgid "Igreja"
 msgstr "Church"
 
-#: scripts/game/hotspots.gd:25
+#: scripts/game/hotspots.gd:29
 msgid "Banco"
 msgstr "Bench"
 
-#: scripts/game/hotspots.gd:26
+#: scripts/game/hotspots.gd:30
 msgid "Trilhos"
 msgstr "Tracks"
 
-#: scripts/game/hotspots.gd:32
+#: scripts/game/hotspots.gd:36
 msgid "Gaiola"
 msgstr "Birdcage"
 
-#: scripts/game/hotspots.gd:33
+#: scripts/game/hotspots.gd:37
 msgid "Coroa de flores"
 msgstr "Wreath"
 
-#: scripts/game/hotspots.gd:34
+#: scripts/game/hotspots.gd:38
 msgid "Caixão"
 msgstr "Coffin"
 
-#: scripts/game/hotspots.gd:35
+#: scripts/game/hotspots.gd:39
 msgid "Mesa posta"
 msgstr "Laid table"
 
-#: scripts/game/hotspots.gd:36 scripts/game/hotspots.gd:108
+#: scripts/game/hotspots.gd:40 scripts/game/hotspots.gd:112
 msgid "Castiçal"
 msgstr "Candlestick"
 
-#: scripts/game/hotspots.gd:41
+#: scripts/game/hotspots.gd:45
 msgid "Cinco relógios"
 msgstr "Five clocks"
 
-#: scripts/game/hotspots.gd:42 scripts/game/hotspots.gd:43 scripts/ui/panels/clock_set_panel.gd:44
+#: scripts/game/hotspots.gd:46 scripts/game/hotspots.gd:47 scripts/ui/panels/clock_set_panel.gd:44
 msgid "Relógio de pêndulo"
 msgstr "Pendulum clock"
 
-#: scripts/game/hotspots.gd:44
+#: scripts/game/hotspots.gd:48
 msgid "Gaveta de cima"
 msgstr "Top drawer"
 
-#: scripts/game/hotspots.gd:45
+#: scripts/game/hotspots.gd:49
 msgid "Gaveta do meio"
 msgstr "Middle drawer"
 
-#: scripts/game/hotspots.gd:46
+#: scripts/game/hotspots.gd:50
 msgid "Gaveta de baixo"
 msgstr "Bottom drawer"
 
-#: scripts/game/hotspots.gd:51
+#: scripts/game/hotspots.gd:55
 msgid "Aparador"
 msgstr "Sideboard"
 
-#: scripts/game/hotspots.gd:58
+#: scripts/game/hotspots.gd:62
 msgid "Frascos"
 msgstr "Bottles"
 
-#: scripts/game/hotspots.gd:60
+#: scripts/game/hotspots.gd:64
 msgid "Balança"
 msgstr "Scales"
 
-#: scripts/game/hotspots.gd:61
+#: scripts/game/hotspots.gd:65
 msgid "Receituário"
 msgstr "Prescription book"
 
-#: scripts/game/hotspots.gd:66
+#: scripts/game/hotspots.gd:70
 msgid "Armário de gavetinhas"
 msgstr "Cabinet of little drawers"
 
-#: scripts/game/hotspots.gd:68
+#: scripts/game/hotspots.gd:72
 msgid "Herbário"
 msgstr "Herbarium"
 
-#: scripts/game/hotspots.gd:71
+#: scripts/game/hotspots.gd:75
 msgid "Escrivaninha"
 msgstr "Desk"
 
-#: scripts/game/hotspots.gd:73
+#: scripts/game/hotspots.gd:77
 msgid "Alambique"
 msgstr "Still"
 
-#: scripts/game/hotspots.gd:74 scripts/ui/panels/mortar_panel.gd:28
+#: scripts/game/hotspots.gd:78 scripts/ui/panels/mortar_panel.gd:28
 msgid "Almofariz"
 msgstr "Mortar"
 
-#: scripts/game/hotspots.gd:75
+#: scripts/game/hotspots.gd:79
 msgid "Papel"
 msgstr "Paper"
 
-#: scripts/game/hotspots.gd:76
+#: scripts/game/hotspots.gd:80
 msgid "Livro de registro"
 msgstr "Ledger"
 
-#: scripts/game/hotspots.gd:77
+#: scripts/game/hotspots.gd:81
 msgid "Xícara"
 msgstr "Teacup"
 
-#: scripts/game/hotspots.gd:83
+#: scripts/game/hotspots.gd:87
 msgid "Máquina de costura"
 msgstr "Sewing machine"
 
-#: scripts/game/hotspots.gd:86
+#: scripts/game/hotspots.gd:90
 msgid "Toalha da mesa"
 msgstr "Tablecloth"
 
-#: scripts/game/hotspots.gd:87 scripts/ui/panels/spool_panel.gd:28
+#: scripts/game/hotspots.gd:91 scripts/ui/panels/spool_panel.gd:28
 msgid "Caixa de carretéis"
 msgstr "Spool box"
 
-#: scripts/game/hotspots.gd:88
+#: scripts/game/hotspots.gd:92
 msgid "Cesto"
 msgstr "Basket"
 
-#: scripts/game/hotspots.gd:91
+#: scripts/game/hotspots.gd:95
 msgid "Molde"
 msgstr "Pattern"
 
-#: scripts/game/hotspots.gd:94
+#: scripts/game/hotspots.gd:98
 msgid "Gaveteiro"
 msgstr "Drawer unit"
 
-#: scripts/game/hotspots.gd:97
+#: scripts/game/hotspots.gd:101
 msgid "Dechado"
 msgstr "Sampler"
 
-#: scripts/game/hotspots.gd:98
+#: scripts/game/hotspots.gd:102
 msgid "Manto"
 msgstr "Mantle"
 
-#: scripts/game/hotspots.gd:100
+#: scripts/game/hotspots.gd:104
 msgid "Cadeira"
 msgstr "Chair"
 
-#: scripts/game/hotspots.gd:105
+#: scripts/game/hotspots.gd:109
 msgid "Parede dos milagres"
 msgstr "Wall of miracles"
 
-#: scripts/game/hotspots.gd:107
+#: scripts/game/hotspots.gd:111
 msgid "Bancos"
 msgstr "Pews"
 
-#: scripts/game/hotspots.gd:109 scripts/game/hotspots.gd:132 scripts/game/logic_cap3.gd:23
+#: scripts/game/hotspots.gd:113 scripts/game/hotspots.gd:136 scripts/game/logic_cap3.gd:23
 msgid "Cruz"
 msgstr "Cross"
 
-#: scripts/game/hotspots.gd:110
+#: scripts/game/hotspots.gd:114
 msgid "Santa Bárbara"
 msgstr "Saint Barbara"
 
-#: scripts/game/hotspots.gd:112
+#: scripts/game/hotspots.gd:116
 msgid "Mineiro de madeira"
 msgstr "Wooden miner"
 
-#: scripts/game/hotspots.gd:113
+#: scripts/game/hotspots.gd:117
 msgid "Tábua votiva"
 msgstr "Votive panel"
 
-#: scripts/game/hotspots.gd:115
+#: scripts/game/hotspots.gd:119
 msgid "Pia"
 msgstr "Font"
 
-#: scripts/game/hotspots.gd:121
+#: scripts/game/hotspots.gd:125
 msgid "Tabela de sinais"
 msgstr "Signal chart"
 
-#: scripts/game/hotspots.gd:122
+#: scripts/game/hotspots.gd:126
 msgid "Viga"
 msgstr "Beam"
 
-#: scripts/game/hotspots.gd:123
+#: scripts/game/hotspots.gd:127
 msgid "Cordas"
 msgstr "Ropes"
 
-#: scripts/game/hotspots.gd:124
+#: scripts/game/hotspots.gd:128
 msgid "Livro de Tombo"
 msgstr "Parish chronicle"
 
-#: scripts/game/hotspots.gd:125
+#: scripts/game/hotspots.gd:129
 msgid "Escada"
 msgstr "Stairs"
 
-#: scripts/game/hotspots.gd:129
+#: scripts/game/hotspots.gd:133
 msgid "Cômoda"
 msgstr "Chest of drawers"
 
-#: scripts/game/hotspots.gd:130
+#: scripts/game/hotspots.gd:134
 msgid "Cortina"
 msgstr "Curtain"
 
-#: scripts/game/hotspots.gd:131
+#: scripts/game/hotspots.gd:135
 msgid "Portinhola"
 msgstr "Little door"
 
-#: scripts/game/hotspots.gd:134
+#: scripts/game/hotspots.gd:138
 msgid "Genuflexório"
 msgstr "Kneeler"
 
-#: scripts/game/hotspots.gd:135
+#: scripts/game/hotspots.gd:139
 msgid "Proclamas"
 msgstr "Banns"
 
@@ -2451,11 +2451,11 @@ msgstr "In 1899, Celeste hid me under the table and sent me to Rio on the 5:10 t
 msgid "Grande"
 msgstr "Large"
 
-#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:247
+#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:248
 msgid "Médio"
 msgstr "Medium"
 
-#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:247
+#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:248
 msgid "Pequeno"
 msgstr "Small"
 
@@ -2611,507 +2611,507 @@ msgstr "In the margin, in pencil: \"What I heard through the grille can only be 
 msgid "A ORDEM FOI DELE. ESTÁ ATRÁS DA CRUZ."
 msgstr "THE ORDER WAS HIS. IT IS BEHIND THE CROSS."
 
-#: scripts/game/logic_cap4.gd:76
+#: scripts/game/logic_cap4.gd:77
 msgid "Missa: o médio, três vezes."
 msgstr "Mass: the medium bell, three times."
 
-#: scripts/game/logic_cap4.gd:76
+#: scripts/game/logic_cap4.gd:77
 msgid "Ângelus: o pequeno, três vezes três."
 msgstr "Angelus: the small bell, three times three."
 
-#: scripts/game/logic_cap4.gd:77
+#: scripts/game/logic_cap4.gd:78
 msgid "Festa de Santa Bárbara, 4 de dezembro: todos os sinos, ao meio-dia."
 msgstr "Feast of Saint Barbara, 4 December: all the bells, at noon."
 
-#: scripts/game/logic_cap4.gd:78
+#: scripts/game/logic_cap4.gd:79
 msgid "Morte na mina: conte os mortos."
 msgstr "Death in the mine: count the dead."
 
-#: scripts/game/logic_cap4.gd:78
+#: scripts/game/logic_cap4.gd:79
 msgid "O grande, uma vez por dezena;"
 msgstr "The large bell, once for every ten;"
 
-#: scripts/game/logic_cap4.gd:78
+#: scripts/game/logic_cap4.gd:79
 msgid "o pequeno, uma vez por unidade."
 msgstr "the small bell, once for every one."
 
-#: scripts/game/logic_cap4.gd:79
+#: scripts/game/logic_cap4.gd:80
 msgid "O médio fecha o dobre."
 msgstr "The medium bell closes the toll."
 
-#: scripts/game/logic_cap4.gd:83
+#: scripts/game/logic_cap4.gd:84
 msgid "A capela da família. Padre Bento, irmão do coronel, é o capelão."
 msgstr "The family chapel. Father Bento, the colonel's brother, is its chaplain."
 
-#: scripts/game/logic_cap4.gd:84
+#: scripts/game/logic_cap4.gd:85
 msgid "No fim do corredor, uma porta estreita dá para a capela da casa. Cheiro de cera fria. Alguém acabou de apagar as velas."
 msgstr "At the end of the corridor, a narrow door opens onto the house chapel. A smell of cold wax. Someone has just put out the candles."
 
-#: scripts/game/logic_cap4.gd:91
+#: scripts/game/logic_cap4.gd:92
 msgid "Santa Bárbara, com a torre na mão. As velas aos pés dela ainda estão acesas."
 msgstr "Saint Barbara, with the tower in her hand. The candles at her feet are still lit."
 
-#: scripts/game/logic_cap4.gd:92
+#: scripts/game/logic_cap4.gd:93
 msgid "Santa Bárbara, padroeira dos mineiros. Os olhos de vidro brilham no escuro, e parecem me seguir."
 msgstr "Saint Barbara, patron of miners. Her glass eyes glint in the dark and seem to follow me."
 
-#: scripts/game/logic_cap4.gd:116
+#: scripts/game/logic_cap4.gd:117
 msgid "A escada da torre. No alto, o vulto dos sinos."
 msgstr "The tower stairs. Up above, the shapes of the bells."
 
-#: scripts/game/logic_cap4.gd:117
+#: scripts/game/logic_cap4.gd:118
 msgid "A escada sobe para os sinos. Os degraus rangem; não vou arriscar."
 msgstr "The stairs climb to the bells. The steps creak; I won't risk it."
 
-#: scripts/game/logic_cap4.gd:133
+#: scripts/game/logic_cap4.gd:134
 msgid "Os bancos estão vazios. Num deles, um terço esquecido."
 msgstr "The pews are empty. On one of them, a forgotten rosary."
 
-#: scripts/game/logic_cap4.gd:136
+#: scripts/game/logic_cap4.gd:137
 msgid "Bancos de madeira escura. Ninguém se senta aqui há muito tempo."
 msgstr "Dark wooden pews. No one has sat here for a long time."
 
-#: scripts/game/logic_cap4.gd:140
+#: scripts/game/logic_cap4.gd:141
 msgid "Num banco, um folheto dobrado: a missa de sétimo dia do coronel."
 msgstr "On a pew, a folded leaflet: the colonel's seventh-day Mass."
 
-#: scripts/game/logic_cap4.gd:148
+#: scripts/game/logic_cap4.gd:149
 msgid "O castiçal grande, com as velas acesas. O apagador está pendurado ao lado."
 msgstr "The large candlestick, its candles lit. The snuffer hangs beside it."
 
-#: scripts/game/logic_cap4.gd:151
+#: scripts/game/logic_cap4.gd:152
 msgid "O castiçal, com as velas apagadas há pouco. O pavio ainda está morno."
 msgstr "The candlestick, its candles just put out. The wick is still warm."
 
-#: scripts/game/logic_cap4.gd:155
+#: scripts/game/logic_cap4.gd:156
 msgid "Ao lado do castiçal, um apagador de velas de haste comprida e fina."
 msgstr "Next to the candlestick, a candle snuffer with a long, thin handle."
 
-#: scripts/game/logic_cap4.gd:163
+#: scripts/game/logic_cap4.gd:164
 msgid "A porta do campanário, aberta. Alguém acabou de descer a escada."
 msgstr "The bell tower door, open. Someone has just come down the stairs."
 
-#: scripts/game/logic_cap4.gd:166
+#: scripts/game/logic_cap4.gd:167
 msgid "A porta do campanário, aberta. A escada sobe no escuro."
 msgstr "The bell tower door, open. The stairs climb into the dark."
 
-#: scripts/game/logic_cap4.gd:174
+#: scripts/game/logic_cap4.gd:175
 msgid "Passo o folheto aberto por baixo da porta. Fica só uma ponta do meu lado."
 msgstr "I slide the open leaflet under the door. Only one corner stays on my side."
 
-#: scripts/game/logic_cap4.gd:180
+#: scripts/game/logic_cap4.gd:181
 msgid "Se eu empurrar a chave agora, ela cai no chão do outro lado, longe da minha mão."
 msgstr "If I push the key now, it will fall on the floor on the other side, out of my reach."
 
-#: scripts/game/logic_cap4.gd:186
+#: scripts/game/logic_cap4.gd:187
 msgid "Enfio a haste do apagador na fechadura e empurro. Do outro lado, um tilintar abafado: a chave caiu no papel."
 msgstr "I push the snuffer's handle into the lock. On the other side, a muffled clink: the key fell onto the paper."
 
-#: scripts/game/logic_cap4.gd:191
+#: scripts/game/logic_cap4.gd:192
 msgid "Abri o campanário: a chave estava na fechadura, do lado de dentro. Folheto por baixo da porta, apagador na fechadura."
 msgstr "I opened the bell tower: the key was in the lock, on the inside. Leaflet under the door, snuffer in the lock."
 
-#: scripts/game/logic_cap4.gd:193
+#: scripts/game/logic_cap4.gd:194
 msgid "Puxo o folheto devagar. A chave vem junto, por baixo da porta. Abro o campanário."
 msgstr "I pull the leaflet back slowly. The key comes with it, under the door. I open the bell tower."
 
-#: scripts/game/logic_cap4.gd:198
+#: scripts/game/logic_cap4.gd:199
 msgid "O folheto está embaixo da porta. Agora, algo fino para empurrar a chave."
 msgstr "The leaflet is under the door. Now, something thin to push the key."
 
-#: scripts/game/logic_cap4.gd:200
+#: scripts/game/logic_cap4.gd:201
 msgid "Trancada. Pelo buraco da fechadura vejo a chave, do lado de dentro. Há um vão entre a porta e o chão."
 msgstr "Locked. Through the keyhole I can see the key, on the inside. There is a gap between the door and the floor."
 
-#: scripts/game/logic_cap4.gd:208
+#: scripts/game/logic_cap4.gd:209
 msgid "Uma tabela pregada na parede, comida pelo mofo. Só leio \"Sinais\" no alto."
 msgstr "A chart nailed to the wall, eaten by mould. I can only read \"Signals\" at the top."
 
-#: scripts/game/logic_cap4.gd:212
+#: scripts/game/logic_cap4.gd:213
 msgid "Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: o sino grande uma vez por dezena de mortos, o pequeno uma vez por unidade; o médio fecha o dobre."
 msgstr "Signal chart, 1899: feast of Saint Barbara on 4 December. Death in the mine: the large bell once for every ten dead, the small one once for every one; the medium one closes the toll."
 
-#: scripts/game/logic_cap4.gd:215
+#: scripts/game/logic_cap4.gd:216
 msgid "Sinais da Capela de Santa Bárbara"
 msgstr "Signals of the Chapel of Saint Barbara"
 
-#: scripts/game/logic_cap4.gd:216
+#: scripts/game/logic_cap4.gd:217
 msgid "A tabela de sinais, nova, na letra do sacristão."
 msgstr "The signal chart, new, in the sacristan's hand."
 
-#: scripts/game/logic_cap4.gd:221
+#: scripts/game/logic_cap4.gd:222
 msgid "As três cordas pendem retas, amarradas juntas por um nó apertado."
 msgstr "The three ropes hang straight, tied together with a tight knot."
 
-#: scripts/game/logic_cap4.gd:227
+#: scripts/game/logic_cap4.gd:228
 msgid "As três cordas sobem, se cruzam na viga e cada uma vai dar num sino. Os sinos têm tamanhos diferentes."
 msgstr "The three ropes rise, cross at the beam, and each one ends at a bell. The bells are different sizes."
 
-#: scripts/game/logic_cap4.gd:234
+#: scripts/game/logic_cap4.gd:235
 msgid "Em 1899, as cordas dos sinos estavam amarradas com um bilhete: \"Por ordem do Coronel, nenhum sino hoje. — J. M.\" Ninguém dobrou pelos 31."
 msgstr "In 1899, the bell ropes were tied with a note: \"By order of the Colonel, no bells today. — J. M.\" No one tolled for the 31."
 
-#: scripts/game/logic_cap4.gd:237
+#: scripts/game/logic_cap4.gd:238
 msgid "Por ordem do Coronel,"
 msgstr "By order of the Colonel,"
 
-#: scripts/game/logic_cap4.gd:237
+#: scripts/game/logic_cap4.gd:238
 msgid "nenhum sino hoje."
 msgstr "no bells today."
 
-#: scripts/game/logic_cap4.gd:238
+#: scripts/game/logic_cap4.gd:239
 msgid "As cordas, amarradas juntas. Preso no nó, um bilhete."
 msgstr "The ropes, tied together. Caught in the knot, a note."
 
-#: scripts/game/logic_cap4.gd:240
+#: scripts/game/logic_cap4.gd:241
 msgid "As cordas ainda balançam. O silêncio depois do dobre é maior que antes."
 msgstr "The ropes are still swaying. The silence after the toll is greater than before."
 
-#: scripts/game/logic_cap4.gd:244
+#: scripts/game/logic_cap4.gd:245
 msgid "Que sino cada corda toca? (esquerda, meio, direita)"
 msgstr "Which bell does each rope ring? (left, middle, right)"
 
-#: scripts/game/logic_cap4.gd:245
+#: scripts/game/logic_cap4.gd:246
 msgid "Os três sinos"
 msgstr "The three bells"
 
-#: scripts/game/logic_cap4.gd:246
+#: scripts/game/logic_cap4.gd:247
 msgid "Puxe as cordas na ordem do dobre. Cada puxão já soa."
 msgstr "Pull the ropes in the order of the toll. Each pull rings at once."
 
-#: scripts/game/logic_cap4.gd:248
+#: scripts/game/logic_cap4.gd:249
 msgid "Dobrar os sinos"
 msgstr "Toll the bells"
 
-#: scripts/game/logic_cap4.gd:254
+#: scripts/game/logic_cap4.gd:255
 msgid "Puxo de leve a corda da esquerda: não é o sino que eu esperava."
 msgstr "I give the left rope a gentle pull: it's not the bell I expected."
 
-#: scripts/game/logic_cap4.gd:257
+#: scripts/game/logic_cap4.gd:258
 msgid "As cordas, da esquerda para a direita: sino grande, sino pequeno, sino médio."
 msgstr "The ropes, from left to right: large bell, small bell, medium bell."
 
-#: scripts/game/logic_cap4.gd:259
+#: scripts/game/logic_cap4.gd:260
 msgid "Esquerda, o grande. Meio, o pequeno. Direita, o médio. Agora sei qual corda é qual."
 msgstr "Left, the large one. Middle, the small one. Right, the medium one. Now I know which rope is which."
 
-#: scripts/game/logic_cap4.gd:267
+#: scripts/game/logic_cap4.gd:268
 msgid "Os sinos se calam. Não era esse o dobre."
 msgstr "The bells fall silent. That wasn't the toll."
 
-#: scripts/game/logic_cap4.gd:270
+#: scripts/game/logic_cap4.gd:271
 msgid "Dobrei os sinos pelos 31: três no grande, um no pequeno, o médio fechando. Do sino grande caiu a cabeça de madeira de um mineiro."
 msgstr "I tolled the bells for the 31: three on the large one, one on the small one, the medium one closing. From the great bell fell the wooden head of a miner."
 
-#: scripts/game/logic_cap4.gd:272
+#: scripts/game/logic_cap4.gd:273
 msgid "Pela primeira vez em 25 anos, São Lázaro ouve o dobre pelos 31. Lá do alto, enrolada num pano, cai uma cabeça de madeira."
 msgstr "For the first time in 25 years, São Lázaro hears the toll for the 31. From up high, wrapped in a cloth, a wooden head falls."
 
-#: scripts/game/logic_cap4.gd:280
+#: scripts/game/logic_cap4.gd:281
 msgid "Uma tábua votiva pintada, escura de fumaça de vela. Mal se vê um homem e uma menina."
 msgstr "A painted votive panel, dark with candle smoke. I can barely make out a man and a girl."
 
-#: scripts/game/logic_cap4.gd:284
+#: scripts/game/logic_cap4.gd:285
 msgid "Tábua votiva de 1898: Santa Bárbara salvou Tomás Vaz do desmoronamento de 1897. Meu pai. Ele ofereceu um ex-voto do próprio corpo."
 msgstr "Votive panel, 1898: Saint Barbara saved Tomás Vaz from the cave-in of 1897. My father. He offered an ex-voto of his own body."
 
-#: scripts/game/logic_cap4.gd:287
+#: scripts/game/logic_cap4.gd:288
 msgid "Milagre que fez Santa Bárbara"
 msgstr "Miracle wrought by Saint Barbara"
 
-#: scripts/game/logic_cap4.gd:287
+#: scripts/game/logic_cap4.gd:288
 msgid "a Tomás Vaz, perfurador, que saiu com vida"
 msgstr "for Tomás Vaz, driller, who came out alive"
 
-#: scripts/game/logic_cap4.gd:287
+#: scripts/game/logic_cap4.gd:288
 msgid "do desmoronamento de 1897."
 msgstr "from the cave-in of 1897."
 
-#: scripts/game/logic_cap4.gd:288
+#: scripts/game/logic_cap4.gd:289
 msgid "Oferece o ex-voto do seu corpo."
 msgstr "He offers this ex-voto of his body."
 
-#: scripts/game/logic_cap4.gd:288
+#: scripts/game/logic_cap4.gd:289
 msgid "São Lázaro, 1898."
 msgstr "São Lázaro, 1898."
 
-#: scripts/game/logic_cap4.gd:289
+#: scripts/game/logic_cap4.gd:290
 msgid "A tábua votiva, nova. Um mineiro de joelhos e, ao lado dele, uma menina pequena. Meu pai. A santa o devolveu uma vez."
 msgstr "The votive panel, new. A miner on his knees and, beside him, a little girl. My father. The saint gave him back once."
 
-#: scripts/game/logic_cap4.gd:296
+#: scripts/game/logic_cap4.gd:297
 msgid "O mineiro de madeira inteiro, em 1899: chapéu com lamparina, um braço erguendo a picareta, uma perna com a botina remendada em cruz."
 msgstr "The wooden miner whole, in 1899: a hat with a lamp, one arm raising a pickaxe, one leg with a boot patched in a cross."
 
-#: scripts/game/logic_cap4.gd:299
+#: scripts/game/logic_cap4.gd:300
 msgid "Chapéu com lamparina"
 msgstr "Hat with a lamp"
 
-#: scripts/game/logic_cap4.gd:299
+#: scripts/game/logic_cap4.gd:300
 msgid "Um braço erguendo a picareta"
 msgstr "One arm raising the pickaxe"
 
-#: scripts/game/logic_cap4.gd:299
+#: scripts/game/logic_cap4.gd:300
 msgid "Uma perna com a botina remendada em cruz"
 msgstr "One leg with a boot patched in a cross"
 
-#: scripts/game/logic_cap4.gd:301
+#: scripts/game/logic_cap4.gd:302
 msgid "O mineiro de madeira, inteiro, de pé ao lado da santa."
 msgstr "The wooden miner, whole, standing beside the saint."
 
-#: scripts/game/logic_cap4.gd:303
+#: scripts/game/logic_cap4.gd:304
 msgid "O mineiro de madeira, inteiro de novo. O peito aberto está vazio."
 msgstr "The wooden miner, whole again. The open chest is empty."
 
-#: scripts/game/logic_cap4.gd:310
+#: scripts/game/logic_cap4.gd:311
 msgid "A cabeça encaixa no pescoço do mineiro como se nunca tivesse saído."
 msgstr "The head fits onto the miner's neck as if it had never left."
 
-#: scripts/game/logic_cap4.gd:314
+#: scripts/game/logic_cap4.gd:315
 msgid "Encaixes do mineiro"
 msgstr "The miner's sockets"
 
-#: scripts/game/logic_cap4.gd:315
+#: scripts/game/logic_cap4.gd:316
 msgid "Na parede, mais abaixo, braços e pernas soltos de outros ex-votos. Só um braço e uma perna são deste mineiro."
 msgstr "Lower down the wall, loose arms and legs from other ex-votos. Only one arm and one leg belong to this miner."
 
-#: scripts/game/logic_cap4.gd:325
+#: scripts/game/logic_cap4.gd:326
 msgid "%s: encaixa, mas o mineiro não fica de pé. Não é dele."
 msgstr "%s: it fits, but the miner won't stand. It isn't his."
 
-#: scripts/game/logic_cap4.gd:328
+#: scripts/game/logic_cap4.gd:329
 msgid "%s: encaixa firme."
 msgstr "%s: it fits firmly."
 
-#: scripts/game/logic_cap4.gd:339
+#: scripts/game/logic_cap4.gd:340
 msgid "Montei o mineiro de madeira do meu pai. No peito oco, uma chave de ferro com uma cruz no anel."
 msgstr "I put my father's wooden miner back together. In the hollow chest, an iron key with a cross on its bow."
 
-#: scripts/game/logic_cap4.gd:341
+#: scripts/game/logic_cap4.gd:342
 msgid "O mineiro fica de pé. No peito, uma tampa se solta: dentro, uma chave de ferro com uma cruz no anel."
 msgstr "The miner stands. In his chest, a lid comes loose: inside, an iron key with a cross on its bow."
 
-#: scripts/game/logic_cap4.gd:355
+#: scripts/game/logic_cap4.gd:356
 msgid "A parede dos milagres em 1899: cabeça de cera, mão de cera, perna de cera, coração de lata, par de olhos de prata, menino de cera e casinha de madeira."
 msgstr "The wall of miracles in 1899: wax head, wax hand, wax leg, tin heart, pair of silver eyes, wax boy and little wooden house."
 
-#: scripts/game/logic_cap4.gd:358
+#: scripts/game/logic_cap4.gd:359
 msgid "A parede dos milagres em 1899. Sete ex-votos, cada um com o seu prego."
 msgstr "The wall of miracles in 1899. Seven ex-votos, each on its own nail."
 
-#: scripts/game/logic_cap4.gd:360
+#: scripts/game/logic_cap4.gd:361
 msgid "A parede dos milagres. Ficou um prego vazio, onde estava a boneca."
 msgstr "The wall of miracles. An empty nail is left where the doll was."
 
-#: scripts/game/logic_cap4.gd:362
+#: scripts/game/logic_cap4.gd:363
 msgid "A parede dos milagres"
 msgstr "The wall of miracles"
 
-#: scripts/game/logic_cap4.gd:364
+#: scripts/game/logic_cap4.gd:365
 msgid "Ex-votos de cera e de madeira, um por prego. Algum deles chegou depois de 1899?"
 msgstr "Ex-votos of wax and wood, one per nail. Did any of them arrive after 1899?"
 
-#: scripts/game/logic_cap4.gd:370
+#: scripts/game/logic_cap4.gd:371
 msgid "%s: a cera é antiga, o prego enferrujou com ela. Já estava aqui."
 msgstr "%s: the wax is old, the nail rusted along with it. It was already here."
 
-#: scripts/game/logic_cap4.gd:373
+#: scripts/game/logic_cap4.gd:374
 msgid "Na parede dos milagres, uma boneca de madeira que não estava lá em 1899. Linha amarela no pescoço. Na base: \"L., nascida no dia da santa. Que viva longe.\""
 msgstr "On the wall of miracles, a wooden doll that wasn't there in 1899. Yellow thread around its neck. On the base: \"L., born on the saint's day. May she live far away.\""
 
-#: scripts/game/logic_cap4.gd:375
+#: scripts/game/logic_cap4.gd:376
 msgid "A boneca de madeira não estava aqui em 1899. A mesma linha amarela do manto, no pescoço. Celeste a pôs aqui depois."
 msgstr "The wooden doll wasn't here in 1899. The same yellow thread as the mantle, around its neck. Celeste put it here later."
 
-#: scripts/game/logic_cap4.gd:383
+#: scripts/game/logic_cap4.gd:384
 msgid "Paramentos dobrados com cuidado. Em cima, o Livro de Batismos, aberto e seco."
 msgstr "Vestments folded with care. On top, the Baptism Register, open and dry."
 
-#: scripts/game/logic_cap4.gd:387
+#: scripts/game/logic_cap4.gd:388
 msgid "Livro de Batismos: o ano"
 msgstr "Baptism Register: the year"
 
-#: scripts/game/logic_cap4.gd:388
+#: scripts/game/logic_cap4.gd:389
 msgid "Na cômoda de paramentos, um volume para cada ano. Que ano procurar?"
 msgstr "In the vestment chest, one volume for each year. Which year should I look for?"
 
-#: scripts/game/logic_cap4.gd:400
+#: scripts/game/logic_cap4.gd:401
 msgid "Livro de Batismos: %s"
 msgstr "Baptism Register: %s"
 
-#: scripts/game/logic_cap4.gd:401
+#: scripts/game/logic_cap4.gd:402
 msgid "Os batismos vêm separados por mês."
 msgstr "The baptisms are sorted by month."
 
-#: scripts/game/logic_cap4.gd:411
+#: scripts/game/logic_cap4.gd:412
 msgid "Batismos de %s de %s: nomes de outras famílias."
 msgstr "Baptisms of %s %s: names from other families."
 
-#: scripts/game/logic_cap4.gd:415
+#: scripts/game/logic_cap4.gd:416
 msgid "Livro de Batismos: Lúcia, nascida em 4 de dezembro de 1891, filha de Tomás Vaz, batizada em 8 de dezembro. Padrinhos: Padre Bento e Celeste Monteverde. Celeste é minha madrinha."
 msgstr "Baptism Register: Lúcia, born 4 December 1891, daughter of Tomás Vaz, baptised on 8 December. Godparents: Father Bento and Celeste Monteverde. Celeste is my godmother."
 
-#: scripts/game/logic_cap4.gd:422
+#: scripts/game/logic_cap4.gd:423
 msgid "Aos oito dias de dezembro de 1891,"
 msgstr "On the eighth of December, 1891,"
 
-#: scripts/game/logic_cap4.gd:422
+#: scripts/game/logic_cap4.gd:423
 msgid "nesta capela, batizei Lúcia,"
 msgstr "in this chapel, I baptised Lúcia,"
 
-#: scripts/game/logic_cap4.gd:422
+#: scripts/game/logic_cap4.gd:423
 msgid "nascida a quatro do mesmo mês,"
 msgstr "born on the fourth of the same month,"
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:424
 msgid "filha legítima de Tomás Vaz, perfurador."
 msgstr "lawful daughter of Tomás Vaz, driller."
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:424
 msgid "Padrinhos: Bento Monteverde, presbítero,"
 msgstr "Godparents: Bento Monteverde, priest,"
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:424
 msgid "e Celeste Monteverde."
 msgstr "and Celeste Monteverde."
 
-#: scripts/game/logic_cap4.gd:425
+#: scripts/game/logic_cap4.gd:426
 msgid "Entre as páginas, um santinho de Santa Bárbara. Minha madrinha. Ela não me levou para longe por acaso."
 msgstr "Between the pages, a holy card of Saint Barbara. My godmother. She didn't send me far away by chance."
 
-#: scripts/game/logic_cap4.gd:432
+#: scripts/game/logic_cap4.gd:433
 msgid "A cortina do penitente, desbotada. Cheira a mofo e a incenso velho."
 msgstr "The penitent's curtain, faded. It smells of mould and old incense."
 
-#: scripts/game/logic_cap4.gd:436
+#: scripts/game/logic_cap4.gd:437
 msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\""
 msgstr "In 1899, behind the confessional grille, the colonel's voice: \"They weren't meant to come out, Father. None of them. If the new gallery opened, they'd see the missing gold. Augusto writes 'fever' and nobody asks.\""
 
-#: scripts/game/logic_cap4.gd:439
+#: scripts/game/logic_cap4.gd:440
 msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
 msgstr "Under the curtain, riding boots. A man's voice, low: \"...they weren't meant to come out, Father. None of them. If the new gallery opened, they'd see the missing gold. Augusto writes 'fever' and nobody asks.\" Another voice: \"That cannot be absolved, Joaquim.\""
 
-#: scripts/game/logic_cap4.gd:440
+#: scripts/game/logic_cap4.gd:441
 msgid "Abrir a cortina"
 msgstr "Open the curtain"
 
-#: scripts/game/logic_cap4.gd:448
+#: scripts/game/logic_cap4.gd:449
 msgid "Tentei abrir a cortina do confessionário em 1899. O tecido não se moveu. O passado resiste."
 msgstr "I tried to open the confessional curtain in 1899. The fabric didn't move. The past resists."
 
-#: scripts/game/logic_cap4.gd:450
+#: scripts/game/logic_cap4.gd:451
 msgid "Puxo a cortina. O tecido é pedra. O passado resiste."
 msgstr "I pull the curtain. The fabric is stone. The past resists."
 
-#: scripts/game/logic_cap4.gd:455
+#: scripts/game/logic_cap4.gd:456
 msgid "O genuflexório da família, com o brasão novo. Ninguém se ajoelha nele esta noite."
 msgstr "The family kneeler, with its new coat of arms. No one kneels on it tonight."
 
-#: scripts/game/logic_cap4.gd:458
+#: scripts/game/logic_cap4.gd:459
 msgid "A gaveta do genuflexório, aberta e vazia."
 msgstr "The kneeler's drawer, open and empty."
 
-#: scripts/game/logic_cap4.gd:464
+#: scripts/game/logic_cap4.gd:465
 msgid "Exame de consciência"
 msgstr "Examination of conscience"
 
-#: scripts/game/logic_cap4.gd:465
+#: scripts/game/logic_cap4.gd:466
 msgid "Entalhado na gaveta: \"O que ele fez, não o que desejou.\" Três abas abrem a gaveta."
 msgstr "Carved on the drawer: \"What he did, not what he desired.\" Three tabs open the drawer."
 
-#: scripts/game/logic_cap4.gd:473
+#: scripts/game/logic_cap4.gd:474
 msgid "As abas descem e voltam. A gaveta não se mexe."
 msgstr "The tabs go down and spring back. The drawer doesn't move."
 
-#: scripts/game/logic_cap4.gd:476
+#: scripts/game/logic_cap4.gd:477
 msgid "Exame de consciência do coronel: V, VII e VIII. Matar, furtar, levantar falso testemunho. Na gaveta, a chave de um fecho de livro."
 msgstr "The colonel's examination of conscience: V, VII and VIII. Killing, stealing, bearing false witness. In the drawer, the key to a book clasp."
 
-#: scripts/game/logic_cap4.gd:478
+#: scripts/game/logic_cap4.gd:479
 msgid "Matar. Furtar. Levantar falso testemunho. A gaveta se abre: uma chavinha de latão, de fecho de livro."
 msgstr "Killing. Stealing. Bearing false witness. The drawer opens: a small brass key, for a book clasp."
 
-#: scripts/game/logic_cap4.gd:486
+#: scripts/game/logic_cap4.gd:487
 msgid "A estante, vazia. O livro desta noite ainda não foi escrito."
 msgstr "The lectern, empty. Tonight's entry hasn't been written yet."
 
-#: scripts/game/logic_cap4.gd:491
+#: scripts/game/logic_cap4.gd:492
 msgid "O Livro de Tombo, fechado por um fecho de latão com uma fechadura miúda."
 msgstr "The parish chronicle, shut with a brass clasp and a tiny lock."
 
-#: scripts/game/logic_cap4.gd:502
+#: scripts/game/logic_cap4.gd:503
 msgid "Livro de Tombo, 15 de agosto de 1899, na letra do Padre Bento: \"Foi a febre, disse o médico.\" Na margem: \"O que ouvi pela grade, só pela grade se lê.\""
 msgstr "Parish chronicle, 15 August 1899, in Father Bento's hand: \"It was the fever, said the doctor.\" In the margin: \"What I heard through the grille can only be read through the grille.\""
 
-#: scripts/game/logic_cap4.gd:541
+#: scripts/game/logic_cap4.gd:542
 msgid "A portinhola do padre, fechada. Por baixo dela, a barra de uma batina."
 msgstr "The priest's little door, closed. Beneath it, the hem of a cassock."
 
-#: scripts/game/logic_cap4.gd:544
+#: scripts/game/logic_cap4.gd:545
 msgid "Entalhado por dentro da portinhola:"
 msgstr "Carved on the inside of the little door:"
 
-#: scripts/game/logic_cap4.gd:547
+#: scripts/game/logic_cap4.gd:548
 msgid "A portinhola do padre, trancada. A fechadura tem a forma de uma cruz."
 msgstr "The priest's little door, locked. The lock is shaped like a cross."
 
-#: scripts/game/logic_cap4.gd:552
+#: scripts/game/logic_cap4.gd:553
 msgid "Dentro do confessionário, do lado do padre: a grade que separa quem fala de quem ouve. Ela sai do trilho. Tem uma cruz de duas travessas entalhada numa borda."
 msgstr "Inside the confessional, on the priest's side: the grille that separates the one who speaks from the one who listens. It slides out of its track. A two-barred cross is carved on it."
 
-#: scripts/game/logic_cap4.gd:554
+#: scripts/game/logic_cap4.gd:555
 msgid "A chave da cruz gira. Do lado do padre, a grade de madeira desliza no trilho e sai inteira na minha mão."
 msgstr "The cross key turns. On the priest's side, the wooden grille slides along its track and comes out whole in my hand."
 
-#: scripts/game/logic_cap4.gd:564
+#: scripts/game/logic_cap4.gd:565
 msgid "Pelos furos, só palavras soltas. A cruz da grade não está como a da página."
 msgstr "Through the holes, only scattered words. The grille's cross isn't like the one on the page."
 
-#: scripts/game/logic_cap4.gd:569
+#: scripts/game/logic_cap4.gd:570
 msgid "Pela grade, com a cruz para cima, o Livro de Tombo diz: \"A ORDEM FOI DELE. ESTÁ ATRÁS DA CRUZ.\""
 msgstr "Through the grille, with the cross at the top, the parish chronicle says: \"THE ORDER WAS HIS. IT IS BEHIND THE CROSS.\""
 
-#: scripts/game/logic_cap4.gd:571
+#: scripts/game/logic_cap4.gd:572
 msgid "Pelos furos da grade: \"%s\""
 msgstr "Through the holes in the grille: \"%s\""
 
-#: scripts/game/logic_cap4.gd:579
+#: scripts/game/logic_cap4.gd:580
 msgid "A pia de água benta, seca. Na borda, uma cruz de braços iguais."
 msgstr "The holy water font, dry. On its rim, a cross with equal arms."
 
-#: scripts/game/logic_cap4.gd:582
+#: scripts/game/logic_cap4.gd:583
 msgid "Uma cruz, como todas as outras, nesta noite em que ninguém reza."
 msgstr "A cross, like all the others, on this night when no one prays."
 
-#: scripts/game/logic_cap4.gd:587
+#: scripts/game/logic_cap4.gd:588
 msgid "A cruz do altar, de pedra, com o braço de baixo mais comprido."
 msgstr "The altar cross, made of stone, with the lower arm longer."
 
-#: scripts/game/logic_cap4.gd:589
+#: scripts/game/logic_cap4.gd:590
 msgid "Na porta do campanário, uma cruz pintada em forma de T."
 msgstr "On the bell tower door, a cross painted in the shape of a T."
 
-#: scripts/game/logic_cap4.gd:591
+#: scripts/game/logic_cap4.gd:592
 msgid "No alto do confessionário, uma cruz entalhada com duas travessas."
 msgstr "At the top of the confessional, a carved cross with two bars."
 
-#: scripts/game/logic_cap4.gd:595
+#: scripts/game/logic_cap4.gd:596
 msgid "Empurro a cruz. Não cede. A da grade tinha duas travessas; esta não."
 msgstr "I push the cross. It doesn't give. The one on the grille had two bars; this one doesn't."
 
-#: scripts/game/logic_cap4.gd:598
+#: scripts/game/logic_cap4.gd:599
 msgid "O nicho atrás da cruz, vazio. Ainda corre um vento frio de lá de dentro."
 msgstr "The niche behind the cross, empty. A cold wind still blows from inside."
 
-#: scripts/game/logic_cap4.gd:601
+#: scripts/game/logic_cap4.gd:602
 msgid "Atrás da cruz de duas travessas, um nicho: a carta lacrada do coronel. E um vento frio, com cheiro de terra molhada."
 msgstr "Behind the two-barred cross, a niche: the colonel's sealed letter. And a cold wind, smelling of wet earth."
 
-#: scripts/game/logic_cap4.gd:603
+#: scripts/game/logic_cap4.gd:604
 msgid "A cruz de duas travessas gira. Atrás, um nicho na madeira, uma carta lacrada... e um vento frio, com cheiro de terra."
 msgstr "The two-barred cross turns. Behind it, a niche in the wood, a sealed letter... and a cold wind, smelling of earth."
 
-#: scripts/game/logic_cap4.gd:635
+#: scripts/game/logic_cap4.gd:636
 msgid "Celeste e o Padre Bento são meus padrinhos. A carta do coronel confessa: a dinamite foi ordem dele."
 msgstr "Celeste and Father Bento are my godparents. The colonel's letter confesses: the dynamite was his order."
 
@@ -3703,7 +3703,7 @@ msgstr "Twenty-five years earlier, on 14 August 1899, the mine collapsed. Thirty
 msgid "Lúcia Vaz, perita de uma seguradora do Rio, vem avaliar a apólice do coronel. Na mala, uma câmera de fole."
 msgstr "Lúcia Vaz, an assessor for an insurance company in Rio, comes to appraise the colonel's policy. In her suitcase, a bellows camera."
 
-#: scripts/ui/panels/intro_panel.gd:69
+#: scripts/ui/panels/intro_panel.gd:79
 msgid "Pular"
 msgstr "Skip"
 

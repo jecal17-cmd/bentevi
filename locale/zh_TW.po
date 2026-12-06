@@ -31,7 +31,7 @@ msgstr "第五章 — 曙光礦"
 msgid "Epílogo — A Gaiola"
 msgstr "尾聲 — 鳥籠"
 
-#: scripts/game/content.gd:21 scripts/game/hotspots.gd:24
+#: scripts/game/content.gd:21 scripts/game/hotspots.gd:28
 msgid "Bilheteria"
 msgstr "售票處"
 
@@ -47,7 +47,7 @@ msgstr "守靈廳"
 msgid "Parede dos relógios"
 msgstr "掛鐘牆"
 
-#: scripts/game/content.gd:25 scripts/game/hotspots.gd:50
+#: scripts/game/content.gd:25 scripts/game/hotspots.gd:54
 msgid "Espelho"
 msgstr "鏡子"
 
@@ -67,7 +67,7 @@ msgstr "Augusto 的工作臺"
 msgid "Mesa da máquina"
 msgstr "縫紉機臺"
 
-#: scripts/game/content.gd:30 scripts/game/hotspots.gd:93
+#: scripts/game/content.gd:30 scripts/game/hotspots.gd:97
 msgid "Manequim"
 msgstr "人臺"
 
@@ -171,7 +171,7 @@ msgstr "刺繡的背面，有一隻黃胸脯的小鳥……還有一個十字繡
 msgid "Recado de Ester"
 msgstr "Ester 的便條"
 
-#: scripts/game/content.gd:62 scripts/game/hotspots.gd:53
+#: scripts/game/content.gd:62 scripts/game/hotspots.gd:57
 msgid "Recado"
 msgstr "便條"
 
@@ -267,7 +267,7 @@ msgstr "一把小小的五斗櫃鑰匙。有薰衣草香包的味道。"
 msgid "Chave da porta"
 msgstr "門鑰匙"
 
-#: scripts/game/content.gd:77 scripts/game/hotspots.gd:54 scripts/game/hotspots.gd:62
+#: scripts/game/content.gd:77 scripts/game/hotspots.gd:58 scripts/game/hotspots.gd:66
 msgid "Porta"
 msgstr "門"
 
@@ -383,7 +383,7 @@ msgstr "背面用鉛筆，是 Celeste 的筆跡：\n「Rua do Catete, 112。\n�
 msgid "Chave do baú"
 msgstr "箱子鑰匙"
 
-#: scripts/game/content.gd:103 scripts/game/hotspots.gd:99
+#: scripts/game/content.gd:103 scripts/game/hotspots.gd:103
 msgid "Baú"
 msgstr "箱子"
 
@@ -1303,15 +1303,15 @@ msgstr "使用 Godot 引擎製作。"
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr "謹以此紀念米納斯吉拉斯州的礦工們。"
 
-#: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:31 scripts/game/hotspots.gd:65
+#: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:35 scripts/game/hotspots.gd:69
 msgid "Janela"
 msgstr "窗戶"
 
-#: scripts/game/hotspots.gd:11 scripts/game/hotspots.gd:49
+#: scripts/game/hotspots.gd:11 scripts/game/hotspots.gd:53
 msgid "Retrato"
 msgstr "肖像"
 
-#: scripts/game/hotspots.gd:12
+#: scripts/game/hotspots.gd:12 scripts/game/hotspots.gd:22
 msgid "Fogão"
 msgstr "爐子"
 
@@ -1327,207 +1327,207 @@ msgstr "抽屜"
 msgid "Mala"
 msgstr "手提箱"
 
-#: scripts/game/hotspots.gd:21
+#: scripts/game/hotspots.gd:25
 msgid "Igreja"
 msgstr "教堂"
 
-#: scripts/game/hotspots.gd:25
+#: scripts/game/hotspots.gd:29
 msgid "Banco"
 msgstr "長椅"
 
-#: scripts/game/hotspots.gd:26
+#: scripts/game/hotspots.gd:30
 msgid "Trilhos"
 msgstr "鐵軌"
 
-#: scripts/game/hotspots.gd:32
+#: scripts/game/hotspots.gd:36
 msgid "Gaiola"
 msgstr "鳥籠"
 
-#: scripts/game/hotspots.gd:33
+#: scripts/game/hotspots.gd:37
 msgid "Coroa de flores"
 msgstr "花圈"
 
-#: scripts/game/hotspots.gd:34
+#: scripts/game/hotspots.gd:38
 msgid "Caixão"
 msgstr "棺材"
 
-#: scripts/game/hotspots.gd:35
+#: scripts/game/hotspots.gd:39
 msgid "Mesa posta"
 msgstr "擺好的餐桌"
 
-#: scripts/game/hotspots.gd:36 scripts/game/hotspots.gd:108
+#: scripts/game/hotspots.gd:40 scripts/game/hotspots.gd:112
 msgid "Castiçal"
 msgstr "燭臺"
 
-#: scripts/game/hotspots.gd:41
+#: scripts/game/hotspots.gd:45
 msgid "Cinco relógios"
 msgstr "五座鐘"
 
-#: scripts/game/hotspots.gd:42 scripts/game/hotspots.gd:43 scripts/ui/panels/clock_set_panel.gd:44
+#: scripts/game/hotspots.gd:46 scripts/game/hotspots.gd:47 scripts/ui/panels/clock_set_panel.gd:44
 msgid "Relógio de pêndulo"
 msgstr "擺鐘"
 
-#: scripts/game/hotspots.gd:44
+#: scripts/game/hotspots.gd:48
 msgid "Gaveta de cima"
 msgstr "上層抽屜"
 
-#: scripts/game/hotspots.gd:45
+#: scripts/game/hotspots.gd:49
 msgid "Gaveta do meio"
 msgstr "中層抽屜"
 
-#: scripts/game/hotspots.gd:46
+#: scripts/game/hotspots.gd:50
 msgid "Gaveta de baixo"
 msgstr "下層抽屜"
 
-#: scripts/game/hotspots.gd:51
+#: scripts/game/hotspots.gd:55
 msgid "Aparador"
 msgstr "邊櫃"
 
-#: scripts/game/hotspots.gd:58
+#: scripts/game/hotspots.gd:62
 msgid "Frascos"
 msgstr "藥瓶"
 
-#: scripts/game/hotspots.gd:60
+#: scripts/game/hotspots.gd:64
 msgid "Balança"
 msgstr "天平"
 
-#: scripts/game/hotspots.gd:61
+#: scripts/game/hotspots.gd:65
 msgid "Receituário"
 msgstr "處方簿"
 
-#: scripts/game/hotspots.gd:66
+#: scripts/game/hotspots.gd:70
 msgid "Armário de gavetinhas"
 msgstr "小抽屜櫃"
 
-#: scripts/game/hotspots.gd:68
+#: scripts/game/hotspots.gd:72
 msgid "Herbário"
 msgstr "植物標本冊"
 
-#: scripts/game/hotspots.gd:71
+#: scripts/game/hotspots.gd:75
 msgid "Escrivaninha"
 msgstr "書桌"
 
-#: scripts/game/hotspots.gd:73
+#: scripts/game/hotspots.gd:77
 msgid "Alambique"
 msgstr "蒸餾器"
 
-#: scripts/game/hotspots.gd:74 scripts/ui/panels/mortar_panel.gd:28
+#: scripts/game/hotspots.gd:78 scripts/ui/panels/mortar_panel.gd:28
 msgid "Almofariz"
 msgstr "研缽"
 
-#: scripts/game/hotspots.gd:75
+#: scripts/game/hotspots.gd:79
 msgid "Papel"
 msgstr "紙"
 
-#: scripts/game/hotspots.gd:76
+#: scripts/game/hotspots.gd:80
 msgid "Livro de registro"
 msgstr "記錄簿"
 
-#: scripts/game/hotspots.gd:77
+#: scripts/game/hotspots.gd:81
 msgid "Xícara"
 msgstr "茶杯"
 
-#: scripts/game/hotspots.gd:83
+#: scripts/game/hotspots.gd:87
 msgid "Máquina de costura"
 msgstr "縫紉機"
 
-#: scripts/game/hotspots.gd:86
+#: scripts/game/hotspots.gd:90
 msgid "Toalha da mesa"
 msgstr "桌布"
 
-#: scripts/game/hotspots.gd:87 scripts/ui/panels/spool_panel.gd:28
+#: scripts/game/hotspots.gd:91 scripts/ui/panels/spool_panel.gd:28
 msgid "Caixa de carretéis"
 msgstr "線軸盒"
 
-#: scripts/game/hotspots.gd:88
+#: scripts/game/hotspots.gd:92
 msgid "Cesto"
 msgstr "針線籃"
 
-#: scripts/game/hotspots.gd:91
+#: scripts/game/hotspots.gd:95
 msgid "Molde"
 msgstr "紙樣"
 
-#: scripts/game/hotspots.gd:94
+#: scripts/game/hotspots.gd:98
 msgid "Gaveteiro"
 msgstr "小抽屜櫃"
 
-#: scripts/game/hotspots.gd:97
+#: scripts/game/hotspots.gd:101
 msgid "Dechado"
 msgstr "刺繡樣本"
 
-#: scripts/game/hotspots.gd:98
+#: scripts/game/hotspots.gd:102
 msgid "Manto"
 msgstr "斗篷"
 
-#: scripts/game/hotspots.gd:100
+#: scripts/game/hotspots.gd:104
 msgid "Cadeira"
 msgstr "椅子"
 
-#: scripts/game/hotspots.gd:105
+#: scripts/game/hotspots.gd:109
 msgid "Parede dos milagres"
 msgstr "還願牆"
 
-#: scripts/game/hotspots.gd:107
+#: scripts/game/hotspots.gd:111
 msgid "Bancos"
 msgstr "長椅"
 
-#: scripts/game/hotspots.gd:109 scripts/game/hotspots.gd:132 scripts/game/logic_cap3.gd:23
+#: scripts/game/hotspots.gd:113 scripts/game/hotspots.gd:136 scripts/game/logic_cap3.gd:23
 msgid "Cruz"
 msgstr "十字"
 
-#: scripts/game/hotspots.gd:110
+#: scripts/game/hotspots.gd:114
 msgid "Santa Bárbara"
 msgstr "聖芭芭拉"
 
-#: scripts/game/hotspots.gd:112
+#: scripts/game/hotspots.gd:116
 msgid "Mineiro de madeira"
 msgstr "木頭礦工"
 
-#: scripts/game/hotspots.gd:113
+#: scripts/game/hotspots.gd:117
 msgid "Tábua votiva"
 msgstr "還願畫板"
 
-#: scripts/game/hotspots.gd:115
+#: scripts/game/hotspots.gd:119
 msgid "Pia"
 msgstr "聖水盆"
 
-#: scripts/game/hotspots.gd:121
+#: scripts/game/hotspots.gd:125
 msgid "Tabela de sinais"
 msgstr "敲鐘表"
 
-#: scripts/game/hotspots.gd:122
+#: scripts/game/hotspots.gd:126
 msgid "Viga"
 msgstr "橫樑"
 
-#: scripts/game/hotspots.gd:123
+#: scripts/game/hotspots.gd:127
 msgid "Cordas"
 msgstr "繩子"
 
-#: scripts/game/hotspots.gd:124
+#: scripts/game/hotspots.gd:128
 msgid "Livro de Tombo"
 msgstr "教區紀事簿"
 
-#: scripts/game/hotspots.gd:125
+#: scripts/game/hotspots.gd:129
 msgid "Escada"
 msgstr "樓梯"
 
-#: scripts/game/hotspots.gd:129
+#: scripts/game/hotspots.gd:133
 msgid "Cômoda"
 msgstr "五斗櫃"
 
-#: scripts/game/hotspots.gd:130
+#: scripts/game/hotspots.gd:134
 msgid "Cortina"
 msgstr "簾子"
 
-#: scripts/game/hotspots.gd:131
+#: scripts/game/hotspots.gd:135
 msgid "Portinhola"
 msgstr "小門"
 
-#: scripts/game/hotspots.gd:134
+#: scripts/game/hotspots.gd:138
 msgid "Genuflexório"
 msgstr "跪凳"
 
-#: scripts/game/hotspots.gd:135
+#: scripts/game/hotspots.gd:139
 msgid "Proclamas"
 msgstr "結婚公告"
 
@@ -2451,11 +2451,11 @@ msgstr "1899年，Celeste把我藏在桌子底下，又把我送上5點10分去�
 msgid "Grande"
 msgstr "大"
 
-#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:247
+#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:248
 msgid "Médio"
 msgstr "中"
 
-#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:247
+#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:248
 msgid "Pequeno"
 msgstr "小"
 
@@ -2611,507 +2611,507 @@ msgstr "頁邊用鉛筆寫著：「我隔著格柵聽到的，只能隔著格柵
 msgid "A ORDEM FOI DELE. ESTÁ ATRÁS DA CRUZ."
 msgstr "命令是他下的。就在十字架後面。"
 
-#: scripts/game/logic_cap4.gd:76
+#: scripts/game/logic_cap4.gd:77
 msgid "Missa: o médio, três vezes."
 msgstr "彌撒：中鍾，敲三下。"
 
-#: scripts/game/logic_cap4.gd:76
+#: scripts/game/logic_cap4.gd:77
 msgid "Ângelus: o pequeno, três vezes três."
 msgstr "三鍾經：小鐘，三下三遍。"
 
-#: scripts/game/logic_cap4.gd:77
+#: scripts/game/logic_cap4.gd:78
 msgid "Festa de Santa Bárbara, 4 de dezembro: todos os sinos, ao meio-dia."
 msgstr "聖芭芭拉節，12月4日：正午，所有的鐘一齊敲。"
 
-#: scripts/game/logic_cap4.gd:78
+#: scripts/game/logic_cap4.gd:79
 msgid "Morte na mina: conte os mortos."
 msgstr "礦上死人：數死者。"
 
-#: scripts/game/logic_cap4.gd:78
+#: scripts/game/logic_cap4.gd:79
 msgid "O grande, uma vez por dezena;"
 msgstr "大鐘，每十人敲一下；"
 
-#: scripts/game/logic_cap4.gd:78
+#: scripts/game/logic_cap4.gd:79
 msgid "o pequeno, uma vez por unidade."
 msgstr "小鐘，每一人敲一下。"
 
-#: scripts/game/logic_cap4.gd:79
+#: scripts/game/logic_cap4.gd:80
 msgid "O médio fecha o dobre."
 msgstr "最後以中鍾收尾。"
 
-#: scripts/game/logic_cap4.gd:83
+#: scripts/game/logic_cap4.gd:84
 msgid "A capela da família. Padre Bento, irmão do coronel, é o capelão."
 msgstr "家族的小教堂。上校的弟弟Bento神父是這裡的神父。"
 
-#: scripts/game/logic_cap4.gd:84
+#: scripts/game/logic_cap4.gd:85
 msgid "No fim do corredor, uma porta estreita dá para a capela da casa. Cheiro de cera fria. Alguém acabou de apagar as velas."
 msgstr "走廊盡頭，一扇窄門通向宅子裡的小教堂。冷蠟的氣味。剛有人把蠟燭熄滅了。"
 
-#: scripts/game/logic_cap4.gd:91
+#: scripts/game/logic_cap4.gd:92
 msgid "Santa Bárbara, com a torre na mão. As velas aos pés dela ainda estão acesas."
 msgstr "聖芭芭拉手裡拿著塔。她腳下的蠟燭還亮著。"
 
-#: scripts/game/logic_cap4.gd:92
+#: scripts/game/logic_cap4.gd:93
 msgid "Santa Bárbara, padroeira dos mineiros. Os olhos de vidro brilham no escuro, e parecem me seguir."
 msgstr "聖芭芭拉，礦工的主保。她的玻璃眼睛在黑暗裡發亮，好像在跟著我。"
 
-#: scripts/game/logic_cap4.gd:116
+#: scripts/game/logic_cap4.gd:117
 msgid "A escada da torre. No alto, o vulto dos sinos."
 msgstr "鐘樓的樓梯。上面是鐘的輪廓。"
 
-#: scripts/game/logic_cap4.gd:117
+#: scripts/game/logic_cap4.gd:118
 msgid "A escada sobe para os sinos. Os degraus rangem; não vou arriscar."
 msgstr "樓梯通向鍾。臺階吱吱作響，我不冒這個險。"
 
-#: scripts/game/logic_cap4.gd:133
+#: scripts/game/logic_cap4.gd:134
 msgid "Os bancos estão vazios. Num deles, um terço esquecido."
 msgstr "長椅空著。其中一張上落著一串念珠。"
 
-#: scripts/game/logic_cap4.gd:136
+#: scripts/game/logic_cap4.gd:137
 msgid "Bancos de madeira escura. Ninguém se senta aqui há muito tempo."
 msgstr "深色的木長椅。很久沒人坐過了。"
 
-#: scripts/game/logic_cap4.gd:140
+#: scripts/game/logic_cap4.gd:141
 msgid "Num banco, um folheto dobrado: a missa de sétimo dia do coronel."
 msgstr "一張長椅上有一張折起來的傳單：上校的第七日彌撒。"
 
-#: scripts/game/logic_cap4.gd:148
+#: scripts/game/logic_cap4.gd:149
 msgid "O castiçal grande, com as velas acesas. O apagador está pendurado ao lado."
 msgstr "大燭臺上的蠟燭亮著。滅燭器掛在一旁。"
 
-#: scripts/game/logic_cap4.gd:151
+#: scripts/game/logic_cap4.gd:152
 msgid "O castiçal, com as velas apagadas há pouco. O pavio ainda está morno."
 msgstr "燭臺上的蠟燭剛熄滅不久。燭芯還是溫的。"
 
-#: scripts/game/logic_cap4.gd:155
+#: scripts/game/logic_cap4.gd:156
 msgid "Ao lado do castiçal, um apagador de velas de haste comprida e fina."
 msgstr "燭臺旁有一根長柄細杆的滅燭器。"
 
-#: scripts/game/logic_cap4.gd:163
+#: scripts/game/logic_cap4.gd:164
 msgid "A porta do campanário, aberta. Alguém acabou de descer a escada."
 msgstr "鐘樓的門開著。剛有人下了樓梯。"
 
-#: scripts/game/logic_cap4.gd:166
+#: scripts/game/logic_cap4.gd:167
 msgid "A porta do campanário, aberta. A escada sobe no escuro."
 msgstr "鐘樓的門開著。樓梯伸進黑暗裡。"
 
-#: scripts/game/logic_cap4.gd:174
+#: scripts/game/logic_cap4.gd:175
 msgid "Passo o folheto aberto por baixo da porta. Fica só uma ponta do meu lado."
 msgstr "我把攤開的傳單從門下塞過去，只留一個角在我這邊。"
 
-#: scripts/game/logic_cap4.gd:180
+#: scripts/game/logic_cap4.gd:181
 msgid "Se eu empurrar a chave agora, ela cai no chão do outro lado, longe da minha mão."
 msgstr "如果現在把鑰匙推出去，它會掉在另一邊的地上，我夠不著。"
 
-#: scripts/game/logic_cap4.gd:186
+#: scripts/game/logic_cap4.gd:187
 msgid "Enfio a haste do apagador na fechadura e empurro. Do outro lado, um tilintar abafado: a chave caiu no papel."
 msgstr "我把滅燭器的杆子伸進鎖眼一推。另一邊傳來一聲悶響：鑰匙掉在了紙上。"
 
-#: scripts/game/logic_cap4.gd:191
+#: scripts/game/logic_cap4.gd:192
 msgid "Abri o campanário: a chave estava na fechadura, do lado de dentro. Folheto por baixo da porta, apagador na fechadura."
 msgstr "我開啟了鐘樓：鑰匙插在鎖裡，在裡面那一側。傳單塞在門下，滅燭器捅鎖眼。"
 
-#: scripts/game/logic_cap4.gd:193
+#: scripts/game/logic_cap4.gd:194
 msgid "Puxo o folheto devagar. A chave vem junto, por baixo da porta. Abro o campanário."
 msgstr "我慢慢把傳單拉回來。鑰匙跟著從門下滑了過來。我開啟了鐘樓。"
 
-#: scripts/game/logic_cap4.gd:198
+#: scripts/game/logic_cap4.gd:199
 msgid "O folheto está embaixo da porta. Agora, algo fino para empurrar a chave."
 msgstr "傳單已經塞在門下了。現在要找個細東西把鑰匙推出去。"
 
-#: scripts/game/logic_cap4.gd:200
+#: scripts/game/logic_cap4.gd:201
 msgid "Trancada. Pelo buraco da fechadura vejo a chave, do lado de dentro. Há um vão entre a porta e o chão."
 msgstr "鎖著。透過鎖眼，我看到鑰匙插在裡面。門和地面之間有一道縫。"
 
-#: scripts/game/logic_cap4.gd:208
+#: scripts/game/logic_cap4.gd:209
 msgid "Uma tabela pregada na parede, comida pelo mofo. Só leio \"Sinais\" no alto."
 msgstr "牆上釘著一張表，被黴菌吃掉了。只看得清頂上的「鍾號」二字。"
 
-#: scripts/game/logic_cap4.gd:212
+#: scripts/game/logic_cap4.gd:213
 msgid "Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: o sino grande uma vez por dezena de mortos, o pequeno uma vez por unidade; o médio fecha o dobre."
 msgstr "1899年的敲鐘表：聖芭芭拉節在12月4日。礦上死人：每死十人敲一下大鐘，每死一人敲一下小鐘；最後以中鍾收尾。"
 
-#: scripts/game/logic_cap4.gd:215
+#: scripts/game/logic_cap4.gd:216
 msgid "Sinais da Capela de Santa Bárbara"
 msgstr "聖芭芭拉小教堂敲鐘表"
 
-#: scripts/game/logic_cap4.gd:216
+#: scripts/game/logic_cap4.gd:217
 msgid "A tabela de sinais, nova, na letra do sacristão."
 msgstr "嶄新的敲鐘表，是聖器管理人寫的。"
 
-#: scripts/game/logic_cap4.gd:221
+#: scripts/game/logic_cap4.gd:222
 msgid "As três cordas pendem retas, amarradas juntas por um nó apertado."
 msgstr "三根繩子筆直地垂著，被一個死結捆在一起。"
 
-#: scripts/game/logic_cap4.gd:227
+#: scripts/game/logic_cap4.gd:228
 msgid "As três cordas sobem, se cruzam na viga e cada uma vai dar num sino. Os sinos têm tamanhos diferentes."
 msgstr "三根繩子往上延伸，在橫樑處交叉，各自連到一口鐘。鐘有大有小。"
 
-#: scripts/game/logic_cap4.gd:234
+#: scripts/game/logic_cap4.gd:235
 msgid "Em 1899, as cordas dos sinos estavam amarradas com um bilhete: \"Por ordem do Coronel, nenhum sino hoje. — J. M.\" Ninguém dobrou pelos 31."
 msgstr "1899年，鍾繩被捆著，上面掛著一張紙條：「奉上校之命，今日不得敲鐘。—— J. M.」沒有人為那31個人敲鐘。"
 
-#: scripts/game/logic_cap4.gd:237
+#: scripts/game/logic_cap4.gd:238
 msgid "Por ordem do Coronel,"
 msgstr "奉上校之命，"
 
-#: scripts/game/logic_cap4.gd:237
+#: scripts/game/logic_cap4.gd:238
 msgid "nenhum sino hoje."
 msgstr "今日不得敲鐘。"
 
-#: scripts/game/logic_cap4.gd:238
+#: scripts/game/logic_cap4.gd:239
 msgid "As cordas, amarradas juntas. Preso no nó, um bilhete."
 msgstr "繩子捆在一起。結裡夾著一張紙條。"
 
-#: scripts/game/logic_cap4.gd:240
+#: scripts/game/logic_cap4.gd:241
 msgid "As cordas ainda balançam. O silêncio depois do dobre é maior que antes."
 msgstr "繩子還在晃。喪鐘過後的寂靜比之前更深。"
 
-#: scripts/game/logic_cap4.gd:244
+#: scripts/game/logic_cap4.gd:245
 msgid "Que sino cada corda toca? (esquerda, meio, direita)"
 msgstr "每根繩子連著哪口鐘？（左、中、右）"
 
-#: scripts/game/logic_cap4.gd:245
+#: scripts/game/logic_cap4.gd:246
 msgid "Os três sinos"
 msgstr "三口鐘"
 
-#: scripts/game/logic_cap4.gd:246
+#: scripts/game/logic_cap4.gd:247
 msgid "Puxe as cordas na ordem do dobre. Cada puxão já soa."
 msgstr "按喪鐘的順序拉繩。每拉一下就會響。"
 
-#: scripts/game/logic_cap4.gd:248
+#: scripts/game/logic_cap4.gd:249
 msgid "Dobrar os sinos"
 msgstr "敲響喪鐘"
 
-#: scripts/game/logic_cap4.gd:254
+#: scripts/game/logic_cap4.gd:255
 msgid "Puxo de leve a corda da esquerda: não é o sino que eu esperava."
 msgstr "我輕輕拉了一下左邊的繩子：響的不是我以為的那口鐘。"
 
-#: scripts/game/logic_cap4.gd:257
+#: scripts/game/logic_cap4.gd:258
 msgid "As cordas, da esquerda para a direita: sino grande, sino pequeno, sino médio."
 msgstr "繩子從左到右：大鐘、小鐘、中鍾。"
 
-#: scripts/game/logic_cap4.gd:259
+#: scripts/game/logic_cap4.gd:260
 msgid "Esquerda, o grande. Meio, o pequeno. Direita, o médio. Agora sei qual corda é qual."
 msgstr "左邊是大鐘，中間是小鐘，右邊是中鍾。現在我知道哪根是哪根了。"
 
-#: scripts/game/logic_cap4.gd:267
+#: scripts/game/logic_cap4.gd:268
 msgid "Os sinos se calam. Não era esse o dobre."
 msgstr "鐘聲停了。不是這樣敲的。"
 
-#: scripts/game/logic_cap4.gd:270
+#: scripts/game/logic_cap4.gd:271
 msgid "Dobrei os sinos pelos 31: três no grande, um no pequeno, o médio fechando. Do sino grande caiu a cabeça de madeira de um mineiro."
 msgstr "我為那31人敲了喪鐘：大鐘三下，小鐘一下，中鍾收尾。大鐘裡掉出一個木頭礦工的腦袋。"
 
-#: scripts/game/logic_cap4.gd:272
+#: scripts/game/logic_cap4.gd:273
 msgid "Pela primeira vez em 25 anos, São Lázaro ouve o dobre pelos 31. Lá do alto, enrolada num pano, cai uma cabeça de madeira."
 msgstr "25年來第一次，São Lázaro 聽見了為那31人敲的喪鐘。從高處，一個裹在布里的木頭腦袋掉了下來。"
 
-#: scripts/game/logic_cap4.gd:280
+#: scripts/game/logic_cap4.gd:281
 msgid "Uma tábua votiva pintada, escura de fumaça de vela. Mal se vê um homem e uma menina."
 msgstr "一塊彩繪的還願畫板，被燭煙燻黑了。勉強看得出一個男人和一個女孩。"
 
-#: scripts/game/logic_cap4.gd:284
+#: scripts/game/logic_cap4.gd:285
 msgid "Tábua votiva de 1898: Santa Bárbara salvou Tomás Vaz do desmoronamento de 1897. Meu pai. Ele ofereceu um ex-voto do próprio corpo."
 msgstr "1898年的還願畫板：聖芭芭拉在1897年的塌方中救了Tomás Vaz。我的父親。他獻上了一尊自己身體的還願像。"
 
-#: scripts/game/logic_cap4.gd:287
+#: scripts/game/logic_cap4.gd:288
 msgid "Milagre que fez Santa Bárbara"
 msgstr "聖芭芭拉顯的奇蹟"
 
-#: scripts/game/logic_cap4.gd:287
+#: scripts/game/logic_cap4.gd:288
 msgid "a Tomás Vaz, perfurador, que saiu com vida"
 msgstr "鑽孔工Tomás Vaz活著走出了"
 
-#: scripts/game/logic_cap4.gd:287
+#: scripts/game/logic_cap4.gd:288
 msgid "do desmoronamento de 1897."
 msgstr "1897年的塌方。"
 
-#: scripts/game/logic_cap4.gd:288
+#: scripts/game/logic_cap4.gd:289
 msgid "Oferece o ex-voto do seu corpo."
 msgstr "特獻上自己身體的還願像。"
 
-#: scripts/game/logic_cap4.gd:288
+#: scripts/game/logic_cap4.gd:289
 msgid "São Lázaro, 1898."
 msgstr "São Lázaro，1898年。"
 
-#: scripts/game/logic_cap4.gd:289
+#: scripts/game/logic_cap4.gd:290
 msgid "A tábua votiva, nova. Um mineiro de joelhos e, ao lado dele, uma menina pequena. Meu pai. A santa o devolveu uma vez."
 msgstr "嶄新的還願畫板。一個礦工跪著，身邊是個小女孩。我的父親。聖人曾把他還回來一次。"
 
-#: scripts/game/logic_cap4.gd:296
+#: scripts/game/logic_cap4.gd:297
 msgid "O mineiro de madeira inteiro, em 1899: chapéu com lamparina, um braço erguendo a picareta, uma perna com a botina remendada em cruz."
 msgstr "1899年完整的木頭礦工：戴著帶礦燈的帽子，一隻手臂舉著鎬，一條腿穿著打了十字補丁的靴子。"
 
-#: scripts/game/logic_cap4.gd:299
+#: scripts/game/logic_cap4.gd:300
 msgid "Chapéu com lamparina"
 msgstr "帶礦燈的帽子"
 
-#: scripts/game/logic_cap4.gd:299
+#: scripts/game/logic_cap4.gd:300
 msgid "Um braço erguendo a picareta"
 msgstr "一隻手臂舉著鎬"
 
-#: scripts/game/logic_cap4.gd:299
+#: scripts/game/logic_cap4.gd:300
 msgid "Uma perna com a botina remendada em cruz"
 msgstr "一條腿穿著打了十字補丁的靴子"
 
-#: scripts/game/logic_cap4.gd:301
+#: scripts/game/logic_cap4.gd:302
 msgid "O mineiro de madeira, inteiro, de pé ao lado da santa."
 msgstr "完整的木頭礦工，站在聖像旁邊。"
 
-#: scripts/game/logic_cap4.gd:303
+#: scripts/game/logic_cap4.gd:304
 msgid "O mineiro de madeira, inteiro de novo. O peito aberto está vazio."
 msgstr "木頭礦工又完整了。開啟的胸膛是空的。"
 
-#: scripts/game/logic_cap4.gd:310
+#: scripts/game/logic_cap4.gd:311
 msgid "A cabeça encaixa no pescoço do mineiro como se nunca tivesse saído."
 msgstr "腦袋裝回礦工的脖子上，好像從沒離開過。"
 
-#: scripts/game/logic_cap4.gd:314
+#: scripts/game/logic_cap4.gd:315
 msgid "Encaixes do mineiro"
 msgstr "礦工的介面"
 
-#: scripts/game/logic_cap4.gd:315
+#: scripts/game/logic_cap4.gd:316
 msgid "Na parede, mais abaixo, braços e pernas soltos de outros ex-votos. Só um braço e uma perna são deste mineiro."
 msgstr "牆的下方掛著別的還願像散落的手臂和腿。只有一條手臂和一條腿是這個礦工的。"
 
-#: scripts/game/logic_cap4.gd:325
+#: scripts/game/logic_cap4.gd:326
 msgid "%s: encaixa, mas o mineiro não fica de pé. Não é dele."
 msgstr "%s：裝得上，但礦工站不起來。不是他的。"
 
-#: scripts/game/logic_cap4.gd:328
+#: scripts/game/logic_cap4.gd:329
 msgid "%s: encaixa firme."
 msgstr "%s：嚴絲合縫。"
 
-#: scripts/game/logic_cap4.gd:339
+#: scripts/game/logic_cap4.gd:340
 msgid "Montei o mineiro de madeira do meu pai. No peito oco, uma chave de ferro com uma cruz no anel."
 msgstr "我把父親的木頭礦工拼好了。空心的胸膛裡有一把鑰匙環上帶十字的鐵鑰匙。"
 
-#: scripts/game/logic_cap4.gd:341
+#: scripts/game/logic_cap4.gd:342
 msgid "O mineiro fica de pé. No peito, uma tampa se solta: dentro, uma chave de ferro com uma cruz no anel."
 msgstr "礦工站起來了。胸口的一塊蓋板鬆開：裡面是一把鑰匙環上帶十字的鐵鑰匙。"
 
-#: scripts/game/logic_cap4.gd:355
+#: scripts/game/logic_cap4.gd:356
 msgid "A parede dos milagres em 1899: cabeça de cera, mão de cera, perna de cera, coração de lata, par de olhos de prata, menino de cera e casinha de madeira."
 msgstr "1899年的還願牆：蠟制頭像、蠟制手、蠟制腿、鐵皮心、一對銀眼睛、蠟制男孩和木頭小房子。"
 
-#: scripts/game/logic_cap4.gd:358
+#: scripts/game/logic_cap4.gd:359
 msgid "A parede dos milagres em 1899. Sete ex-votos, cada um com o seu prego."
 msgstr "1899年的還願牆。七件還願物，每件掛在自己的釘子上。"
 
-#: scripts/game/logic_cap4.gd:360
+#: scripts/game/logic_cap4.gd:361
 msgid "A parede dos milagres. Ficou um prego vazio, onde estava a boneca."
 msgstr "還願牆。娃娃原來的位置只剩一根空釘子。"
 
-#: scripts/game/logic_cap4.gd:362
+#: scripts/game/logic_cap4.gd:363
 msgid "A parede dos milagres"
 msgstr "還願牆"
 
-#: scripts/game/logic_cap4.gd:364
+#: scripts/game/logic_cap4.gd:365
 msgid "Ex-votos de cera e de madeira, um por prego. Algum deles chegou depois de 1899?"
 msgstr "蠟和木頭做的還願物，一根釘子掛一件。有哪一件是1899年以後才來的？"
 
-#: scripts/game/logic_cap4.gd:370
+#: scripts/game/logic_cap4.gd:371
 msgid "%s: a cera é antiga, o prego enferrujou com ela. Já estava aqui."
 msgstr "%s：蠟是舊的，釘子和它一起生了鏽。它早就在這兒了。"
 
-#: scripts/game/logic_cap4.gd:373
+#: scripts/game/logic_cap4.gd:374
 msgid "Na parede dos milagres, uma boneca de madeira que não estava lá em 1899. Linha amarela no pescoço. Na base: \"L., nascida no dia da santa. Que viva longe.\""
 msgstr "還願牆上有一個1899年時不在的木娃娃。脖子上繞著黃線。底座上刻著：「L.，生於聖人之日。願她遠走他鄉。」"
 
-#: scripts/game/logic_cap4.gd:375
+#: scripts/game/logic_cap4.gd:376
 msgid "A boneca de madeira não estava aqui em 1899. A mesma linha amarela do manto, no pescoço. Celeste a pôs aqui depois."
 msgstr "這個木娃娃在1899年時並不在這裡。脖子上繞著和斗篷上一樣的黃線。是Celeste後來放的。"
 
-#: scripts/game/logic_cap4.gd:383
+#: scripts/game/logic_cap4.gd:384
 msgid "Paramentos dobrados com cuidado. Em cima, o Livro de Batismos, aberto e seco."
 msgstr "祭衣疊得整整齊齊。上面放著洗禮簿，攤開著，墨跡已幹。"
 
-#: scripts/game/logic_cap4.gd:387
+#: scripts/game/logic_cap4.gd:388
 msgid "Livro de Batismos: o ano"
 msgstr "洗禮簿：年份"
 
-#: scripts/game/logic_cap4.gd:388
+#: scripts/game/logic_cap4.gd:389
 msgid "Na cômoda de paramentos, um volume para cada ano. Que ano procurar?"
 msgstr "祭衣櫃裡一年一冊。該找哪一年？"
 
-#: scripts/game/logic_cap4.gd:400
+#: scripts/game/logic_cap4.gd:401
 msgid "Livro de Batismos: %s"
 msgstr "洗禮簿：%s"
 
-#: scripts/game/logic_cap4.gd:401
+#: scripts/game/logic_cap4.gd:402
 msgid "Os batismos vêm separados por mês."
 msgstr "洗禮按月份分開記錄。"
 
-#: scripts/game/logic_cap4.gd:411
+#: scripts/game/logic_cap4.gd:412
 msgid "Batismos de %s de %s: nomes de outras famílias."
 msgstr "%s，%s年的洗禮：都是別家的名字。"
 
-#: scripts/game/logic_cap4.gd:415
+#: scripts/game/logic_cap4.gd:416
 msgid "Livro de Batismos: Lúcia, nascida em 4 de dezembro de 1891, filha de Tomás Vaz, batizada em 8 de dezembro. Padrinhos: Padre Bento e Celeste Monteverde. Celeste é minha madrinha."
 msgstr "洗禮簿：Lúcia，生於1891年12月4日，Tomás Vaz之女，12月8日受洗。代父母：Bento神父和Celeste Monteverde。Celeste是我的代母。"
 
-#: scripts/game/logic_cap4.gd:422
+#: scripts/game/logic_cap4.gd:423
 msgid "Aos oito dias de dezembro de 1891,"
 msgstr "1891年12月8日，"
 
-#: scripts/game/logic_cap4.gd:422
+#: scripts/game/logic_cap4.gd:423
 msgid "nesta capela, batizei Lúcia,"
 msgstr "我在本小教堂為Lúcia付洗，"
 
-#: scripts/game/logic_cap4.gd:422
+#: scripts/game/logic_cap4.gd:423
 msgid "nascida a quatro do mesmo mês,"
 msgstr "她生於同月4日，"
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:424
 msgid "filha legítima de Tomás Vaz, perfurador."
 msgstr "是鑽孔工Tomás Vaz的婚生女。"
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:424
 msgid "Padrinhos: Bento Monteverde, presbítero,"
 msgstr "代父母：司鐸Bento Monteverde，"
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:424
 msgid "e Celeste Monteverde."
 msgstr "以及Celeste Monteverde。"
 
-#: scripts/game/logic_cap4.gd:425
+#: scripts/game/logic_cap4.gd:426
 msgid "Entre as páginas, um santinho de Santa Bárbara. Minha madrinha. Ela não me levou para longe por acaso."
 msgstr "書頁間夾著一張聖芭芭拉的聖像卡。我的代母。她把我送走，不是偶然。"
 
-#: scripts/game/logic_cap4.gd:432
+#: scripts/game/logic_cap4.gd:433
 msgid "A cortina do penitente, desbotada. Cheira a mofo e a incenso velho."
 msgstr "告解者那側的簾子褪了色，有黴味和陳年的香味。"
 
-#: scripts/game/logic_cap4.gd:436
+#: scripts/game/logic_cap4.gd:437
 msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\""
 msgstr "1899年，告解亭的格柵後傳來上校的聲音：「神父，他們本來就不該出來。一個都不該。新坑道要是挖開，他們會發現少了的金子。Augusto寫上『發燒』，就沒人會問。」"
 
-#: scripts/game/logic_cap4.gd:439
+#: scripts/game/logic_cap4.gd:440
 msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
 msgstr "簾子底下露出一雙馬靴。一個男人低聲說：「……神父，他們本來就不該出來。一個都不該。新坑道要是挖開，他們會發現少了的金子。Augusto寫上『發燒』，就沒人會問。」另一個聲音：「這是不能赦免的，Joaquim。」"
 
-#: scripts/game/logic_cap4.gd:440
+#: scripts/game/logic_cap4.gd:441
 msgid "Abrir a cortina"
 msgstr "拉開簾子"
 
-#: scripts/game/logic_cap4.gd:448
+#: scripts/game/logic_cap4.gd:449
 msgid "Tentei abrir a cortina do confessionário em 1899. O tecido não se moveu. O passado resiste."
 msgstr "我在1899年試著拉開告解亭的簾子。布紋絲不動。過去在抗拒。"
 
-#: scripts/game/logic_cap4.gd:450
+#: scripts/game/logic_cap4.gd:451
 msgid "Puxo a cortina. O tecido é pedra. O passado resiste."
 msgstr "我拉簾子。那布像石頭一樣。過去在抗拒。"
 
-#: scripts/game/logic_cap4.gd:455
+#: scripts/game/logic_cap4.gd:456
 msgid "O genuflexório da família, com o brasão novo. Ninguém se ajoelha nele esta noite."
 msgstr "家族的跪凳，上面有嶄新的家徽。今晚沒人跪在上面。"
 
-#: scripts/game/logic_cap4.gd:458
+#: scripts/game/logic_cap4.gd:459
 msgid "A gaveta do genuflexório, aberta e vazia."
 msgstr "跪凳的抽屜開著，空空的。"
 
-#: scripts/game/logic_cap4.gd:464
+#: scripts/game/logic_cap4.gd:465
 msgid "Exame de consciência"
 msgstr "省察良心"
 
-#: scripts/game/logic_cap4.gd:465
+#: scripts/game/logic_cap4.gd:466
 msgid "Entalhado na gaveta: \"O que ele fez, não o que desejou.\" Três abas abrem a gaveta."
 msgstr "抽屜上刻著：「他做過的，不是他想過的。」按下三片就能開啟抽屜。"
 
-#: scripts/game/logic_cap4.gd:473
+#: scripts/game/logic_cap4.gd:474
 msgid "As abas descem e voltam. A gaveta não se mexe."
 msgstr "那幾片按下去又彈了回來。抽屜紋絲不動。"
 
-#: scripts/game/logic_cap4.gd:476
+#: scripts/game/logic_cap4.gd:477
 msgid "Exame de consciência do coronel: V, VII e VIII. Matar, furtar, levantar falso testemunho. Na gaveta, a chave de um fecho de livro."
 msgstr "上校的省察：V、VII和VIII。殺人、偷盜、作假見證。抽屜裡有一把書扣的鑰匙。"
 
-#: scripts/game/logic_cap4.gd:478
+#: scripts/game/logic_cap4.gd:479
 msgid "Matar. Furtar. Levantar falso testemunho. A gaveta se abre: uma chavinha de latão, de fecho de livro."
 msgstr "殺人。偷盜。作假見證。抽屜開了：一把開書扣的黃銅小鑰匙。"
 
-#: scripts/game/logic_cap4.gd:486
+#: scripts/game/logic_cap4.gd:487
 msgid "A estante, vazia. O livro desta noite ainda não foi escrito."
 msgstr "書架是空的。今晚的記錄還沒寫。"
 
-#: scripts/game/logic_cap4.gd:491
+#: scripts/game/logic_cap4.gd:492
 msgid "O Livro de Tombo, fechado por um fecho de latão com uma fechadura miúda."
 msgstr "教區紀事簿用黃銅書扣鎖著，鎖孔很小。"
 
-#: scripts/game/logic_cap4.gd:502
+#: scripts/game/logic_cap4.gd:503
 msgid "Livro de Tombo, 15 de agosto de 1899, na letra do Padre Bento: \"Foi a febre, disse o médico.\" Na margem: \"O que ouvi pela grade, só pela grade se lê.\""
 msgstr "教區紀事簿，1899年8月15日，Bento神父的筆跡：「醫生說，是發燒。」頁邊寫著：「我隔著格柵聽到的，只能隔著格柵讀到。」"
 
-#: scripts/game/logic_cap4.gd:541
+#: scripts/game/logic_cap4.gd:542
 msgid "A portinhola do padre, fechada. Por baixo dela, a barra de uma batina."
 msgstr "神父那側的小門關著。門下露出一截長袍的下襬。"
 
-#: scripts/game/logic_cap4.gd:544
+#: scripts/game/logic_cap4.gd:545
 msgid "Entalhado por dentro da portinhola:"
 msgstr "刻在小門的內側："
 
-#: scripts/game/logic_cap4.gd:547
+#: scripts/game/logic_cap4.gd:548
 msgid "A portinhola do padre, trancada. A fechadura tem a forma de uma cruz."
 msgstr "神父那側的小門鎖著。鎖的形狀像個十字。"
 
-#: scripts/game/logic_cap4.gd:552
+#: scripts/game/logic_cap4.gd:553
 msgid "Dentro do confessionário, do lado do padre: a grade que separa quem fala de quem ouve. Ela sai do trilho. Tem uma cruz de duas travessas entalhada numa borda."
 msgstr "告解亭裡神父那一側：隔開說話的人和聆聽的人的格柵。它能從滑槽裡抽出來。上面刻著一個雙橫槓的十字。"
 
-#: scripts/game/logic_cap4.gd:554
+#: scripts/game/logic_cap4.gd:555
 msgid "A chave da cruz gira. Do lado do padre, a grade de madeira desliza no trilho e sai inteira na minha mão."
 msgstr "十字鑰匙轉動了。神父那側的木格柵順著滑槽滑出，完整地落在我手裡。"
 
-#: scripts/game/logic_cap4.gd:564
+#: scripts/game/logic_cap4.gd:565
 msgid "Pelos furos, só palavras soltas. A cruz da grade não está como a da página."
 msgstr "孔裡只露出零散的字。格柵上的十字和那一頁上的方向不一樣。"
 
-#: scripts/game/logic_cap4.gd:569
+#: scripts/game/logic_cap4.gd:570
 msgid "Pela grade, com a cruz para cima, o Livro de Tombo diz: \"A ORDEM FOI DELE. ESTÁ ATRÁS DA CRUZ.\""
 msgstr "隔著格柵，十字朝上，教區紀事簿上寫著：「命令是他下的。就在十字架後面。」"
 
-#: scripts/game/logic_cap4.gd:571
+#: scripts/game/logic_cap4.gd:572
 msgid "Pelos furos da grade: \"%s\""
 msgstr "從格柵的孔裡看到：「%s」"
 
-#: scripts/game/logic_cap4.gd:579
+#: scripts/game/logic_cap4.gd:580
 msgid "A pia de água benta, seca. Na borda, uma cruz de braços iguais."
 msgstr "乾涸的聖水盆。盆沿上有一個四臂等長的十字。"
 
-#: scripts/game/logic_cap4.gd:582
+#: scripts/game/logic_cap4.gd:583
 msgid "Uma cruz, como todas as outras, nesta noite em que ninguém reza."
 msgstr "一個十字，和其他的一樣，在這個沒人祈禱的夜裡。"
 
-#: scripts/game/logic_cap4.gd:587
+#: scripts/game/logic_cap4.gd:588
 msgid "A cruz do altar, de pedra, com o braço de baixo mais comprido."
 msgstr "祭壇上的石十字，下面那一臂比較長。"
 
-#: scripts/game/logic_cap4.gd:589
+#: scripts/game/logic_cap4.gd:590
 msgid "Na porta do campanário, uma cruz pintada em forma de T."
 msgstr "鐘樓的門上畫著一個T字形的十字。"
 
-#: scripts/game/logic_cap4.gd:591
+#: scripts/game/logic_cap4.gd:592
 msgid "No alto do confessionário, uma cruz entalhada com duas travessas."
 msgstr "告解亭頂上刻著一個雙橫槓的十字。"
 
-#: scripts/game/logic_cap4.gd:595
+#: scripts/game/logic_cap4.gd:596
 msgid "Empurro a cruz. Não cede. A da grade tinha duas travessas; esta não."
 msgstr "我推了推十字。紋絲不動。格柵上那個有兩道橫槓，這個沒有。"
 
-#: scripts/game/logic_cap4.gd:598
+#: scripts/game/logic_cap4.gd:599
 msgid "O nicho atrás da cruz, vazio. Ainda corre um vento frio de lá de dentro."
 msgstr "十字後面的壁龕空了。裡面還吹出一股冷風。"
 
-#: scripts/game/logic_cap4.gd:601
+#: scripts/game/logic_cap4.gd:602
 msgid "Atrás da cruz de duas travessas, um nicho: a carta lacrada do coronel. E um vento frio, com cheiro de terra molhada."
 msgstr "雙橫槓的十字後面有一個壁龕：上校封好的信。還有一股帶著溼土味的冷風。"
 
-#: scripts/game/logic_cap4.gd:603
+#: scripts/game/logic_cap4.gd:604
 msgid "A cruz de duas travessas gira. Atrás, um nicho na madeira, uma carta lacrada... e um vento frio, com cheiro de terra."
 msgstr "雙橫槓的十字轉了過去。後面的木頭裡有個壁龕，一封封好的信……還有一股帶著泥土味的冷風。"
 
-#: scripts/game/logic_cap4.gd:635
+#: scripts/game/logic_cap4.gd:636
 msgid "Celeste e o Padre Bento são meus padrinhos. A carta do coronel confessa: a dinamite foi ordem dele."
 msgstr "Celeste和Bento神父是我的代父母。上校的信承認了：炸藥是他下令的。"
 
@@ -3703,7 +3703,7 @@ msgstr "二十五年前，1899年8月14日，礦坑坍塌。三十一名礦工�
 msgid "Lúcia Vaz, perita de uma seguradora do Rio, vem avaliar a apólice do coronel. Na mala, uma câmera de fole."
 msgstr "里約一家保險公司的理賠鑑定員 Lúcia Vaz，前來評估上校的保單。她的箱子裡，有一台摺疊式相機。"
 
-#: scripts/ui/panels/intro_panel.gd:69
+#: scripts/ui/panels/intro_panel.gd:79
 msgid "Pular"
 msgstr "略過"
 

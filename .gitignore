@@ -6,3 +6,5 @@ build/
 export_credentials.cfg
 tools/*.jar
 *.keystore
+# Fonte do áudio (14 MB): fica na pasta do projeto (audio-0.7.8), não no repositório
+assets_src/audio/

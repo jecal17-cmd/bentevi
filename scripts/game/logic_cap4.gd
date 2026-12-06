@@ -57,12 +57,13 @@ const CROSSES := {"cruz_altar": "latina", "pia": "grega", "cruz_tau": "tau", "cr
 ## Áreas em branco das artes de zoom (coordenadas 1920x1080) onde o jogo escreve o texto,
 ## nos 6 idiomas. Células da parede de 1924: uma por ex-voto, na ordem de EX_VOTOS (na arte,
 ## a fileira de baixo é menino, olhos, casinha e boneca, igual à cena).
-const TABELA_RECT := Rect2(300, 170, 1330, 740)
-## Linhas pintadas da pauta em tabela_zoom_1899 (y, medido na arte): o texto se apoia nelas.
-const TABELA_RULES := [288, 358, 427, 495, 564, 633, 701, 772, 840, 909]
+const TABELA_RECT := Rect2(590, 150, 730, 900)
+## Linhas pintadas da pauta em tabela_zoom_1899 (y, medido na arte 153, 0.7.8): o texto se apoia nelas.
+const TABELA_RULES := [202, 261, 315, 373, 432, 490, 548, 605, 662, 718, 774, 830, 885, 940, 995, 1049]
 ## O bilhete preso no nó está inclinado na arte: o texto gira junto (angle em _cordas).
 const BILHETE_RECT := Rect2(1100, 300, 400, 520)
-const TABUA_RECTS := [Rect2(70, 912, 870, 150), Rect2(980, 912, 870, 150)]
+## Faixa clara na base da tábua (arte 152, 0.7.8, com a faixa alongada no corte): uma área só, com quebra de linha.
+const TABUA_RECTS := [Rect2(712, 782, 476, 165)]
 ## Páginas do Livro de Tombo em tombo_zoom (a lombada é inclinada: as áreas ficam longe dela).
 ## O livro está visto de lado: o texto gira junto com as linhas pautadas de cada página.
 const TOMBO_RECTS := [Rect2(400, 275, 430, 375), Rect2(1045, 215, 400, 320)]

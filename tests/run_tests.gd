@@ -83,6 +83,13 @@ func test_prologue_walkthrough() -> void:
 	check(Logic.choose(gs, "escaninhos", "XII").get("open") == "name", "escaninho XII guarda um nome")
 	check(not Logic.choose(gs, "escaninhos", "XIV").is_empty() and gs.has_item("apito"), "escaninho XIV dá o apito")
 
+	# 0.7.8: o toque no telegrama (à esquerda do fogão, na porta aberta) abre o fogão,
+	# e não o nome escondido. O último ponto da lista fica por cima.
+	var topo := ""
+	for h in Content.hotspots_for("bilheteria", 1899, gs):
+		if h["rect"].has_point(Vector2(1610, 745)):
+			topo = h["id"]
+	check(topo == "fogao", "toque no telegrama em 1899 abre o fogão")
 	Logic.enter_photo(gs, "bilheteria")
 	Logic.interact(gs, "fogao")
 	check(not gs.has_flag("telegrama_pego"), "sem a pinça, o telegrama queima")

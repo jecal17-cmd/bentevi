@@ -228,7 +228,7 @@ static func _molde(gs, past: bool) -> Dictionary:
 	return {"open": "zoom", "art": "molde_zoom_1899", "overlay": "paper",
 		"data": {"lines": ["Vestido de viagem — menina, 7 anos", "Busto 62 · Cintura 56", "Comprimento 70",
 			"Como em todos os meus vestidos:", "bolso secreto do lado do coração", "de quem veste.", "— C."],
-			"rects": [Rect2(1060, 160, 760, 720)], "max_size": 46},
+			"rects": [Rect2(1200, 90, 420, 880)], "wrap": true, "max_size": 44},
 		"caption": "O molde de papel, novo, cheio de alfinetes. Na margem, a letra de Celeste: \"Como em todos os meus vestidos: bolso secreto do lado do coração de quem veste.\""}
 
 
