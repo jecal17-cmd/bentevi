@@ -77,6 +77,10 @@ func on_back(from_android: bool) -> void:
 			modals.close_item_panel()
 		"chapter_end":
 			pass
+		"intro":
+			for child in modal_layer.get_children():
+				if child.has_method("finish"):
+					child.finish()
 		"":
 			menus.show_pause()
 		_:

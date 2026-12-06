@@ -8,6 +8,7 @@ const MenuPanel := preload("res://scripts/ui/panels/menu_panel.gd")
 const SettingsPanel := preload("res://scripts/ui/panels/settings_panel.gd")
 const ListPanel := preload("res://scripts/ui/panels/list_panel.gd")
 const StoryPanel := preload("res://scripts/ui/panels/story_panel.gd")
+const IntroPanel := preload("res://scripts/ui/panels/intro_panel.gd")
 
 var main
 
@@ -73,6 +74,15 @@ func _confirm_overwrite(chapter: int, from_title: bool) -> void:
 		else:
 			show_pause())
 	main.open_modal(panel, "confirm", from_title)
+
+
+func show_intro() -> void:
+	main.close_modal()
+	main.modal_kind = "intro"
+	var intro := IntroPanel.new()
+	intro.finished.connect(func(): start_chapter_fresh(0))
+	main.modal_layer.add_child(intro)
+	Audio.bed("music_menu")
 
 
 func show_pause() -> void:
@@ -151,6 +161,10 @@ func continue_game() -> void:
 
 
 func start_chapter_fresh(chapter: int) -> void:
+	# O jogo novo abre com a abertura; quem escolhe um capítulo já conhece a premissa.
+	if chapter == 0 and main.modal_kind != "intro":
+		show_intro()
+		return
 	main.close_modal()
 	main.item_queue.clear()
 	GameState.reset()

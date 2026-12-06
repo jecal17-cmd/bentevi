@@ -31,7 +31,7 @@ msgstr "第5章 — アウロラ鉱山"
 msgid "Epílogo — A Gaiola"
 msgstr "終章 — 鳥かご"
 
-#: scripts/game/content.gd:21 scripts/game/hotspots.gd:23
+#: scripts/game/content.gd:21 scripts/game/hotspots.gd:24
 msgid "Bilheteria"
 msgstr "切符売り場"
 
@@ -47,7 +47,7 @@ msgstr "通夜の広間"
 msgid "Parede dos relógios"
 msgstr "時計の壁"
 
-#: scripts/game/content.gd:25 scripts/game/hotspots.gd:49
+#: scripts/game/content.gd:25 scripts/game/hotspots.gd:50
 msgid "Espelho"
 msgstr "鏡"
 
@@ -67,7 +67,7 @@ msgstr "Augusto の作業台"
 msgid "Mesa da máquina"
 msgstr "ミシン台"
 
-#: scripts/game/content.gd:30 scripts/game/hotspots.gd:91
+#: scripts/game/content.gd:30 scripts/game/hotspots.gd:93
 msgid "Manequim"
 msgstr "トルソー"
 
@@ -171,7 +171,7 @@ msgstr "刺繍の裏に、胸の黄色い小鳥……そしてクロスステッ
 msgid "Recado de Ester"
 msgstr "Ester の書き置き"
 
-#: scripts/game/content.gd:62 scripts/game/hotspots.gd:51
+#: scripts/game/content.gd:62 scripts/game/hotspots.gd:53
 msgid "Recado"
 msgstr "書き置き"
 
@@ -267,7 +267,7 @@ msgstr "箪笥用の小さな鍵。ラベンダーの匂い袋の香りがする
 msgid "Chave da porta"
 msgstr "扉の鍵"
 
-#: scripts/game/content.gd:77 scripts/game/hotspots.gd:52 scripts/game/hotspots.gd:60
+#: scripts/game/content.gd:77 scripts/game/hotspots.gd:54 scripts/game/hotspots.gd:62
 msgid "Porta"
 msgstr "扉"
 
@@ -383,7 +383,7 @@ msgstr "裏に鉛筆で、Celeste の筆跡：\n「Rua do Catete, 112。\n二度
 msgid "Chave do baú"
 msgstr "トランクの鍵"
 
-#: scripts/game/content.gd:103 scripts/game/hotspots.gd:97
+#: scripts/game/content.gd:103 scripts/game/hotspots.gd:99
 msgid "Baú"
 msgstr "トランク"
 
@@ -1303,231 +1303,231 @@ msgstr "Godot エンジンで制作。"
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr "ミナスジェライスの鉱山労働者たちに捧ぐ。"
 
-#: scripts/game/hotspots.gd:9 scripts/game/hotspots.gd:30 scripts/game/hotspots.gd:63
+#: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:31 scripts/game/hotspots.gd:65
 msgid "Janela"
 msgstr "窓"
 
-#: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:48
+#: scripts/game/hotspots.gd:11 scripts/game/hotspots.gd:49
 msgid "Retrato"
 msgstr "肖像画"
 
-#: scripts/game/hotspots.gd:11
+#: scripts/game/hotspots.gd:12
 msgid "Fogão"
 msgstr "かまど"
 
-#: scripts/game/hotspots.gd:12
+#: scripts/game/hotspots.gd:13
 msgid "Escaninhos"
 msgstr "整理棚"
 
-#: scripts/game/hotspots.gd:13 scripts/game/hotspots.gd:14
+#: scripts/game/hotspots.gd:14 scripts/game/hotspots.gd:15
 msgid "Gaveta"
 msgstr "引き出し"
 
-#: scripts/game/hotspots.gd:15
+#: scripts/game/hotspots.gd:16
 msgid "Mala"
 msgstr "トランク"
 
-#: scripts/game/hotspots.gd:20
+#: scripts/game/hotspots.gd:21
 msgid "Igreja"
 msgstr "教会"
 
-#: scripts/game/hotspots.gd:24
+#: scripts/game/hotspots.gd:25
 msgid "Banco"
 msgstr "ベンチ"
 
-#: scripts/game/hotspots.gd:25
+#: scripts/game/hotspots.gd:26
 msgid "Trilhos"
 msgstr "線路"
 
-#: scripts/game/hotspots.gd:31
+#: scripts/game/hotspots.gd:32
 msgid "Gaiola"
 msgstr "鳥かご"
 
-#: scripts/game/hotspots.gd:32
+#: scripts/game/hotspots.gd:33
 msgid "Coroa de flores"
 msgstr "花輪"
 
-#: scripts/game/hotspots.gd:33
+#: scripts/game/hotspots.gd:34
 msgid "Caixão"
 msgstr "棺"
 
-#: scripts/game/hotspots.gd:34
+#: scripts/game/hotspots.gd:35
 msgid "Mesa posta"
 msgstr "食卓"
 
-#: scripts/game/hotspots.gd:35 scripts/game/hotspots.gd:106
+#: scripts/game/hotspots.gd:36 scripts/game/hotspots.gd:108
 msgid "Castiçal"
 msgstr "燭台"
 
-#: scripts/game/hotspots.gd:40
+#: scripts/game/hotspots.gd:41
 msgid "Cinco relógios"
 msgstr "五つの時計"
 
-#: scripts/game/hotspots.gd:41 scripts/game/hotspots.gd:42 scripts/ui/panels/clock_set_panel.gd:44
+#: scripts/game/hotspots.gd:42 scripts/game/hotspots.gd:43 scripts/ui/panels/clock_set_panel.gd:44
 msgid "Relógio de pêndulo"
 msgstr "振り子時計"
 
-#: scripts/game/hotspots.gd:43
+#: scripts/game/hotspots.gd:44
 msgid "Gaveta de cima"
 msgstr "上の引き出し"
 
-#: scripts/game/hotspots.gd:44
+#: scripts/game/hotspots.gd:45
 msgid "Gaveta do meio"
 msgstr "真ん中の引き出し"
 
-#: scripts/game/hotspots.gd:45
+#: scripts/game/hotspots.gd:46
 msgid "Gaveta de baixo"
 msgstr "下の引き出し"
 
-#: scripts/game/hotspots.gd:50
+#: scripts/game/hotspots.gd:51
 msgid "Aparador"
 msgstr "飾り棚"
 
-#: scripts/game/hotspots.gd:56
+#: scripts/game/hotspots.gd:58
 msgid "Frascos"
 msgstr "薬瓶"
 
-#: scripts/game/hotspots.gd:58
+#: scripts/game/hotspots.gd:60
 msgid "Balança"
 msgstr "天秤"
 
-#: scripts/game/hotspots.gd:59
+#: scripts/game/hotspots.gd:61
 msgid "Receituário"
 msgstr "処方帳"
 
-#: scripts/game/hotspots.gd:64
+#: scripts/game/hotspots.gd:66
 msgid "Armário de gavetinhas"
 msgstr "小引き出しの棚"
 
-#: scripts/game/hotspots.gd:66
+#: scripts/game/hotspots.gd:68
 msgid "Herbário"
 msgstr "標本帳"
 
-#: scripts/game/hotspots.gd:69
+#: scripts/game/hotspots.gd:71
 msgid "Escrivaninha"
 msgstr "机"
 
-#: scripts/game/hotspots.gd:71
+#: scripts/game/hotspots.gd:73
 msgid "Alambique"
 msgstr "蒸留器"
 
-#: scripts/game/hotspots.gd:72 scripts/ui/panels/mortar_panel.gd:28
+#: scripts/game/hotspots.gd:74 scripts/ui/panels/mortar_panel.gd:28
 msgid "Almofariz"
 msgstr "乳鉢"
 
-#: scripts/game/hotspots.gd:73
+#: scripts/game/hotspots.gd:75
 msgid "Papel"
 msgstr "紙"
 
-#: scripts/game/hotspots.gd:74
+#: scripts/game/hotspots.gd:76
 msgid "Livro de registro"
 msgstr "記録帳"
 
-#: scripts/game/hotspots.gd:75
+#: scripts/game/hotspots.gd:77
 msgid "Xícara"
 msgstr "ティーカップ"
 
-#: scripts/game/hotspots.gd:81
+#: scripts/game/hotspots.gd:83
 msgid "Máquina de costura"
 msgstr "ミシン"
 
-#: scripts/game/hotspots.gd:84
+#: scripts/game/hotspots.gd:86
 msgid "Toalha da mesa"
 msgstr "テーブルクロス"
 
-#: scripts/game/hotspots.gd:85 scripts/ui/panels/spool_panel.gd:28
+#: scripts/game/hotspots.gd:87 scripts/ui/panels/spool_panel.gd:28
 msgid "Caixa de carretéis"
 msgstr "糸巻き箱"
 
-#: scripts/game/hotspots.gd:86
+#: scripts/game/hotspots.gd:88
 msgid "Cesto"
 msgstr "かご"
 
-#: scripts/game/hotspots.gd:89
+#: scripts/game/hotspots.gd:91
 msgid "Molde"
 msgstr "型紙"
 
-#: scripts/game/hotspots.gd:92
+#: scripts/game/hotspots.gd:94
 msgid "Gaveteiro"
 msgstr "小引き出し"
 
-#: scripts/game/hotspots.gd:95
+#: scripts/game/hotspots.gd:97
 msgid "Dechado"
 msgstr "刺繍見本"
 
-#: scripts/game/hotspots.gd:96
+#: scripts/game/hotspots.gd:98
 msgid "Manto"
 msgstr "マント"
 
-#: scripts/game/hotspots.gd:98
+#: scripts/game/hotspots.gd:100
 msgid "Cadeira"
 msgstr "椅子"
 
-#: scripts/game/hotspots.gd:103
+#: scripts/game/hotspots.gd:105
 msgid "Parede dos milagres"
 msgstr "奇跡の壁"
 
-#: scripts/game/hotspots.gd:105
+#: scripts/game/hotspots.gd:107
 msgid "Bancos"
 msgstr "会衆席"
 
-#: scripts/game/hotspots.gd:107 scripts/game/hotspots.gd:130 scripts/game/logic_cap3.gd:23
+#: scripts/game/hotspots.gd:109 scripts/game/hotspots.gd:132 scripts/game/logic_cap3.gd:23
 msgid "Cruz"
 msgstr "十字"
 
-#: scripts/game/hotspots.gd:108
+#: scripts/game/hotspots.gd:110
 msgid "Santa Bárbara"
 msgstr "聖バルバラ"
 
-#: scripts/game/hotspots.gd:110
+#: scripts/game/hotspots.gd:112
 msgid "Mineiro de madeira"
 msgstr "木の鉱夫"
 
-#: scripts/game/hotspots.gd:111
+#: scripts/game/hotspots.gd:113
 msgid "Tábua votiva"
 msgstr "奉納画"
 
-#: scripts/game/hotspots.gd:113
+#: scripts/game/hotspots.gd:115
 msgid "Pia"
 msgstr "聖水盤"
 
-#: scripts/game/hotspots.gd:119
+#: scripts/game/hotspots.gd:121
 msgid "Tabela de sinais"
 msgstr "鐘の表"
 
-#: scripts/game/hotspots.gd:120
+#: scripts/game/hotspots.gd:122
 msgid "Viga"
 msgstr "梁"
 
-#: scripts/game/hotspots.gd:121
+#: scripts/game/hotspots.gd:123
 msgid "Cordas"
 msgstr "綱"
 
-#: scripts/game/hotspots.gd:122
+#: scripts/game/hotspots.gd:124
 msgid "Livro de Tombo"
 msgstr "教区記録簿"
 
-#: scripts/game/hotspots.gd:123
+#: scripts/game/hotspots.gd:125
 msgid "Escada"
 msgstr "階段"
 
-#: scripts/game/hotspots.gd:127
+#: scripts/game/hotspots.gd:129
 msgid "Cômoda"
 msgstr "たんす"
 
-#: scripts/game/hotspots.gd:128
+#: scripts/game/hotspots.gd:130
 msgid "Cortina"
 msgstr "カーテン"
 
-#: scripts/game/hotspots.gd:129
+#: scripts/game/hotspots.gd:131
 msgid "Portinhola"
 msgstr "小扉"
 
-#: scripts/game/hotspots.gd:132
+#: scripts/game/hotspots.gd:134
 msgid "Genuflexório"
 msgstr "祈祷台"
 
-#: scripts/game/hotspots.gd:133
+#: scripts/game/hotspots.gd:135
 msgid "Proclamas"
 msgstr "婚姻予告"
 
@@ -2451,11 +2451,11 @@ msgstr "1899年、Celeste は私をテーブルの下に隠し、5時10分の列
 msgid "Grande"
 msgstr "大"
 
-#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:244
+#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:247
 msgid "Médio"
 msgstr "中"
 
-#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:244
+#: scripts/game/logic_cap4.gd:16 scripts/game/logic_cap4.gd:20 scripts/game/logic_cap4.gd:247
 msgid "Pequeno"
 msgstr "小"
 
@@ -2611,507 +2611,507 @@ msgstr "余白に鉛筆で：「格子越しに聞いたことは、格子越し
 msgid "A ORDEM FOI DELE. ESTÁ ATRÁS DA CRUZ."
 msgstr "命令は彼のもの。十字架の裏にある。"
 
-#: scripts/game/logic_cap4.gd:73
+#: scripts/game/logic_cap4.gd:76
 msgid "Missa: o médio, três vezes."
 msgstr "ミサ：中の鐘を三回。"
 
-#: scripts/game/logic_cap4.gd:73
+#: scripts/game/logic_cap4.gd:76
 msgid "Ângelus: o pequeno, três vezes três."
 msgstr "アンジェラス：小の鐘を三回ずつ三度。"
 
-#: scripts/game/logic_cap4.gd:74
+#: scripts/game/logic_cap4.gd:77
 msgid "Festa de Santa Bárbara, 4 de dezembro: todos os sinos, ao meio-dia."
 msgstr "聖バルバラの祝日、12月4日：正午にすべての鐘。"
 
-#: scripts/game/logic_cap4.gd:75
+#: scripts/game/logic_cap4.gd:78
 msgid "Morte na mina: conte os mortos."
 msgstr "鉱山で死者が出たら：死者を数えよ。"
 
-#: scripts/game/logic_cap4.gd:75
+#: scripts/game/logic_cap4.gd:78
 msgid "O grande, uma vez por dezena;"
 msgstr "大の鐘は、十人ごとに一回。"
 
-#: scripts/game/logic_cap4.gd:75
+#: scripts/game/logic_cap4.gd:78
 msgid "o pequeno, uma vez por unidade."
 msgstr "小の鐘は、一人ごとに一回。"
 
-#: scripts/game/logic_cap4.gd:76
+#: scripts/game/logic_cap4.gd:79
 msgid "O médio fecha o dobre."
 msgstr "中の鐘で弔鐘を締める。"
 
-#: scripts/game/logic_cap4.gd:80
+#: scripts/game/logic_cap4.gd:83
 msgid "A capela da família. Padre Bento, irmão do coronel, é o capelão."
 msgstr "一族の礼拝堂。大佐の弟、Bento 神父がここの司祭だ。"
 
-#: scripts/game/logic_cap4.gd:81
+#: scripts/game/logic_cap4.gd:84
 msgid "No fim do corredor, uma porta estreita dá para a capela da casa. Cheiro de cera fria. Alguém acabou de apagar as velas."
 msgstr "廊下の突き当たり、細い扉が屋敷の礼拝堂に通じている。冷えた蝋の匂い。誰かが今しがたろうそくを消した。"
 
-#: scripts/game/logic_cap4.gd:88
+#: scripts/game/logic_cap4.gd:91
 msgid "Santa Bárbara, com a torre na mão. As velas aos pés dela ainda estão acesas."
 msgstr "塔を手にした聖バルバラ。足もとのろうそくはまだ灯っている。"
 
-#: scripts/game/logic_cap4.gd:89
+#: scripts/game/logic_cap4.gd:92
 msgid "Santa Bárbara, padroeira dos mineiros. Os olhos de vidro brilham no escuro, e parecem me seguir."
 msgstr "鉱夫の守護聖人、聖バルバラ。ガラスの目が暗がりで光り、私を追ってくるようだ。"
 
-#: scripts/game/logic_cap4.gd:113
+#: scripts/game/logic_cap4.gd:116
 msgid "A escada da torre. No alto, o vulto dos sinos."
 msgstr "塔の階段。上のほうに鐘の影。"
 
-#: scripts/game/logic_cap4.gd:114
+#: scripts/game/logic_cap4.gd:117
 msgid "A escada sobe para os sinos. Os degraus rangem; não vou arriscar."
 msgstr "階段は鐘へと続く。段がきしむ。やめておこう。"
 
-#: scripts/game/logic_cap4.gd:130
+#: scripts/game/logic_cap4.gd:133
 msgid "Os bancos estão vazios. Num deles, um terço esquecido."
 msgstr "会衆席は空っぽだ。ひとつにロザリオが忘れられている。"
 
-#: scripts/game/logic_cap4.gd:133
+#: scripts/game/logic_cap4.gd:136
 msgid "Bancos de madeira escura. Ninguém se senta aqui há muito tempo."
 msgstr "黒っぽい木の会衆席。長いあいだ誰も座っていない。"
 
-#: scripts/game/logic_cap4.gd:137
+#: scripts/game/logic_cap4.gd:140
 msgid "Num banco, um folheto dobrado: a missa de sétimo dia do coronel."
 msgstr "会衆席に折りたたまれたしおり。大佐の七日目のミサだ。"
 
-#: scripts/game/logic_cap4.gd:145
+#: scripts/game/logic_cap4.gd:148
 msgid "O castiçal grande, com as velas acesas. O apagador está pendurado ao lado."
 msgstr "大きな燭台にろうそくが灯っている。火消し棒がそばに掛かっている。"
 
-#: scripts/game/logic_cap4.gd:148
+#: scripts/game/logic_cap4.gd:151
 msgid "O castiçal, com as velas apagadas há pouco. O pavio ainda está morno."
 msgstr "燭台のろうそくは消されたばかり。芯がまだ温かい。"
 
-#: scripts/game/logic_cap4.gd:152
+#: scripts/game/logic_cap4.gd:155
 msgid "Ao lado do castiçal, um apagador de velas de haste comprida e fina."
 msgstr "燭台の横に、細長い柄の火消し棒。"
 
-#: scripts/game/logic_cap4.gd:160
+#: scripts/game/logic_cap4.gd:163
 msgid "A porta do campanário, aberta. Alguém acabou de descer a escada."
 msgstr "鐘楼の扉が開いている。誰かが今、階段を下りてきた。"
 
-#: scripts/game/logic_cap4.gd:163
+#: scripts/game/logic_cap4.gd:166
 msgid "A porta do campanário, aberta. A escada sobe no escuro."
 msgstr "鐘楼の扉が開いている。階段が闇の中へ上っていく。"
 
-#: scripts/game/logic_cap4.gd:171
+#: scripts/game/logic_cap4.gd:174
 msgid "Passo o folheto aberto por baixo da porta. Fica só uma ponta do meu lado."
 msgstr "開いたしおりを扉の下に滑り込ませる。こちら側には端だけが残る。"
 
-#: scripts/game/logic_cap4.gd:177
+#: scripts/game/logic_cap4.gd:180
 msgid "Se eu empurrar a chave agora, ela cai no chão do outro lado, longe da minha mão."
 msgstr "今鍵を押したら、向こう側の床に落ちて手が届かなくなる。"
 
-#: scripts/game/logic_cap4.gd:183
+#: scripts/game/logic_cap4.gd:186
 msgid "Enfio a haste do apagador na fechadura e empurro. Do outro lado, um tilintar abafado: a chave caiu no papel."
 msgstr "火消し棒の柄を鍵穴に差し込んで押す。向こうでくぐもった音。鍵が紙の上に落ちた。"
 
-#: scripts/game/logic_cap4.gd:188
+#: scripts/game/logic_cap4.gd:191
 msgid "Abri o campanário: a chave estava na fechadura, do lado de dentro. Folheto por baixo da porta, apagador na fechadura."
 msgstr "鐘楼を開けた。鍵は内側の鍵穴に挿さっていた。しおりを扉の下に、火消し棒を鍵穴に。"
 
-#: scripts/game/logic_cap4.gd:190
+#: scripts/game/logic_cap4.gd:193
 msgid "Puxo o folheto devagar. A chave vem junto, por baixo da porta. Abro o campanário."
 msgstr "しおりをゆっくり引き戻す。鍵も一緒に扉の下をくぐってくる。鐘楼を開ける。"
 
-#: scripts/game/logic_cap4.gd:195
+#: scripts/game/logic_cap4.gd:198
 msgid "O folheto está embaixo da porta. Agora, algo fino para empurrar a chave."
 msgstr "しおりは扉の下にある。あとは鍵を押す細いものだ。"
 
-#: scripts/game/logic_cap4.gd:197
+#: scripts/game/logic_cap4.gd:200
 msgid "Trancada. Pelo buraco da fechadura vejo a chave, do lado de dentro. Há um vão entre a porta e o chão."
 msgstr "鍵がかかっている。鍵穴から、内側に挿さった鍵が見える。扉と床のあいだに隙間がある。"
 
-#: scripts/game/logic_cap4.gd:205
+#: scripts/game/logic_cap4.gd:208
 msgid "Uma tabela pregada na parede, comida pelo mofo. Só leio \"Sinais\" no alto."
 msgstr "壁に打ちつけられた表は、かびに食われている。上の「鐘の合図」しか読めない。"
 
-#: scripts/game/logic_cap4.gd:209
+#: scripts/game/logic_cap4.gd:212
 msgid "Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: o sino grande uma vez por dezena de mortos, o pequeno uma vez por unidade; o médio fecha o dobre."
 msgstr "1899年の鐘の表：聖バルバラの祝日は12月4日。鉱山で死者が出たら、大の鐘を十人ごとに一回、小の鐘を一人ごとに一回、中の鐘で締める。"
 
-#: scripts/game/logic_cap4.gd:212
+#: scripts/game/logic_cap4.gd:215
 msgid "Sinais da Capela de Santa Bárbara"
 msgstr "聖バルバラ礼拝堂 鐘の合図"
 
-#: scripts/game/logic_cap4.gd:213
+#: scripts/game/logic_cap4.gd:216
 msgid "A tabela de sinais, nova, na letra do sacristão."
 msgstr "真新しい鐘の表。聖具係の字だ。"
 
-#: scripts/game/logic_cap4.gd:218
+#: scripts/game/logic_cap4.gd:221
 msgid "As três cordas pendem retas, amarradas juntas por um nó apertado."
 msgstr "三本の綱はまっすぐ垂れ、固い結び目でひとつに縛られている。"
 
-#: scripts/game/logic_cap4.gd:224
+#: scripts/game/logic_cap4.gd:227
 msgid "As três cordas sobem, se cruzam na viga e cada uma vai dar num sino. Os sinos têm tamanhos diferentes."
 msgstr "三本の綱は上へ伸び、梁で交差して、それぞれ鐘につながる。鐘は大きさが違う。"
 
-#: scripts/game/logic_cap4.gd:231
+#: scripts/game/logic_cap4.gd:234
 msgid "Em 1899, as cordas dos sinos estavam amarradas com um bilhete: \"Por ordem do Coronel, nenhum sino hoje. — J. M.\" Ninguém dobrou pelos 31."
 msgstr "1899年、鐘の綱は書き付けとともに縛られていた。「大佐の命により、本日は鐘を鳴らすな。—— J. M.」誰も31人のために弔鐘を鳴らさなかった。"
 
-#: scripts/game/logic_cap4.gd:234
+#: scripts/game/logic_cap4.gd:237
 msgid "Por ordem do Coronel,"
 msgstr "大佐の命により、"
 
-#: scripts/game/logic_cap4.gd:234
+#: scripts/game/logic_cap4.gd:237
 msgid "nenhum sino hoje."
 msgstr "本日は鐘を鳴らすな。"
 
-#: scripts/game/logic_cap4.gd:235
+#: scripts/game/logic_cap4.gd:238
 msgid "As cordas, amarradas juntas. Preso no nó, um bilhete."
 msgstr "綱はひとつに縛られている。結び目に書き付けが挟まっている。"
 
-#: scripts/game/logic_cap4.gd:237
+#: scripts/game/logic_cap4.gd:240
 msgid "As cordas ainda balançam. O silêncio depois do dobre é maior que antes."
 msgstr "綱はまだ揺れている。弔鐘のあとの静けさは、前よりも深い。"
 
-#: scripts/game/logic_cap4.gd:241
+#: scripts/game/logic_cap4.gd:244
 msgid "Que sino cada corda toca? (esquerda, meio, direita)"
 msgstr "それぞれの綱はどの鐘を鳴らす？（左・真ん中・右）"
 
-#: scripts/game/logic_cap4.gd:242
+#: scripts/game/logic_cap4.gd:245
 msgid "Os três sinos"
 msgstr "三つの鐘"
 
-#: scripts/game/logic_cap4.gd:243
+#: scripts/game/logic_cap4.gd:246
 msgid "Puxe as cordas na ordem do dobre. Cada puxão já soa."
 msgstr "弔鐘の順に綱を引こう。引くたびに鳴る。"
 
-#: scripts/game/logic_cap4.gd:245
+#: scripts/game/logic_cap4.gd:248
 msgid "Dobrar os sinos"
 msgstr "弔鐘を鳴らす"
 
-#: scripts/game/logic_cap4.gd:251
+#: scripts/game/logic_cap4.gd:254
 msgid "Puxo de leve a corda da esquerda: não é o sino que eu esperava."
 msgstr "左の綱を軽く引く。思っていた鐘ではない。"
 
-#: scripts/game/logic_cap4.gd:254
+#: scripts/game/logic_cap4.gd:257
 msgid "As cordas, da esquerda para a direita: sino grande, sino pequeno, sino médio."
 msgstr "綱は左から、大の鐘、小の鐘、中の鐘。"
 
-#: scripts/game/logic_cap4.gd:256
+#: scripts/game/logic_cap4.gd:259
 msgid "Esquerda, o grande. Meio, o pequeno. Direita, o médio. Agora sei qual corda é qual."
 msgstr "左が大、真ん中が小、右が中。これでどの綱がどれかわかった。"
 
-#: scripts/game/logic_cap4.gd:264
+#: scripts/game/logic_cap4.gd:267
 msgid "Os sinos se calam. Não era esse o dobre."
 msgstr "鐘は鳴りやむ。この弔鐘ではない。"
 
-#: scripts/game/logic_cap4.gd:267
+#: scripts/game/logic_cap4.gd:270
 msgid "Dobrei os sinos pelos 31: três no grande, um no pequeno, o médio fechando. Do sino grande caiu a cabeça de madeira de um mineiro."
 msgstr "31人のために弔鐘を鳴らした。大を三回、小を一回、中で締めて。大きな鐘から木の鉱夫の頭が落ちてきた。"
 
-#: scripts/game/logic_cap4.gd:269
+#: scripts/game/logic_cap4.gd:272
 msgid "Pela primeira vez em 25 anos, São Lázaro ouve o dobre pelos 31. Lá do alto, enrolada num pano, cai uma cabeça de madeira."
 msgstr "25年ぶりに、São Lázaro は31人のための弔鐘を聞く。高みから、布にくるまれた木の頭が落ちてくる。"
 
-#: scripts/game/logic_cap4.gd:277
+#: scripts/game/logic_cap4.gd:280
 msgid "Uma tábua votiva pintada, escura de fumaça de vela. Mal se vê um homem e uma menina."
 msgstr "ろうそくの煤で黒ずんだ奉納画。男とひとりの女の子がかろうじて見える。"
 
-#: scripts/game/logic_cap4.gd:281
+#: scripts/game/logic_cap4.gd:284
 msgid "Tábua votiva de 1898: Santa Bárbara salvou Tomás Vaz do desmoronamento de 1897. Meu pai. Ele ofereceu um ex-voto do próprio corpo."
 msgstr "1898年の奉納画：聖バルバラが1897年の落盤から Tomás Vaz を救った。私の父だ。彼は自分の体をかたどった奉納物を捧げた。"
 
-#: scripts/game/logic_cap4.gd:284
+#: scripts/game/logic_cap4.gd:287
 msgid "Milagre que fez Santa Bárbara"
 msgstr "聖バルバラの奇跡"
 
-#: scripts/game/logic_cap4.gd:284
+#: scripts/game/logic_cap4.gd:287
 msgid "a Tomás Vaz, perfurador, que saiu com vida"
 msgstr "削岩夫 Tomás Vaz は生きて抜け出した"
 
-#: scripts/game/logic_cap4.gd:284
+#: scripts/game/logic_cap4.gd:287
 msgid "do desmoronamento de 1897."
 msgstr "1897年の落盤から。"
 
-#: scripts/game/logic_cap4.gd:285
+#: scripts/game/logic_cap4.gd:288
 msgid "Oferece o ex-voto do seu corpo."
 msgstr "その体をかたどった奉納物を捧げる。"
 
-#: scripts/game/logic_cap4.gd:285
+#: scripts/game/logic_cap4.gd:288
 msgid "São Lázaro, 1898."
 msgstr "São Lázaro、1898年。"
 
-#: scripts/game/logic_cap4.gd:286
+#: scripts/game/logic_cap4.gd:289
 msgid "A tábua votiva, nova. Um mineiro de joelhos e, ao lado dele, uma menina pequena. Meu pai. A santa o devolveu uma vez."
 msgstr "真新しい奉納画。ひざまずく鉱夫と、その横の小さな女の子。私の父だ。聖女は一度、彼を返してくれた。"
 
-#: scripts/game/logic_cap4.gd:293
+#: scripts/game/logic_cap4.gd:296
 msgid "O mineiro de madeira inteiro, em 1899: chapéu com lamparina, um braço erguendo a picareta, uma perna com a botina remendada em cruz."
 msgstr "1899年の木の鉱夫は全部そろっている。ランプつきの帽子、つるはしを振り上げる片腕、十字に継ぎの当たった長靴の片脚。"
 
-#: scripts/game/logic_cap4.gd:296
+#: scripts/game/logic_cap4.gd:299
 msgid "Chapéu com lamparina"
 msgstr "ランプつきの帽子"
 
-#: scripts/game/logic_cap4.gd:296
+#: scripts/game/logic_cap4.gd:299
 msgid "Um braço erguendo a picareta"
 msgstr "つるはしを振り上げる片腕"
 
-#: scripts/game/logic_cap4.gd:296
+#: scripts/game/logic_cap4.gd:299
 msgid "Uma perna com a botina remendada em cruz"
 msgstr "十字に継ぎの当たった長靴の片脚"
 
-#: scripts/game/logic_cap4.gd:298
+#: scripts/game/logic_cap4.gd:301
 msgid "O mineiro de madeira, inteiro, de pé ao lado da santa."
 msgstr "全部そろった木の鉱夫が、聖女の横に立っている。"
 
-#: scripts/game/logic_cap4.gd:300
+#: scripts/game/logic_cap4.gd:303
 msgid "O mineiro de madeira, inteiro de novo. O peito aberto está vazio."
 msgstr "木の鉱夫はまた全部そろった。開いた胸は空っぽだ。"
 
-#: scripts/game/logic_cap4.gd:307
+#: scripts/game/logic_cap4.gd:310
 msgid "A cabeça encaixa no pescoço do mineiro como se nunca tivesse saído."
 msgstr "頭は、一度も外れたことがないように鉱夫の首におさまる。"
 
-#: scripts/game/logic_cap4.gd:311
+#: scripts/game/logic_cap4.gd:314
 msgid "Encaixes do mineiro"
 msgstr "鉱夫のはめ込み口"
 
-#: scripts/game/logic_cap4.gd:312
+#: scripts/game/logic_cap4.gd:315
 msgid "Na parede, mais abaixo, braços e pernas soltos de outros ex-votos. Só um braço e uma perna são deste mineiro."
 msgstr "壁の下のほうに、ほかの奉納物の腕や脚がばらばらに掛かっている。この鉱夫のものは腕一本と脚一本だけだ。"
 
-#: scripts/game/logic_cap4.gd:322
+#: scripts/game/logic_cap4.gd:325
 msgid "%s: encaixa, mas o mineiro não fica de pé. Não é dele."
 msgstr "%s：はまるけれど、鉱夫は立たない。彼のものではない。"
 
-#: scripts/game/logic_cap4.gd:325
+#: scripts/game/logic_cap4.gd:328
 msgid "%s: encaixa firme."
 msgstr "%s：しっかりはまる。"
 
-#: scripts/game/logic_cap4.gd:336
+#: scripts/game/logic_cap4.gd:339
 msgid "Montei o mineiro de madeira do meu pai. No peito oco, uma chave de ferro com uma cruz no anel."
 msgstr "父の木の鉱夫を組み直した。空洞の胸に、持ち手に十字のついた鉄の鍵。"
 
-#: scripts/game/logic_cap4.gd:338
+#: scripts/game/logic_cap4.gd:341
 msgid "O mineiro fica de pé. No peito, uma tampa se solta: dentro, uma chave de ferro com uma cruz no anel."
 msgstr "鉱夫が立つ。胸のふたが外れる。中に、持ち手に十字のついた鉄の鍵。"
 
-#: scripts/game/logic_cap4.gd:352
+#: scripts/game/logic_cap4.gd:355
 msgid "A parede dos milagres em 1899: cabeça de cera, mão de cera, perna de cera, coração de lata, par de olhos de prata, menino de cera e casinha de madeira."
 msgstr "1899年の奇跡の壁：蝋の頭、蝋の手、蝋の脚、ブリキの心臓、銀の両目、蝋の男の子、木の小さな家。"
 
-#: scripts/game/logic_cap4.gd:355
+#: scripts/game/logic_cap4.gd:358
 msgid "A parede dos milagres em 1899. Sete ex-votos, cada um com o seu prego."
 msgstr "1899年の奇跡の壁。奉納物が七つ、それぞれの釘に。"
 
-#: scripts/game/logic_cap4.gd:357
+#: scripts/game/logic_cap4.gd:360
 msgid "A parede dos milagres. Ficou um prego vazio, onde estava a boneca."
 msgstr "奇跡の壁。人形があったところに、空の釘が残っている。"
 
-#: scripts/game/logic_cap4.gd:359
+#: scripts/game/logic_cap4.gd:362
 msgid "A parede dos milagres"
 msgstr "奇跡の壁"
 
-#: scripts/game/logic_cap4.gd:361
+#: scripts/game/logic_cap4.gd:364
 msgid "Ex-votos de cera e de madeira, um por prego. Algum deles chegou depois de 1899?"
 msgstr "蝋と木の奉納物が、釘ひとつにひとつ。1899年より後に来たものはあるだろうか。"
 
-#: scripts/game/logic_cap4.gd:367
+#: scripts/game/logic_cap4.gd:370
 msgid "%s: a cera é antiga, o prego enferrujou com ela. Já estava aqui."
 msgstr "%s：蝋は古く、釘も一緒に錆びている。前からここにあった。"
 
-#: scripts/game/logic_cap4.gd:370
+#: scripts/game/logic_cap4.gd:373
 msgid "Na parede dos milagres, uma boneca de madeira que não estava lá em 1899. Linha amarela no pescoço. Na base: \"L., nascida no dia da santa. Que viva longe.\""
 msgstr "奇跡の壁に、1899年にはなかった木の人形。首に黄色い糸。台座に「L.、聖女の日に生まれる。遠くで生きてほしい」"
 
-#: scripts/game/logic_cap4.gd:372
+#: scripts/game/logic_cap4.gd:375
 msgid "A boneca de madeira não estava aqui em 1899. A mesma linha amarela do manto, no pescoço. Celeste a pôs aqui depois."
 msgstr "木の人形は1899年にはここになかった。首にはマントと同じ黄色い糸。Celeste があとで置いたのだ。"
 
-#: scripts/game/logic_cap4.gd:380
+#: scripts/game/logic_cap4.gd:383
 msgid "Paramentos dobrados com cuidado. Em cima, o Livro de Batismos, aberto e seco."
 msgstr "丁寧にたたまれた祭服。その上に、開いたままの洗礼台帳。インクは乾いている。"
 
-#: scripts/game/logic_cap4.gd:384
+#: scripts/game/logic_cap4.gd:387
 msgid "Livro de Batismos: o ano"
 msgstr "洗礼台帳：年"
 
-#: scripts/game/logic_cap4.gd:385
+#: scripts/game/logic_cap4.gd:388
 msgid "Na cômoda de paramentos, um volume para cada ano. Que ano procurar?"
 msgstr "祭服のたんすに、一年に一冊。どの年を探そう。"
 
-#: scripts/game/logic_cap4.gd:397
+#: scripts/game/logic_cap4.gd:400
 msgid "Livro de Batismos: %s"
 msgstr "洗礼台帳：%s"
 
-#: scripts/game/logic_cap4.gd:398
+#: scripts/game/logic_cap4.gd:401
 msgid "Os batismos vêm separados por mês."
 msgstr "洗礼は月ごとに分けて記されている。"
 
-#: scripts/game/logic_cap4.gd:408
+#: scripts/game/logic_cap4.gd:411
 msgid "Batismos de %s de %s: nomes de outras famílias."
 msgstr "%s、%s年の洗礼：よその家の名前ばかりだ。"
 
-#: scripts/game/logic_cap4.gd:412
+#: scripts/game/logic_cap4.gd:415
 msgid "Livro de Batismos: Lúcia, nascida em 4 de dezembro de 1891, filha de Tomás Vaz, batizada em 8 de dezembro. Padrinhos: Padre Bento e Celeste Monteverde. Celeste é minha madrinha."
 msgstr "洗礼台帳：Lúcia、1891年12月4日生まれ、Tomás Vaz の娘、12月8日に洗礼。代父母：Bento 神父と Celeste Monteverde。Celeste は私の代母だ。"
 
-#: scripts/game/logic_cap4.gd:419
+#: scripts/game/logic_cap4.gd:422
 msgid "Aos oito dias de dezembro de 1891,"
 msgstr "1891年12月8日、"
 
-#: scripts/game/logic_cap4.gd:419
+#: scripts/game/logic_cap4.gd:422
 msgid "nesta capela, batizei Lúcia,"
 msgstr "この礼拝堂にて Lúcia に洗礼を授けた。"
 
-#: scripts/game/logic_cap4.gd:419
+#: scripts/game/logic_cap4.gd:422
 msgid "nascida a quatro do mesmo mês,"
 msgstr "同月4日生まれ、"
 
-#: scripts/game/logic_cap4.gd:420
+#: scripts/game/logic_cap4.gd:423
 msgid "filha legítima de Tomás Vaz, perfurador."
 msgstr "削岩夫 Tomás Vaz の嫡出の娘。"
 
-#: scripts/game/logic_cap4.gd:420
+#: scripts/game/logic_cap4.gd:423
 msgid "Padrinhos: Bento Monteverde, presbítero,"
 msgstr "代父母：司祭 Bento Monteverde、"
 
-#: scripts/game/logic_cap4.gd:420
+#: scripts/game/logic_cap4.gd:423
 msgid "e Celeste Monteverde."
 msgstr "および Celeste Monteverde。"
 
-#: scripts/game/logic_cap4.gd:422
+#: scripts/game/logic_cap4.gd:425
 msgid "Entre as páginas, um santinho de Santa Bárbara. Minha madrinha. Ela não me levou para longe por acaso."
 msgstr "ページのあいだに聖バルバラの聖画カード。私の代母。彼女が私を遠くへやったのは偶然ではない。"
 
-#: scripts/game/logic_cap4.gd:429
+#: scripts/game/logic_cap4.gd:432
 msgid "A cortina do penitente, desbotada. Cheira a mofo e a incenso velho."
 msgstr "告解する者の側のカーテンは色あせ、かびと古い香の匂いがする。"
 
-#: scripts/game/logic_cap4.gd:433
+#: scripts/game/logic_cap4.gd:436
 msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\""
 msgstr "1899年、告解室の格子の向こうで大佐の声：「神父さま、出てこさせるつもりはなかった。一人もだ。新しい坑道が開けば、足りない金が見つかる。Augusto が『熱病』と書けば、誰も聞かない」"
 
-#: scripts/game/logic_cap4.gd:436
+#: scripts/game/logic_cap4.gd:439
 msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
 msgstr "カーテンの下に乗馬靴。低い男の声：「……出てこさせるつもりはなかった、神父さま。一人もだ。新しい坑道が開けば、足りない金が見つかる。Augusto が『熱病』と書けば、誰も聞かない」。別の声：「それは赦されない、Joaquim」"
 
-#: scripts/game/logic_cap4.gd:437
+#: scripts/game/logic_cap4.gd:440
 msgid "Abrir a cortina"
 msgstr "カーテンを開ける"
 
-#: scripts/game/logic_cap4.gd:445
+#: scripts/game/logic_cap4.gd:448
 msgid "Tentei abrir a cortina do confessionário em 1899. O tecido não se moveu. O passado resiste."
 msgstr "1899年で告解室のカーテンを開けようとした。布はびくともしない。過去は抗う。"
 
-#: scripts/game/logic_cap4.gd:447
+#: scripts/game/logic_cap4.gd:450
 msgid "Puxo a cortina. O tecido é pedra. O passado resiste."
 msgstr "カーテンを引く。布は石のようだ。過去は抗う。"
 
-#: scripts/game/logic_cap4.gd:452
+#: scripts/game/logic_cap4.gd:455
 msgid "O genuflexório da família, com o brasão novo. Ninguém se ajoelha nele esta noite."
 msgstr "家紋の新しい一族の祈祷台。今夜は誰もひざまずかない。"
 
-#: scripts/game/logic_cap4.gd:455
+#: scripts/game/logic_cap4.gd:458
 msgid "A gaveta do genuflexório, aberta e vazia."
 msgstr "祈祷台の引き出しは開いて、空っぽだ。"
 
-#: scripts/game/logic_cap4.gd:461
+#: scripts/game/logic_cap4.gd:464
 msgid "Exame de consciência"
 msgstr "良心の糾明"
 
-#: scripts/game/logic_cap4.gd:462
+#: scripts/game/logic_cap4.gd:465
 msgid "Entalhado na gaveta: \"O que ele fez, não o que desejou.\" Três abas abrem a gaveta."
 msgstr "引き出しに彫られている：「彼がしたこと、望んだことではない」。三枚の札で引き出しが開く。"
 
-#: scripts/game/logic_cap4.gd:470
+#: scripts/game/logic_cap4.gd:473
 msgid "As abas descem e voltam. A gaveta não se mexe."
 msgstr "札は下がって、また戻る。引き出しは動かない。"
 
-#: scripts/game/logic_cap4.gd:473
+#: scripts/game/logic_cap4.gd:476
 msgid "Exame de consciência do coronel: V, VII e VIII. Matar, furtar, levantar falso testemunho. Na gaveta, a chave de um fecho de livro."
 msgstr "大佐の良心の糾明：V、VII、VIII。殺すこと、盗むこと、偽証すること。引き出しに本の留め金の鍵。"
 
-#: scripts/game/logic_cap4.gd:475
+#: scripts/game/logic_cap4.gd:478
 msgid "Matar. Furtar. Levantar falso testemunho. A gaveta se abre: uma chavinha de latão, de fecho de livro."
 msgstr "殺すこと。盗むこと。偽証すること。引き出しが開く。本の留め金用の小さな真鍮の鍵。"
 
-#: scripts/game/logic_cap4.gd:483
+#: scripts/game/logic_cap4.gd:486
 msgid "A estante, vazia. O livro desta noite ainda não foi escrito."
 msgstr "書見台は空っぽだ。今夜の記録はまだ書かれていない。"
 
-#: scripts/game/logic_cap4.gd:488
+#: scripts/game/logic_cap4.gd:491
 msgid "O Livro de Tombo, fechado por um fecho de latão com uma fechadura miúda."
 msgstr "教区記録簿は、小さな鍵穴のある真鍮の留め金で閉じられている。"
 
-#: scripts/game/logic_cap4.gd:499
+#: scripts/game/logic_cap4.gd:502
 msgid "Livro de Tombo, 15 de agosto de 1899, na letra do Padre Bento: \"Foi a febre, disse o médico.\" Na margem: \"O que ouvi pela grade, só pela grade se lê.\""
 msgstr "教区記録簿、1899年8月15日、Bento 神父の筆跡：「医者は熱病だと言った」。余白に「格子越しに聞いたことは、格子越しにしか読めない」"
 
-#: scripts/game/logic_cap4.gd:538
+#: scripts/game/logic_cap4.gd:541
 msgid "A portinhola do padre, fechada. Por baixo dela, a barra de uma batina."
 msgstr "司祭側の小扉は閉まっている。下からスータンの裾がのぞく。"
 
-#: scripts/game/logic_cap4.gd:541
+#: scripts/game/logic_cap4.gd:544
 msgid "Entalhado por dentro da portinhola:"
 msgstr "小扉の内側に彫られている："
 
-#: scripts/game/logic_cap4.gd:544
+#: scripts/game/logic_cap4.gd:547
 msgid "A portinhola do padre, trancada. A fechadura tem a forma de uma cruz."
 msgstr "司祭側の小扉には鍵がかかっている。鍵穴は十字の形だ。"
 
-#: scripts/game/logic_cap4.gd:549
+#: scripts/game/logic_cap4.gd:552
 msgid "Dentro do confessionário, do lado do padre: a grade que separa quem fala de quem ouve. Ela sai do trilho. Tem uma cruz de duas travessas entalhada numa borda."
 msgstr "告解室の司祭側：話す者と聞く者を隔てる格子。溝から抜ける。二本の横木の十字が彫られている。"
 
-#: scripts/game/logic_cap4.gd:551
+#: scripts/game/logic_cap4.gd:554
 msgid "A chave da cruz gira. Do lado do padre, a grade de madeira desliza no trilho e sai inteira na minha mão."
 msgstr "十字の鍵が回る。司祭側の木の格子が溝を滑り、そっくり私の手におさまる。"
 
-#: scripts/game/logic_cap4.gd:561
+#: scripts/game/logic_cap4.gd:564
 msgid "Pelos furos, só palavras soltas. A cruz da grade não está como a da página."
 msgstr "穴から見えるのはばらばらの言葉だけ。格子の十字がページの十字と向きが違う。"
 
-#: scripts/game/logic_cap4.gd:566
+#: scripts/game/logic_cap4.gd:569
 msgid "Pela grade, com a cruz para cima, o Livro de Tombo diz: \"A ORDEM FOI DELE. ESTÁ ATRÁS DA CRUZ.\""
 msgstr "格子越しに、十字を上にすると、教区記録簿はこう告げる：「命令は彼のもの。十字架の裏にある」"
 
-#: scripts/game/logic_cap4.gd:568
+#: scripts/game/logic_cap4.gd:571
 msgid "Pelos furos da grade: \"%s\""
 msgstr "格子の穴から：「%s」"
 
-#: scripts/game/logic_cap4.gd:576
+#: scripts/game/logic_cap4.gd:579
 msgid "A pia de água benta, seca. Na borda, uma cruz de braços iguais."
 msgstr "乾いた聖水盤。縁に、腕の長さが等しい十字。"
 
-#: scripts/game/logic_cap4.gd:579
+#: scripts/game/logic_cap4.gd:582
 msgid "Uma cruz, como todas as outras, nesta noite em que ninguém reza."
 msgstr "ほかと同じ十字架。誰も祈らないこの夜の。"
 
-#: scripts/game/logic_cap4.gd:584
+#: scripts/game/logic_cap4.gd:587
 msgid "A cruz do altar, de pedra, com o braço de baixo mais comprido."
 msgstr "祭壇の石の十字架。下の腕が長い。"
 
-#: scripts/game/logic_cap4.gd:586
+#: scripts/game/logic_cap4.gd:589
 msgid "Na porta do campanário, uma cruz pintada em forma de T."
 msgstr "鐘楼の扉に、T の形に描かれた十字。"
 
-#: scripts/game/logic_cap4.gd:588
+#: scripts/game/logic_cap4.gd:591
 msgid "No alto do confessionário, uma cruz entalhada com duas travessas."
 msgstr "告解室のてっぺんに、二本の横木の十字架が彫られている。"
 
-#: scripts/game/logic_cap4.gd:592
+#: scripts/game/logic_cap4.gd:595
 msgid "Empurro a cruz. Não cede. A da grade tinha duas travessas; esta não."
 msgstr "十字架を押す。びくともしない。格子のものは横木が二本だった。これは違う。"
 
-#: scripts/game/logic_cap4.gd:595
+#: scripts/game/logic_cap4.gd:598
 msgid "O nicho atrás da cruz, vazio. Ainda corre um vento frio de lá de dentro."
 msgstr "十字架の裏のくぼみは空っぽだ。奥からまだ冷たい風が吹いてくる。"
 
-#: scripts/game/logic_cap4.gd:598
+#: scripts/game/logic_cap4.gd:601
 msgid "Atrás da cruz de duas travessas, um nicho: a carta lacrada do coronel. E um vento frio, com cheiro de terra molhada."
 msgstr "二本の横木の十字架の裏にくぼみ。大佐の封をした手紙。そして湿った土の匂いのする冷たい風。"
 
-#: scripts/game/logic_cap4.gd:600
+#: scripts/game/logic_cap4.gd:603
 msgid "A cruz de duas travessas gira. Atrás, um nicho na madeira, uma carta lacrada... e um vento frio, com cheiro de terra."
 msgstr "二本の横木の十字架が回る。裏の木にくぼみ、封をした手紙……そして土の匂いの冷たい風。"
 
-#: scripts/game/logic_cap4.gd:632
+#: scripts/game/logic_cap4.gd:635
 msgid "Celeste e o Padre Bento são meus padrinhos. A carta do coronel confessa: a dinamite foi ordem dele."
 msgstr "Celeste と Bento 神父は私の代父母だ。大佐の手紙は告白している。ダイナマイトは彼の命令だった。"
 
@@ -3303,259 +3303,259 @@ msgstr "トランクが開いた。私の蛇腹カメラ、ガラス乾板三枚
 msgid "Nome %d de 31: %s."
 msgstr "名前 %d / 31：%s。"
 
-#: scripts/main.gd:129 scripts/ui/menus.gd:80
+#: scripts/main.gd:133 scripts/ui/menus.gd:90
 msgid "Caderno"
 msgstr "手帳"
 
-#: scripts/main.gd:130
+#: scripts/main.gd:134
 msgid "Dica"
 msgstr "ヒント"
 
-#: scripts/main.gd:137 scripts/ui/menus.gd:175 scripts/ui/menus.gd:187
+#: scripts/main.gd:141 scripts/ui/menus.gd:189 scripts/ui/menus.gd:201
 msgid "Menu"
 msgstr "メニュー"
 
-#: scripts/main.gd:172
+#: scripts/main.gd:176
 msgid "Fotografar"
 msgstr "撮影"
 
-#: scripts/main.gd:173
+#: scripts/main.gd:177
 msgid "Álbum"
 msgstr "アルバム"
 
-#: scripts/main.gd:174
+#: scripts/main.gd:178
 msgid "Sair da foto"
 msgstr "写真から出る"
 
-#: scripts/main.gd:214
+#: scripts/main.gd:218
 msgid "1899, dentro da foto"
 msgstr "1899年、写真の中"
 
-#: scripts/main.gd:218
+#: scripts/main.gd:222
 msgid "Fotografar (%d)"
 msgstr "撮影（%d）"
 
-#: scripts/main.gd:354
+#: scripts/main.gd:372
 msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
 msgstr "%sを手に持った。シーンをタップして使うか、もう一度アイテムをタップして調べよう。"
 
-#: scripts/ui/menus.gd:65
+#: scripts/ui/menus.gd:66
 msgid "Começar de novo?"
 msgstr "最初からやり直す？"
 
-#: scripts/ui/menus.gd:65
+#: scripts/ui/menus.gd:66
 msgid "Sim, apagar o jogo salvo"
 msgstr "はい、セーブデータを消す"
 
-#: scripts/ui/menus.gd:65 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:79
+#: scripts/ui/menus.gd:66 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:79
 msgid "Voltar"
 msgstr "戻る"
 
-#: scripts/ui/menus.gd:66
+#: scripts/ui/menus.gd:67
 msgid "O jogo salvo (%s) será substituído."
 msgstr "セーブデータ（%s）は上書きされます。"
 
-#: scripts/ui/menus.gd:80
+#: scripts/ui/menus.gd:90
 msgid "Pausa"
 msgstr "ポーズ"
 
-#: scripts/ui/menus.gd:80 scripts/ui/panels/item_panel.gd:63 scripts/ui/panels/title_screen.gd:10
+#: scripts/ui/menus.gd:90 scripts/ui/panels/item_panel.gd:63 scripts/ui/panels/title_screen.gd:10
 msgid "Continuar"
 msgstr "続ける"
 
-#: scripts/ui/menus.gd:80 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:90 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:65
 msgid "Configurações"
 msgstr "設定"
 
-#: scripts/ui/menus.gd:80
+#: scripts/ui/menus.gd:90
 msgid "Menu principal"
 msgstr "メインメニュー"
 
-#: scripts/ui/menus.gd:118
+#: scripts/ui/menus.gd:128
 msgid "Jogar"
 msgstr "プレイ"
 
-#: scripts/ui/menus.gd:118
+#: scripts/ui/menus.gd:128
 msgid "Em breve"
 msgstr "近日公開"
 
-#: scripts/ui/menus.gd:118
+#: scripts/ui/menus.gd:128
 msgid "Bloqueado"
 msgstr "未解放"
 
-#: scripts/ui/menus.gd:121
+#: scripts/ui/menus.gd:131
 msgid " · termine o capítulo anterior"
 msgstr " · 前の章をクリアしてください"
 
-#: scripts/ui/menus.gd:124 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:134 scripts/ui/panels/title_screen.gd:65
 msgid "Capítulos"
 msgstr "章"
 
-#: scripts/ui/menus.gd:139 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:149 scripts/ui/panels/title_screen.gd:65
 msgid "Créditos"
 msgstr "クレジット"
 
-#: scripts/ui/menus.gd:149
+#: scripts/ui/menus.gd:159
 msgid "De volta a %s."
 msgstr "%sに戻ってきた。"
 
-#: scripts/ui/menus.gd:159
+#: scripts/ui/menus.gd:173
 msgid "Uma estação vazia. Minha mala. Lá fora, um pássaro insiste: bem-te-vi."
 msgstr "誰もいない駅。私のトランク。外で、一羽の鳥がしつこく鳴いている：bem-te-vi。"
 
-#: scripts/ui/menus.gd:170
+#: scripts/ui/menus.gd:184
 msgid "Um apito corta a noite. Uma carruagem para diante da estação."
 msgstr "汽笛が夜を裂く。馬車が駅の前に止まる。"
 
-#: scripts/ui/menus.gd:171
+#: scripts/ui/menus.gd:185
 msgid "O cocheiro tira o chapéu, sem surpresa nenhuma:"
 msgstr "御者は帽子を取った。少しも驚いた様子はない："
 
-#: scripts/ui/menus.gd:172
+#: scripts/ui/menus.gd:186
 msgid "— Dona Lúcia. Faz vinte e cinco anos que esperamos a senhora."
 msgstr "— Lúcia さま。二十五年、お待ちしておりました。"
 
-#: scripts/ui/menus.gd:173
+#: scripts/ui/menus.gd:187
 msgid "No alto do relógio parado, o bem-te-vi canta uma vez."
 msgstr "止まった時計の上で、bem-te-vi が一度だけ鳴く。"
 
-#: scripts/ui/menus.gd:174
+#: scripts/ui/menus.gd:188
 msgid "Fim do prólogo"
 msgstr "序章 完"
 
-#: scripts/ui/menus.gd:174 scripts/ui/menus.gd:186 scripts/ui/menus.gd:196
+#: scripts/ui/menus.gd:188 scripts/ui/menus.gd:200 scripts/ui/menus.gd:210
 msgid "Nomes dos mineiros encontrados: %d de 31."
 msgstr "見つけた鉱夫の名前：%d / 31。"
 
-#: scripts/ui/menus.gd:175
+#: scripts/ui/menus.gd:189
 msgid "Seguir para o casarão"
 msgstr "屋敷へ向かう"
 
-#: scripts/ui/menus.gd:180
+#: scripts/ui/menus.gd:194
 msgid "O fecho cede. A tampa range."
 msgstr "留め金が外れる。蓋がきしむ。"
 
-#: scripts/ui/menus.gd:181
+#: scripts/ui/menus.gd:195
 msgid "Dentro, o coronel de terno preto. Da boca entreaberta escorre terra escura — terra da mina."
 msgstr "中には、黒い背広の大佐。半開きの口から黒い土がこぼれている——鉱山の土。"
 
-#: scripts/ui/menus.gd:182
+#: scripts/ui/menus.gd:196
 msgid "No meio dela, brilha uma pepita de ouro."
 msgstr "その真ん中で、金塊が光っている。"
 
-#: scripts/ui/menus.gd:183
+#: scripts/ui/menus.gd:197
 msgid "Atrás de mim, a voz de Dona Ester:"
 msgstr "背後から、Ester 夫人の声："
 
-#: scripts/ui/menus.gd:184
+#: scripts/ui/menus.gd:198
 msgid "— Agora a senhora sabe por que todos os relógios param às 3h17."
 msgstr "— これで、なぜ時計がみな3時17分で止まるのか、おわかりでしょう。"
 
-#: scripts/ui/menus.gd:185
+#: scripts/ui/menus.gd:199
 msgid "Quando me viro, ela já não está. A porta do corredor ficou aberta. Lá dentro, cheiro de álcool e ervas."
 msgstr "振り返ると、彼女はもういない。廊下の扉が開いたままだ。奥から、アルコールと薬草の匂い。"
 
-#: scripts/ui/menus.gd:186
+#: scripts/ui/menus.gd:200
 msgid "Fim do Capítulo 1"
 msgstr "第1章 完"
 
-#: scripts/ui/menus.gd:187
+#: scripts/ui/menus.gd:201
 msgid "Seguir para a botica"
 msgstr "薬局へ向かう"
 
-#: scripts/ui/menus.gd:191
+#: scripts/ui/menus.gd:205
 msgid "O vapor sobe do almofariz. Eu conheço este cheiro."
 msgstr "乳鉢から湯気が立ちのぼる。私はこの匂いを知っている。"
 
-#: scripts/ui/menus.gd:192
+#: scripts/ui/menus.gd:206
 msgid "Uma xícara pequena. Uma mão de homem. Uma voz calma, perto demais:"
 msgstr "小さなカップ。男の手。落ち着いた声が、近すぎるところで："
 
-#: scripts/ui/menus.gd:193
+#: scripts/ui/menus.gd:207
 msgid "— Beba, menina. Amanhã você não vai lembrar de nada."
 msgstr "— お飲み、お嬢ちゃん。明日には何も覚えていないよ。"
 
-#: scripts/ui/menus.gd:194
+#: scripts/ui/menus.gd:208
 msgid "Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto."
 msgstr "引き出しに三十一枚の診断書。すべて8月14日。すべて「熱病」。すべて Augusto の署名。"
 
-#: scripts/ui/menus.gd:195
+#: scripts/ui/menus.gd:209
 msgid "No corredor, alguém pedala uma máquina de costura no escuro."
 msgstr "廊下で、誰かが暗闇の中でミシンを踏んでいる。"
 
-#: scripts/ui/menus.gd:196
+#: scripts/ui/menus.gd:210
 msgid "Fim do Capítulo 2"
 msgstr "第2章 完"
 
-#: scripts/ui/menus.gd:197
+#: scripts/ui/menus.gd:211
 msgid "Seguir para o quarto de costura"
 msgstr "裁縫部屋へ向かう"
 
-#: scripts/ui/menus.gd:201
+#: scripts/ui/menus.gd:215
 msgid "Debaixo da mesa, a menina aperta as duas mãos contra a boca. Em cima, a máquina começa a correr — alto, mais alto, para cobrir o choro."
 msgstr "テーブルの下で、女の子は両手で口を強く押さえている。上で、ミシンが動きだす——大きく、もっと大きく、泣き声を消すために。"
 
-#: scripts/ui/menus.gd:202
+#: scripts/ui/menus.gd:216
 msgid "Passos no corredor. A voz de Augusto: — Onde está a filha do Vaz?"
 msgstr "廊下に足音。Augusto の声：— Vaz の娘はどこだ？"
 
-#: scripts/ui/menus.gd:203
+#: scripts/ui/menus.gd:217
 msgid "Celeste não responde. Celeste nunca mais respondeu."
 msgstr "Celeste は答えない。Celeste は二度と答えなかった。"
 
-#: scripts/ui/menus.gd:204
+#: scripts/ui/menus.gd:218
 msgid "De madrugada, uma mão me tira debaixo da mesa e me põe num trem. Na plataforma, um bem-te-vi canta."
 msgstr "夜明け前、誰かの手が私をテーブルの下から連れ出し、汽車に乗せる。ホームで、bem-te-vi が鳴いている。"
 
-#: scripts/ui/menus.gd:205
+#: scripts/ui/menus.gd:219
 msgid "O vestidinho do baú é do meu tamanho de então. Na gola, em linha amarela: L. V."
 msgstr "トランクの小さなドレスは、あのころの私の大きさ。襟に黄色い糸で：L. V."
 
-#: scripts/ui/menus.gd:206
+#: scripts/ui/menus.gd:220
 msgid "A menina sou eu."
 msgstr "あの女の子は、私だ。"
 
-#: scripts/ui/menus.gd:207
+#: scripts/ui/menus.gd:221
 msgid "Fim do Capítulo 3"
 msgstr "第3章 完"
 
-#: scripts/ui/menus.gd:208
+#: scripts/ui/menus.gd:222
 msgid "Seguir para a capela"
 msgstr "礼拝堂へ向かう"
 
-#: scripts/ui/menus.gd:212
+#: scripts/ui/menus.gd:226
 msgid "A cruz de duas travessas range e gira. A carta pesa mais do que o papel."
 msgstr "二本の横木の十字架がきしんで回る。手紙は紙よりも重い。"
 
-#: scripts/ui/menus.gd:213
+#: scripts/ui/menus.gd:227
 msgid "\"Bento, abrir só depois da minha morte.\" A dinamite foi ordem dele. Ele sabia que os homens estavam lá dentro."
 msgstr "「Bento へ、私の死後にのみ開けること」。ダイナマイトは彼の命令だった。男たちが中にいると知っていた。"
 
-#: scripts/ui/menus.gd:214
+#: scripts/ui/menus.gd:228
 msgid "No pé da página, a letra do padre: \"Que alguém de fora veja.\""
 msgstr "ページの下に司祭の筆跡：「外の誰かが見てくれますように」"
 
-#: scripts/ui/menus.gd:215
+#: scripts/ui/menus.gd:229
 msgid "Eu sou de fora. E sou daqui: afilhada dos dois que guardaram o segredo."
 msgstr "私は外の者だ。そして、ここの者でもある。秘密を守った二人の代子だ。"
 
-#: scripts/ui/menus.gd:216
+#: scripts/ui/menus.gd:230
 msgid "Do nicho vem um vento frio, com cheiro de terra molhada. A mina passa por baixo desta casa."
 msgstr "くぼみから湿った土の匂いの冷たい風。鉱山はこの屋敷の下を通っている。"
 
-#: scripts/ui/menus.gd:217
+#: scripts/ui/menus.gd:231
 msgid "Lá no alto, o sino grande ainda vibra pelos 31."
 msgstr "高みで、大きな鐘がまだ31人のために震えている。"
 
-#: scripts/ui/menus.gd:218
+#: scripts/ui/menus.gd:232
 msgid "Fim do Capítulo 4"
 msgstr "第4章 完"
 
-#: scripts/ui/menus.gd:218
+#: scripts/ui/menus.gd:232
 msgid "Capítulo 5 — A Mina da Aurora: em breve. Nomes dos mineiros encontrados: %d de 31."
 msgstr "第5章 — アウロラ鉱山：近日公開。見つけた鉱夫の名前：%d / 31。"
 
-#: scripts/ui/menus.gd:219
+#: scripts/ui/menus.gd:233
 msgid "Jogar o capítulo de novo"
 msgstr "この章をもう一度遊ぶ"
 
@@ -3671,21 +3671,41 @@ msgstr "早すぎた。乾板はまだほとんど白い。"
 msgid "Tarde demais. A chapa escureceu."
 msgstr "遅すぎた。乾板が黒くなった。"
 
-#: scripts/ui/panels/grade_panel.gd:34
+#: scripts/ui/panels/grade_panel.gd:48
 msgid "A grade sobre a página"
 msgstr "ページに重ねた格子"
 
-#: scripts/ui/panels/grade_panel.gd:39
+#: scripts/ui/panels/grade_panel.gd:53
 msgid "A grade cobre a página do Livro de Tombo. Pelos furos, só algumas palavras aparecem."
 msgstr "格子が教区記録簿のページを覆う。穴からはいくつかの言葉だけが見える。"
 
-#: scripts/ui/panels/grade_panel.gd:46
+#: scripts/ui/panels/grade_panel.gd:60
 msgid "Girar a grade"
 msgstr "格子を回す"
 
-#: scripts/ui/panels/grade_panel.gd:48
+#: scripts/ui/panels/grade_panel.gd:62
 msgid "Ler pela grade"
 msgstr "格子越しに読む"
+
+#: scripts/ui/panels/intro_panel.gd:15
+msgid "Arraial de São Lázaro das Cinzas, Minas Gerais. Julho de 1924."
+msgstr "São Lázaro das Cinzas村、ミナス・ジェライス。1924年7月。"
+
+#: scripts/ui/panels/intro_panel.gd:16
+msgid "O Coronel Joaquim Monteverde, dono da Mina da Aurora, morreu \"de causas naturais\". Na mesma noite, o bem-te-vi da gaiola parou de cantar."
+msgstr "アウロラ鉱山の主、Joaquim Monteverde大佐が死んだ。「自然死」だという。その夜、鳥かごの bem-te-vi は鳴くのをやめた。"
+
+#: scripts/ui/panels/intro_panel.gd:17
+msgid "Vinte e cinco anos antes, em 14 de agosto de 1899, a mina desabou. Trinta e um mineiros nunca saíram de lá."
+msgstr "その二十五年前、1899年8月14日、鉱山が崩れた。三十一人の鉱夫は二度と出てこなかった。"
+
+#: scripts/ui/panels/intro_panel.gd:18
+msgid "Lúcia Vaz, perita de uma seguradora do Rio, vem avaliar a apólice do coronel. Na mala, uma câmera de fole."
+msgstr "リオの保険会社の査定人 Lúcia Vaz が、大佐の保険を査定しにやって来る。鞄の中には、蛇腹カメラがひとつ。"
+
+#: scripts/ui/panels/intro_panel.gd:69
+msgid "Pular"
+msgstr "スキップ"
 
 #: scripts/ui/panels/item_panel.gd:56 scripts/ui/panels/item_panel.gd:161
 msgid "Virar"
@@ -3855,15 +3875,15 @@ msgstr "試作版 %s · Bentevi Apps"
 msgid "Saudades eternas — Ester, Augusto e Celeste"
 msgstr "Forever missed — Ester, Augusto and Celeste"
 
-#: scripts/ui/panels/zoom_panel.gd:301
+#: scripts/ui/panels/zoom_panel.gd:303
 msgid "Esquerda"
 msgstr "左"
 
-#: scripts/ui/panels/zoom_panel.gd:301
+#: scripts/ui/panels/zoom_panel.gd:303
 msgid "Meio"
 msgstr "真ん中"
 
-#: scripts/ui/panels/zoom_panel.gd:301
+#: scripts/ui/panels/zoom_panel.gd:303
 msgid "Direita"
 msgstr "右"
 

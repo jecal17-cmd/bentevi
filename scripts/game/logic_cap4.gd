@@ -58,6 +58,8 @@ const CROSSES := {"cruz_altar": "latina", "pia": "grega", "cruz_tau": "tau", "cr
 ## nos 6 idiomas. Células da parede de 1924: uma por ex-voto, na ordem de EX_VOTOS (na arte,
 ## a fileira de baixo é menino, olhos, casinha e boneca, igual à cena).
 const TABELA_RECT := Rect2(300, 170, 1330, 740)
+## Linhas pintadas da pauta em tabela_zoom_1899 (y, medido na arte): o texto se apoia nelas.
+const TABELA_RULES := [288, 358, 427, 495, 564, 633, 701, 772, 840, 909]
 ## O bilhete preso no nó está inclinado na arte: o texto gira junto (angle em _cordas).
 const BILHETE_RECT := Rect2(1100, 300, 400, 520)
 const TABUA_RECTS := [Rect2(70, 912, 870, 150), Rect2(980, 912, 870, 150)]
@@ -210,7 +212,7 @@ static func _tabela(gs, past: bool) -> Dictionary:
 		gs.add_note("Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: o sino grande uma vez por dezena de mortos, o pequeno uma vez por unidade; o médio fecha o dobre.")
 		gs.commit()
 	return {"open": "zoom", "art": "tabela_zoom_1899", "overlay": "paper",
-		"data": {"lines": ["Sinais da Capela de Santa Bárbara"] + SIGNALS_TABLE, "rects": [TABELA_RECT], "wrap": true, "max_size": 64},
+		"data": {"lines": ["Sinais da Capela de Santa Bárbara"] + SIGNALS_TABLE, "rects": [TABELA_RECT], "rules": TABELA_RULES, "wrap": true, "max_size": 64},
 		"caption": "A tabela de sinais, nova, na letra do sacristão."}
 
 

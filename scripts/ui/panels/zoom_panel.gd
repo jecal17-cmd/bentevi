@@ -224,7 +224,9 @@ func _draw_paper(size: Vector2, has_art: bool) -> void:
 		return
 	if has_art and data.has("rects"):
 		var ink := Color(0.93, 0.87, 0.74, 0.95) if data.get("ink", "") == "light" else Color(0.2, 0.12, 0.07, 0.92)
-		if data.get("wrap", false):
+		if data.has("rules"):
+			_draw_ruled_on_art(data.get("art_lines", lines), data["rects"][0], data["rules"], data.get("max_size", 46), ink)
+		elif data.get("wrap", false):
 			_draw_wrapped_on_art(data.get("art_lines", lines), data["rects"], data.get("max_size", 46), ink, data.get("angle", 0.0), data.get("angles", []))
 		else:
 			_draw_on_art(data.get("art_lines", lines), data["rects"], data.get("max_size", 46), ink)
@@ -371,6 +373,61 @@ func _draw_wrapped_on_art(lines: Array, rects: Array, max_size: int, ink: Color,
 			y += heights[i]
 		if a != 0.0:
 			_canvas.draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
+
+
+## Papel pautado: cada linha de texto se apoia numa linha pintada (y em coordenadas
+## da arte), senão a pauta corta as letras ao meio. Se não couber, cai no modo livre.
+func _draw_ruled_on_art(lines: Array, r: Rect2, rules: Array, max_size: int, ink: Color) -> void:
+	var k := _art_scale()
+	var font := ThemeFactory.FONT_ITALIC
+	var step: float = (rules[-1] - rules[0]) / float(maxi(rules.size() - 1, 1))
+	# As letras altas não podem encostar na linha de cima.
+	var fs := int(minf(max_size, step * 0.62) * k)
+	var width := r.size.x * k
+	var rows: Array = []
+	while true:
+		rows.clear()
+		for t in lines:
+			rows.append_array(_wrap_text(tr(str(t)), font, fs, width))
+		if rows.size() <= rules.size() or fs <= 12:
+			break
+		fs -= 1
+	if rows.size() > rules.size():
+		_draw_wrapped_on_art(lines, [r], max_size, ink)
+		return
+	var left := _art_point(r.position).x
+	for i in rows.size():
+		var base := _art_point(Vector2(0, rules[i])).y - 6.0 * k
+		_canvas.draw_string(font, Vector2(left, base), rows[i], HORIZONTAL_ALIGNMENT_CENTER, width, fs, ink)
+
+
+## Quebra por palavras; sem espaços (chinês, japonês), quebra por caractere.
+func _wrap_text(text: String, font: Font, fs: int, width: float) -> Array:
+	var out: Array = []
+	var cur := ""
+	var last_space := -1
+	for ch in text:
+		var trial := cur + ch
+		if font.get_string_size(trial, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x > width and cur != "":
+			if ch == " ":
+				out.append(cur)
+				cur = ""
+				last_space = -1
+				continue
+			if last_space > 0:
+				out.append(cur.substr(0, last_space))
+				cur = cur.substr(last_space + 1) + ch
+			else:
+				out.append(cur)
+				cur = ch
+			last_space = cur.rfind(" ")
+			continue
+		cur = trial
+		if ch == " ":
+			last_space = cur.length() - 1
+	if cur.strip_edges() != "":
+		out.append(cur)
+	return out
 
 
 func _draw_clocks(size: Vector2) -> void:

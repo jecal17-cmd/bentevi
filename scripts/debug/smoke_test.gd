@@ -68,6 +68,12 @@ static func run(main: Node) -> void:
 	await _frames()
 	_find(main, MenuPanel).chosen.emit("yes")
 	await _frames()
+	_expect(main.modal_kind == "intro", "novo jogo abre com a abertura")
+	await tree.create_timer(1.5).timeout
+	await _shot(main, "01c_abertura")
+	main.on_back(true)
+	await tree.create_timer(1.0).timeout
+	await _frames()
 	DirAccess.remove_absolute(ProjectSettings.globalize_path(GameState.save_path))
 	_expect(GameState.view == "bilheteria", "novo jogo começa na bilheteria")
 	_expect(Audio.current_bed() == "amb_1924", "ambiente de 1924 toca")
