@@ -43,12 +43,16 @@ func _ready() -> void:
 	_display.custom_minimum_size = Vector2(0, 110)
 	v.add_child(_display)
 
-	var row := HBoxContainer.new()
-	row.alignment = BoxContainer.ALIGNMENT_CENTER
-	row.add_theme_constant_override("separation", 24)
-	v.add_child(row)
+	# Até 4 botões numa linha; mais que isso (lamparina: 6) em grade de 3, para caber.
+	var row := GridContainer.new()
+	row.columns = buttons.size() if buttons.size() <= 4 else 3
+	row.add_theme_constant_override("h_separation", 24)
+	row.add_theme_constant_override("v_separation", 18)
+	var center := CenterContainer.new()
+	center.add_child(row)
+	v.add_child(center)
 	for spec in buttons:
-		var b := ThemeFactory.button(spec[0], Vector2(300, 130))
+		var b := ThemeFactory.button(spec[0], Vector2(300, 110 if buttons.size() > 4 else 130))
 		b.pressed.connect(add.bind(spec[1]))
 		row.add_child(b)
 
@@ -83,6 +87,14 @@ func add(kind: String) -> void:
 	_update()
 
 
+## O texto do botão que gerou o valor (na lamparina o valor é um id, "carb_baixo").
+func _label_for(value) -> String:
+	for spec in buttons:
+		if spec[1] == value:
+			return str(spec[0])
+	return str(value)
+
+
 func _update() -> void:
 	# Traço para longo, ponto para curto: o mesmo desenho para quem joga sem som.
 	# Nos sinos, o nome de cada um, para não depender de ouvir a diferença.
@@ -91,7 +103,8 @@ func _update() -> void:
 		if buttons == APITO_BUTTONS:
 			marks.append("—" if k == "L" else "•")
 		else:
-			marks.append(tr(str(k)))
+			marks.append(tr(_label_for(k)))
 	_display.text = ("  " if buttons == APITO_BUTTONS else " · ").join(marks) if not marks.is_empty() else "…"
 	if buttons != APITO_BUTTONS:
-		_display.add_theme_font_size_override("font_size", 44)
+		_display.add_theme_font_size_override("font_size", 44 if _display.text.length() <= 40 else 32)
+		_display.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART

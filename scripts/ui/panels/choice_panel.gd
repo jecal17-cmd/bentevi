@@ -18,9 +18,13 @@ var options: Array = []
 var art_name := ""
 var cells: Array = []
 var columns := COLUMNS
+## Com arte e células: escreve o texto de cada opção no canto da célula (ex.: os números dos
+## ganchos do quadro de chapas, que a arte traz lisos).
+var show_labels := false
 
 
-func setup(new_title: String, new_caption: String, new_options: Array, new_art: String = "", new_cells: Array = [], new_columns: int = 0) -> void:
+func setup(new_title: String, new_caption: String, new_options: Array, new_art: String = "", new_cells: Array = [], new_columns: int = 0, new_labels: bool = false) -> void:
+	show_labels = new_labels
 	title_text = new_title
 	caption = new_caption
 	options = new_options
@@ -85,14 +89,15 @@ func _add_back(v: VBoxContainer) -> void:
 ## aparece só um contorno creme, como nos objetos da cena.
 func _art_with_cells(tex: Texture2D) -> Control:
 	var area := Control.new()
-	area.custom_minimum_size = Vector2(1280, 720)
+	# 1152×648 (60% da arte) deixa título, legenda de duas linhas e "Voltar" dentro dos 1080.
+	area.custom_minimum_size = Vector2(1152, 648)
 	var image := TextureRect.new()
 	image.texture = tex
 	image.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	image.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	image.stretch_mode = TextureRect.STRETCH_SCALE
 	area.add_child(image)
-	var k := 1280.0 / 1920.0
+	var k := 1152.0 / 1920.0
 	var empty := StyleBoxEmpty.new()
 	var ring := StyleBoxFlat.new()
 	ring.bg_color = Color(0, 0, 0, 0)
@@ -112,4 +117,15 @@ func _art_with_cells(tex: Texture2D) -> Control:
 			b.add_theme_stylebox_override(state, ring)
 		b.pressed.connect(chosen.emit.bind(str(options[i])))
 		area.add_child(b)
+		if show_labels:
+			var l := Label.new()
+			l.text = str(options[i])
+			l.position = r.position * k + Vector2(4, 4)
+			l.add_theme_font_override("font", ThemeFactory.FONT_SEMIBOLD)
+			l.add_theme_font_size_override("font_size", 24)
+			l.add_theme_color_override("font_color", ThemeFactory.INK)
+			l.add_theme_color_override("font_outline_color", Color(0.08, 0.05, 0.03, 0.9))
+			l.add_theme_constant_override("outline_size", 8)
+			l.mouse_filter = Control.MOUSE_FILTER_IGNORE
+			area.add_child(l)
 	return area

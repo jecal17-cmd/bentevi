@@ -4,6 +4,9 @@ extends RefCounted
 ## latim → cadeado de letras LETE abre o armário · rótulo de 1899 (37 gr) → balança
 ## → chave da escrivaninha → 31 atestados + mão de pilão · livro de registro de 1899
 ## (três colheres) → almofariz: as quatro ervas na ordem da receita → o chá.
+## Ramo novo (0.8.0): tabela de vidros (1899) → bandeja de 1924, o frasco de caneluras e
+## losangos (arsênico, lacrado) → bilhete do coronel → alambique de 1899: a tinta de limão
+## mostra a resposta de Augusto. Fim: o chá e a resposta lida.
 
 const I18n := preload("res://scripts/game/i18n.gd")
 const Names := preload("res://scripts/game/names.gd")
@@ -22,6 +25,17 @@ const SPOONS := 3
 const WEIGHTS := [1, 2, 5, 10, 20, 50]
 ## Peso do frasco escuro, legível só no rótulo de 1899.
 const FLASK_GRAMS := 37
+## Bandeja de frascos (frascos_zoom_1924), da esquerda para a direita: o relevo de cada um.
+const FLASKS := ["Liso", "Liso", "Canelado", "Liso", "Losangos", "Canelado", "Liso", "Caneluras e losangos"]
+const FLASK_NAMES := ["Primeiro frasco", "Segundo frasco", "Terceiro frasco", "Quarto frasco", "Quinto frasco",
+	"Sexto frasco", "Sétimo frasco", "Oitavo frasco"]
+const POISON := "Caneluras e losangos"
+const FLASK_CELLS := [Rect2(95, 330, 195, 425), Rect2(305, 330, 200, 425), Rect2(520, 330, 200, 425), Rect2(740, 330, 200, 425),
+	Rect2(957, 330, 200, 425), Rect2(1175, 330, 200, 425), Rect2(1395, 330, 200, 425), Rect2(1612, 330, 210, 425)]
+## Tabela de vidros (tabela_vidros_zoom_1899): o relevo e o uso, embaixo de cada frasco desenhado.
+const GLASS_TABLE := ["Liso", "Xaropes e tinturas", "Canelado", "Uso externo", "Losangos", "Contraveneno",
+	"Caneluras e losangos", "Veneno. O dedo reconhece no escuro."]
+const GLASS_RECTS := [Rect2(395, 645, 255, 270), Rect2(675, 645, 270, 270), Rect2(970, 645, 270, 270), Rect2(1265, 645, 255, 270)]
 
 
 static func on_start(gs) -> void:
@@ -98,8 +112,75 @@ static func interact(gs, id: String) -> Dictionary:
 			gs.commit()
 			gs.say("Uma xícara de criança, cheia de chá morno. Eu a derramo... e, quando olho de novo, ela está cheia.")
 		"alambique":
-			gs.say("O alambique ferve. Uma gota por segundo, como um relógio." if past
-				else "O alambique, frio. No vidro, a marca de muitas fervuras.")
+			return _alambique(gs, past)
+		"limao":
+			gs.say("Meio limão espremido e uma pena seca ao lado do alambique. Augusto escrevia alguma coisa que ninguém devia ler.")
+		"tabela_vidros":
+			return _tabela_vidros(gs, past)
+		"bandeja":
+			return _bandeja(gs, past)
+	return {}
+
+
+# --- Ramo novo (0.8.0): o arsênico e a tinta de limão -------------------------
+
+static func _tabela_vidros(gs, past: bool) -> Dictionary:
+	if not past:
+		gs.say("Uma tabela de vidros, comida pelo mofo. Só se veem os desenhos de quatro frascos, cada um com um relevo.")
+		return {}
+	if not gs.has_flag("leu_tabela_vidros"):
+		gs.set_flag("leu_tabela_vidros")
+		gs.add_note("Tabela de vidros da botica, 1899: liso = xaropes e tinturas; canelado = uso externo; losangos = contraveneno; caneluras e losangos = veneno, para o dedo reconhecer no escuro.")
+		gs.commit()
+	return {"open": "zoom", "art": "tabela_vidros_zoom_1899", "overlay": "paper",
+		"data": {"lines": GLASS_TABLE, "rects": GLASS_RECTS, "wrap": true, "max_size": 44},
+		"caption": "A tabela de vidros, nova, na letra caprichada de Augusto. O relevo diz o que há dentro."}
+
+
+static func _bandeja(gs, past: bool) -> Dictionary:
+	if past:
+		gs.say("Oito frascos novos na bandeja, de vidro claro. Cada um com o seu relevo.")
+		return {}
+	if gs.has_flag("frasco_lacrado"):
+		gs.say("Os oito frascos, cinzentos de pó. O de caneluras e losangos continua lacrado.")
+		return {}
+	return {"open": "choice", "id": "frascos", "title": "Bandeja de frascos", "options": FLASK_NAMES,
+		"art": "frascos_zoom_1924", "cells": FLASK_CELLS,
+		"caption": "Oito frascos cinzentos de pó, rótulos podres. Só o relevo do vidro ainda diz alguma coisa."}
+
+
+static func choose_flask(gs, option: String) -> Dictionary:
+	var i := FLASK_NAMES.find(option)
+	if i < 0:
+		return {}
+	if FLASKS[i] != POISON:
+		gs.play("tick")
+		gs.say(I18n.f("%s: %s ao toque. Não é o que procuro.", [I18n.t(option), I18n.t(FLASKS[i])]))
+		return {}
+	gs.set_flag("frasco_lacrado")
+	gs.add_note("Na bandeja da botica, o frasco de caneluras e losangos: arsênico, cheio e lacrado. Ninguém o usou. Embaixo, um bilhete do coronel: \"Para a menina. Hoje. — J. M.\"")
+	gs.play("pickup")
+	gs.say("Caneluras e losangos: veneno. Arsênico, cheio e lacrado, nunca aberto. Embaixo do frasco, um bilhete dobrado em quatro.")
+	gs.add_item("bilhete_jm")
+	gs.commit()
+	return {"close": true}
+
+
+static func _alambique(gs, past: bool) -> Dictionary:
+	if not past:
+		gs.say("O alambique, frio. No vidro, a marca de muitas fervuras.")
+		return {}
+	if gs.selected_item != "bilhete_jm":
+		gs.say("O alambique ferve. Uma gota por segundo, como um relógio.")
+		return {}
+	gs.set_flag("leu_resposta")
+	gs.selected_item = ""
+	gs.remove_item("bilhete_jm")
+	gs.add_item("bilhete_jm_lido")
+	gs.add_note("Aqueci o bilhete do coronel no alambique de 1899. A tinta de limão mostrou a resposta de Augusto: \"Não. Dei a ela o chá. Esquecer basta.\"")
+	gs.play("reveal")
+	gs.say("Seguro o bilhete sobre o vapor do alambique. No verso, letras pardas aparecem devagar: \"Não. Dei a ela o chá. Esquecer basta. — A.\"")
+	gs.commit()
 	return {}
 
 
@@ -228,7 +309,8 @@ static func herb_pairs_text() -> String:
 static func stage(gs) -> String:
 	for pair in [
 		["receita_pega", "c2_receita"], ["armario_aberto", "c2_herbario"], ["balanca_ok", "c2_balanca"],
-		["escrivaninha_aberta", "c2_escrivaninha"], ["viu_registro", "c2_dose"], ["cha_pronto", "c2_cha"],
+		["escrivaninha_aberta", "c2_escrivaninha"], ["frasco_lacrado", "c2_frascos"], ["leu_resposta", "c2_tinta"],
+		["viu_registro", "c2_dose"], ["cha_pronto", "c2_cha"],
 	]:
 		if not gs.has_flag(pair[0]):
 			return pair[1]
@@ -236,15 +318,15 @@ static func stage(gs) -> String:
 
 
 static func complete(gs) -> bool:
-	return gs.has_flag("cha_pronto")
+	return gs.has_flag("cha_pronto") and gs.has_flag("leu_resposta")
 
 
 ## Estado de quem terminou o Capítulo 2 (usado ao começar o Capítulo 3 pelo menu).
 static func apply_completed(gs) -> void:
 	for flag in ["receita_pega", "leu_herbario", "armario_aberto", "viu_rotulo", "balanca_ok", "escrivaninha_aberta",
-			"pilao_no_lugar", "viu_registro", "passado_resiste", "cha_pronto"]:
+			"pilao_no_lugar", "viu_registro", "passado_resiste", "cha_pronto", "leu_tabela_vidros", "frasco_lacrado", "leu_resposta"]:
 		gs.set_flag(flag)
 	# Documentos da botica ficam no caderno; para o quarto de costura só segue a câmera.
-	for item in ["receita", "atestado_branco", "chave_escrivaninha", "atestados", "mao_pilao"]:
+	for item in ["receita", "atestado_branco", "chave_escrivaninha", "atestados", "mao_pilao", "bilhete_jm", "bilhete_jm_lido"]:
 		gs.remove_item(item)
 	gs.add_note("Augusto assinou 31 atestados de 14/08/1899, todos \"febre\". E deu o chá do esquecimento a uma menina de 7 anos.")

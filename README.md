@@ -1,12 +1,19 @@
 # BENTEVI — O pássaro viu tudo
 
-Protótipo jogável do **prólogo** e dos **Capítulos 1 a 4** de BENTEVI, um jogo de quebra-cabeças e suspense em estilo *escape room*, da Bentevi Apps.
+Protótipo jogável do **prólogo** e dos **Capítulos 1 a 5** de BENTEVI, um jogo de quebra-cabeças e suspense em estilo *escape room*, da Bentevi Apps.
 
 > Minas Gerais, 1924. Lúcia Vaz, perita de seguros, chega a uma estação vazia. Toda foto que ela revela mostra o lugar como era em 14 de agosto de 1899 — e ela pode entrar nelas.
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.7.4)
+## O que tem nesta versão (0.8.0)
+
+- **Capítulo 5 — A Mina da Aurora** jogável, já com a arte final: 13 etapas e 7 puzzles de dedução (lamparina de carbureto, escala × quadro de chapas, auditoria do paiol, relógio pela hora do último fogo, perícia da apólice, mapa verdadeiro e a lembrança no pavio). Mais 6 nomes de mineiros (27 de 31).
+- Capítulo 2 com duas etapas novas: a tabela de vidros e o frasco de caneluras e losangos (tato), e a tinta de limão no alambique de 1899 com a resposta de Augusto.
+- Painéis ajustados: a montagem com 6 botões quebra em 2 linhas e mostra os nomes dos passos; escolhas sobre arte cabem na tela com legenda de duas linhas.
+- Textos novos nos 6 idiomas. Desenho em `docs/cap5-mina-da-aurora.md`.
+
+## Versão 0.7.4
 
 - Arte do Nano Banana em todo o Capítulo 4: 25 imagens (cenas, variantes, zooms e o fim) e a folha 7 de ícones, com as áreas de toque remedidas. A parede dos milagres de 1924 é tocada na própria arte, e cena e zooms mostram os ex-votos na mesma ordem.
 - Os textos dos zooms (tabela, bilhete, tábua, mineiro, Livro de Batismos, Livro de Tombo) são escritos pelo jogo sobre a arte, nos 6 idiomas, com quebra de linha e girando junto com o papel inclinado.

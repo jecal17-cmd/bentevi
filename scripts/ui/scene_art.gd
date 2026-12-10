@@ -128,6 +128,21 @@ func _draw_overlays() -> void:
 					_overlay_layer.draw_circle(p, 7, Color(1.0, 0.9, 0.6, 0.95))
 			"wall_clocks":
 				_draw_wall_clocks(o)
+			"office_clock":
+				var c: Vector3 = Hotspots.OFFICE_CLOCK
+				ClockFace.draw_clock(_overlay_layer, Vector2(c.x, c.y), c.z, o["time"][0], o["time"][1], Color.WHITE, false)
+			"plaques":
+				# Placas lisas na arte (sem texto pintado): o nome de cada galeria é escrito aqui.
+				var names := ["Galeria I", "Galeria II", "Galeria III"]
+				for i in Hotspots.GALLERY_PLAQUES.size():
+					var r: Rect2 = Hotspots.GALLERY_PLAQUES[i]
+					var text := tr(names[i])
+					var fs := int(r.size.y * 0.55)
+					var w := ThemeFactory.FONT_SEMIBOLD.get_string_size(text, HORIZONTAL_ALIGNMENT_LEFT, -1, fs).x
+					if w > r.size.x * 0.9:
+						fs = int(fs * r.size.x * 0.9 / w)
+					_overlay_layer.draw_string(ThemeFactory.FONT_SEMIBOLD, Vector2(r.position.x, r.position.y + r.size.y * 0.5 + fs * 0.35),
+						text, HORIZONTAL_ALIGNMENT_CENTER, r.size.x, fs, Color(0.2, 0.12, 0.07, 0.9))
 			"mantle_names":
 				if _texture_rect.visible:
 					MantleNames.draw(_overlay_layer, MantleNames.SCENE_AREA, o["names"], o["marks"], false)

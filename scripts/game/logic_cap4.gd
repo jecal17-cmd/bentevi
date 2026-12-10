@@ -631,6 +631,9 @@ static func apply_completed(gs) -> void:
 			"leu_tabua", "viu_mineiro_1899", "viu_parede_1899", "boneca_pega", "batismo_lido", "ouviu_voz", "exame_ok",
 			"tombo_aberto", "leu_tombo", "portinhola_aberta", "leu_grade", "nicho_aberto"]:
 		gs.set_flag(flag)
-	for item in ["folheto", "apagador", "cabeca", "chave_cruz", "boneca", "chave_fecho", "grade", "carta_coronel"]:
+	for item in ["folheto", "apagador", "cabeca", "chave_cruz", "boneca", "chave_fecho", "grade"]:
 		gs.remove_item(item)
+	# A carta segue para a mina: a perícia do Cap. 5 (cláusula IV) precisa dela.
+	if not gs.has_item("carta_coronel"):
+		gs.add_item("carta_coronel")
 	gs.add_note("Celeste e o Padre Bento são meus padrinhos. A carta do coronel confessa: a dinamite foi ordem dele.")

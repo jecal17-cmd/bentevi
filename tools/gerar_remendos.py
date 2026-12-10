@@ -56,6 +56,13 @@ REMENDOS = {
 	"laboratorio_1924_escrivaninha": ("laboratorio_1924", [(0, 380, 700, 540)]),
 	"laboratorio_1924_pilao": ("laboratorio_1924", [(740, 340, 280, 280)]),
 	"coro_1924_tombo_aberto": ("coro_1924", [(1300, 450, 620, 470)]),
+	# 0.8.0 (tools/preparar_arte_cap5.py prepara as edições alinhadas).
+	"escritorio_1899_sem_carbureto": ("escritorio_1899", [(40, 380, 200, 190)]),
+	# Cap. 2: tabela de vidros e bandeja de frascos sobre o balcão atual (a cena nova veio com outro tom).
+	"balcao_1924_tabela": ("balcao_1924", [(1035, 112, 425, 400)]),
+	"balcao_1924_bandeja": ("balcao_1924", [(55, 560, 540, 150)]),
+	"balcao_1899_tabela": ("balcao_1899", [(1035, 112, 425, 400)]),
+	"balcao_1899_bandeja": ("balcao_1899", [(55, 560, 540, 150)]),
 }
 
 LIMIAR = 28      # diferença mínima (0-255) para contar como mudança; abaixo é ruído do JPEG

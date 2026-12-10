@@ -20,6 +20,7 @@ const Cap1 := preload("res://scripts/game/logic_cap1.gd")
 const Cap2 := preload("res://scripts/game/logic_cap2.gd")
 const Cap3 := preload("res://scripts/game/logic_cap3.gd")
 const Cap4 := preload("res://scripts/game/logic_cap4.gd")
+const Cap5 := preload("res://scripts/game/logic_cap5.gd")
 const Names := preload("res://scripts/game/names.gd")
 
 
@@ -43,7 +44,9 @@ static func interact(gs, id: String) -> Dictionary:
 			return Cap2.interact(gs, id)
 		3:
 			return Cap3.interact(gs, id)
-	return Cap4.interact(gs, id)
+		4:
+			return Cap4.interact(gs, id)
+	return Cap5.interact(gs, id)
 
 
 static func try_code(gs, lock_id: String, code: String) -> bool:
@@ -66,6 +69,9 @@ static func zoom_action(gs, action_id: String) -> void:
 	if action_id.begins_with("c4_"):
 		Cap4.zoom_action(gs, action_id)
 		return
+	if action_id.begins_with("c5_"):
+		Cap5.zoom_action(gs, action_id)
+		return
 	Cap1.zoom_action(gs, action_id)
 
 
@@ -81,6 +87,14 @@ static func choose(gs, choice_id: String, option: String) -> Dictionary:
 		return Cap4.choose_ex_voto(gs, option)
 	if choice_id == "batismo_ano":
 		return Cap4.choose_year(gs, option)
+	if choice_id == "quadro":
+		return Cap5.choose_hook(gs, option)
+	if choice_id == "paiol":
+		return Cap5.choose_paiol(gs, option)
+	if choice_id == "clausula":
+		return Cap5.choose_clause(gs, option)
+	if choice_id == "frascos":
+		return Cap2.choose_flask(gs, option)
 	if choice_id.begins_with("batismo_mes_"):
 		return Cap4.choose_month(gs, choice_id.trim_prefix("batismo_mes_"), option)
 	return {}
@@ -91,6 +105,8 @@ static func try_sequence(gs, sequence_id: String, sequence: Array) -> bool:
 		return Prologo.try_sequence(gs, sequence)
 	if sequence_id == "sinos":
 		return Cap4.try_dobre(gs, sequence)
+	if sequence_id == "lamparina":
+		return Cap5.try_lamp(gs, sequence)
 	return false
 
 
@@ -116,7 +132,9 @@ static func try_spools(gs, order: Array) -> bool:
 	return Cap3.try_spools(gs, order)
 
 
-static func set_clock(gs, hour: int, minute: int) -> bool:
+static func set_clock(gs, hour: int, minute: int, clock_id: String = "pendulo") -> bool:
+	if clock_id == "escritorio":
+		return Cap5.set_clock(gs, hour, minute)
 	return Cap1.set_clock(gs, hour, minute)
 
 
@@ -212,6 +230,8 @@ static func start_chapter(gs, chapter: int) -> void:
 		Cap2.apply_completed(gs)
 	if chapter >= 4:
 		Cap3.apply_completed(gs)
+	if chapter >= 5:
+		Cap4.apply_completed(gs)
 	gs.chapter = chapter
 	gs.view = Content.CHAPTERS[chapter]["start_view"]
 	gs.era = 1924
@@ -228,6 +248,8 @@ static func start_chapter(gs, chapter: int) -> void:
 		Cap3.on_start(gs)
 	elif chapter == 4:
 		Cap4.on_start(gs)
+	elif chapter == 5:
+		Cap5.on_start(gs)
 	gs.commit()
 
 
@@ -241,7 +263,9 @@ static func stage(gs) -> String:
 			return Cap2.stage(gs)
 		3:
 			return Cap3.stage(gs)
-	return Cap4.stage(gs)
+		4:
+			return Cap4.stage(gs)
+	return Cap5.stage(gs)
 
 
 ## Cada pedido na mesma etapa sobe um nível (até a solução).
@@ -270,7 +294,9 @@ static func chapter_complete(gs) -> bool:
 			return Cap2.complete(gs)
 		3:
 			return Cap3.complete(gs)
-	return Cap4.complete(gs)
+		4:
+			return Cap4.complete(gs)
+	return Cap5.complete(gs)
 
 
 static func _chapter_of_view(view: String) -> int:

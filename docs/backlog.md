@@ -18,7 +18,8 @@
 
 - [ ] Testar o APK em aparelho Android simples (desempenho e toque).
 - [ ] Trilha sonora composta e efeitos gravados no lugar dos sons sintetizados.
-- [ ] Mais 10 nomes de mineiros no Capítulo 5 e no Epílogo (21 de 31 na 0.7.0).
+- [x] Mais 6 nomes no Capítulo 5 (27 de 31 na 0.8.0).
+- [ ] Últimos 4 nomes de mineiros no Epílogo.
 - [x] Inglês, chinês (simplificado e tradicional), japonês e coreano (0.6.2).
 - [ ] **Arte final desenhada à mão** no lugar da arte gerada por IA. Sem orçamento em 29/11/2026: reavaliar a cada nova versão. Ao trocar, voltar a citar a arte à mão nos créditos (`content.gd`, `CREDITS`) e no README.
 
@@ -55,6 +56,17 @@
 - [ ] Arte: prompts 94–117 (`docs/prompts-arte-v0.7.0.md`); depois alinhar variantes, recortar a folha 7, remedir áreas de toque e posicionar os textos sobre as folhas em branco.
 - [ ] Parede dos milagres de 1924 com arte e células de toque (zoom 112), no lugar da grade de botões.
 - [ ] Manter ou trocar o sobrenome do mineiro Manoel Bento (mesmo nome do Padre Bento): decisão do Jean em aberto.
+
+## Capítulo 5 — A Mina da Aurora
+
+- [x] Roteiro aprovado (10/12/2026): 13 etapas, 7 puzzles, 3 ramos (`docs/cap5-mina-da-aurora.md`).
+- [x] Cap. 2 com o ramo da tabela de vidros e da tinta de limão (0.8.0).
+- [x] Jogável com a arte final, testes de regra, de idiomas e de interface (0.8.0).
+- [ ] Revisão de jogo no aparelho: tempo de cada ramo e clareza das dicas.
+
+## Epílogo — A Gaiola
+
+- [ ] Roteiro, puzzles e os 4 últimos nomes.
 
 ## Tamanho
 

@@ -278,6 +278,9 @@ func _overlays() -> Array:
 			o = o.duplicate()
 			o["times"] = Logic.Cap1.wall_times(GameState.is_past())
 			o["grandfather"] = Logic.Cap1.grandfather_time(GameState)
+		elif o["type"] == "office_clock":
+			o = o.duplicate()
+			o["time"] = [2, 55] if GameState.is_past() else ([3, 0] if GameState.has_flag("hora_pavio") else [3, 17])
 		elif o["type"] == "mantle_names":
 			o = o.duplicate()
 			o["names"] = Logic.Cap3.first_names()
@@ -344,7 +347,7 @@ func handle_result(result: Dictionary) -> void:
 		"name":
 			modals.open_name(result["index"], result["where"])
 		"clock_set":
-			modals.open_clock_set()
+			modals.open_clock_set(result)
 		"choice":
 			modals.open_choice(result)
 		"sequence":

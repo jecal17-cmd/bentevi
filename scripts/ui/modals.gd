@@ -108,18 +108,20 @@ func open_zoom(params: Dictionary) -> void:
 	main.open_modal(panel, "zoom")
 
 
-func open_clock_set() -> void:
+func open_clock_set(params: Dictionary = {}) -> void:
 	var panel := ClockSetPanel.new()
+	if not params.is_empty():
+		panel.setup(params)
 	panel.closed.connect(main.close_modal)
 	panel.submitted.connect(func(hour, minute):
-		if Logic.set_clock(GameState, hour, minute) and main.modal_kind == "clock":
+		if Logic.set_clock(GameState, hour, minute, params.get("id", "pendulo")) and main.modal_kind == "clock":
 			main.close_modal())
 	main.open_modal(panel, "clock")
 
 
 func open_choice(params: Dictionary) -> void:
 	var panel := ChoicePanel.new()
-	panel.setup(params["title"], params.get("caption", ""), params["options"], params.get("art", ""), params.get("cells", []), params.get("columns", 0))
+	panel.setup(params["title"], params.get("caption", ""), params["options"], params.get("art", ""), params.get("cells", []), params.get("columns", 0), params.get("labels", false))
 	panel.closed.connect(main.close_modal)
 	panel.chosen.connect(func(option):
 		var result: Dictionary = Logic.choose(GameState, params["id"], option)

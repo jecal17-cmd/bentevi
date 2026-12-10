@@ -60,7 +60,10 @@ const HOTSPOTS := {
 	# Capítulo 2: medido sobre a arte da 0.5.1 (as cenas de 1899 têm o mesmo enquadramento).
 	"balcao": [
 		{"id": "frascos", "label": "Frascos", "rect": Rect2(0, 20, 620, 600), "shape": "rect"},
-		{"id": "nome_balcao", "label": "", "rect": Rect2(120, 640, 380, 90), "shape": "hidden", "only": 1924},
+		# 0.8.0: o nome desceu para a frente do balcão; a bandeja de frascos ocupa o tampo.
+		{"id": "nome_balcao", "label": "", "rect": Rect2(100, 720, 450, 112), "shape": "hidden", "only": 1924},
+		{"id": "bandeja", "label": "Bandeja de frascos", "rect": Rect2(60, 570, 525, 140), "shape": "rect"},
+		{"id": "tabela_vidros", "label": "Tabela de vidros", "rect": Rect2(1040, 115, 420, 400), "shape": "rect"},
 		{"id": "balanca", "label": "Balança", "rect": Rect2(630, 320, 450, 400), "shape": "rect"},
 		{"id": "receituario", "label": "Receituário", "rect": Rect2(1030, 650, 470, 230), "shape": "rect"},
 		{"id": "porta_corredor", "label": "Porta", "rect": Rect2(1650, 50, 230, 870), "shape": "rect"},
@@ -79,6 +82,8 @@ const HOTSPOTS := {
 		{"id": "receita", "label": "Papel", "rect": Rect2(1040, 520, 290, 110), "shape": "rect", "only": 1924},
 		{"id": "registro", "label": "Livro de registro", "rect": Rect2(1110, 505, 330, 120), "shape": "rect", "only": 1899},
 		{"id": "xicara", "label": "Xícara", "rect": Rect2(980, 470, 140, 120), "shape": "circle", "only": 1899},
+		# 0.8.0: limão e pena ao lado do alambique (por cima dele).
+		{"id": "limao", "label": "Limão", "rect": Rect2(1525, 465, 85, 100), "shape": "circle", "only": 1899},
 	],
 	# Capítulo 3: medido sobre a arte da 0.6.1 (as cenas de 1899 e as variantes foram alinhadas à de 1924).
 	# Pontos de nome com 112 px de altura (≈ 48 dp), como os botões.
@@ -138,6 +143,48 @@ const HOTSPOTS := {
 		{"id": "genuflexorio", "label": "Genuflexório", "rect": Rect2(1420, 595, 460, 325), "shape": "rect"},
 		{"id": "nome_proclamas", "label": "Proclamas", "rect": Rect2(1500, 205, 225, 300), "shape": "rect", "only": 1899},
 	],
+	# Capítulo 5 (0.8.0): medido sobre a arte recebida; variantes alinhadas à base (tools/preparar_arte_cap5.py).
+	# Nenhum ponto de nome fica por cima de objeto tocável (lição do fogão, 0.7.8).
+	"bocamina": [
+		{"id": "passaro", "label": "", "rect": Rect2(925, 35, 100, 75), "shape": "bird", "only": 1924},
+		{"id": "vagonete", "label": "Vagonete", "rect": Rect2(190, 560, 430, 270), "shape": "rect", "only": 1924},
+		{"id": "nome_vagonete", "label": "", "rect": Rect2(620, 690, 95, 112), "shape": "hidden", "only": 1924},
+		{"id": "cavalo", "label": "Cavalo", "rect": Rect2(20, 390, 250, 360), "shape": "rect", "only": 1899},
+		{"id": "nome_poste", "label": "", "rect": Rect2(270, 505, 60, 250), "shape": "hidden", "only": 1899},
+		{"id": "vagonete", "label": "Vagonete", "rect": Rect2(335, 545, 370, 300), "shape": "rect", "only": 1899},
+		{"id": "boca", "label": "Boca da mina", "rect": Rect2(760, 230, 470, 560), "shape": "rect"},
+		{"id": "bica", "label": "Bica", "rect": Rect2(1160, 760, 440, 160), "shape": "rect"},
+		{"id": "quadro", "label": "Quadro de chapas", "rect": Rect2(1570, 310, 175, 280), "shape": "rect", "only": 1924},
+		{"id": "quadro", "label": "Quadro de chapas", "rect": Rect2(1570, 315, 120, 270), "shape": "rect", "only": 1899},
+		{"id": "relogio_ponto", "label": "Relógio de ponto", "rect": Rect2(1745, 295, 105, 170), "shape": "circle", "only": 1924},
+		{"id": "regulamento", "label": "Regulamento", "rect": Rect2(1690, 330, 100, 235), "shape": "rect", "only": 1899},
+		{"id": "nome_banco", "label": "", "rect": Rect2(1640, 808, 160, 112), "shape": "hidden", "only": 1924},
+	],
+	"escritorio": [
+		{"id": "lamparinas", "label": "Lamparinas", "rect": Rect2(30, 40, 440, 290), "shape": "rect"},
+		{"id": "lata", "label": "Lata de carbureto", "rect": Rect2(60, 385, 185, 175), "shape": "rect"},
+		{"id": "rolo_pavio", "label": "Rolo de pavio", "rect": Rect2(305, 470, 140, 185), "shape": "rect"},
+		{"id": "mapa_parede", "label": "Mapa da mina", "rect": Rect2(560, 90, 480, 470), "shape": "rect"},
+		{"id": "relogio_escritorio", "label": "Relógio", "rect": Rect2(1130, 100, 200, 330), "shape": "rect"},
+		{"id": "nome_parede_escritorio", "label": "", "rect": Rect2(1340, 440, 110, 112), "shape": "hidden", "only": 1924},
+		{"id": "janela", "label": "Janela", "rect": Rect2(1550, 30, 350, 570), "shape": "rect"},
+		{"id": "chapeu", "label": "Chapéu", "rect": Rect2(985, 553, 175, 140), "shape": "rect", "only": 1899},
+		{"id": "livro_ponto", "label": "Livro de ponto", "rect": Rect2(700, 725, 370, 95), "shape": "rect", "only": 1899},
+		{"id": "mapa_mesa", "label": "Mapa", "rect": Rect2(1070, 693, 120, 90), "shape": "rect", "only": 1899},
+		{"id": "livro_paiol", "label": "Livro do paiol", "rect": Rect2(1190, 690, 345, 100), "shape": "rect", "only": 1899},
+		{"id": "gaveta_mesa", "label": "Gaveta", "rect": Rect2(1430, 770, 250, 140), "shape": "rect"},
+	],
+	"galeria": [
+		{"id": "boca_1", "label": "Galeria I", "rect": Rect2(120, 170, 300, 450), "shape": "rect"},
+		{"id": "boca_2", "label": "Galeria II", "rect": Rect2(560, 170, 320, 450), "shape": "rect"},
+		{"id": "boca_3", "label": "Galeria III", "rect": Rect2(1010, 170, 300, 480), "shape": "rect"},
+		{"id": "boca_4", "label": "Galeria nova", "rect": Rect2(1450, 190, 340, 470), "shape": "rect"},
+		{"id": "nome_vagonete_galeria", "label": "", "rect": Rect2(0, 640, 190, 112), "shape": "hidden", "only": 1924},
+		{"id": "casaco", "label": "Casaco", "rect": Rect2(1285, 370, 110, 230), "shape": "rect", "only": 1899},
+		{"id": "nome_marmita", "label": "Marmita", "rect": Rect2(1300, 610, 85, 100), "shape": "rect", "only": 1899},
+		{"id": "pavio", "label": "Pavio", "rect": Rect2(1000, 700, 640, 220), "shape": "rect", "only": 1899},
+		{"id": "vagonete_galeria", "label": "Vagonete", "rect": Rect2(1660, 560, 260, 320), "shape": "rect", "only": 1899},
+	],
 }
 
 ## Arte alternativa quando algo muda na cena (ex.: item pego). Vale a primeira da
@@ -164,6 +211,11 @@ const ART_VARIANTS := [
 	# Capítulo 4: a nave e o campanário de 1924 usam remendos (ART_PATCHES), não variantes inteiras.
 	{"view": "confessionario", "era": 1924, "flag": "nicho_aberto", "art": "confessionario_1924_nicho"},
 	{"view": "confessionario", "era": 1924, "flag": "portinhola_aberta", "art": "confessionario_1924_portinhola"},
+	# Capítulo 5: a boca muda numa ordem só (tábuas, depois a grade).
+	{"view": "bocamina", "era": 1924, "flag": "grade_aberta", "art": "bocamina_1924_grade_aberta"},
+	{"view": "bocamina", "era": 1924, "flag": "tabuas_soltas", "art": "bocamina_1924_sem_tabuas"},
+	{"view": "escritorio", "era": 1924, "flag": "lamparina_pega", "art": "escritorio_1924_sem_lamparina"},
+	{"view": "galeria", "era": 1924, "flag": "boca_certa", "art": "galeria_1924_galeria2"},
 ]
 
 ## Remendos: pedaços de arte desenhados sobre a cena quando a marca está ativa (0.7.5).
@@ -197,6 +249,12 @@ const ART_PATCHES := [
 	{"view": "nave", "era": 1924, "unless": "perna_posta", "patch": "nave_1924_perna_na_parede"},
 	{"view": "coro", "era": 1924, "flag": "dobre_ok", "patch": "coro_1924_cabeca_caida"},
 	{"view": "coro", "era": 1924, "flag": "tombo_aberto", "patch": "coro_1924_tombo_aberto"},
+	# 0.8.0. Cap. 2: a tabela de vidros e a bandeja existem desde sempre (a cena antiga veio sem elas).
+	{"view": "balcao", "era": 1924, "unless": "_nunca", "patch": "balcao_1924_tabela"},
+	{"view": "balcao", "era": 1924, "unless": "_nunca", "patch": "balcao_1924_bandeja"},
+	{"view": "balcao", "era": 1899, "unless": "_nunca", "patch": "balcao_1899_tabela"},
+	{"view": "balcao", "era": 1899, "unless": "_nunca", "patch": "balcao_1899_bandeja"},
+	{"view": "escritorio", "era": 1899, "flag": "carbureto_pego", "patch": "escritorio_1899_sem_carbureto"},
 ]
 
 ## Efeitos desenhados por cima da cena. flag = só com a marca; unless = só sem ela;
@@ -210,7 +268,17 @@ const OVERLAYS := [
 	{"view": "salao", "era": 1924, "flag": "caixao_aberto", "type": "open_coffin", "painted": ["salao_1924_caixao_aberto"], "rect": Rect2(620, 615, 840, 120)},
 	# A arte do bastidor (0.6.5) traz o manto liso; os nomes são os mesmos do zoom.
 	{"view": "bastidor", "era": 1924, "type": "mantle_names"},
+	# Capítulo 5: a arte do relógio do escritório vem sem ponteiros; a galeria é escura sem a lamparina.
+	{"view": "escritorio", "era": 1924, "type": "office_clock"},
+	{"view": "escritorio", "era": 1899, "type": "office_clock"},
+	{"view": "galeria", "era": 1924, "unless": "lamparina_acesa", "type": "dark"},
+	{"view": "galeria", "era": 1899, "type": "plaques"},
 ]
+
+## Relógio de parede do escritório da mina: centro e raio do mostrador (base 1924 e 1899).
+const OFFICE_CLOCK := Vector3(1227, 228, 58)
+## Placas das bocas em galeria_1899 (Galeria I, II, III). A galeria nova não tem placa.
+const GALLERY_PLAQUES := [Rect2(190, 135, 185, 55), Rect2(635, 135, 175, 55), Rect2(1080, 145, 170, 50)]
 
 ## Relógios da cena "relogios" (iguais em 1924 e 1899): centro e raio do mostrador.
 ## A arte vem sem ponteiros (tools/apagar_ponteiros.py); o jogo desenha a hora de cada época.
@@ -226,7 +294,7 @@ const WALL_REGION := Rect2(440, 72, 935, 527)
 const MIRROR_GLASS := Rect2(720, 150, 275, 370)
 
 ## Vistas escuras demais para fotografar sem a marca indicada.
-const PHOTO_NEEDS := {"salao": "velas_acesas"}
+const PHOTO_NEEDS := {"salao": "velas_acesas", "galeria": "lamparina_acesa"}
 
 ## Horário no relógio da plataforma (arte provisória e zoom).
 const CLOCK_TIME := {1924: [3, 17], 1899: [9, 40]}

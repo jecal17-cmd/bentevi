@@ -30,6 +30,8 @@ func _init() -> void:
 	test_chapter3_rules()
 	test_chapter4_walkthrough()
 	test_chapter4_rules()
+	test_chapter5_walkthrough()
+	test_chapter5_rules()
 	test_review_adjustments()
 	test_save_roundtrip()
 	test_content()
@@ -293,6 +295,28 @@ func test_chapter2_walkthrough() -> void:
 	check(not Logic.try_mortar(gs, ["Erythrina", "Lactuca", "Tilia", "Eschscholzia"], 3), "ordem errada não serve")
 	check(not Logic.try_mortar(gs, ["Lactuca", "Erythrina", "Tilia", "Eschscholzia"], 2), "dose errada não serve")
 	check(Logic.try_mortar(gs, ["Lactuca", "Erythrina", "Tilia", "Eschscholzia"], 3), "receita certa faz o chá")
+	check(not Logic.chapter_complete(gs), "sem a resposta de Augusto, o capítulo 2 não acaba (0.8.0)")
+
+	# Ramo novo (0.8.0): tabela de vidros, frasco de arsênico e a tinta de limão.
+	gs.view = "balcao"
+	Logic.interact(gs, "tabela_vidros")
+	check(not gs.has_flag("leu_tabela_vidros"), "em 1924 a tabela de vidros está mofada")
+	var tray: Dictionary = Logic.interact(gs, "bandeja")
+	check(tray.get("open") == "choice" and tray.get("options").size() == 8, "bandeja com 8 frascos")
+	check(Logic.choose(gs, "frascos", "Quinto frasco").is_empty() and not gs.has_flag("frasco_lacrado"), "só losangos: o contraveneno, não serve")
+	Logic.enter_photo(gs, "balcao")
+	check(Logic.interact(gs, "tabela_vidros").get("overlay") == "paper" and gs.has_flag("leu_tabela_vidros"), "tabela de vidros legível em 1899")
+	Logic.leave_photo(gs)
+	check(Logic.choose(gs, "frascos", "Oitavo frasco").get("close") == true and gs.has_item("bilhete_jm"), "caneluras e losangos: o arsênico e o bilhete do coronel")
+	gs.view = "laboratorio"
+	Logic.select_item(gs, "bilhete_jm")
+	Logic.interact(gs, "alambique")
+	check(not gs.has_flag("leu_resposta"), "o alambique de 1924 está frio")
+	Logic.enter_photo(gs, "laboratorio")
+	Logic.select_item(gs, "bilhete_jm")
+	Logic.interact(gs, "alambique")
+	check(gs.has_flag("leu_resposta") and gs.has_item("bilhete_jm_lido") and not gs.has_item("bilhete_jm"), "o calor revela a resposta de Augusto")
+	Logic.leave_photo(gs)
 	check(Logic.chapter_complete(gs) and Logic.stage(gs) == "fim", "capítulo 2 completo")
 	gs.free()
 
@@ -543,6 +567,139 @@ func test_review_adjustments() -> void:
 	check(Content.item_name("passagem") == "Canhoto da passagem", "no bolso de Celeste fica o canhoto")
 
 
+func test_chapter5_walkthrough() -> void:
+	var gs = fresh()
+	Logic.start_chapter(gs, 5)
+	check(gs.chapter == 5 and gs.view == "bocamina" and gs.plates == 3, "capítulo 5 começa na boca da mina com 3 chapas")
+	check(gs.inventory == ["camera", "carta_coronel"], "a carta do coronel segue para a mina")
+	check(gs.has_flag("nicho_aberto") and gs.has_flag("leu_resposta"), "começar pelo menu conta os capítulos anteriores")
+	check(Logic.stage(gs) == "c5_pe_de_cabra", "primeira etapa: pé de cabra")
+
+	# Entrada.
+	Logic.go_view(gs, "prev")
+	check(gs.view == "bocamina", "grade fechada: a seta não entra na galeria")
+	Logic.interact(gs, "boca")
+	check(not gs.has_flag("tabuas_soltas"), "sem ferramenta, as tábuas ficam")
+	Logic.interact(gs, "vagonete")
+	Logic.select_item(gs, "pe_de_cabra")
+	Logic.interact(gs, "boca")
+	check(gs.has_flag("tabuas_soltas") and gs.has_item("pe_de_cabra"), "pé de cabra solta as tábuas e fica no inventário")
+	Logic.interact(gs, "boca")
+	check(gs.has_item("chave_grade") and gs.has_item("retalho"), "a linha amarela traz a chave e o retalho")
+	Logic.select_item(gs, "chave_grade")
+	Logic.interact(gs, "boca")
+	check(gs.has_flag("grade_aberta") and Logic.stage(gs) == "c5_carbureto", "grade aberta")
+	Logic.go_view(gs, "prev")
+	check(gs.view == "galeria", "a seta entra na galeria")
+	check(not Logic.take_photo(gs) and gs.plates == 3, "sem luz, a galeria não se fotografa e a chapa não se gasta")
+	Logic.interact(gs, "boca_2")
+	check(not gs.has_flag("boca_certa"), "no escuro, nada")
+
+	# Ramo A: a luz.
+	gs.view = "escritorio"
+	Logic.interact(gs, "lata")
+	check(not gs.has_item("carbureto"), "o carbureto de 1924 virou cal")
+	Logic.interact(gs, "lamparinas")
+	check(gs.has_item("lamparina"), "lamparina seca")
+	check(Logic.take_photo(gs), "fotografa o escritório")
+	Logic.develop(gs, "escritorio")
+	Logic.enter_photo(gs, "escritorio")
+	Logic.interact(gs, "lata")
+	check(gs.has_item("carbureto"), "carbureto novo de 1899")
+	Logic.interact(gs, "livro_ponto")
+	check(gs.has_flag("leu_escala"), "escala da noite")
+	var ledger: Dictionary = Logic.interact(gs, "livro_paiol")
+	check(ledger.get("overlay") == "paper" and gs.has_flag("leu_paiol"), "livro do paiol legível")
+	var audit: Dictionary = Logic.interact(gs, "livro_paiol")
+	check(audit.get("open") == "choice", "depois de ler, apontar a linha")
+	check(Logic.choose(gs, "paiol", "13/08").is_empty(), "13/08 fecha")
+	check(Logic.choose(gs, "paiol", "14/08, 2h45").get("close") == true and gs.has_flag("auditoria_ok"), "14/08, 2h45 não fecha")
+	Logic.interact(gs, "mapa_mesa")
+	check(gs.has_flag("leu_mapa"), "mapa verdadeiro")
+	Logic.leave_photo(gs)
+
+	gs.view = "bocamina"
+	check(Logic.take_photo(gs), "fotografa a boca da mina")
+	Logic.develop(gs, "bocamina")
+	Logic.enter_photo(gs, "bocamina")
+	check(Logic.interact(gs, "regulamento").get("overlay") == "paper" and gs.has_flag("leu_regulamento"), "regulamento das lamparinas")
+	check(Logic.interact(gs, "quadro").get("open") == "zoom", "quadro de 1899 em zoom")
+	Logic.leave_photo(gs)
+	Logic.select_item(gs, "lamparina")
+	var lamp: Dictionary = Logic.interact(gs, "bica")
+	check(lamp.get("open") == "sequence", "lamparina na bica abre a montagem")
+	check(not Logic.try_sequence(gs, "lamparina", ["agua_baixo", "carb_cima", "gotejador", "pederneira"]) and gs.has_item("carbureto"), "ordem errada: nada se perde")
+	check(not Logic.try_sequence(gs, "lamparina", ["carb_baixo", "agua_cima", "pederneira", "gotejador"]), "pederneira antes do chiado")
+	check(Logic.try_sequence(gs, "lamparina", ["carb_baixo", "agua_cima", "gotejador", "pederneira"]) and gs.has_item("lamparina_acesa"), "lamparina acesa")
+
+	# Ramo B: o pai.
+	var board: Dictionary = Logic.interact(gs, "quadro")
+	check(board.get("open") == "choice" and board.get("options").size() == 40 and board.get("cells").size() == 40, "quadro com 40 ganchos")
+	check(Logic.choose(gs, "quadro", "7").is_empty(), "gancho 7: a chapa está lá")
+	check(Logic.choose(gs, "quadro", "3").is_empty(), "gancho 3: estava na escala")
+	check(Logic.choose(gs, "quadro", "14").get("close") == true and gs.has_flag("pai_entrou"), "gancho 14: fora da escala")
+	Logic.interact(gs, "relogio_ponto")
+	check(gs.has_item("cartao_14"), "cartão 14 do relógio de ponto")
+
+	# Ramo C: a perícia.
+	gs.view = "escritorio"
+	Logic.interact(gs, "rolo_pavio")
+	check(gs.has_flag("leu_rotulo"), "rótulo do pavio")
+	var clock: Dictionary = Logic.interact(gs, "relogio_escritorio")
+	check(clock.get("open") == "clock_set" and clock.get("id") == "escritorio", "relógio do escritório")
+	check(not Logic.set_clock(gs, 3, 17, "escritorio"), "3h17 não é a hora do último fogo")
+	check(Logic.set_clock(gs, 3, 0, "escritorio") and gs.has_item("chave_mesa"), "3h00 dá a chave da mesa")
+	check(gs.has_flag("pai_sabia"), "pavio às 3h00 e cartão às 3h01: ele sabia")
+	Logic.select_item(gs, "chave_mesa")
+	Logic.interact(gs, "gaveta_mesa")
+	check(gs.has_item("apolice") and gs.has_item("recibo"), "apólice e recibo na gaveta")
+	check(Logic.interact(gs, "gaveta_mesa").get("open") == "choice", "perícia: escolher a cláusula")
+	check(Logic.choose(gs, "clausula", "I · Desabamento").is_empty(), "cláusula I não muda nada")
+	check(Logic.choose(gs, "clausula", "IV · Sinistro provocado").get("close") == true and gs.has_flag("clausula_ok"), "cláusula IV")
+
+	# A galeria.
+	gs.view = "galeria"
+	Logic.interact(gs, "boca_1")
+	Logic.select_item(gs, "pe_de_cabra")
+	Logic.interact(gs, "boca_3")
+	check(not gs.has_flag("boca_certa"), "Galeria III: a chama fica de pé, Lúcia não arranca às cegas")
+	Logic.select_item(gs, "pe_de_cabra")
+	var travessa: Dictionary = Logic.interact(gs, "boca_2")
+	check(gs.has_flag("boca_certa") and travessa.get("action", {}).get("id") == "c5_chapa", "Galeria II: a travessa e as chapas")
+	Logic.zoom_action(gs, "c5_chapa")
+	check(gs.has_item("chapa_14") and gs.has_flag("chapas_achadas"), "chapa 14")
+	check(Logic.take_photo(gs), "com a lamparina, a galeria se fotografa")
+	Logic.develop(gs, "galeria")
+	Logic.enter_photo(gs, "galeria")
+	check(Logic.interact(gs, "pavio").is_empty(), "antes do casaco, o pavio é só um pavio")
+	Logic.interact(gs, "casaco")
+	check(gs.has_item("bilhete_tomas"), "bilhete do pai no casaco")
+	var fuse: Dictionary = Logic.interact(gs, "pavio")
+	check(fuse.get("action", {}).get("id") == "c5_pavio", "o pavio de 1899")
+	Logic.zoom_action(gs, "c5_pavio")
+	check(gs.has_flag("lembranca") and not Logic.chapter_complete(gs), "a lembrança; dentro da foto o capítulo ainda não fecha")
+	Logic.leave_photo(gs)
+	check(Logic.chapter_complete(gs) and Logic.stage(gs) == "fim", "capítulo 5 completo")
+	gs.free()
+
+
+func test_chapter5_rules() -> void:
+	var gs = fresh()
+	Logic.start_chapter(gs, 5)
+	var n := 0
+	for i in range(1, 41):
+		if not Logic.Cap5.ESCALA.has(i) and not Logic.Cap5.HANGING_1924.has(i):
+			n += 1
+			check(i == Logic.Cap5.FATHER_TAG, "o único gancho vazio fora da escala é o 14")
+	check(n == 1, "só um gancho vazio fora da escala")
+	check(Logic.Cap5.ESCALA.size() + 1 == 31, "30 na escala + o pai = 31")
+	# 8,5 m a 2 minutos por metro: 17 minutos antes das 3h17.
+	check(Logic.Cap5.LAST_FIRE == [3, 0], "o último fogo às 3h00")
+	# Quadro antes da escala: o 14 ainda não diz nada.
+	check(Logic.choose(gs, "quadro", "14").is_empty() and not gs.has_flag("pai_entrou"), "sem a escala, o 14 é só mais um gancho vazio")
+	gs.free()
+
+
 func test_save_roundtrip() -> void:
 	var gs = fresh()
 	gs.save_enabled = true
@@ -564,7 +721,9 @@ func test_content() -> void:
 		"c1_porta", "c2_receita", "c2_herbario", "c2_balanca", "c2_escrivaninha", "c2_dose", "c2_cha",
 		"c3_tesoura", "c3_molde", "c3_bolso", "c3_dechado", "c3_carreteis", "c3_bau", "c3_manto", "c3_menina",
 		"c4_porta", "c4_tabela", "c4_cordas", "c4_dobre", "c4_mineiro", "c4_exvoto", "c4_batismo", "c4_voz", "c4_exame",
-		"c4_tombo", "c4_portinhola", "c4_grade", "c4_cruz", "fim"]
+		"c4_tombo", "c4_portinhola", "c4_grade", "c4_cruz", "c2_frascos", "c2_tinta",
+		"c5_pe_de_cabra", "c5_tabuas", "c5_grade", "c5_carbureto", "c5_lamparina", "c5_chapa", "c5_auditoria", "c5_pavio",
+		"c5_clausula", "c5_boca", "c5_chapas", "c5_casaco", "c5_lembranca", "fim"]
 	for s in stages:
 		check(Content.HINTS.has(s) and Content.HINTS[s].size() == 3, "3 dicas para " + s)
 	var ids := {}

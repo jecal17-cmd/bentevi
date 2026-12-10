@@ -1,5 +1,7 @@
 extends PanelContainer
-## Acertar os ponteiros do relógio de pêndulo.
+## Acertar os ponteiros de um relógio: o de pêndulo do Cap. 1 (padrão) ou, com setup(),
+## outro relógio (Cap. 5: o do escritório da mina). "region" recorta o mostrador na arte,
+## para o centro e o raio baterem com os ponteiros desenhados em código.
 
 signal submitted(hour: int, minute: int)
 signal closed
@@ -10,6 +12,19 @@ const Art := preload("res://scripts/ui/art.gd")
 
 var hour := 3
 var minute := 15
+var art_name := "pendulo_zoom"
+var art_region := Rect2()
+var title_text := "Relógio de pêndulo"
+var caption := "Na base, gravado: \"Marque a hora oficial.\""
+var submit_text := "Soltar o pêndulo"
+
+
+func setup(params: Dictionary) -> void:
+	art_name = params.get("art", art_name)
+	art_region = params.get("region", art_region)
+	title_text = params.get("title", title_text)
+	caption = params.get("caption", caption)
+	submit_text = params.get("submit", submit_text)
 var _clock: Control
 var _readout: Label
 
@@ -24,7 +39,14 @@ func _ready() -> void:
 	# Quadrado fixo: esticado na vertical, o mostrador era cortado dos lados.
 	face.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 	row.add_child(face)
-	var dial := Art.load_art("pendulo_zoom")
+	var dial: Texture2D = Art.load_art(art_name)
+	if dial != null and art_region.has_area():
+		var atlas := AtlasTexture.new()
+		atlas.atlas = dial
+		# A região está em coordenadas 1920x1080; a textura pode ter sido reduzida na importação.
+		var k := dial.get_width() / 1920.0
+		atlas.region = Rect2(art_region.position * k, art_region.size * k)
+		dial = atlas
 	if dial != null:
 		var tex := TextureRect.new()
 		tex.texture = dial
@@ -41,8 +63,8 @@ func _ready() -> void:
 	v.add_theme_constant_override("separation", 20)
 	v.custom_minimum_size = Vector2(560, 0)
 	row.add_child(v)
-	v.add_child(ThemeFactory.title("Relógio de pêndulo"))
-	v.add_child(ThemeFactory.label("Na base, gravado: \"Marque a hora oficial.\"", 0, ThemeFactory.INK_QUIET))
+	v.add_child(ThemeFactory.title(title_text))
+	v.add_child(ThemeFactory.label(caption, 0, ThemeFactory.INK_QUIET))
 	_readout = ThemeFactory.label("", 72)
 	v.add_child(_readout)
 	v.add_child(_adjuster("Horas", func(d): _change(d, 0)))
@@ -53,7 +75,7 @@ func _ready() -> void:
 	v.add_child(actions)
 	var back := ThemeFactory.button("Voltar", Vector2(220, 96))
 	back.pressed.connect(closed.emit)
-	var ok := ThemeFactory.button("Soltar o pêndulo", Vector2(320, 96))
+	var ok := ThemeFactory.button(submit_text, Vector2(320, 96))
 	ok.pressed.connect(func(): submitted.emit(hour, minute))
 	actions.add_child(back)
 	actions.add_child(ok)

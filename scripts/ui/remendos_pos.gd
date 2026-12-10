@@ -24,4 +24,9 @@ const POS := {
 	"laboratorio_1924_escrivaninha": Vector2(5, 370),
 	"laboratorio_1924_pilao": Vector2(802, 330),
 	"coro_1924_tombo_aberto": Vector2(1290, 488),
+	"escritorio_1899_sem_carbureto": Vector2(30, 370),
+	"balcao_1924_tabela": Vector2(1025, 102),
+	"balcao_1924_bandeja": Vector2(45, 550),
+	"balcao_1899_tabela": Vector2(1025, 102),
+	"balcao_1899_bandeja": Vector2(45, 550),
 }

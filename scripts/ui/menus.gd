@@ -206,6 +206,7 @@ func show_chapter_end() -> void:
 			"Uma xícara pequena. Uma mão de homem. Uma voz calma, perto demais:",
 			"— Beba, menina. Amanhã você não vai lembrar de nada.",
 			"Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto.",
+			"Embaixo da ordem do coronel, a letra de Augusto: \"Esquecer basta.\"",
 			"No corredor, alguém pedala uma máquina de costura no escuro.",
 		], "Fim do Capítulo 2", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
 			[["Menu", "title"], ["Seguir para o quarto de costura", "next"]], "fim_botica")
@@ -220,7 +221,7 @@ func show_chapter_end() -> void:
 			"A menina sou eu.",
 		], "Fim do Capítulo 3", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
 			[["Menu", "title"], ["Seguir para a capela", "next"]], "fim_costura")
-	else:
+	elif GameState.chapter == 4:
 		Settings.unlock(5)
 		panel.setup([
 			"A cruz de duas travessas range e gira. A carta pesa mais do que o papel.",
@@ -229,8 +230,20 @@ func show_chapter_end() -> void:
 			"Eu sou de fora. E sou daqui: afilhada dos dois que guardaram o segredo.",
 			"Do nicho vem um vento frio, com cheiro de terra molhada. A mina passa por baixo desta casa.",
 			"Lá no alto, o sino grande ainda vibra pelos 31.",
-		], "Fim do Capítulo 4", tr("Capítulo 5 — A Mina da Aurora: em breve. Nomes dos mineiros encontrados: %d de 31.") % names,
-			[["Menu", "title"], ["Jogar o capítulo de novo", "replay"]], "fim_capela")
+		], "Fim do Capítulo 4", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
+			[["Menu", "title"], ["Seguir para a mina", "next"]], "fim_capela")
+	else:
+		Settings.unlock(6)
+		panel.setup([
+			"Atrás do vagonete, uma menina de sete anos aperta uma boneca de madeira.",
+			"Um homem de chapéu, de costas, risca o fósforo. Ao lado dele, o coronel olha o relógio: três horas.",
+			"Meu pai passa correndo, sem casaco, para dentro da galeria, gritando os nomes.",
+			"No arco da mina, um bem-te-vi canta. O coronel se vira para o vagonete. Ele me viu.",
+			"Às 3h17, a terra fecha a boca da galeria nova.",
+			"O atestado em branco da botica tinha o meu tamanho.",
+			"Eu vi. O bem-te-vi viu. E agora eu lembro.",
+		], "Fim do Capítulo 5", tr("Epílogo — A Gaiola: em breve. Nomes dos mineiros encontrados: %d de 31.") % names,
+			[["Menu", "title"], ["Jogar o capítulo de novo", "replay"]], "fim_mina")
 	panel.chosen.connect(_on_chapter_end_choice)
 	main.open_modal(panel, "chapter_end")
 	Audio.bed("music_menu")

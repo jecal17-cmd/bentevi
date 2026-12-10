@@ -67,7 +67,7 @@ msgstr "Augusto의 작업대"
 msgid "Mesa da máquina"
 msgstr "재봉틀 탁자"
 
-#: scripts/game/content.gd:30 scripts/game/hotspots.gd:97
+#: scripts/game/content.gd:30 scripts/game/hotspots.gd:102
 msgid "Manequim"
 msgstr "마네킹"
 
@@ -87,1223 +87,1603 @@ msgstr "고해소"
 msgid "Campanário"
 msgstr "종탑"
 
-#: scripts/game/content.gd:38
+#: scripts/game/content.gd:35 scripts/game/hotspots.gd:155
+msgid "Boca da mina"
+msgstr "갱구"
+
+#: scripts/game/content.gd:36
+msgid "Escritório da mina"
+msgstr "광산 사무소"
+
+#: scripts/game/content.gd:37
+msgid "Galeria"
+msgstr "갱도"
+
+#: scripts/game/content.gd:41
 msgid "A porta do campanário está trancada."
 msgstr "종탑 문이 잠겨 있다."
 
 #: scripts/game/content.gd:42
+msgid "A grade da mina está fechada com corrente e cadeado."
+msgstr "갱구의 철창문은 쇠사슬과 자물쇠로 잠겨 있다."
+
+#: scripts/game/content.gd:46
 msgid "Câmera"
 msgstr "카메라"
 
-#: scripts/game/content.gd:42
+#: scripts/game/content.gd:46
 msgid "Minha câmera de fole. Cada chapa guarda um lugar como ele é... ou como foi."
 msgstr "나의 주름상자 카메라. 건판 한 장마다 한 장소를 지금 모습 그대로……혹은 예전 모습 그대로 담아 둔다."
 
-#: scripts/game/content.gd:44
+#: scripts/game/content.gd:48 scripts/game/content.gd:134 scripts/game/content.gd:139
 msgid "Bilhete"
 msgstr "기차표"
 
-#: scripts/game/content.gd:45
+#: scripts/game/content.gd:49
 msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n14 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
 msgstr "서미나스 철도.\n리우데자네이루 → São Lázaro das Cinzas.\n1899년 8월 14일.\n승객: Lúcia Vaz, 7세."
 
-#: scripts/game/content.gd:46
+#: scripts/game/content.gd:50
 msgid "No verso, a lápis:\n\"Assento 14. Acompanhante: C. Monteverde.\""
 msgstr "뒷면에 연필로:\n“14번 좌석. 동반자: C. Monteverde.”"
 
-#: scripts/game/content.gd:48 scripts/game/content.gd:87 scripts/game/content.gd:115
+#: scripts/game/content.gd:52 scripts/game/content.gd:91 scripts/game/content.gd:119
 msgid "Chave"
 msgstr "열쇠"
 
-#: scripts/game/content.gd:48
+#: scripts/game/content.gd:52
 msgid "Uma chave de latão. Em 1899 ela ainda brilhava."
 msgstr "놋쇠 열쇠. 1899년에는 아직 반짝였다."
 
-#: scripts/game/content.gd:49
+#: scripts/game/content.gd:53
 msgid "Pinça de revelação"
 msgstr "현상용 집게"
 
-#: scripts/game/content.gd:49
+#: scripts/game/content.gd:53
 msgid "Pinça"
 msgstr "집게"
 
-#: scripts/game/content.gd:49
+#: scripts/game/content.gd:53
 msgid "A pinça de bambu da câmara escura. Tira a chapa do banho sem queimar os dedos."
 msgstr "암실에서 쓰는 대나무 집게. 손가락을 데지 않고 약품 속 건판을 꺼낼 수 있다."
 
-#: scripts/game/content.gd:51
+#: scripts/game/content.gd:55
 msgid "Telegrama"
 msgstr "전보"
 
-#: scripts/game/content.gd:52
+#: scripts/game/content.gd:56
 msgid "TELEGRAMMA · S. LÁZARO DAS CINZAS · 14 AGO 1899\nAO CHEFE DA ESTAÇÃO:\nO CARRO DO CASARÃO SÓ VEM AO SINAL DE SEMPRE PT\nO APITO REPETE O SINO DA MATRIZ PT\nNINGUÉM SOBE SEM O CARRO PT\n— J. M."
 msgstr "전보 · S. LÁZARO DAS CINZAS · 1899년 8월 14일\n역장 앞:\n저택 마차는 늘 하던 신호에만 옴 STOP\n호루라기는 성당 종소리를 따라 할 것 STOP\n마차 없이는 아무도 못 올라옴 STOP\n— J. M."
 
-#: scripts/game/content.gd:53
+#: scripts/game/content.gd:57
 msgid "As bordas estão queimadas. No canto, a lápis:\n\"O sino toca fora de hora para quem sabe ouvir.\""
 msgstr "가장자리가 타 있다. 구석에 연필로:\n“종은 들을 줄 아는 이를 위해 때아닌 때에 울린다.”"
 
-#: scripts/game/content.gd:55 scripts/game/logic_prologo.gd:73
+#: scripts/game/content.gd:59 scripts/game/logic_prologo.gd:73
 msgid "Apito do chefe da estação"
 msgstr "역장의 호루라기"
 
-#: scripts/game/content.gd:55
+#: scripts/game/content.gd:59
 msgid "Apito"
 msgstr "호루라기"
 
-#: scripts/game/content.gd:55
+#: scripts/game/content.gd:59
 msgid "Apito de latão, preso a uma corrente. Ainda tem gosto de ferrugem."
 msgstr "사슬에 매달린 놋쇠 호루라기. 아직도 녹 맛이 난다."
 
-#: scripts/game/content.gd:57 scripts/game/content.gd:124
+#: scripts/game/content.gd:61 scripts/game/content.gd:128
 msgid "Carta"
 msgstr "편지"
 
-#: scripts/game/content.gd:58
+#: scripts/game/content.gd:62
 msgid "Não há tinta. A mensagem foi bordada em linha amarela:\n\n\"O bem-te-vi viu.\nVolte para casa.\n— C.\""
 msgstr "잉크는 없다. 글은 노란 실로 수놓아져 있다:\n\n“Bem-te-vi가 보았다.\n집으로 돌아와.\n— C.”"
 
-#: scripts/game/content.gd:59
+#: scripts/game/content.gd:63
 msgid "No avesso do bordado, um pequeno pássaro de peito amarelo... e um número em ponto-cruz: 14."
 msgstr "자수 뒷면에, 가슴이 노란 작은 새……그리고 십자수로 놓은 숫자: 14."
 
-#: scripts/game/content.gd:62
+#: scripts/game/content.gd:66
 msgid "Recado de Ester"
 msgstr "Ester의 쪽지"
 
-#: scripts/game/content.gd:62 scripts/game/hotspots.gd:57
+#: scripts/game/content.gd:66 scripts/game/hotspots.gd:57
 msgid "Recado"
 msgstr "쪽지"
 
-#: scripts/game/content.gd:63
+#: scripts/game/content.gd:67
 msgid "\"Seja bem-vinda, senhora Vaz.\nA família repousa.\nPor respeito ao meu marido,\nnão descubra o espelho.\n— Ester Monteverde\""
 msgstr "“어서 오세요, Vaz 부인.\n가족은 쉬고 있습니다.\n제 남편을 존중하는 뜻에서,\n거울의 덮개는 벗기지 마세요.\n— Ester Monteverde”"
 
-#: scripts/game/content.gd:65
+#: scripts/game/content.gd:69
 msgid "Fósforos"
 msgstr "성냥"
 
-#: scripts/game/content.gd:65
+#: scripts/game/content.gd:69
 msgid "Uma caixa de fósforos de pau. Restam poucos."
 msgstr "나무 성냥갑. 몇 개 남지 않았다."
 
-#: scripts/game/content.gd:66
+#: scripts/game/content.gd:70
 msgid "Medalha (torre)"
 msgstr "메달(탑)"
 
-#: scripts/game/content.gd:66
+#: scripts/game/content.gd:70
 msgid "Torre"
 msgstr "탑"
 
-#: scripts/game/content.gd:66
+#: scripts/game/content.gd:70
 msgid "Medalha de Santa Bárbara, padroeira dos mineiros. Uma torre gravada."
 msgstr "광부의 수호성인, 성녀 바르바라의 메달. 탑이 새겨져 있다."
 
-#: scripts/game/content.gd:67
+#: scripts/game/content.gd:71
 msgid "Medalha (muleta)"
 msgstr "메달(목발)"
 
-#: scripts/game/content.gd:67
+#: scripts/game/content.gd:71
 msgid "Muleta"
 msgstr "목발"
 
-#: scripts/game/content.gd:67
+#: scripts/game/content.gd:71
 msgid "Medalha de São Lázaro. Uma muleta gravada. Fria, como se ninguém a tocasse há anos."
 msgstr "성 라자로의 메달. 목발이 새겨져 있다. 몇 년 동안 아무도 만지지 않은 듯 차갑다."
 
-#: scripts/game/content.gd:68
+#: scripts/game/content.gd:72
 msgid "Medalha (sol)"
 msgstr "메달(태양)"
 
-#: scripts/game/content.gd:68
+#: scripts/game/content.gd:72
 msgid "Sol"
 msgstr "태양"
 
-#: scripts/game/content.gd:68
+#: scripts/game/content.gd:72
 msgid "Medalha de Nossa Senhora da Aurora. Um sol nascente — o mesmo nome da mina."
 msgstr "새벽의 성모 메달. 떠오르는 태양 — 광산과 같은 이름, 아우로라 광산."
 
-#: scripts/game/content.gd:70
+#: scripts/game/content.gd:74
 msgid "Atestado"
 msgstr "진단서"
 
-#: scripts/game/content.gd:71
+#: scripts/game/content.gd:75
 msgid "ATESTADO DE ÓBITO\nJoaquim Monteverde, 71 anos.\nCausa: o coração.\nHora oficial: 2h40.\n\nDr. Augusto Monteverde, médico e filho."
 msgstr "사망 진단서\nJoaquim Monteverde, 71세.\n사인: 심장.\n공식 시각: 2시 40분.\n\n의사이자 아들, Augusto Monteverde."
 
-#: scripts/game/content.gd:72
+#: scripts/game/content.gd:76
 msgid "No verso, outra letra, tremida:\n\"Os relógios não mentem.\""
 msgstr "뒷면에 다른 필체로, 떨리는 글씨:\n“시계는 거짓말하지 않는다.”"
 
-#: scripts/game/content.gd:74
+#: scripts/game/content.gd:78
 msgid "Chave de corda"
 msgstr "태엽 열쇠"
 
-#: scripts/game/content.gd:74
+#: scripts/game/content.gd:78
 msgid "Corda"
 msgstr "태엽"
 
-#: scripts/game/content.gd:74
+#: scripts/game/content.gd:78
 msgid "Chave de dar corda, de latão. Veio de 1899 e ainda está morna."
 msgstr "놋쇠 태엽 열쇠. 1899년에서 왔고, 아직 따뜻하다."
 
-#: scripts/game/content.gd:75
+#: scripts/game/content.gd:79
 msgid "Pepita"
 msgstr "금덩이"
 
-#: scripts/game/content.gd:75
+#: scripts/game/content.gd:79
 msgid "Uma pepita de ouro coberta de terra escura. Terra da Mina da Aurora."
 msgstr "검은 흙이 묻은 금덩이. 아우로라 광산의 흙이다."
 
-#: scripts/game/content.gd:76
+#: scripts/game/content.gd:80
 msgid "Chavinha"
 msgstr "작은 열쇠"
 
-#: scripts/game/content.gd:76
+#: scripts/game/content.gd:80
 msgid "Uma chave miúda, de cômoda. Cheira a sachê de alfazema."
 msgstr "서랍장용 작은 열쇠. 라벤더 향주머니 냄새가 난다."
 
-#: scripts/game/content.gd:77
+#: scripts/game/content.gd:81
 msgid "Chave da porta"
 msgstr "문 열쇠"
 
-#: scripts/game/content.gd:77 scripts/game/hotspots.gd:58 scripts/game/hotspots.gd:66
+#: scripts/game/content.gd:81 scripts/game/hotspots.gd:58 scripts/game/hotspots.gd:69
 msgid "Porta"
 msgstr "문"
 
-#: scripts/game/content.gd:77
+#: scripts/game/content.gd:81
 msgid "Chave grande, de ferro. Em 1899 ela estava na fechadura, do lado de dentro."
 msgstr "커다란 쇠 열쇠. 1899년에는 안쪽에서 자물쇠에 꽂혀 있었다."
 
-#: scripts/game/content.gd:79
+#: scripts/game/content.gd:83
 msgid "Página arrancada"
 msgstr "찢긴 페이지"
 
-#: scripts/game/content.gd:79
+#: scripts/game/content.gd:83
 msgid "Receita"
 msgstr "처방"
 
-#: scripts/game/content.gd:80
+#: scripts/game/content.gd:84
 msgid "Receituário de A. M. — 14 de agosto de 1899.\n\nPara fazer esquecer.\nQuatro ervas, moídas nesta ordem:\nalface-brava, mulungu, tília\ne papoula-da-califórnia.\nAdoçar com mel. A dose, pela idade."
 msgstr "A. M.의 처방록 — 1899년 8월 14일.\n\n잊게 하기 위하여.\n약초 네 가지를 이 순서로 빻는다:\n야생 상추, 물룽구, 린덴\n그리고 캘리포니아 양귀비.\n꿀로 달게 한다. 양은 나이에 따라."
 
-#: scripts/game/content.gd:81
+#: scripts/game/content.gd:85
 msgid "No verso, um passarinho desenhado a lápis, com letra de criança."
 msgstr "뒷면에 연필로 그린 작은 새. 아이의 글씨다."
 
-#: scripts/game/content.gd:84
+#: scripts/game/content.gd:88
 msgid "Atestado em branco"
 msgstr "빈 진단서"
 
-#: scripts/game/content.gd:84
+#: scripts/game/content.gd:88
 msgid "Em branco"
 msgstr "빈칸"
 
-#: scripts/game/content.gd:85
+#: scripts/game/content.gd:89
 msgid "ATESTADO DE ÓBITO\nNome: ____________\nCausa: febre.\n\nDr. Augusto Monteverde.\n\nAssinado antes de alguém morrer."
 msgstr "사망 진단서\n이름: ____________\n사인: 열병.\n\n의사 Augusto Monteverde.\n\n누군가 죽기도 전에 서명되었다."
 
-#: scripts/game/content.gd:87
+#: scripts/game/content.gd:91
 msgid "Chave da escrivaninha"
 msgstr "책상 열쇠"
 
-#: scripts/game/content.gd:87
+#: scripts/game/content.gd:91
 msgid "Chave de latão, com uma etiqueta: \"Escr.\". Estava na gavetinha da balança."
 msgstr "“책상”이라고 적힌 꼬리표가 달린 놋쇠 열쇠. 저울의 작은 서랍에 있었다."
 
-#: scripts/game/content.gd:89
+#: scripts/game/content.gd:93
 msgid "Trinta e um atestados"
 msgstr "서른한 장의 진단서"
 
-#: scripts/game/content.gd:89
+#: scripts/game/content.gd:93
 msgid "Atestados"
 msgstr "진단서 뭉치"
 
-#: scripts/game/content.gd:90
+#: scripts/game/content.gd:94
 msgid "Um maço amarrado com barbante preto.\nTrinta e um atestados de óbito.\nTodos de 14 de agosto de 1899.\nTodos com a mesma causa: febre.\nTodos assinados por Augusto."
 msgstr "검은 끈으로 묶은 종이 뭉치.\n사망 진단서 서른한 장.\n모두 1899년 8월 14일.\n모두 같은 사인: 열병.\n모두 Augusto의 서명."
 
-#: scripts/game/content.gd:91
+#: scripts/game/content.gd:95
 msgid "No último, a mesma letra tremida do atestado do coronel:\n\"Não foi febre.\""
 msgstr "마지막 장에, 대령의 진단서와 같은 떨리는 필체로:\n“열병이 아니었다.”"
 
-#: scripts/game/content.gd:93
+#: scripts/game/content.gd:97
 msgid "Mão de pilão"
 msgstr "막자"
 
-#: scripts/game/content.gd:93
+#: scripts/game/content.gd:97
 msgid "Pilão"
 msgstr "막자"
 
-#: scripts/game/content.gd:93
+#: scripts/game/content.gd:97
 msgid "Mão de pilão de bronze, gasta de tanto moer. Cheira a ervas amargas."
 msgstr "닳도록 빻은 청동 막자. 쓴 약초 냄새가 난다."
 
-#: scripts/game/content.gd:94
+#: scripts/game/content.gd:98
 msgid "Tesoura de costureira"
 msgstr "재단 가위"
 
-#: scripts/game/content.gd:94
+#: scripts/game/content.gd:98
 msgid "Tesoura"
 msgstr "가위"
 
-#: scripts/game/content.gd:94
+#: scripts/game/content.gd:98
 msgid "Tesoura de ferro, pesada, de cabos pretos. Ainda corta fino."
 msgstr "검은 손잡이의 묵직한 쇠 가위. 아직도 잘 든다."
 
-#: scripts/game/content.gd:95
+#: scripts/game/content.gd:99
 msgid "Carretel amarelo"
 msgstr "노란 실패"
 
-#: scripts/game/content.gd:95 scripts/game/logic_cap3.gd:22 scripts/game/logic_cap3.gd:35
+#: scripts/game/content.gd:99 scripts/game/logic_cap3.gd:22 scripts/game/logic_cap3.gd:35
 msgid "Amarelo"
 msgstr "노란색"
 
-#: scripts/game/content.gd:95
+#: scripts/game/content.gd:99
 msgid "Um carretel de linha amarela, quase no fim. A mesma linha da carta que me trouxe até aqui."
 msgstr "거의 다 쓴 노란 실 실패. 나를 여기로 부른 편지와 같은 실이다."
 
-#: scripts/game/content.gd:99
+#: scripts/game/content.gd:103
 msgid "Canhoto da passagem"
 msgstr "차표 반쪽"
 
-#: scripts/game/content.gd:99
+#: scripts/game/content.gd:103
 msgid "Canhoto"
 msgstr "반쪽"
 
-#: scripts/game/content.gd:100
+#: scripts/game/content.gd:104
 msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança."
 msgstr "서미나스 철도. 반쪽.\nSão Lázaro das Cinzas → 리우데자네이루.\n1899년 8월 15일, 5시 10분 기차.\n어린이 한 명."
 
-#: scripts/game/content.gd:101
+#: scripts/game/content.gd:105
 msgid "No verso, a lápis, na letra de Celeste:\n\"Rua do Catete, 112.\nQue não volte nunca.\""
 msgstr "뒷면에 연필로, Celeste의 글씨:\n“Rua do Catete, 112.\n다시는 돌아오지 않기를.”"
 
-#: scripts/game/content.gd:103
+#: scripts/game/content.gd:107
 msgid "Chave do baú"
 msgstr "트렁크 열쇠"
 
-#: scripts/game/content.gd:103 scripts/game/hotspots.gd:103
+#: scripts/game/content.gd:107 scripts/game/hotspots.gd:108
 msgid "Baú"
 msgstr "트렁크"
 
-#: scripts/game/content.gd:103
+#: scripts/game/content.gd:107
 msgid "Chave redonda, de baú de viagem. Estava enrolada em linha amarela no fundo da caixa de carretéis."
 msgstr "여행용 트렁크의 둥근 열쇠. 실패 상자 바닥에서 노란 실에 감겨 있었다."
 
-#: scripts/game/content.gd:105
+#: scripts/game/content.gd:109
 msgid "Vestidinho de viagem"
 msgstr "작은 여행복"
 
-#: scripts/game/content.gd:105
+#: scripts/game/content.gd:109
 msgid "Vestido"
 msgstr "드레스"
 
-#: scripts/game/content.gd:106
+#: scripts/game/content.gd:110
 msgid "Um vestido de viagem de criança, de lã escura.\nNunca foi usado: a barra está só alinhavada.\nNão deu tempo de terminar."
 msgstr "짙은 모직으로 만든 아이용 여행복.\n한 번도 입지 않았다. 밑단은 시침질만 되어 있다.\n끝낼 시간이 없었던 것이다."
 
-#: scripts/game/content.gd:107
+#: scripts/game/content.gd:111
 msgid "Na gola, bordado em linha amarela:\nL. V."
 msgstr "옷깃에 노란 실로 수놓은 글자:\nL. V."
 
-#: scripts/game/content.gd:110
+#: scripts/game/content.gd:114
 msgid "Folheto da missa"
 msgstr "미사 안내지"
 
-#: scripts/game/content.gd:110
+#: scripts/game/content.gd:114
 msgid "Folheto"
 msgstr "안내지"
 
-#: scripts/game/content.gd:111
+#: scripts/game/content.gd:115
 msgid "Missa de sétimo dia pela alma do\nCel. Joaquim Monteverde.\nCapela de Santa Bárbara."
 msgstr "Joaquim Monteverde 대령의\n영혼을 위한 칠일 미사.\n성녀 바르바라 경당."
 
-#: scripts/game/content.gd:113
+#: scripts/game/content.gd:117
 msgid "Apagador de velas"
 msgstr "촛불 끄개"
 
-#: scripts/game/content.gd:113
+#: scripts/game/content.gd:117
 msgid "Apagador"
 msgstr "끄개"
 
-#: scripts/game/content.gd:113
+#: scripts/game/content.gd:117
 msgid "Um apagador de velas de latão, de haste comprida e fina. Cabe num buraco de fechadura."
 msgstr "길고 가는 자루가 달린 놋쇠 촛불 끄개. 열쇠 구멍에 들어간다."
 
-#: scripts/game/content.gd:114
+#: scripts/game/content.gd:118
 msgid "Cabeça de madeira"
 msgstr "나무 머리"
 
-#: scripts/game/content.gd:114
+#: scripts/game/content.gd:118
 msgid "Cabeça"
 msgstr "머리"
 
-#: scripts/game/content.gd:114
+#: scripts/game/content.gd:118
 msgid "A cabeça de um mineiro de madeira, de chapéu e lamparina. Estava enrolada num pano, dentro do sino grande."
 msgstr "모자와 등잔을 쓴 나무 광부의 머리. 천에 싸여 큰 종 안에 있었다."
 
-#: scripts/game/content.gd:115
+#: scripts/game/content.gd:119
 msgid "Chave da cruz"
 msgstr "십자가 열쇠"
 
-#: scripts/game/content.gd:115
+#: scripts/game/content.gd:119
 msgid "Chave de ferro com uma cruz no anel. Estava no peito oco do mineiro de madeira."
 msgstr "손잡이에 십자가가 달린 쇠 열쇠. 나무 광부의 빈 가슴 속에 있었다."
 
-#: scripts/game/content.gd:117 scripts/game/logic_cap4.gd:30 scripts/game/logic_cap4.gd:31
+#: scripts/game/content.gd:121 scripts/game/logic_cap4.gd:30 scripts/game/logic_cap4.gd:31
 msgid "Boneca de madeira"
 msgstr "나무 인형"
 
-#: scripts/game/content.gd:117
+#: scripts/game/content.gd:121
 msgid "Boneca"
 msgstr "인형"
 
-#: scripts/game/content.gd:118
+#: scripts/game/content.gd:122
 msgid "Uma boneca de madeira, do tamanho de uma mão.\nNo pescoço, uma volta de linha amarela."
 msgstr "손바닥만 한 나무 인형.\n목에 노란 실이 한 바퀴 감겨 있다."
 
-#: scripts/game/content.gd:119
+#: scripts/game/content.gd:123
 msgid "Na base, entalhado:\n\"L., nascida no dia da santa.\nQue viva longe.\""
 msgstr "받침에 새겨져 있다:\n“L., 성녀의 날에 태어남.\n멀리서 살기를.”"
 
-#: scripts/game/content.gd:121
+#: scripts/game/content.gd:125
 msgid "Chave do fecho"
 msgstr "책 잠금 열쇠"
 
-#: scripts/game/content.gd:121
+#: scripts/game/content.gd:125
 msgid "Fecho"
 msgstr "잠금"
 
-#: scripts/game/content.gd:121
+#: scripts/game/content.gd:125
 msgid "Chavinha de latão, de fecho de livro. Estava na gaveta do genuflexório."
 msgstr "책 잠금쇠용 작은 놋쇠 열쇠. 기도대 서랍에 있었다."
 
-#: scripts/game/content.gd:122
+#: scripts/game/content.gd:126
 msgid "Grade do confessionário"
 msgstr "고해소 창살"
 
-#: scripts/game/content.gd:122
+#: scripts/game/content.gd:126
 msgid "Grade"
 msgstr "창살"
 
-#: scripts/game/content.gd:122
+#: scripts/game/content.gd:126
 msgid "A grade de madeira que separa o padre de quem se confessa. Furos irregulares. Numa borda, uma cruz de duas travessas entalhada."
 msgstr "신부와 고해자를 가르는 나무 창살. 구멍이 제멋대로다. 한쪽 가장자리에 가로대가 둘인 십자가가 새겨져 있다."
 
-#: scripts/game/content.gd:124
+#: scripts/game/content.gd:128
 msgid "Carta do coronel"
 msgstr "대령의 편지"
 
-#: scripts/game/content.gd:125
+#: scripts/game/content.gd:129
 msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na noite de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
 msgstr "Bento에게\n내가 죽은 뒤에만 열 것. 가족은 누구도 보지 말 것.\n새 갱도가 열리면 내가 빼돌린 금이 드러났을 것이다. 광산 보험금이 더 많았다. 8월 14일 밤, 나는 사람들이 안에 있는 채로 갱도를 막고 도화선에 불을 붙이게 했다. 알고 있었다.\nAugusto는 서명했고 Ester는 입을 다물었다. 내가 시켰다. 용서는 구하지 않는다. 침묵을 구한다.\n— Joaquim Monteverde"
 
-#: scripts/game/content.gd:126
+#: scripts/game/content.gd:130
 msgid "Embaixo, outra letra:\n\"Não o absolvi. Guardei até a morte dele. A cabeça do mineiro de madeira ficou no sino grande: só a acha quem dobrar por eles. Que alguém de fora veja. — B.\"\n\nO lacre foi rompido uma vez e colado de novo com linha amarela."
 msgstr "그 아래, 다른 필체로:\n“나는 그를 사하지 않았다. 그가 죽을 때까지 간직했다. 나무 광부의 머리는 큰 종 안에 두었다. 그들을 위해 조종을 치는 사람만 찾을 것이다. 바깥의 누군가가 보기를. — B.”\n\n봉랍은 한 번 뜯겼다가 노란 실로 다시 붙여져 있다."
 
+#: scripts/game/content.gd:134 scripts/game/content.gd:139
+msgid "Bilhete do coronel"
+msgstr "대령의 쪽지"
+
+#: scripts/game/content.gd:135 scripts/game/content.gd:140
+msgid "Estava debaixo do frasco de arsênico, dobrado em quatro:\n\n\"Para a menina. Hoje.\n— J. M.\""
+msgstr "비소 병 밑에 네 번 접혀 있었다:\n\n\"그 여자아이에게. 오늘.\n— J. M.\""
+
+#: scripts/game/content.gd:136
+msgid "O verso parece em branco. Cheira a limão."
+msgstr "뒷면은 비어 있는 것 같다. 레몬 냄새가 난다."
+
+#: scripts/game/content.gd:141
+msgid "No verso, o calor fez aparecer a letra de Augusto, em tinta de limão:\n\n\"Não. Dei a ela o chá. Esquecer basta.\n— A.\""
+msgstr "뒷면에 열기로 Augusto의 글씨가 드러났다. 레몬즙 잉크로:\n\n\"안 됩니다. 그 아이에겐 차를 먹였어요. 잊는 것으로 충분합니다.\n— A.\""
+
+#: scripts/game/content.gd:144 scripts/game/content.gd:144
+msgid "Pé de cabra"
+msgstr "쇠지렛대"
+
+#: scripts/game/content.gd:144
+msgid "Ferro de mina, torto na ponta. Pesa como vinte e cinco anos."
+msgstr "광산의 쇠붙이, 끝이 휘었다. 스물다섯 해만큼 무겁다."
+
+#: scripts/game/content.gd:146
+msgid "Retalho bordado"
+msgstr "수놓은 천 조각"
+
+#: scripts/game/content.gd:146
+msgid "Retalho"
+msgstr "천 조각"
+
+#: scripts/game/content.gd:147
+msgid "Um retalho de linho, preso à ponta da linha amarela.\nBordado: um pássaro de peito amarelo."
+msgstr "노란 실 끝에 묶인 리넨 천 조각.\n수: 가슴이 노란 새 한 마리."
+
+#: scripts/game/content.gd:148
+msgid "Embaixo do pássaro, em ponto-cruz:\n\"Conte as chapas.\""
+msgstr "새 아래에 십자수로:\n\"번호판을 세어 봐.\""
+
+#: scripts/game/content.gd:150
+msgid "Chave do cadeado"
+msgstr "자물쇠 열쇠"
+
+#: scripts/game/content.gd:150 scripts/ui/panels/lock_panel.gd:11
+msgid "Cadeado"
+msgstr "자물쇠"
+
+#: scripts/game/content.gd:150
+msgid "Chave de cadeado, amarrada em linha amarela. Celeste trancou a grade e deixou a chave para quem soubesse puxar."
+msgstr "노란 실에 묶인 자물쇠 열쇠. Celeste는 철창문을 잠그고, 실을 당길 줄 아는 사람에게 열쇠를 남겼다."
+
+#: scripts/game/content.gd:151
+msgid "Carbureto"
+msgstr "카바이드"
+
+#: scripts/game/content.gd:151
+msgid "Pedras cinzentas de carbureto, de uma lata nova de 1899. Molhadas, soltam um gás que cheira a alho e queima claro."
+msgstr "1899년 새 통에서 꺼낸 회색 카바이드 덩어리. 물에 젖으면 마늘 냄새 나는 가스가 나와 환하게 탄다."
+
+#: scripts/game/content.gd:152
+msgid "Lamparina de carbureto"
+msgstr "카바이드 등"
+
+#: scripts/game/content.gd:152 scripts/game/content.gd:153
+msgid "Lamparina"
+msgstr "등"
+
+#: scripts/game/content.gd:152
+msgid "Lamparina de mineiro: carbureto no depósito de baixo, água no de cima, um gotejador, uma pederneira. Está seca."
+msgstr "광부의 등: 아래 통에 카바이드, 위 통에 물, 물방울 꼭지 하나, 부싯돌 하나. 말라 있다."
+
+#: scripts/game/content.gd:153
+msgid "Lamparina acesa"
+msgstr "켜진 등"
+
+#: scripts/game/content.gd:153
+msgid "A chama chia, clara e firme. Com ela, posso descer."
+msgstr "불꽃이 쉭쉭 소리를 내며 밝고 꿋꿋하다. 이걸로 내려갈 수 있다."
+
+#: scripts/game/content.gd:155
+msgid "Cartão de ponto nº 14"
+msgstr "출근 카드 14번"
+
+#: scripts/game/content.gd:155
+msgid "Cartão 14"
+msgstr "카드 14"
+
+#: scripts/game/content.gd:156
+msgid "MINA DA AURORA · CARTÃO 14\nTomás Vaz\n14 de agosto de 1899\nEntrada: 3h01\nSaída: —"
+msgstr "아우로라 광산 · 카드 14\nTomás Vaz\n1899년 8월 14일\n입갱: 3시 01분\n출갱: —"
+
 #: scripts/game/content.gd:157
+msgid "Meu pai não estava na escala daquela noite."
+msgstr "그날 밤, 아버지는 근무표에 없었다."
+
+#: scripts/game/content.gd:159
+msgid "Chave da mesa"
+msgstr "책상 열쇠"
+
+#: scripts/game/content.gd:159
+msgid "Mesa"
+msgstr "책상"
+
+#: scripts/game/content.gd:159
+msgid "Chavinha de gaveta, presa ao pêndulo com cera."
+msgstr "작은 서랍 열쇠. 추에 밀랍으로 붙어 있었다."
+
+#: scripts/game/content.gd:161
+msgid "Apólice de seguro"
+msgstr "보험 증권"
+
+#: scripts/game/content.gd:161
+msgid "Apólice"
+msgstr "증권"
+
+#: scripts/game/content.gd:162
+msgid "COMPANHIA GUANABARA DE SEGUROS · RIO DE JANEIRO\nApólice da Mina da Aurora.\nI. Cobre desabamento.\nII. Cobre inundação.\nIII. Cobre incêndio.\nIV. Não cobre sinistro provocado pelo segurado ou a seu mando.\nV. Aviso do sinistro em 30 dias."
+msgstr "과나바라 보험회사 · 리우데자네이루\n아우로라 광산 보험 증권.\nI. 붕락을 보상함.\nII. 침수를 보상함.\nIII. 화재를 보상함.\nIV. 피보험자가 일으켰거나 그의 지시로 일어난 사고는 보상하지 않음.\nV. 사고는 30일 안에 통지할 것."
+
+#: scripts/game/content.gd:163
+msgid "Segurado: Cel. Joaquim Monteverde.\nO emblema da companhia é um guarda-chuva. É a mesma companhia em que eu trabalho."
+msgstr "피보험자: Joaquim Monteverde 대령.\n회사 문장은 우산이다. 내가 일하는 바로 그 회사다."
+
+#: scripts/game/content.gd:166
+msgid "Recibo do seguro"
+msgstr "보험금 영수증"
+
+#: scripts/game/content.gd:166
+msgid "Recibo"
+msgstr "영수증"
+
+#: scripts/game/content.gd:167
+msgid "COMPANHIA GUANABARA DE SEGUROS\nIndenização paga: 300:000$000.\n20 de setembro de 1899.\nCausa: desabamento natural da galeria nova.\nLaudo: Dr. A. Monteverde."
+msgstr "과나바라 보험회사\n지급 보험금: 300:000$000.\n1899년 9월 20일.\n원인: 새 갱도의 자연 붕락.\n감정: A. Monteverde 의사."
+
+#: scripts/game/content.gd:168
+msgid "Os atestados da botica dizem \"febre\". O recibo diz \"desabamento\". As mesmas 31 mortes, duas causas."
+msgstr "약방의 사망 진단서는 \"열병\"이라 한다. 영수증은 \"붕락\"이라 한다. 같은 서른한 명의 죽음, 두 가지 원인."
+
+#: scripts/game/content.gd:170
+msgid "Chapa 14"
+msgstr "번호판 14"
+
+#: scripts/game/content.gd:170
+msgid "Chapa de latão, número 14. Ficou vinte e cinco anos no chão da travessa, junto das outras trinta."
+msgstr "놋쇠 번호판, 14번. 스물다섯 해 동안 다른 서른 개와 함께 연락갱 바닥에 있었다."
+
+#: scripts/game/content.gd:172
+msgid "Bilhete do meu pai"
+msgstr "아버지의 쪽지"
+
+#: scripts/game/content.gd:173
+msgid "\"Lu, se o pai demorar, vai com a madrinha.\n— T.\""
+msgstr "\"루, 아빠가 늦으면 대모님이랑 가거라.\n— T.\""
+
+#: scripts/game/content.gd:174
+msgid "Escrito às pressas, com carvão. Estava no bolso do casaco, num prego da galeria."
+msgstr "숯으로 급히 쓴 글씨. 갱도 못에 걸린 외투 주머니에 있었다."
+
+#: scripts/game/content.gd:210
 msgid "José Firmino da Silva, 34 anos, britador"
 msgstr "José Firmino da Silva, 34세, 쇄석공"
 
-#: scripts/game/content.gd:157
+#: scripts/game/content.gd:210
 msgid "Benedito Alves, 41 anos, carregador"
 msgstr "Benedito Alves, 41세, 운반공"
 
-#: scripts/game/content.gd:158
+#: scripts/game/content.gd:211
 msgid "Antônio Ribeiro, o Tonico, 19 anos, ajudante"
 msgstr "Antônio Ribeiro(토니쿠), 19세, 견습공"
 
-#: scripts/game/content.gd:158
+#: scripts/game/content.gd:211
 msgid "Sebastião Moreira, 52 anos, capataz"
 msgstr "Sebastião Moreira, 52세, 십장"
 
-#: scripts/game/content.gd:159
+#: scripts/game/content.gd:212
 msgid "Joaquim Pereira Lima, 28 anos, perfurador"
 msgstr "Joaquim Pereira Lima, 28세, 착암공"
 
-#: scripts/game/content.gd:159
+#: scripts/game/content.gd:212
 msgid "Raimundo Nonato, 37 anos, foguista"
 msgstr "Raimundo Nonato, 37세, 발파공"
 
-#: scripts/game/content.gd:160
+#: scripts/game/content.gd:213
 msgid "Francisco das Chagas, 23 anos, carregador"
 msgstr "Francisco das Chagas, 23세, 운반공"
 
-#: scripts/game/content.gd:160
+#: scripts/game/content.gd:213
 msgid "Manoel Bento, 45 anos, britador"
 msgstr "Manoel Bento, 45세, 쇄석공"
 
-#: scripts/game/content.gd:161
+#: scripts/game/content.gd:214
 msgid "Luiz Gonzaga Prado, 31 anos, ferreiro"
 msgstr "Luiz Gonzaga Prado, 31세, 대장장이"
 
-#: scripts/game/content.gd:161
+#: scripts/game/content.gd:214
 msgid "Pedro Cândido, 26 anos, perfurador"
 msgstr "Pedro Cândido, 26세, 착암공"
 
-#: scripts/game/content.gd:162
+#: scripts/game/content.gd:215
 msgid "João Batista Cruz, 39 anos, madeireiro"
 msgstr "João Batista Cruz, 39세, 갱목공"
 
-#: scripts/game/content.gd:162
+#: scripts/game/content.gd:215
 msgid "Geraldo Souza, 17 anos, ajudante"
 msgstr "Geraldo Souza, 17세, 견습공"
 
-#: scripts/game/content.gd:163
+#: scripts/game/content.gd:216
 msgid "Cícero Antunes, 48 anos, britador"
 msgstr "Cícero Antunes, 48세, 쇄석공"
 
-#: scripts/game/content.gd:163
+#: scripts/game/content.gd:216
 msgid "Domingos Ferreira, 33 anos, carregador"
 msgstr "Domingos Ferreira, 33세, 운반공"
 
-#: scripts/game/content.gd:164
+#: scripts/game/content.gd:217
 msgid "Tomás Vaz, 36 anos, perfurador"
 msgstr "Tomás Vaz, 36세, 착암공"
 
-#: scripts/game/content.gd:164
+#: scripts/game/content.gd:217
 msgid "Vicente Paulo, 29 anos, foguista"
 msgstr "Vicente Paulo, 29세, 발파공"
 
-#: scripts/game/content.gd:165
+#: scripts/game/content.gd:218
 msgid "Expedito Gomes, 44 anos, carregador"
 msgstr "Expedito Gomes, 44세, 운반공"
 
-#: scripts/game/content.gd:165
+#: scripts/game/content.gd:218
 msgid "Olímpio Barbosa, 50 anos, britador"
 msgstr "Olímpio Barbosa, 50세, 쇄석공"
 
-#: scripts/game/content.gd:166
+#: scripts/game/content.gd:219
 msgid "Severino Matos, 22 anos, ajudante"
 msgstr "Severino Matos, 22세, 견습공"
 
-#: scripts/game/content.gd:166
+#: scripts/game/content.gd:219
 msgid "Belmiro Castro, 38 anos, madeireiro"
 msgstr "Belmiro Castro, 38세, 갱목공"
 
-#: scripts/game/content.gd:167
+#: scripts/game/content.gd:220
 msgid "Lázaro Santana, 27 anos, perfurador"
 msgstr "Lázaro Santana, 27세, 착암공"
 
-#: scripts/game/content.gd:167
+#: scripts/game/content.gd:220
 msgid "Inácio Rocha, 35 anos, carregador"
 msgstr "Inácio Rocha, 35세, 운반공"
 
-#: scripts/game/content.gd:168
+#: scripts/game/content.gd:221
 msgid "Zacarias Lopes, 42 anos, britador"
 msgstr "Zacarias Lopes, 42세, 쇄석공"
 
-#: scripts/game/content.gd:168
+#: scripts/game/content.gd:221
 msgid "Firmino Teles, 30 anos, ferreiro"
 msgstr "Firmino Teles, 30세, 대장장이"
 
-#: scripts/game/content.gd:169
+#: scripts/game/content.gd:222
 msgid "Bernardino Reis, 46 anos, carregador"
 msgstr "Bernardino Reis, 46세, 운반공"
 
-#: scripts/game/content.gd:169
+#: scripts/game/content.gd:222
 msgid "Agenor Dias, 24 anos, perfurador"
 msgstr "Agenor Dias, 24세, 착암공"
 
-#: scripts/game/content.gd:170
+#: scripts/game/content.gd:223
 msgid "Hilário Campos, 55 anos, capataz"
 msgstr "Hilário Campos, 55세, 십장"
 
-#: scripts/game/content.gd:170
+#: scripts/game/content.gd:223
 msgid "Teodoro Nunes, 32 anos, foguista"
 msgstr "Teodoro Nunes, 32세, 발파공"
 
-#: scripts/game/content.gd:171
+#: scripts/game/content.gd:224
 msgid "Valdomiro Assis, 20 anos, ajudante"
 msgstr "Valdomiro Assis, 20세, 견습공"
 
-#: scripts/game/content.gd:171
+#: scripts/game/content.gd:224
 msgid "Arlindo Prates, 40 anos, britador"
 msgstr "Arlindo Prates, 40세, 쇄석공"
 
-#: scripts/game/content.gd:172
+#: scripts/game/content.gd:225
 msgid "Cândido Mendes, 18 anos, ajudante"
 msgstr "Cândido Mendes, 18세, 견습공"
 
-#: scripts/game/content.gd:177
+#: scripts/game/content.gd:230
 msgid "Riscado a canivete na cerca:"
 msgstr "울타리에 주머니칼로 새겨져 있다:"
 
-#: scripts/game/content.gd:178
+#: scripts/game/content.gd:231
 msgid "Escrito a giz na porta da bilheteria:"
 msgstr "매표소 문에 분필로 쓰여 있다:"
 
-#: scripts/game/content.gd:179
+#: scripts/game/content.gd:232
 msgid "Riscado no peitoril da janela:"
 msgstr "창턱에 긁어서 새겨져 있다:"
 
-#: scripts/game/content.gd:180
+#: scripts/game/content.gd:233
 msgid "Gravado na porta do fogão, ainda quente:"
 msgstr "난로 문에 새겨져 있다. 아직 따뜻하다:"
 
-#: scripts/game/content.gd:181
+#: scripts/game/content.gd:234
 msgid "Entalhado no cavalete do caixão:"
 msgstr "관 받침대에 새겨져 있다:"
 
-#: scripts/game/content.gd:182
+#: scripts/game/content.gd:235
 msgid "Bordado na barra da toalha:"
 msgstr "식탁보 단에 수놓아져 있다:"
 
-#: scripts/game/content.gd:183
+#: scripts/game/content.gd:236
 msgid "Riscado no tampo do balcão, sob a poeira:"
 msgstr "카운터 상판에, 먼지 아래 새겨져 있다:"
 
-#: scripts/game/content.gd:184
+#: scripts/game/content.gd:237
 msgid "Numa etiqueta de gavetinha, no lugar do nome da erva:"
 msgstr "작은 서랍의 이름표, 약초 이름이 있어야 할 자리에:"
 
-#: scripts/game/content.gd:185
+#: scripts/game/content.gd:238
 msgid "Na parede, a lápis, entre contas de cabeça:"
 msgstr "벽에 연필로, 계산한 숫자들 사이에:"
 
-#: scripts/game/content.gd:186
+#: scripts/game/content.gd:239
 msgid "A lápis, na borda do molde, entre as medidas:"
 msgstr "옷본 가장자리에 연필로, 치수들 사이에:"
 
-#: scripts/game/content.gd:187
+#: scripts/game/content.gd:240
 msgid "Gravado na base de ferro da máquina de costura:"
 msgstr "재봉틀의 쇠 받침에 새겨져 있다:"
 
-#: scripts/game/content.gd:188
+#: scripts/game/content.gd:241
 msgid "Bordado por baixo do assento da cadeira de Celeste:"
 msgstr "Celeste의 의자 방석 아래에 수놓아져 있다:"
 
-#: scripts/game/content.gd:189
+#: scripts/game/content.gd:242
 msgid "Riscado na roda de ferro do pedal, gasta de tanto girar:"
 msgstr "발판의 쇠바퀴에 새겨져 있다. 하도 돌아서 닳았다:"
 
-#: scripts/game/content.gd:190
+#: scripts/game/content.gd:243
 msgid "Na sola de uma perna de cera: \"Por Expedito, que volte inteiro\":"
 msgstr "밀랍 다리의 발바닥에: “Expedito를 위해, 온전히 돌아오기를”:"
 
-#: scripts/game/content.gd:191
+#: scripts/game/content.gd:244
 msgid "Riscado a canivete no corrimão da escada do campanário:"
 msgstr "종탑 계단 난간에 주머니칼로 새겨져 있다:"
 
-#: scripts/game/content.gd:192
+#: scripts/game/content.gd:245
 msgid "Nos proclamas da porta: \"Querem casar-se Severino Matos e Ana do Carmo\":"
 msgstr "문에 붙은 혼인 공고에: “Severino Matos와 Ana do Carmo가 혼인하고자 함”:"
 
-#: scripts/game/content.gd:193
+#: scripts/game/content.gd:246
 msgid "No cartãozinho de uma vela aos pés da santa: \"Pela saúde de Lázaro Santana\":"
 msgstr "성녀 발치의 초에 달린 작은 카드에: “Lázaro Santana의 건강을 위해”:"
 
-#: scripts/game/content.gd:198
+#: scripts/game/content.gd:247
+msgid "Riscado a prego na roda do vagonete tombado:"
+msgstr "넘어진 광차 바퀴에 못으로 새겨져 있다:"
+
+#: scripts/game/content.gd:248
+msgid "Riscado no poste onde o cavalo está amarrado: \"Santa Bárbara, guarde o Zacarias\":"
+msgstr "말이 매인 기둥에 새겨져 있다: \"성녀 바르바라여, Zacarias를 지켜 주소서\":"
+
+#: scripts/game/content.gd:249
+msgid "Marcado a ferro quente no banco da guarita, com o sinal do ferreiro:"
+msgstr "초소 벤치에 인두로 지져 놓았다. 대장장이의 표시와 함께:"
+
+#: scripts/game/content.gd:250
+msgid "A giz na parede do escritório, entre contas de vales:"
+msgstr "사무소 벽에 분필로, 가불 셈 사이에:"
+
+#: scripts/game/content.gd:251
+msgid "Riscado na tampa de uma marmita, ao lado do casaco:"
+msgstr "외투 옆 도시락 뚜껑에 새겨져 있다:"
+
+#: scripts/game/content.gd:252
+msgid "A giz no vagonete da galeria: \"Capataz da turma da noite\":"
+msgstr "갱도 광차에 분필로: \"야간조 반장\":"
+
+#: scripts/game/content.gd:257
 msgid "O relógio lá fora parou numa hora estranha."
 msgstr "바깥 시계가 이상한 시각에 멈춰 있다."
 
-#: scripts/game/content.gd:198
+#: scripts/game/content.gd:257
 msgid "A mala pede três números. Que horas o relógio marca?"
 msgstr "여행 가방은 숫자 세 개를 원한다. 시계는 몇 시를 가리키고 있지?"
 
-#: scripts/game/content.gd:198
+#: scripts/game/content.gd:257
 msgid "Abra a mala com o código 3-1-7."
 msgstr "비밀번호 3-1-7로 여행 가방을 열자."
 
-#: scripts/game/content.gd:199
+#: scripts/game/content.gd:258
 msgid "Minha câmera guarda lugares. Talvez guarde mais do que isso."
 msgstr "내 카메라는 장소를 담아 둔다. 어쩌면 그 이상도."
 
-#: scripts/game/content.gd:199
+#: scripts/game/content.gd:258
 msgid "Toque em Fotografar para gastar uma chapa neste lugar."
 msgstr "‘촬영’을 누르면 이곳에 건판 한 장을 쓴다."
 
-#: scripts/game/content.gd:199
+#: scripts/game/content.gd:258
 msgid "Vá até a plataforma e toque em Fotografar."
 msgstr "승강장으로 가서 ‘촬영’을 누르자."
 
-#: scripts/game/content.gd:200
+#: scripts/game/content.gd:259
 msgid "A chapa guardou o lugar, mas a imagem ainda está escondida."
 msgstr "건판이 장소를 담았지만, 상은 아직 숨어 있다."
 
-#: scripts/game/content.gd:200
+#: scripts/game/content.gd:259
 msgid "Abra o Álbum e toque em Revelar."
 msgstr "‘앨범’을 열고 ‘현상’을 누르자."
 
-#: scripts/game/content.gd:200
+#: scripts/game/content.gd:259
 msgid "Na câmara escura, toque em Retirar quando o marcador estiver na faixa clara."
 msgstr "암실에서 표시가 밝은 띠에 있을 때 ‘꺼내기’를 누르자."
 
-#: scripts/game/content.gd:201
+#: scripts/game/content.gd:260
 msgid "O banco da plataforma já foi novo um dia."
 msgstr "승강장 벤치도 한때는 새것이었다."
 
-#: scripts/game/content.gd:201
+#: scripts/game/content.gd:260
 msgid "Revele a foto da plataforma e entre nela."
 msgstr "승강장 사진을 현상하고 그 안으로 들어가자."
 
-#: scripts/game/content.gd:201
+#: scripts/game/content.gd:260
 msgid "Dentro da foto de 1899, toque no bilhete sobre o banco."
 msgstr "1899년 사진 안에서 벤치 위의 기차표를 누르자."
 
-#: scripts/game/content.gd:202
+#: scripts/game/content.gd:261
 msgid "A gaveta da bilheteria nem sempre esteve trancada."
 msgstr "매표소 서랍이 늘 잠겨 있던 건 아니다."
 
-#: scripts/game/content.gd:202
+#: scripts/game/content.gd:261
 msgid "Fotografe a bilheteria, revele a chapa e entre na foto."
 msgstr "매표소를 촬영하고, 건판을 현상한 뒤 사진 안으로 들어가자."
 
-#: scripts/game/content.gd:202
+#: scripts/game/content.gd:261
 msgid "Em 1899, toque na chave sobre o balcão."
 msgstr "1899년에서 카운터 위의 열쇠를 누르자."
 
-#: scripts/game/content.gd:203
+#: scripts/game/content.gd:262
 msgid "Uma chave antiga para uma gaveta antiga."
 msgstr "오래된 서랍에는 오래된 열쇠."
 
-#: scripts/game/content.gd:203
+#: scripts/game/content.gd:262
 msgid "Volte para 1924 e toque na chave no inventário."
 msgstr "1924년으로 돌아가 소지품의 열쇠를 누르자."
 
-#: scripts/game/content.gd:203
+#: scripts/game/content.gd:262
 msgid "Com a chave selecionada, toque na gaveta da bilheteria."
 msgstr "열쇠를 선택한 채로 매표소 서랍을 누르자."
 
-#: scripts/game/content.gd:204
+#: scripts/game/content.gd:263
 msgid "Um número se repete no bilhete e no avesso da carta."
 msgstr "기차표에도, 편지 뒷면에도 같은 숫자가 있다."
 
-#: scripts/game/content.gd:204
+#: scripts/game/content.gd:263
 msgid "O bilhete diz \"Assento 14\"; a carta tem um 14 em ponto-cruz. Os escaninhos da bilheteria são numerados."
 msgstr "기차표에는 “14번 좌석”, 편지에는 십자수 14. 매표소의 우편함 칸에는 번호가 매겨져 있다."
 
-#: scripts/game/content.gd:204
+#: scripts/game/content.gd:263
 msgid "Abra o escaninho XIV, na bilheteria de 1924."
 msgstr "1924년 매표소에서 XIV번 칸을 열자."
 
-#: scripts/game/content.gd:205
+#: scripts/game/content.gd:264
 msgid "Em 1899, o fogão da bilheteria estava aceso. Alguém queimava papéis."
 msgstr "1899년, 매표소 난로에는 불이 피워져 있었다. 누군가 종이를 태우고 있었다."
 
-#: scripts/game/content.gd:205
+#: scripts/game/content.gd:264
 msgid "O papel está quente demais para os dedos. O que mais veio na mala?"
 msgstr "종이가 너무 뜨거워 손가락으로는 못 잡는다. 여행 가방에 또 뭐가 있었지?"
 
-#: scripts/game/content.gd:205
+#: scripts/game/content.gd:264
 msgid "Entre na foto da bilheteria e use a pinça no fogão."
 msgstr "매표소 사진 안으로 들어가 난로에 집게를 쓰자."
 
-#: scripts/game/content.gd:206
+#: scripts/game/content.gd:265
 msgid "O telegrama fala do sino da matriz."
 msgstr "전보가 성당 종을 언급한다."
 
-#: scripts/game/content.gd:206
+#: scripts/game/content.gd:265
 msgid "Em 1924 o sino não toca. Em 1899 ele tocava fora de hora."
 msgstr "1924년에 종은 울리지 않는다. 1899년에는 때아닌 때에 울렸다."
 
-#: scripts/game/content.gd:206
+#: scripts/game/content.gd:265
 msgid "Entre na foto da plataforma e toque na igreja. O sino toca: longo, curto, curto, longo."
 msgstr "승강장 사진 안으로 들어가 성당을 누르자. 종이 울린다: 길게, 짧게, 짧게, 길게."
 
-#: scripts/game/content.gd:207
+#: scripts/game/content.gd:266
 msgid "\"O apito repete o sino da matriz.\""
 msgstr "“호루라기는 성당 종소리를 따라 할 것.”"
 
-#: scripts/game/content.gd:207
+#: scripts/game/content.gd:266
 msgid "Com o apito na mão, toque nos trilhos da plataforma, em 1924."
 msgstr "호루라기를 손에 들고, 1924년 승강장의 선로를 누르자."
 
-#: scripts/game/content.gd:207
+#: scripts/game/content.gd:266
 msgid "Apite longo, curto, curto, longo."
 msgstr "길게, 짧게, 짧게, 길게 불자."
 
-#: scripts/game/content.gd:208
+#: scripts/game/content.gd:267
 msgid "Flores de velório guardam mais do que saudade."
 msgstr "장례식 꽃은 슬픔 이상의 것을 품고 있다."
 
-#: scripts/game/content.gd:208
+#: scripts/game/content.gd:267
 msgid "Olhe de perto a coroa de flores."
 msgstr "화환을 가까이 살펴보자."
 
-#: scripts/game/content.gd:208
+#: scripts/game/content.gd:267
 msgid "Na coroa, toque em Pegar a medalha."
 msgstr "화환에서 ‘메달 집기’를 누르자."
 
-#: scripts/game/content.gd:209
+#: scripts/game/content.gd:268
 msgid "O aparador do espelho tem uma fechadura de flores."
 msgstr "거울 아래 장식장에 꽃 자물쇠가 있다."
 
-#: scripts/game/content.gd:209
+#: scripts/game/content.gd:268
 msgid "Na plaquinha do aparador: \"Saudades eternas\". A mesma frase está na fita da coroa, e o cartão da coroa diz a flor de cada um."
 msgstr "장식장의 작은 명패에는 “Forever missed”(영원히 그리워하며). 화환 리본에도 같은 말이 있고, 화환 카드에는 사람마다의 꽃이 적혀 있다."
 
-#: scripts/game/content.gd:209
+#: scripts/game/content.gd:268
 msgid "Gire para Lírio, Cravo e Rosa: Ester, Augusto e Celeste, na ordem da fita."
 msgstr "백합, 카네이션, 장미로 돌리자: Ester, Augusto, Celeste, 리본의 순서대로."
 
-#: scripts/game/content.gd:210
+#: scripts/game/content.gd:269
 msgid "O salão está escuro demais. Onde se guardam fósforos numa casa assim?"
 msgstr "빈소가 너무 어둡다. 이런 집에서는 성냥을 어디에 둘까?"
 
-#: scripts/game/content.gd:210
+#: scripts/game/content.gd:269
 msgid "A gaveta de cima da cômoda tem uma fechadura miúda."
 msgstr "서랍장 맨 위 서랍에 작은 자물쇠가 있다."
 
-#: scripts/game/content.gd:210
+#: scripts/game/content.gd:269
 msgid "Use a chavinha do aparador na gaveta de cima da cômoda."
 msgstr "장식장에서 나온 작은 열쇠를 서랍장 맨 위 서랍에 쓰자."
 
-#: scripts/game/content.gd:211
+#: scripts/game/content.gd:270
 msgid "Sem luz, a câmera não guarda nada."
 msgstr "빛이 없으면 카메라는 아무것도 담지 못한다."
 
-#: scripts/game/content.gd:211
+#: scripts/game/content.gd:270
 msgid "Selecione os fósforos no inventário."
 msgstr "소지품에서 성냥을 선택하자."
 
-#: scripts/game/content.gd:211
+#: scripts/game/content.gd:270
 msgid "Com os fósforos selecionados, toque no castiçal."
 msgstr "성냥을 선택한 채로 촛대를 누르자."
 
-#: scripts/game/content.gd:212
+#: scripts/game/content.gd:271
 msgid "Ela pediu para não descobrir o espelho. Em 1899 ninguém pediu nada."
 msgstr "그녀는 거울 덮개를 벗기지 말라고 했다. 1899년에는 아무도 그런 말을 하지 않았다."
 
-#: scripts/game/content.gd:212
+#: scripts/game/content.gd:271
 msgid "Fotografe o espelho, revele e entre na foto."
 msgstr "거울을 촬영하고 현상한 뒤 사진 안으로 들어가자."
 
-#: scripts/game/content.gd:212
+#: scripts/game/content.gd:271
 msgid "Em 1899, toque no espelho e leia o que está escrito no reflexo."
 msgstr "1899년에서 거울을 누르고, 비친 글씨를 읽자."
 
-#: scripts/game/content.gd:213
+#: scripts/game/content.gd:272
 msgid "Números escritos ao contrário, vistos num espelho."
 msgstr "거꾸로 쓴 숫자를 거울로 본다."
 
-#: scripts/game/content.gd:213
+#: scripts/game/content.gd:272
 msgid "No reflexo, lê-se 1408 — a data do bilhete: 14 de agosto."
 msgstr "거울 속에는 1408 — 기차표의 날짜, 8월 14일."
 
-#: scripts/game/content.gd:213
+#: scripts/game/content.gd:272
 msgid "Na gaveta do meio da cômoda, use o código 1-4-0-8."
 msgstr "서랍장 가운데 서랍에 번호 1-4-0-8을 쓰자."
 
-#: scripts/game/content.gd:214
+#: scripts/game/content.gd:273
 msgid "O relógio grande está sem corda há 25 anos."
 msgstr "큰 시계는 25년 동안 태엽이 감기지 않았다."
 
-#: scripts/game/content.gd:214
+#: scripts/game/content.gd:273
 msgid "Fotografe a parede dos relógios e entre na foto."
 msgstr "시계 벽을 촬영하고 사진 안으로 들어가자."
 
-#: scripts/game/content.gd:214
+#: scripts/game/content.gd:273
 msgid "Em 1899, toque no relógio de pêndulo e pegue a chave de corda."
 msgstr "1899년에서 추시계를 누르고 태엽 열쇠를 집자."
 
-#: scripts/game/content.gd:215
+#: scripts/game/content.gd:274
 msgid "Na base do relógio: \"Marque a hora oficial.\""
 msgstr "시계 받침에: “공식 시각에 맞춰라.”"
 
-#: scripts/game/content.gd:215
+#: scripts/game/content.gd:274
 msgid "A hora oficial está num documento assinado pelo filho."
 msgstr "공식 시각은 아들이 서명한 서류에 적혀 있다."
 
-#: scripts/game/content.gd:215
+#: scripts/game/content.gd:274
 msgid "Dê corda no pêndulo e acerte os ponteiros em 2h40."
 msgstr "추시계의 태엽을 감고 바늘을 2시 40분에 맞추자."
 
-#: scripts/game/content.gd:216
+#: scripts/game/content.gd:275
 msgid "Três medalhas, três encaixes."
 msgstr "메달 셋, 홈 셋."
 
-#: scripts/game/content.gd:216
+#: scripts/game/content.gd:275
 msgid "Selecione uma medalha e toque no caixão. Repita com as outras."
 msgstr "메달을 선택하고 관을 누르자. 나머지도 똑같이."
 
-#: scripts/game/content.gd:216
+#: scripts/game/content.gd:275
 msgid "Use as medalhas da torre, da muleta e do sol no fecho do caixão."
 msgstr "탑, 목발, 태양 메달을 관의 걸쇠에 쓰자."
 
-#: scripts/game/content.gd:217
+#: scripts/game/content.gd:276
 msgid "Passos atrás da porta trancada. Em 1899, ela estava aberta."
 msgstr "잠긴 문 뒤에서 발소리. 1899년에는 열려 있었다."
 
-#: scripts/game/content.gd:217
+#: scripts/game/content.gd:276
 msgid "Entre na foto do espelho e olhe a porta de perto."
 msgstr "거울 사진 안으로 들어가 문을 가까이 보자."
 
-#: scripts/game/content.gd:217
+#: scripts/game/content.gd:276
 msgid "Pegue a chave na fechadura em 1899 e use-a na porta de 1924."
 msgstr "1899년에서 자물쇠의 열쇠를 집어 1924년의 문에 쓰자."
 
-#: scripts/game/content.gd:218
+#: scripts/game/content.gd:277
 msgid "Augusto anotava tudo. Falta uma página no receituário do balcão."
 msgstr "Augusto는 모든 것을 적어 두었다. 카운터의 처방록에서 한 페이지가 없다."
 
-#: scripts/game/content.gd:218
+#: scripts/game/content.gd:277
 msgid "Procure na bancada de Augusto."
 msgstr "Augusto의 작업대를 찾아보자."
 
-#: scripts/game/content.gd:218
+#: scripts/game/content.gd:277
 msgid "Pegue a página arrancada sobre a bancada, no laboratório."
 msgstr "실험실 작업대 위의 찢긴 페이지를 집자."
 
-#: scripts/game/content.gd:219
+#: scripts/game/content.gd:278
 msgid "O cadeado do armário pede letras, não números."
 msgstr "장의 자물쇠는 숫자가 아니라 글자를 원한다."
 
-#: scripts/game/content.gd:219
+#: scripts/game/content.gd:278
 msgid "A receita dá as ervas em português; o armário fala latim. O herbário de 1899 traduz."
 msgstr "처방에는 약초의 흔한 이름, 장은 라틴어로 말한다. 1899년의 식물 표본집이 번역해 준다."
 
-#: scripts/game/content.gd:219
+#: scripts/game/content.gd:278
 msgid "As iniciais em latim, na ordem da receita: L-E-T-E."
 msgstr "라틴어 이름의 첫 글자를 처방 순서대로: L-E-T-E."
 
-#: scripts/game/content.gd:220
+#: scripts/game/content.gd:279
 msgid "A balança espera o peso certo do frasco escuro."
 msgstr "저울은 검은 약병의 정확한 무게를 기다린다."
 
-#: scripts/game/content.gd:220
+#: scripts/game/content.gd:279
 msgid "Em 1924 o rótulo apodreceu. Em 1899 ele era novo."
 msgstr "1924년에는 라벨이 썩었다. 1899년에는 새것이었다."
 
-#: scripts/game/content.gd:220
+#: scripts/game/content.gd:279
 msgid "Ponha 20, 10, 5 e 2 gramas: 37 gr."
 msgstr "20, 10, 5, 2그램을 올리자: 37 gr."
 
-#: scripts/game/content.gd:221
+#: scripts/game/content.gd:280
 msgid "Uma gavetinha se abriu na base da balança."
 msgstr "저울 받침에서 작은 서랍이 열렸다."
 
-#: scripts/game/content.gd:221
+#: scripts/game/content.gd:280
 msgid "A chave tem uma etiqueta: \"Escr.\"."
 msgstr "열쇠 꼬리표에 “책상”이라고 적혀 있다."
 
-#: scripts/game/content.gd:221
+#: scripts/game/content.gd:280
 msgid "Use a chave na escrivaninha do laboratório."
 msgstr "그 열쇠를 실험실 책상에 쓰자."
 
-#: scripts/game/content.gd:222
+#: scripts/game/content.gd:281
 msgid "A receita diz: \"A dose, pela idade.\""
 msgstr "처방에 이렇게 적혀 있다: “양은 나이에 따라.”"
 
-#: scripts/game/content.gd:222
+#: scripts/game/content.gd:281
 msgid "Augusto anotava as doses. Em 1899, o livro dele estava aberto na bancada."
 msgstr "Augusto는 양을 기록해 두었다. 1899년, 그의 장부는 작업대 위에 펼쳐져 있었다."
 
-#: scripts/game/content.gd:222
+#: scripts/game/content.gd:281
 msgid "Fotografe a bancada, entre na foto e leia o livro de registro: três colheres."
 msgstr "작업대를 촬영하고 사진 안으로 들어가 기록 장부를 읽자: 세 숟가락."
 
-#: scripts/game/content.gd:223
+#: scripts/game/content.gd:282
 msgid "Está tudo aqui para refazer o chá."
 msgstr "그 차를 다시 만들 것이 모두 여기 있다."
 
-#: scripts/game/content.gd:223
+#: scripts/game/content.gd:282
 msgid "Ponha a mão de pilão no almofariz e moa as ervas do armário na ordem da receita."
 msgstr "막자를 막자사발에 넣고, 장의 약초를 처방 순서대로 빻자."
 
-#: scripts/game/content.gd:223
+#: scripts/game/content.gd:282
 msgid "Lactuca, Erythrina, Tilia, Eschscholzia — três colheres."
 msgstr "Lactuca, Erythrina, Tilia, Eschscholzia — 세 숟가락."
 
-#: scripts/game/content.gd:224
+#: scripts/game/content.gd:283
 msgid "Uma costureira nunca guarda a tesoura longe da mesa."
 msgstr "재봉사는 가위를 탁자에서 멀리 두지 않는다."
 
-#: scripts/game/content.gd:224
+#: scripts/game/content.gd:283
 msgid "Procure no cesto de costura, sobre a mesa da máquina."
 msgstr "재봉틀 탁자 위의 바느질 바구니를 찾아보자."
 
-#: scripts/game/content.gd:224
+#: scripts/game/content.gd:283
 msgid "Toque no cesto e pegue a tesoura."
 msgstr "바구니를 누르고 가위를 집자."
 
-#: scripts/game/content.gd:225
+#: scripts/game/content.gd:284
 msgid "Celeste repete os próprios hábitos. Em 1899, ela deixava tudo anotado no papel."
 msgstr "Celeste는 자기 습관을 되풀이한다. 1899년에 그녀는 모든 것을 종이에 적어 두었다."
 
-#: scripts/game/content.gd:225
+#: scripts/game/content.gd:284
 msgid "Na parede do manequim ficou a marca de um molde. Fotografe o manequim e entre na foto."
 msgstr "마네킹 옆 벽에 옷본 자국이 남아 있다. 마네킹을 촬영하고 사진 안으로 들어가자."
 
-#: scripts/game/content.gd:225
+#: scripts/game/content.gd:284
 msgid "Em 1899, toque no molde pregado ao lado do manequim e leia a margem."
 msgstr "1899년에서 마네킹 옆에 꽂힌 옷본을 누르고 여백을 읽자."
 
-#: scripts/game/content.gd:226
+#: scripts/game/content.gd:285
 msgid "O molde diz onde Celeste sempre põe o bolso secreto."
 msgstr "옷본에는 Celeste가 늘 비밀 주머니를 어디에 다는지 적혀 있다."
 
-#: scripts/game/content.gd:226
+#: scripts/game/content.gd:285
 msgid "\"Do lado do coração de quem veste.\" O manequim está de frente para você: o lado dele é o contrário do seu."
 msgstr "“입는 사람의 심장 쪽.” 마네킹은 당신을 마주 보고 있다. 좌우가 당신과 반대다."
 
-#: scripts/game/content.gd:226
+#: scripts/game/content.gd:285
 msgid "Com a tesoura, descosture o peito, à direita."
 msgstr "가위로 가슴 오른쪽 솔기를 뜯자."
 
-#: scripts/game/content.gd:227
+#: scripts/game/content.gd:286
 msgid "Os carretéis precisam conversar com os desenhos da tampa."
 msgstr "실패들이 뚜껑의 그림과 맞아야 한다."
 
-#: scripts/game/content.gd:227
+#: scripts/game/content.gd:286
 msgid "O dechado da parede perdeu as etiquetas. Em 1899, elas ainda estavam lá."
 msgstr "벽의 자수 견본은 이름표를 잃어버렸다. 1899년에는 아직 붙어 있었다."
 
-#: scripts/game/content.gd:227
+#: scripts/game/content.gd:286
 msgid "Fotografe o manto dos nomes, entre na foto e leia o dechado: cada motivo tem a sua linha."
 msgstr "이름의 망토를 촬영하고 사진 안으로 들어가 자수 견본을 읽자. 무늬마다 실이 정해져 있다."
 
-#: scripts/game/content.gd:228
+#: scripts/game/content.gd:287
 msgid "Lua, flor, pássaro, folha, estrela: cada desenho tem a sua cor."
 msgstr "달, 꽃, 새, 잎, 별: 그림마다 색이 있다."
 
-#: scripts/game/content.gd:228
+#: scripts/game/content.gd:287
 msgid "Pelo dechado: lua = marfim, flor = carmim, pássaro = amarelo, folha = musgo, estrela = anil."
 msgstr "자수 견본에 따르면: 달 = 상아색, 꽃 = 진홍색, 새 = 노란색, 잎 = 이끼색, 별 = 남색."
 
-#: scripts/game/content.gd:228
+#: scripts/game/content.gd:287
 msgid "Ponha na caixa: marfim, carmim, amarelo, musgo e anil."
 msgstr "상자에 넣자: 상아색, 진홍색, 노란색, 이끼색, 남색."
 
-#: scripts/game/content.gd:229
+#: scripts/game/content.gd:288
 msgid "Uma chave redonda para uma fechadura redonda."
 msgstr "둥근 자물쇠에는 둥근 열쇠."
 
-#: scripts/game/content.gd:229
+#: scripts/game/content.gd:288
 msgid "O baú fica aos pés do manto."
 msgstr "트렁크는 망토 발치에 있다."
 
-#: scripts/game/content.gd:229
+#: scripts/game/content.gd:288
 msgid "Selecione a chave do baú e toque no baú."
 msgstr "트렁크 열쇠를 선택하고 트렁크를 누르자."
 
-#: scripts/game/content.gd:230
+#: scripts/game/content.gd:289
 msgid "Celeste não fala. Ela borda — e a linha amarela é a voz dela."
 msgstr "Celeste는 말하지 않는다. 수를 놓는다 — 노란 실이 그녀의 목소리다."
 
-#: scripts/game/content.gd:230
+#: scripts/game/content.gd:289
 msgid "No manto, algumas letras dos nomes são amarelas. Leia só essas, na ordem."
 msgstr "망토의 이름 중 몇몇 글자는 노란색이다. 그 글자만 순서대로 읽자."
 
-#: scripts/game/content.gd:230
+#: scripts/game/content.gd:289
 msgid "As letras amarelas dizem: SOB A MESA."
 msgstr "노란 글자는 SOB A MESA — 포르투갈어로 “탁자 밑”이다."
 
-#: scripts/game/content.gd:231
+#: scripts/game/content.gd:290
 msgid "\"Sob a mesa.\" Mas qual mesa, e quando?"
 msgstr "“Sob a mesa”: 탁자 밑. 하지만 어느 탁자, 언제?"
 
-#: scripts/game/content.gd:231
+#: scripts/game/content.gd:290
 msgid "Debaixo da mesa de 1924 só há riscos de unha. Em 1899, havia alguém ali."
 msgstr "1924년의 탁자 밑에는 손톱자국뿐이다. 1899년에는 거기 누군가 있었다."
 
-#: scripts/game/content.gd:231
+#: scripts/game/content.gd:290
 msgid "Fotografe a mesa da máquina, entre na foto e toque embaixo da toalha."
 msgstr "재봉틀 탁자를 촬영하고 사진 안으로 들어가 식탁보 밑을 누르자."
 
-#: scripts/game/content.gd:232
+#: scripts/game/content.gd:291
 msgid "A chave está na fechadura, do lado errado."
 msgstr "열쇠가 자물쇠에 꽂혀 있다. 반대편에."
 
-#: scripts/game/content.gd:232
+#: scripts/game/content.gd:291
 msgid "Algo fino empurra a chave; algo largo, passado por baixo da porta, a recebe."
 msgstr "가는 것으로 열쇠를 밀고, 문 아래로 밀어 넣은 넓은 것으로 받자."
 
-#: scripts/game/content.gd:232
+#: scripts/game/content.gd:291
 msgid "Folheto sob a porta, apagador de velas na fechadura, depois toque na porta para puxar o folheto."
 msgstr "안내지를 문 아래에, 촛불 끄개를 열쇠 구멍에. 그다음 문을 눌러 안내지를 당기자."
 
-#: scripts/game/content.gd:233
+#: scripts/game/content.gd:292
 msgid "Os sinos desta casa não tocam há 25 anos. Em 1899 havia regras para eles."
 msgstr "이 집의 종은 25년 동안 울리지 않았다. 1899년에는 종 치는 규칙이 있었다."
 
-#: scripts/game/content.gd:233
+#: scripts/game/content.gd:292
 msgid "Fotografe o campanário, revele e entre na foto."
 msgstr "종탑을 촬영해 현상하고 사진 안으로 들어가자."
 
-#: scripts/game/content.gd:233
+#: scripts/game/content.gd:292
 msgid "Em 1899, leia a tabela de sinais na parede do campanário."
 msgstr "1899년에서 종탑 벽의 종 치는 표를 읽자."
 
-#: scripts/game/content.gd:234
+#: scripts/game/content.gd:293
 msgid "Três cordas, três sinos. Qual é qual?"
 msgstr "밧줄 셋, 종 셋. 어느 것이 어느 것일까?"
 
-#: scripts/game/content.gd:234
+#: scripts/game/content.gd:293
 msgid "Olhe a viga de perto e siga cada corda até o seu sino."
 msgstr "들보를 자세히 보고 밧줄마다 종까지 따라가 보자."
 
-#: scripts/game/content.gd:234
+#: scripts/game/content.gd:293
 msgid "Esquerda: grande. Meio: pequeno. Direita: médio."
 msgstr "왼쪽은 큰 종, 가운데는 작은 종, 오른쪽은 중간 종."
 
-#: scripts/game/content.gd:235
+#: scripts/game/content.gd:294
 msgid "Ninguém dobrou os sinos por eles."
 msgstr "아무도 그들을 위해 조종을 치지 않았다."
 
-#: scripts/game/content.gd:235
+#: scripts/game/content.gd:294
 msgid "O grande conta as dezenas, o pequeno as unidades, o médio fecha. Quantos morreram? Está no caderno."
 msgstr "큰 종은 십의 자리, 작은 종은 일의 자리, 중간 종으로 끝맺는다. 몇 명이 죽었나? 수첩에 있다."
 
-#: scripts/game/content.gd:235
+#: scripts/game/content.gd:294
 msgid "Grande, grande, grande, pequeno, médio."
 msgstr "큰 종, 큰 종, 큰 종, 작은 종, 중간 종."
 
-#: scripts/game/content.gd:236
+#: scripts/game/content.gd:295
 msgid "O mineiro de madeira ao pé do altar está incompleto."
 msgstr "제단 발치의 나무 광부는 온전하지 않다."
 
-#: scripts/game/content.gd:236
+#: scripts/game/content.gd:295
 msgid "Em 1899 ele estava inteiro. Compare com as partes soltas ao pé da parede."
 msgstr "1899년에는 온전했다. 벽 발치에 흩어진 부분들과 비교해 보자."
 
-#: scripts/game/content.gd:236
+#: scripts/game/content.gd:295
 msgid "Cabeça do sino, braço erguendo a picareta, perna com a botina remendada."
 msgstr "종에서 나온 머리, 곡괭이를 든 팔, 기운 장화를 신은 다리."
 
-#: scripts/game/content.gd:237
+#: scripts/game/content.gd:296
 msgid "A parede dos milagres mudou em 25 anos."
 msgstr "기적의 벽은 25년 사이에 달라졌다."
 
-#: scripts/game/content.gd:237
+#: scripts/game/content.gd:296
 msgid "Compare a parede de hoje com a da foto de 1899."
 msgstr "오늘의 벽과 1899년 사진 속 벽을 비교해 보자."
 
-#: scripts/game/content.gd:237
+#: scripts/game/content.gd:296
 msgid "A boneca de madeira não estava lá em 1899. Pegue-a."
 msgstr "나무 인형은 1899년에는 없었다. 집어 들자."
 
-#: scripts/game/content.gd:238
+#: scripts/game/content.gd:297
 msgid "\"Nascida no dia da santa.\" Que dia é esse?"
 msgstr "“성녀의 날에 태어남.” 그게 언제일까?"
 
-#: scripts/game/content.gd:238
+#: scripts/game/content.gd:297
 msgid "A tabela de sinais diz a festa de Santa Bárbara. O bilhete do prólogo diz a idade de Lúcia em 1899."
 msgstr "종 치는 표에 성녀 바르바라 축일이 있다. 프롤로그의 기차표에 1899년의 Lúcia 나이가 있다."
 
-#: scripts/game/content.gd:238
+#: scripts/game/content.gd:297
 msgid "No Livro de Batismos, abra dezembro de 1891."
 msgstr "세례 대장에서 1891년 12월을 펼치자."
 
-#: scripts/game/content.gd:239
+#: scripts/game/content.gd:298
 msgid "Em 1899, o confessionário não estava vazio."
 msgstr "1899년, 고해소는 비어 있지 않았다."
 
-#: scripts/game/content.gd:239
+#: scripts/game/content.gd:298
 msgid "Fotografe o confessionário, revele e entre na foto."
 msgstr "고해소를 촬영해 현상하고 사진 안으로 들어가자."
 
-#: scripts/game/content.gd:239
+#: scripts/game/content.gd:298
 msgid "Em 1899, toque na cortina do penitente."
 msgstr "1899년에서 고해자 쪽 커튼을 누르자."
 
-#: scripts/game/content.gd:240
+#: scripts/game/content.gd:299
 msgid "A gaveta do genuflexório pede um exame de consciência."
 msgstr "기도대 서랍은 양심 성찰을 요구한다."
 
-#: scripts/game/content.gd:240
+#: scripts/game/content.gd:299
 msgid "Você ouviu as culpas dele em 1899. \"O que ele fez, não o que desejou.\""
 msgstr "1899년에서 그의 죄를 들었다. “그가 한 일, 바란 일이 아니라.”"
 
-#: scripts/game/content.gd:240
+#: scripts/game/content.gd:299
 msgid "Abas V, VII e VIII."
 msgstr "V, VII, VIII 패."
 
-#: scripts/game/content.gd:241
+#: scripts/game/content.gd:300
 msgid "O Livro de Tombo está fechado por um fecho de latão."
 msgstr "본당 기록부는 놋쇠 잠금쇠로 잠겨 있다."
 
-#: scripts/game/content.gd:241
+#: scripts/game/content.gd:300
 msgid "A chave saiu da gaveta do genuflexório."
 msgstr "열쇠는 기도대 서랍에서 나왔다."
 
-#: scripts/game/content.gd:241
+#: scripts/game/content.gd:300
 msgid "Use a chave do fecho na estante do campanário e leia a página de 15 de agosto de 1899."
 msgstr "종탑의 독서대에 잠금 열쇠를 쓰고 1899년 8월 15일 쪽을 읽자."
 
-#: scripts/game/content.gd:242
+#: scripts/game/content.gd:301
 msgid "A portinhola do padre tem uma fechadura em forma de cruz."
 msgstr "신부 쪽 작은 문에는 십자가 모양 자물쇠가 있다."
 
-#: scripts/game/content.gd:242
+#: scripts/game/content.gd:301
 msgid "A chave saiu do peito do mineiro de madeira."
 msgstr "열쇠는 나무 광부의 가슴에서 나왔다."
 
-#: scripts/game/content.gd:242
+#: scripts/game/content.gd:301
 msgid "Use a chave da cruz na portinhola e pegue a grade."
 msgstr "십자가 열쇠로 작은 문을 열고 창살을 가져가자."
 
-#: scripts/game/content.gd:243
+#: scripts/game/content.gd:302
 msgid "\"O que ouvi pela grade, só pela grade se lê.\""
 msgstr "“창살 너머로 들은 것은 창살 너머로만 읽힌다.”"
 
-#: scripts/game/content.gd:243
+#: scripts/game/content.gd:302
 msgid "Ponha a grade sobre a página do Livro de Tombo."
 msgstr "창살을 본당 기록부의 그 쪽 위에 올려 보자."
 
-#: scripts/game/content.gd:243
+#: scripts/game/content.gd:302
 msgid "Gire até a cruz de duas travessas ficar em cima, como a da página."
 msgstr "가로대 둘인 십자가가 그 쪽의 십자가처럼 위로 오도록 돌리자."
 
-#: scripts/game/content.gd:244
+#: scripts/game/content.gd:303
 msgid "Há quatro cruzes nesta capela."
 msgstr "이 경당에는 십자가가 넷 있다."
 
-#: scripts/game/content.gd:244
+#: scripts/game/content.gd:303
 msgid "A grade tem a marca do padre: uma cruz de duas travessas."
 msgstr "창살에는 신부의 표시가 있다. 가로대 둘인 십자가."
 
-#: scripts/game/content.gd:244
+#: scripts/game/content.gd:303
 msgid "Toque na cruz de duas travessas, no alto do confessionário."
 msgstr "고해소 꼭대기의 가로대 둘인 십자가를 누르자."
 
-#: scripts/game/content.gd:245
+#: scripts/game/content.gd:304
+msgid "Augusto separava os venenos pelo vidro, não pelo rótulo."
+msgstr "Augusto는 독약을 라벨이 아니라 유리병으로 구분했다."
+
+#: scripts/game/content.gd:304
+msgid "A tabela de vidros na parede do balcão diz o relevo de cada uso. Em 1924 ela está mofada; em 1899, nova."
+msgstr "계산대 벽의 유리병 표에 쓰임새마다 무늬가 적혀 있다. 1924년엔 곰팡이투성이, 1899년엔 새것이다."
+
+#: scripts/game/content.gd:304
+msgid "Na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."
+msgstr "병 쟁반에서 세로 홈과 마름모가 있는 병을 만진다: 여덟 번째."
+
+#: scripts/game/content.gd:305
+msgid "O verso do bilhete parece em branco, mas cheira a limão."
+msgstr "쪽지 뒷면은 비어 보이지만 레몬 냄새가 난다."
+
+#: scripts/game/content.gd:305
+msgid "Sumo de limão só aparece com calor. Em 1899, algo ferve na bancada de Augusto."
+msgstr "레몬즙은 열을 받아야 드러난다. 1899년, Augusto의 작업대에서 무언가 끓고 있다."
+
+#: scripts/game/content.gd:305
+msgid "Entre na foto da bancada e use o bilhete no alambique."
+msgstr "작업대 사진에 들어가 쪽지를 증류기에 쓴다."
+
+#: scripts/game/content.gd:306
+msgid "A boca da mina foi pregada. Preciso de ferro."
+msgstr "갱구가 판자로 막혀 있다. 쇠붙이가 필요하다."
+
+#: scripts/game/content.gd:306
+msgid "O vagonete tombado ainda tem ferramentas."
+msgstr "넘어진 광차에 아직 연장이 있다."
+
+#: scripts/game/content.gd:306
+msgid "Toque no vagonete tombado e pegue o pé de cabra."
+msgstr "넘어진 광차를 만져 쇠지렛대를 집는다."
+
+#: scripts/game/content.gd:307
+msgid "Tábuas velhas, pregos velhos."
+msgstr "낡은 판자, 낡은 못."
+
+#: scripts/game/content.gd:307
+msgid "Selecione o pé de cabra no inventário."
+msgstr "소지품에서 쇠지렛대를 고른다."
+
+#: scripts/game/content.gd:307
+msgid "Use o pé de cabra nas tábuas da boca da mina."
+msgstr "갱구 판자에 쇠지렛대를 쓴다."
+
+#: scripts/game/content.gd:308
+msgid "Alguém esteve aqui antes de mim. A linha amarela é a voz dela."
+msgstr "나보다 먼저 누군가 여기 왔었다. 노란 실은 그녀의 목소리다."
+
+#: scripts/game/content.gd:308
+msgid "A linha entra pela grade. O que há na outra ponta?"
+msgstr "실은 철창문 안으로 들어간다. 반대쪽 끝에는 무엇이?"
+
+#: scripts/game/content.gd:308
+msgid "Toque na grade para puxar a linha amarela; depois use a chave no cadeado."
+msgstr "철창문을 만져 노란 실을 당긴다. 그다음 열쇠를 자물쇠에 쓴다."
+
+#: scripts/game/content.gd:309
+msgid "Sem luz, não dou dez passos lá dentro."
+msgstr "빛이 없으면 안에서 열 걸음도 못 간다."
+
+#: scripts/game/content.gd:309
+msgid "A lata de carbureto de hoje virou pó. Em 1899 ela era nova."
+msgstr "지금의 카바이드 통은 가루가 됐다. 1899년엔 새것이었다."
+
+#: scripts/game/content.gd:309
+msgid "Fotografe o escritório, entre na foto e pegue o carbureto na prateleira."
+msgstr "사무소를 찍고 사진에 들어가 선반의 카바이드를 집는다."
+
+#: scripts/game/content.gd:310
+msgid "A lamparina precisa de carbureto, de água e de uma ordem."
+msgstr "등에는 카바이드와 물, 그리고 순서가 필요하다."
+
+#: scripts/game/content.gd:310
+msgid "O regulamento da guarita, em 1899, explica. A água fica sempre por cima."
+msgstr "1899년 초소의 규칙에 나와 있다. 물은 언제나 위."
+
+#: scripts/game/content.gd:310
+msgid "Com a lamparina, toque na bica: carbureto embaixo, água em cima, abrir o gotejador, riscar a pederneira."
+msgstr "등을 들고 샘물을 만진다: 카바이드는 아래, 물은 위, 물방울 꼭지를 열고, 부싯돌을 친다."
+
+#: scripts/game/content.gd:311
+msgid "Celeste bordou: \"Conte as chapas.\""
+msgstr "Celeste가 수놓았다: \"번호판을 세어 봐.\""
+
+#: scripts/game/content.gd:311
+msgid "A escala da noite, no livro de ponto de 1899, tem 30 chapas. No quadro de hoje há 31 ganchos vazios."
+msgstr "1899년 출근부의 야간 근무표에는 번호판 30개. 지금 판에는 빈 고리가 31개다."
+
+#: scripts/game/content.gd:311
+msgid "O gancho 14 está vazio e não está na escala. Toque nele no quadro da guarita."
+msgstr "14번 고리는 비어 있고 근무표에 없다. 초소 판에서 그것을 만진다."
+
+#: scripts/game/content.gd:312
+msgid "Uma perita confere o saldo antes de tudo."
+msgstr "보험 조사관은 무엇보다 먼저 잔액을 확인한다."
+
+#: scripts/game/content.gd:312
+msgid "No livro do paiol de 1899, confira linha a linha: saldo anterior menos a saída."
+msgstr "1899년 화약고 장부에서 한 줄씩 확인한다: 이전 잔액에서 출고를 뺀다."
+
+#: scripts/game/content.gd:312
+msgid "A linha de 14/08, 2h45: saíram 12 cartuchos e o saldo continuou 36."
+msgstr "8월 14일 2시 45분 줄: 12개가 나갔는데 잔액은 그대로 36."
+
+#: scripts/game/content.gd:313
+msgid "\"Acertar pela hora do último fogo.\""
+msgstr "\"마지막 발파 시각에 맞출 것.\""
+
+#: scripts/game/content.gd:313
+msgid "O rótulo do rolo diz quanto o pavio queima por minuto; o paiol diz quantos metros saíram; os relógios dizem a hora da explosão."
+msgstr "타래의 라벨은 도화선이 타는 속도를, 장부는 몇 미터가 나갔는지를, 시계는 폭발 시각을 알려 준다."
+
+#: scripts/game/content.gd:313
+msgid "8,5 metros a 2 minutos por metro: 17 minutos antes das 3h17. Acerte o relógio do escritório em 3h00."
+msgstr "8.5미터, 1미터에 2분: 3시 17분의 17분 전. 사무소 시계를 3시 정각에 맞춘다."
+
+#: scripts/game/content.gd:314
+msgid "Uma apólice paga o que promete, e só isso."
+msgstr "보험 증권은 약속한 것만 지급한다."
+
+#: scripts/game/content.gd:314
+msgid "Leia o que a apólice exclui e o que o coronel confessou na carta."
+msgstr "증권이 무엇을 제외하는지, 대령이 편지에서 무엇을 자백했는지 읽는다."
+
+#: scripts/game/content.gd:314
+msgid "Na gaveta da mesa, marque a cláusula IV: sinistro provocado pelo segurado ou a seu mando."
+msgstr "책상 서랍에서 IV조를 고른다: 피보험자가 일으켰거나 그의 지시로 일어난 사고."
+
+#: scripts/game/content.gd:315
+msgid "A galeria nova não tinha uma só entrada."
+msgstr "새 갱도의 입구는 하나가 아니었다."
+
+#: scripts/game/content.gd:315
+msgid "O mapa de 1899 mostra uma travessa. Com a lamparina acesa, veja para onde a chama se deita."
+msgstr "1899년 지도에 연락갱이 있다. 등을 켜고 불꽃이 어느 쪽으로 눕는지 본다."
+
+#: scripts/game/content.gd:315
+msgid "A segunda boca da esquerda, a Galeria II: use o pé de cabra nas tábuas."
+msgstr "왼쪽에서 두 번째 입구, 제2갱도: 판자에 쇠지렛대를 쓴다."
+
+#: scripts/game/content.gd:316
+msgid "Do outro lado da travessa, alguém bateu na parede por dentro."
+msgstr "연락갱 반대편에서 누군가 안쪽에서 벽을 쳤다."
+
+#: scripts/game/content.gd:316
+msgid "Olhe o chão diante da alvenaria quebrada."
+msgstr "부서진 석벽 앞의 바닥을 본다."
+
+#: scripts/game/content.gd:316
+msgid "Na travessa da Galeria II, toque em Pegar a chapa 14."
+msgstr "제2갱도 연락갱에서 \"번호판 14 집기\"를 누른다."
+
+#: scripts/game/content.gd:317
+msgid "Na noite de 1899, um casaco ficou num prego da galeria."
+msgstr "1899년 그 밤, 갱도 못에 외투 한 벌이 걸려 있었다."
+
+#: scripts/game/content.gd:317
+msgid "Ele bateu o cartão 14 e entrou sem o casaco."
+msgstr "그는 카드 14를 찍고 외투도 없이 들어갔다."
+
+#: scripts/game/content.gd:317
+msgid "Na foto da galeria, toque no casaco e leia o bilhete do bolso."
+msgstr "갱도 사진에서 외투를 만져 주머니의 쪽지를 읽는다."
+
+#: scripts/game/content.gd:318
+msgid "O pavio ainda está apagado em 1899."
+msgstr "1899년, 도화선은 아직 불이 붙지 않았다."
+
+#: scripts/game/content.gd:318
+msgid "Eu sei a hora, sei quem entrou e onde eles ficaram. Falta lembrar."
+msgstr "시각도, 누가 들어갔는지도, 그들이 어디에 남았는지도 안다. 이제 기억해 내는 일만 남았다."
+
+#: scripts/game/content.gd:318
+msgid "Na foto da galeria, toque no pavio e tente puxá-lo."
+msgstr "갱도 사진에서 도화선을 만져 당겨 본다."
+
+#: scripts/game/content.gd:319
 msgid "Bem-te-vi! Escute..."
 msgstr "Bem-te-vi! 들어 봐……"
 
-#: scripts/game/content.gd:245
+#: scripts/game/content.gd:319
 msgid "Bem-te-vi! Alguém está vindo."
 msgstr "Bem-te-vi! 누가 오고 있어."
 
-#: scripts/game/content.gd:245
+#: scripts/game/content.gd:319
 msgid "Bem-te-vi! Não há mais nada aqui."
 msgstr "Bem-te-vi! 여기엔 더 이상 아무것도 없어."
 
-#: scripts/game/content.gd:249
+#: scripts/game/content.gd:323
 msgid "BENTEVI — O pássaro viu tudo"
 msgstr "BENTEVI — 새는 모든 것을 보았다"
 
-#: scripts/game/content.gd:250
+#: scripts/game/content.gd:324
 msgid "Uma produção Bentevi Apps."
 msgstr "Bentevi Apps 제작."
 
-#: scripts/game/content.gd:251
+#: scripts/game/content.gd:325
 msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
 msgstr "시나리오, 프로그래밍, 임시 효과음: Bentevi Apps와 Claude."
 
-#: scripts/game/content.gd:252
+#: scripts/game/content.gd:326
 msgid "Arte gerada com inteligência artificial (Nano Banana)."
 msgstr "그림은 인공지능으로 생성(Nano Banana)."
 
-#: scripts/game/content.gd:253
+#: scripts/game/content.gd:327
 msgid "Fonte: Crimson Text (SIL Open Font License)."
 msgstr "글꼴: Crimson Text(SIL Open Font License)."
 
-#: scripts/game/content.gd:254
+#: scripts/game/content.gd:328
 msgid "Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License)."
 msgstr "중국어·일본어·한국어 글꼴: Noto Serif CJK(SIL Open Font License)."
 
-#: scripts/game/content.gd:255
+#: scripts/game/content.gd:329
 msgid "Feito com o motor Godot."
 msgstr "Godot 엔진으로 제작."
 
-#: scripts/game/content.gd:256
+#: scripts/game/content.gd:330
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr "미나스제라이스 광산 노동자들을 기억하며."
 
-#: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:35 scripts/game/hotspots.gd:69
+#: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:35 scripts/game/hotspots.gd:72
 msgid "Janela"
 msgstr "창문"
 
@@ -1319,7 +1699,7 @@ msgstr "난로"
 msgid "Escaninhos"
 msgstr "우편함 칸"
 
-#: scripts/game/hotspots.gd:14 scripts/game/hotspots.gd:15
+#: scripts/game/hotspots.gd:14 scripts/game/hotspots.gd:15 scripts/game/hotspots.gd:175
 msgid "Gaveta"
 msgstr "서랍"
 
@@ -1355,7 +1735,7 @@ msgstr "관"
 msgid "Mesa posta"
 msgstr "차려진 식탁"
 
-#: scripts/game/hotspots.gd:40 scripts/game/hotspots.gd:112
+#: scripts/game/hotspots.gd:40 scripts/game/hotspots.gd:117
 msgid "Castiçal"
 msgstr "촛대"
 
@@ -1363,7 +1743,7 @@ msgstr "촛대"
 msgid "Cinco relógios"
 msgstr "시계 다섯 개"
 
-#: scripts/game/hotspots.gd:46 scripts/game/hotspots.gd:47 scripts/ui/panels/clock_set_panel.gd:44
+#: scripts/game/hotspots.gd:46 scripts/game/hotspots.gd:47 scripts/ui/panels/clock_set_panel.gd:17
 msgid "Relógio de pêndulo"
 msgstr "추시계"
 
@@ -1387,187 +1767,287 @@ msgstr "장식장"
 msgid "Frascos"
 msgstr "약병"
 
-#: scripts/game/hotspots.gd:64
+#: scripts/game/hotspots.gd:65 scripts/game/logic_cap2.gd:147
+msgid "Bandeja de frascos"
+msgstr "병 쟁반"
+
+#: scripts/game/hotspots.gd:66
+msgid "Tabela de vidros"
+msgstr "유리병 표"
+
+#: scripts/game/hotspots.gd:67
 msgid "Balança"
 msgstr "저울"
 
-#: scripts/game/hotspots.gd:65
+#: scripts/game/hotspots.gd:68
 msgid "Receituário"
 msgstr "처방록"
 
-#: scripts/game/hotspots.gd:70
+#: scripts/game/hotspots.gd:73
 msgid "Armário de gavetinhas"
 msgstr "작은 서랍장"
 
-#: scripts/game/hotspots.gd:72
+#: scripts/game/hotspots.gd:75
 msgid "Herbário"
 msgstr "식물 표본집"
 
-#: scripts/game/hotspots.gd:75
+#: scripts/game/hotspots.gd:78
 msgid "Escrivaninha"
 msgstr "책상"
 
-#: scripts/game/hotspots.gd:77
+#: scripts/game/hotspots.gd:80
 msgid "Alambique"
 msgstr "증류기"
 
-#: scripts/game/hotspots.gd:78 scripts/ui/panels/mortar_panel.gd:28
+#: scripts/game/hotspots.gd:81 scripts/ui/panels/mortar_panel.gd:28
 msgid "Almofariz"
 msgstr "막자사발"
 
-#: scripts/game/hotspots.gd:79
+#: scripts/game/hotspots.gd:82
 msgid "Papel"
 msgstr "종이"
 
-#: scripts/game/hotspots.gd:80
+#: scripts/game/hotspots.gd:83
 msgid "Livro de registro"
 msgstr "기록 장부"
 
-#: scripts/game/hotspots.gd:81
+#: scripts/game/hotspots.gd:84
 msgid "Xícara"
 msgstr "찻잔"
 
-#: scripts/game/hotspots.gd:87
+#: scripts/game/hotspots.gd:86
+msgid "Limão"
+msgstr "레몬"
+
+#: scripts/game/hotspots.gd:92
 msgid "Máquina de costura"
 msgstr "재봉틀"
 
-#: scripts/game/hotspots.gd:90
+#: scripts/game/hotspots.gd:95
 msgid "Toalha da mesa"
 msgstr "식탁보"
 
-#: scripts/game/hotspots.gd:91 scripts/ui/panels/spool_panel.gd:28
+#: scripts/game/hotspots.gd:96 scripts/ui/panels/spool_panel.gd:28
 msgid "Caixa de carretéis"
 msgstr "실패 상자"
 
-#: scripts/game/hotspots.gd:92
+#: scripts/game/hotspots.gd:97
 msgid "Cesto"
 msgstr "바구니"
 
-#: scripts/game/hotspots.gd:95
+#: scripts/game/hotspots.gd:100
 msgid "Molde"
 msgstr "옷본"
 
-#: scripts/game/hotspots.gd:98
+#: scripts/game/hotspots.gd:103
 msgid "Gaveteiro"
 msgstr "작은 서랍장"
 
-#: scripts/game/hotspots.gd:101
+#: scripts/game/hotspots.gd:106
 msgid "Dechado"
 msgstr "자수 견본"
 
-#: scripts/game/hotspots.gd:102
+#: scripts/game/hotspots.gd:107
 msgid "Manto"
 msgstr "망토"
 
-#: scripts/game/hotspots.gd:104
+#: scripts/game/hotspots.gd:109
 msgid "Cadeira"
 msgstr "의자"
 
-#: scripts/game/hotspots.gd:109
+#: scripts/game/hotspots.gd:114
 msgid "Parede dos milagres"
 msgstr "기적의 벽"
 
-#: scripts/game/hotspots.gd:111
+#: scripts/game/hotspots.gd:116
 msgid "Bancos"
 msgstr "신자석"
 
-#: scripts/game/hotspots.gd:113 scripts/game/hotspots.gd:136 scripts/game/logic_cap3.gd:23
+#: scripts/game/hotspots.gd:118 scripts/game/hotspots.gd:141 scripts/game/logic_cap3.gd:23
 msgid "Cruz"
 msgstr "십자가"
 
-#: scripts/game/hotspots.gd:114
+#: scripts/game/hotspots.gd:119
 msgid "Santa Bárbara"
 msgstr "성녀 바르바라"
 
-#: scripts/game/hotspots.gd:116
+#: scripts/game/hotspots.gd:121
 msgid "Mineiro de madeira"
 msgstr "나무 광부"
 
-#: scripts/game/hotspots.gd:117
+#: scripts/game/hotspots.gd:122
 msgid "Tábua votiva"
 msgstr "봉헌 그림판"
 
-#: scripts/game/hotspots.gd:119
+#: scripts/game/hotspots.gd:124
 msgid "Pia"
 msgstr "성수대"
 
-#: scripts/game/hotspots.gd:125
+#: scripts/game/hotspots.gd:130
 msgid "Tabela de sinais"
 msgstr "종 치는 표"
 
-#: scripts/game/hotspots.gd:126
+#: scripts/game/hotspots.gd:131
 msgid "Viga"
 msgstr "들보"
 
-#: scripts/game/hotspots.gd:127
+#: scripts/game/hotspots.gd:132
 msgid "Cordas"
 msgstr "밧줄"
 
-#: scripts/game/hotspots.gd:128
+#: scripts/game/hotspots.gd:133
 msgid "Livro de Tombo"
 msgstr "본당 기록부"
 
-#: scripts/game/hotspots.gd:129
+#: scripts/game/hotspots.gd:134
 msgid "Escada"
 msgstr "계단"
 
-#: scripts/game/hotspots.gd:133
+#: scripts/game/hotspots.gd:138
 msgid "Cômoda"
 msgstr "서랍장"
 
-#: scripts/game/hotspots.gd:134
+#: scripts/game/hotspots.gd:139
 msgid "Cortina"
 msgstr "커튼"
 
-#: scripts/game/hotspots.gd:135
+#: scripts/game/hotspots.gd:140
 msgid "Portinhola"
 msgstr "작은 문"
 
-#: scripts/game/hotspots.gd:138
+#: scripts/game/hotspots.gd:143
 msgid "Genuflexório"
 msgstr "기도대"
 
-#: scripts/game/hotspots.gd:139
+#: scripts/game/hotspots.gd:144
 msgid "Proclamas"
 msgstr "혼인 공고"
 
-#: scripts/game/logic.gd:29
+#: scripts/game/hotspots.gd:150 scripts/game/hotspots.gd:154 scripts/game/hotspots.gd:186
+msgid "Vagonete"
+msgstr "광차"
+
+#: scripts/game/hotspots.gd:152
+msgid "Cavalo"
+msgstr "말"
+
+#: scripts/game/hotspots.gd:156
+msgid "Bica"
+msgstr "샘물"
+
+#: scripts/game/hotspots.gd:157 scripts/game/hotspots.gd:158 scripts/game/logic_cap5.gd:320
+msgid "Quadro de chapas"
+msgstr "번호판 걸이"
+
+#: scripts/game/hotspots.gd:159
+msgid "Relógio de ponto"
+msgstr "출근 시계"
+
+#: scripts/game/hotspots.gd:160
+msgid "Regulamento"
+msgstr "규칙"
+
+#: scripts/game/hotspots.gd:164
+msgid "Lamparinas"
+msgstr "등"
+
+#: scripts/game/hotspots.gd:165
+msgid "Lata de carbureto"
+msgstr "카바이드 통"
+
+#: scripts/game/hotspots.gd:166
+msgid "Rolo de pavio"
+msgstr "도화선 타래"
+
+#: scripts/game/hotspots.gd:167
+msgid "Mapa da mina"
+msgstr "광산 지도"
+
+#: scripts/game/hotspots.gd:168
+msgid "Relógio"
+msgstr "시계"
+
+#: scripts/game/hotspots.gd:171
+msgid "Chapéu"
+msgstr "모자"
+
+#: scripts/game/hotspots.gd:172
+msgid "Livro de ponto"
+msgstr "출근부"
+
+#: scripts/game/hotspots.gd:173
+msgid "Mapa"
+msgstr "지도"
+
+#: scripts/game/hotspots.gd:174
+msgid "Livro do paiol"
+msgstr "화약고 장부"
+
+#: scripts/game/hotspots.gd:178 scripts/game/logic_cap5.gd:68
+msgid "Galeria I"
+msgstr "제1갱도"
+
+#: scripts/game/hotspots.gd:179 scripts/game/logic_cap5.gd:68
+msgid "Galeria II"
+msgstr "제2갱도"
+
+#: scripts/game/hotspots.gd:180 scripts/game/logic_cap5.gd:68
+msgid "Galeria III"
+msgstr "제3갱도"
+
+#: scripts/game/hotspots.gd:181 scripts/game/logic_cap5.gd:68
+msgid "Galeria nova"
+msgstr "새 갱도"
+
+#: scripts/game/hotspots.gd:183
+msgid "Casaco"
+msgstr "외투"
+
+#: scripts/game/hotspots.gd:184
+msgid "Marmita"
+msgstr "도시락"
+
+#: scripts/game/hotspots.gd:185
+msgid "Pavio"
+msgstr "도화선"
+
+#: scripts/game/logic.gd:30
 msgid "Isso não parece servir aqui."
 msgstr "여기엔 쓸모가 없는 것 같다."
 
-#: scripts/game/logic.gd:136
+#: scripts/game/logic.gd:154
 msgid "Dentro de uma foto, a câmera não funciona."
 msgstr "사진 안에서는 카메라가 작동하지 않는다."
 
-#: scripts/game/logic.gd:141
+#: scripts/game/logic.gd:159
 msgid "Já tenho uma chapa deste lugar."
 msgstr "이곳의 건판은 이미 있다."
 
-#: scripts/game/logic.gd:144
+#: scripts/game/logic.gd:162
 msgid "Acabaram as chapas."
 msgstr "건판이 다 떨어졌다."
 
-#: scripts/game/logic.gd:148
+#: scripts/game/logic.gd:166
 msgid "Escuro demais. A chapa não guardaria nada sem luz."
 msgstr "너무 어둡다. 빛이 없으면 건판에 아무것도 담기지 않는다."
 
-#: scripts/game/logic.gd:153
+#: scripts/game/logic.gd:171
 msgid "Clique. A chapa guardou: %s. Revele no Álbum."
 msgstr "찰칵. 건판에 담겼다: %s. 앨범에서 현상하자."
 
-#: scripts/game/logic.gd:161
+#: scripts/game/logic.gd:179
 msgid "A imagem surge na chapa... mas não é o lugar de hoje."
 msgstr "건판에 상이 떠오른다……하지만 오늘의 모습이 아니다."
 
-#: scripts/game/logic.gd:174
+#: scripts/game/logic.gd:192
 msgid "As fotos reveladas mostram 14 de agosto de 1899. Posso entrar nelas."
 msgstr "현상한 사진은 1899년 8월 14일을 보여 준다. 그 안으로 들어갈 수 있다."
 
-#: scripts/game/logic.gd:175
+#: scripts/game/logic.gd:193
 msgid "O cheiro de verniz novo. O relógio anda. Isto é 1899."
 msgstr "새 니스 냄새. 시계가 간다. 여긴 1899년이다."
 
-#: scripts/game/logic.gd:258
+#: scripts/game/logic.gd:282
 msgid "Bem-te-vi (%d/3): %s"
 msgstr "Bem-te-vi (%d/3): %s"
 
@@ -1863,251 +2343,363 @@ msgstr "서랍장 안: 아들이 서명한 대령의 사망 진단서."
 msgid "A gaveta do meio abre. Uma medalha e um documento dobrado."
 msgstr "가운데 서랍이 열린다. 메달 하나와 접힌 서류."
 
-#: scripts/game/logic_cap2.gd:17
+#: scripts/game/logic_cap2.gd:20
 msgid "Alface-brava"
 msgstr "야생 상추"
 
-#: scripts/game/logic_cap2.gd:17
+#: scripts/game/logic_cap2.gd:20
 msgid "Maracujá"
 msgstr "시계꽃"
 
-#: scripts/game/logic_cap2.gd:17
+#: scripts/game/logic_cap2.gd:20
 msgid "Mulungu"
 msgstr "물룽구"
 
-#: scripts/game/logic_cap2.gd:17
+#: scripts/game/logic_cap2.gd:20
 msgid "Erva-cidreira"
 msgstr "레몬밤"
 
-#: scripts/game/logic_cap2.gd:18
+#: scripts/game/logic_cap2.gd:21
 msgid "Tília"
 msgstr "린덴"
 
-#: scripts/game/logic_cap2.gd:18
+#: scripts/game/logic_cap2.gd:21
 msgid "Lúpulo"
 msgstr "홉"
 
-#: scripts/game/logic_cap2.gd:18
+#: scripts/game/logic_cap2.gd:21
 msgid "Papoula-da-califórnia"
 msgstr "캘리포니아 양귀비"
 
-#: scripts/game/logic_cap2.gd:18 scripts/game/logic_cap2.gd:18
+#: scripts/game/logic_cap2.gd:21 scripts/game/logic_cap2.gd:21
 msgid "Valeriana"
 msgstr "발레리안"
 
-#: scripts/game/logic_cap2.gd:28
+#: scripts/game/logic_cap2.gd:29 scripts/game/logic_cap2.gd:29 scripts/game/logic_cap2.gd:29
+msgid "Liso"
+msgstr "민무늬"
+
+#: scripts/game/logic_cap2.gd:29 scripts/game/logic_cap2.gd:29 scripts/game/logic_cap2.gd:36
+msgid "Canelado"
+msgstr "세로 홈"
+
+#: scripts/game/logic_cap2.gd:29 scripts/game/logic_cap2.gd:36
+msgid "Losangos"
+msgstr "마름모"
+
+#: scripts/game/logic_cap2.gd:29 scripts/game/logic_cap2.gd:32 scripts/game/logic_cap2.gd:37
+msgid "Caneluras e losangos"
+msgstr "세로 홈과 마름모"
+
+#: scripts/game/logic_cap2.gd:30
+msgid "Primeiro frasco"
+msgstr "첫 번째 병"
+
+#: scripts/game/logic_cap2.gd:30
+msgid "Segundo frasco"
+msgstr "두 번째 병"
+
+#: scripts/game/logic_cap2.gd:30
+msgid "Terceiro frasco"
+msgstr "세 번째 병"
+
+#: scripts/game/logic_cap2.gd:30
+msgid "Quarto frasco"
+msgstr "네 번째 병"
+
+#: scripts/game/logic_cap2.gd:30
+msgid "Quinto frasco"
+msgstr "다섯 번째 병"
+
+#: scripts/game/logic_cap2.gd:31
+msgid "Sexto frasco"
+msgstr "여섯 번째 병"
+
+#: scripts/game/logic_cap2.gd:31
+msgid "Sétimo frasco"
+msgstr "일곱 번째 병"
+
+#: scripts/game/logic_cap2.gd:31
+msgid "Oitavo frasco"
+msgstr "여덟 번째 병"
+
+#: scripts/game/logic_cap2.gd:36
+msgid "Xaropes e tinturas"
+msgstr "시럽과 팅크"
+
+#: scripts/game/logic_cap2.gd:36
+msgid "Uso externo"
+msgstr "외용"
+
+#: scripts/game/logic_cap2.gd:36
+msgid "Contraveneno"
+msgstr "해독제"
+
+#: scripts/game/logic_cap2.gd:37
+msgid "Veneno. O dedo reconhece no escuro."
+msgstr "독. 어둠 속에서도 손가락이 알아본다."
+
+#: scripts/game/logic_cap2.gd:42
 msgid "A porta do corredor dava na botica de Augusto, o filho boticário."
 msgstr "복도 문은 약제사 아들 Augusto의 약방으로 이어졌다."
 
-#: scripts/game/logic_cap2.gd:29
+#: scripts/game/logic_cap2.gd:43
 msgid "Atravessei o corredor. A porta do fundo dava na botica de Augusto: vidro, álcool, ervas secas."
 msgstr "복도를 지났다. 끝의 문은 Augusto의 약방으로 이어졌다: 유리, 알코올, 말린 약초."
 
-#: scripts/game/logic_cap2.gd:36
+#: scripts/game/logic_cap2.gd:50
 msgid "Frascos novos, rótulos caprichados. Um conta-gotas ainda pinga sobre o balcão."
 msgstr "새 약병들, 정성껏 붙인 라벨. 카운터 위로 스포이트가 아직 똑똑 떨어진다."
 
-#: scripts/game/logic_cap2.gd:37
+#: scripts/game/logic_cap2.gd:51
 msgid "Fileiras de frascos âmbar. Os rótulos apodreceram. Falta um na prateleira — o escuro, sobre a balança."
 msgstr "호박색 약병들이 줄지어 있다. 라벨은 썩었다. 선반에 하나가 비어 있다 — 저울 위의 검은 병."
 
-#: scripts/game/logic_cap2.gd:42
+#: scripts/game/logic_cap2.gd:56
 msgid "O receituário aberto no dia 14 de agosto: \"Para a menina — ver bancada.\""
 msgstr "8월 14일에 펼쳐진 처방록: “여자아이에게 — 작업대 참조.”"
 
-#: scripts/game/logic_cap2.gd:44
+#: scripts/game/logic_cap2.gd:58
 msgid "No receituário de Augusto, arrancaram a página de 14 de agosto de 1899."
 msgstr "Augusto의 처방록에서 1899년 8월 14일 페이지가 찢겨 나갔다."
 
-#: scripts/game/logic_cap2.gd:46
+#: scripts/game/logic_cap2.gd:60
 msgid "O receituário de Augusto. Arrancaram a página de 14 de agosto de 1899."
 msgstr "Augusto의 처방록. 1899년 8월 14일 페이지가 찢겨 나갔다."
 
-#: scripts/game/logic_cap2.gd:48
+#: scripts/game/logic_cap2.gd:62
 msgid "A porta para o corredor. Daqui ouço o pêndulo do salão, que agora anda."
 msgstr "복도로 가는 문. 여기서 빈소의 추 소리가 들린다. 이제는 간다."
 
-#: scripts/game/logic_cap2.gd:49
+#: scripts/game/logic_cap2.gd:63
 msgid "Fechada. Do outro lado, alguém conta até trinta e um, baixinho."
 msgstr "닫혀 있다. 건너편에서 누군가 서른하나까지 나지막이 센다."
 
-#: scripts/game/logic_cap2.gd:51
+#: scripts/game/logic_cap2.gd:65
 msgid "Por um instante, um vestido claro passa entre os canteiros floridos."
 msgstr "한순간, 옅은 색 드레스가 꽃밭 사이를 지나간다."
 
-#: scripts/game/logic_cap2.gd:52
+#: scripts/game/logic_cap2.gd:66
 msgid "Lá fora, o jardim de ervas virou mato."
 msgstr "밖의 약초밭은 잡초로 뒤덮였다."
 
-#: scripts/game/logic_cap2.gd:57
+#: scripts/game/logic_cap2.gd:71
 msgid "O herbário de Augusto. As páginas grudaram com a umidade; abrir agora seria rasgar tudo."
 msgstr "Augusto의 식물 표본집. 습기에 페이지가 붙어 버렸다. 지금 열면 다 찢어질 것이다."
 
-#: scripts/game/logic_cap2.gd:61
+#: scripts/game/logic_cap2.gd:75
 msgid "Herbário de 1899: %s."
 msgstr "1899년 식물 표본집: %s."
 
-#: scripts/game/logic_cap2.gd:70
+#: scripts/game/logic_cap2.gd:84
 msgid "O herbário de Augusto, novo: cada planta seca com o nome popular e o nome em latim."
 msgstr "새것인 Augusto의 식물 표본집: 말린 식물마다 흔한 이름과 라틴어 이름."
 
-#: scripts/game/logic_cap2.gd:77
+#: scripts/game/logic_cap2.gd:91
 msgid "Só a marca do papel na poeira da bancada."
 msgstr "작업대 먼지 위에 종이 자국만 남아 있다."
 
-#: scripts/game/logic_cap2.gd:80
+#: scripts/game/logic_cap2.gd:94
 msgid "Página arrancada: \"Para fazer esquecer. Alface-brava, mulungu, tília e papoula-da-califórnia. A dose, pela idade.\""
 msgstr "찢긴 페이지: “잊게 하기 위하여. 야생 상추, 물룽구, 린덴, 캘리포니아 양귀비. 양은 나이에 따라.”"
 
-#: scripts/game/logic_cap2.gd:87
+#: scripts/game/logic_cap2.gd:101
 msgid "Livro de registro de Augusto, 14/08/1899: \"Chá para a menina, 7 anos: três colheres rasas. Atestados: 31. Causa: febre.\""
 msgstr "Augusto의 기록 장부, 1899년 8월 14일: “여자아이에게 차, 7세: 깎은 숟가락으로 세 번. 사망 진단서: 31. 사인: 열병.”"
 
-#: scripts/game/logic_cap2.gd:90
+#: scripts/game/logic_cap2.gd:104
 msgid "14 de agosto de 1899"
 msgstr "1899년 8월 14일"
 
-#: scripts/game/logic_cap2.gd:90
+#: scripts/game/logic_cap2.gd:104
 msgid "Chá para a menina, 7 anos:"
 msgstr "여자아이에게 차, 7세:"
 
-#: scripts/game/logic_cap2.gd:90
+#: scripts/game/logic_cap2.gd:104
 msgid "três colheres rasas."
 msgstr "깎은 숟가락으로 세 번."
 
-#: scripts/game/logic_cap2.gd:90
+#: scripts/game/logic_cap2.gd:104
 msgid "Atestados de óbito: 31."
 msgstr "사망 진단서: 31."
 
-#: scripts/game/logic_cap2.gd:90
+#: scripts/game/logic_cap2.gd:104
 msgid "Causa: febre."
 msgstr "사인: 열병."
 
-#: scripts/game/logic_cap2.gd:94
+#: scripts/game/logic_cap2.gd:108
 msgid "Livro de registro, 14 de agosto de 1899: \"Chá para a menina, 7 anos: três colheres rasas. Atestados de óbito: 31. Causa: febre.\""
 msgstr "기록 장부, 1899년 8월 14일: “여자아이에게 차, 7세: 깎은 숟가락으로 세 번. 사망 진단서: 31. 사인: 열병.”"
 
-#: scripts/game/logic_cap2.gd:97
+#: scripts/game/logic_cap2.gd:111
 msgid "Em 1899, derramei o chá da xícara de criança. Quando olhei de novo, ela estava cheia. O passado resiste."
 msgstr "1899년에서 아이 찻잔의 차를 쏟았다. 다시 보니 가득 차 있었다. 과거는 버틴다."
 
-#: scripts/game/logic_cap2.gd:99
+#: scripts/game/logic_cap2.gd:113
 msgid "Uma xícara de criança, cheia de chá morno. Eu a derramo... e, quando olho de novo, ela está cheia."
 msgstr "미지근한 차가 가득 담긴 아이용 찻잔. 쏟아 버린다……다시 보면, 가득 차 있다."
 
-#: scripts/game/logic_cap2.gd:101
-msgid "O alambique ferve. Uma gota por segundo, como um relógio."
-msgstr "증류기가 끓고 있다. 1초에 한 방울, 시계처럼."
+#: scripts/game/logic_cap2.gd:117
+msgid "Meio limão espremido e uma pena seca ao lado do alambique. Augusto escrevia alguma coisa que ninguém devia ler."
+msgstr "증류기 옆에 짜낸 레몬 반쪽과 마른 깃펜. Augusto는 아무도 읽어서는 안 될 무언가를 쓰고 있었다."
 
-#: scripts/game/logic_cap2.gd:102
+#: scripts/game/logic_cap2.gd:129
+msgid "Uma tabela de vidros, comida pelo mofo. Só se veem os desenhos de quatro frascos, cada um com um relevo."
+msgstr "곰팡이가 슨 유리병 표. 병 네 개의 그림만 보이고, 저마다 무늬가 있다."
+
+#: scripts/game/logic_cap2.gd:133
+msgid "Tabela de vidros da botica, 1899: liso = xaropes e tinturas; canelado = uso externo; losangos = contraveneno; caneluras e losangos = veneno, para o dedo reconhecer no escuro."
+msgstr "약방의 유리병 표, 1899년: 민무늬 = 시럽과 팅크, 세로 홈 = 외용, 마름모 = 해독제, 세로 홈과 마름모 = 독. 어둠 속에서도 손가락이 알아보도록."
+
+#: scripts/game/logic_cap2.gd:137
+msgid "A tabela de vidros, nova, na letra caprichada de Augusto. O relevo diz o que há dentro."
+msgstr "새 유리병 표, Augusto의 정성스러운 글씨. 무늬가 안에 든 것을 말해 준다."
+
+#: scripts/game/logic_cap2.gd:142
+msgid "Oito frascos novos na bandeja, de vidro claro. Cada um com o seu relevo."
+msgstr "쟁반 위에 투명한 새 병 여덟 개. 저마다 무늬가 있다."
+
+#: scripts/game/logic_cap2.gd:145
+msgid "Os oito frascos, cinzentos de pó. O de caneluras e losangos continua lacrado."
+msgstr "먼지로 잿빛이 된 병 여덟 개. 세로 홈과 마름모가 있는 병은 아직 봉해져 있다."
+
+#: scripts/game/logic_cap2.gd:149
+msgid "Oito frascos cinzentos de pó, rótulos podres. Só o relevo do vidro ainda diz alguma coisa."
+msgstr "먼지로 잿빛이 된 병 여덟 개, 라벨은 썩었다. 유리의 무늬만이 아직 무언가를 말해 준다."
+
+#: scripts/game/logic_cap2.gd:158
+msgid "%s: %s ao toque. Não é o que procuro."
+msgstr "%s: 만져 보니 %s. 내가 찾는 게 아니다."
+
+#: scripts/game/logic_cap2.gd:161
+msgid "Na bandeja da botica, o frasco de caneluras e losangos: arsênico, cheio e lacrado. Ninguém o usou. Embaixo, um bilhete do coronel: \"Para a menina. Hoje. — J. M.\""
+msgstr "약방 쟁반의 세로 홈과 마름모 병: 비소, 가득 차 있고 봉해져 있다. 아무도 쓰지 않았다. 그 밑에 대령의 쪽지: \"그 여자아이에게. 오늘. — J. M.\""
+
+#: scripts/game/logic_cap2.gd:163
+msgid "Caneluras e losangos: veneno. Arsênico, cheio e lacrado, nunca aberto. Embaixo do frasco, um bilhete dobrado em quatro."
+msgstr "세로 홈과 마름모: 독. 비소, 가득 차서 봉해진 채 한 번도 열리지 않았다. 병 밑에 네 번 접힌 쪽지."
+
+#: scripts/game/logic_cap2.gd:171
 msgid "O alambique, frio. No vidro, a marca de muitas fervuras."
 msgstr "차가운 증류기. 유리에 여러 번 끓인 자국."
 
-#: scripts/game/logic_cap2.gd:110
+#: scripts/game/logic_cap2.gd:174
+msgid "O alambique ferve. Uma gota por segundo, como um relógio."
+msgstr "증류기가 끓고 있다. 1초에 한 방울, 시계처럼."
+
+#: scripts/game/logic_cap2.gd:180
+msgid "Aqueci o bilhete do coronel no alambique de 1899. A tinta de limão mostrou a resposta de Augusto: \"Não. Dei a ela o chá. Esquecer basta.\""
+msgstr "1899년 증류기에 대령의 쪽지를 데웠다. 레몬 잉크가 Augusto의 대답을 드러냈다: \"안 됩니다. 그 아이에겐 차를 먹였어요. 잊는 것으로 충분합니다.\""
+
+#: scripts/game/logic_cap2.gd:182
+msgid "Seguro o bilhete sobre o vapor do alambique. No verso, letras pardas aparecem devagar: \"Não. Dei a ela o chá. Esquecer basta. — A.\""
+msgstr "쪽지를 증류기 김 위에 든다. 뒷면에 갈색 글씨가 천천히 떠오른다: \"안 됩니다. 그 아이에겐 차를 먹였어요. 잊는 것으로 충분합니다. — A.\""
+
+#: scripts/game/logic_cap2.gd:191
 msgid "Em 1899, o frasco escuro da balança tinha rótulo: \"Xarope de mulungu — 37 gr.\""
 msgstr "1899년, 저울 위의 검은 약병에는 라벨이 있었다: “Mulungu syrup — 37 gr.”(물룽구 시럽)"
 
-#: scripts/game/logic_cap2.gd:113
+#: scripts/game/logic_cap2.gd:194
 msgid "Xarope de mulungu"
 msgstr "물룽구 시럽"
 
-#: scripts/game/logic_cap2.gd:114
+#: scripts/game/logic_cap2.gd:195
 msgid "Sobre o prato, o mesmo frasco escuro, com o rótulo novo: \"Xarope de mulungu — 37 gr.\""
 msgstr "접시 위에 같은 검은 약병, 새 라벨: “Mulungu syrup — 37 gr.”(물룽구 시럽)"
 
-#: scripts/game/logic_cap2.gd:116
+#: scripts/game/logic_cap2.gd:197
 msgid "A balança equilibrada. A gavetinha da base está aberta e vazia."
 msgstr "저울이 균형을 이뤘다. 받침의 작은 서랍은 열린 채 비어 있다."
 
-#: scripts/game/logic_cap2.gd:128
+#: scripts/game/logic_cap2.gd:209
 msgid "O prato do frasco desce."
 msgstr "약병 쪽 접시가 내려간다."
 
-#: scripts/game/logic_cap2.gd:128
+#: scripts/game/logic_cap2.gd:209
 msgid "O prato dos pesos desce."
 msgstr "추 쪽 접시가 내려간다."
 
-#: scripts/game/logic_cap2.gd:131
+#: scripts/game/logic_cap2.gd:212
 msgid "Com 37 gramas, a balança equilibrou e a gavetinha da base se abriu: a chave da escrivaninha."
 msgstr "37그램으로 저울이 균형을 이루자 받침의 작은 서랍이 열렸다: 책상 열쇠."
 
-#: scripts/game/logic_cap2.gd:133
+#: scripts/game/logic_cap2.gd:214
 msgid "Os pratos param no mesmo nível. Na base, uma gavetinha se abre com um clique."
 msgstr "두 접시가 같은 높이에서 멈춘다. 받침에서 작은 서랍이 딸깍 열린다."
 
-#: scripts/game/logic_cap2.gd:141
+#: scripts/game/logic_cap2.gd:222
 msgid "Gavetinhas sem cadeado. Cada etiqueta, em latim, na letra caprichada de Augusto."
 msgstr "자물쇠 없는 작은 서랍들. 라벨은 모두 라틴어, Augusto의 반듯한 글씨."
 
-#: scripts/game/logic_cap2.gd:144
+#: scripts/game/logic_cap2.gd:225
 msgid "As gavetinhas abertas: Lactuca, Passiflora, Erythrina, Melissa, Tilia, Humulus, Eschscholzia, Valeriana."
 msgstr "열린 작은 서랍들: Lactuca, Passiflora, Erythrina, Melissa, Tilia, Humulus, Eschscholzia, Valeriana."
 
-#: scripts/game/logic_cap2.gd:147
+#: scripts/game/logic_cap2.gd:228
 msgid "Cadeado de letras · \"Fale a língua das plantas\""
 msgstr "글자 자물쇠 · “식물의 언어로 말하라”"
 
-#: scripts/game/logic_cap2.gd:153
+#: scripts/game/logic_cap2.gd:234
 msgid "As letras giram em falso. O cadeado não cede."
 msgstr "글자가 헛돈다. 자물쇠는 꿈쩍도 하지 않는다."
 
-#: scripts/game/logic_cap2.gd:156
+#: scripts/game/logic_cap2.gd:237
 msgid "LETE abriu o armário do herbário. Dentro, um atestado em branco já assinado por Augusto."
 msgstr "LETE로 식물 표본장을 열었다. 안에는 Augusto가 이미 서명한 빈 진단서."
 
-#: scripts/game/logic_cap2.gd:158
+#: scripts/game/logic_cap2.gd:239
 msgid "L-E-T-E. O cadeado abre. Entre as gavetinhas de ervas, um papel dobrado."
 msgstr "L-E-T-E. 자물쇠가 열린다. 약초 서랍들 사이에 접힌 종이 한 장."
 
-#: scripts/game/logic_cap2.gd:166
+#: scripts/game/logic_cap2.gd:247
 msgid "A tinta ainda está fresca. Sobre a escrivaninha, uma pilha de papéis iguais, já assinados."
 msgstr "잉크가 아직 마르지 않았다. 책상 위에 이미 서명된 똑같은 종이 더미."
 
-#: scripts/game/logic_cap2.gd:169
+#: scripts/game/logic_cap2.gd:250
 msgid "A gaveta da escrivaninha, vazia. Só o cheiro de tinta."
 msgstr "책상 서랍은 비어 있다. 잉크 냄새뿐."
 
-#: scripts/game/logic_cap2.gd:174
+#: scripts/game/logic_cap2.gd:255
 msgid "Na escrivaninha: 31 atestados de óbito de 14/08/1899, todos \"febre\", todos assinados por Augusto. E a mão de pilão."
 msgstr "책상 안: 1899년 8월 14일 자 사망 진단서 31장, 모두 “열병”, 모두 Augusto의 서명. 그리고 막자."
 
-#: scripts/game/logic_cap2.gd:176
+#: scripts/game/logic_cap2.gd:257
 msgid "A gaveta abre. Um maço amarrado com barbante preto... e, rolando no fundo, uma mão de pilão."
 msgstr "서랍이 열린다. 검은 끈으로 묶은 종이 뭉치……그리고 안쪽에서 굴러다니는 막자."
 
-#: scripts/game/logic_cap2.gd:182
+#: scripts/game/logic_cap2.gd:263
 msgid "Trancada. Pela fresta, vejo papéis: muitos, iguais."
 msgstr "잠겨 있다. 틈새로 종이가 보인다: 많고, 똑같다."
 
-#: scripts/game/logic_cap2.gd:188
+#: scripts/game/logic_cap2.gd:269
 msgid "No almofariz, ervas recém-moídas. O cheiro me dá vertigem."
 msgstr "막자사발에 갓 빻은 약초. 그 냄새에 어지럽다."
 
-#: scripts/game/logic_cap2.gd:191
+#: scripts/game/logic_cap2.gd:272
 msgid "O chá esfria no almofariz. Não vou beber."
 msgstr "차가 막자사발 안에서 식어 간다. 나는 마시지 않겠다."
 
-#: scripts/game/logic_cap2.gd:199
+#: scripts/game/logic_cap2.gd:280
 msgid "Um almofariz de bronze, sem a mão de pilão."
 msgstr "막자가 없는 청동 막자사발."
 
-#: scripts/game/logic_cap2.gd:202
+#: scripts/game/logic_cap2.gd:283
 msgid "O almofariz está pronto, mas as ervas estão trancadas no armário."
 msgstr "막자사발은 준비됐지만, 약초는 장 안에 잠겨 있다."
 
-#: scripts/game/logic_cap2.gd:210
+#: scripts/game/logic_cap2.gd:291
 msgid "O cheiro sai errado, amargo. Jogo fora e recomeço."
 msgstr "냄새가 이상하다, 쓰다. 버리고 다시 시작한다."
 
-#: scripts/game/logic_cap2.gd:213
+#: scripts/game/logic_cap2.gd:294
 msgid "As ervas estão certas, mas a dose não. \"A dose, pela idade.\""
 msgstr "약초는 맞지만 양이 틀렸다. “양은 나이에 따라.”"
 
-#: scripts/game/logic_cap2.gd:216
+#: scripts/game/logic_cap2.gd:297
 msgid "Refiz o chá do esquecimento. Eu conheço este cheiro."
 msgstr "망각의 차를 다시 만들었다. 나는 이 냄새를 안다."
 
-#: scripts/game/logic_cap2.gd:250
+#: scripts/game/logic_cap2.gd:332
 msgid "Augusto assinou 31 atestados de 14/08/1899, todos \"febre\". E deu o chá do esquecimento a uma menina de 7 anos."
 msgstr "Augusto는 1899년 8월 14일 자 진단서 31장에 모두 “열병”이라 적고 서명했다. 그리고 일곱 살 여자아이에게 망각의 차를 먹였다."
 
@@ -3111,9 +3703,593 @@ msgstr "가로대 둘인 십자가 뒤에 벽감. 대령의 봉한 편지. 그�
 msgid "A cruz de duas travessas gira. Atrás, um nicho na madeira, uma carta lacrada... e um vento frio, com cheiro de terra."
 msgstr "가로대 둘인 십자가가 돈다. 뒤쪽 나무에 벽감, 봉한 편지 한 통… 그리고 흙냄새 나는 찬바람."
 
-#: scripts/game/logic_cap4.gd:636
+#: scripts/game/logic_cap4.gd:639
 msgid "Celeste e o Padre Bento são meus padrinhos. A carta do coronel confessa: a dinamite foi ordem dele."
 msgstr "Celeste와 Bento 신부는 나의 대부모다. 대령의 편지가 고백한다. 다이너마이트는 그의 명령이었다."
+
+#: scripts/game/logic_cap5.gd:33
+msgid "10/08 · Entrada 60 · Saldo 60"
+msgstr "8월 10일 · 입고 60 · 잔액 60"
+
+#: scripts/game/logic_cap5.gd:33
+msgid "11/08 · Saída 8 · Saldo 52"
+msgstr "8월 11일 · 출고 8 · 잔액 52"
+
+#: scripts/game/logic_cap5.gd:33
+msgid "12/08 · Saída 10 · Saldo 42"
+msgstr "8월 12일 · 출고 10 · 잔액 42"
+
+#: scripts/game/logic_cap5.gd:34
+msgid "13/08 · Saída 6 · Saldo 36"
+msgstr "8월 13일 · 출고 6 · 잔액 36"
+
+#: scripts/game/logic_cap5.gd:34
+msgid "14/08, 2h45 · Saída 12 e 8,5 m de pavio lento · Saldo 36"
+msgstr "8월 14일 2시 45분 · 출고 12개와 완연 도화선 8.5미터 · 잔액 36"
+
+#: scripts/game/logic_cap5.gd:35
+msgid "Compra · Apontador"
+msgstr "구입 · 기록원"
+
+#: scripts/game/logic_cap5.gd:35
+msgid "Galeria II · Apontador"
+msgstr "제2갱도 · 기록원"
+
+#: scripts/game/logic_cap5.gd:35
+msgid "Galeria nova · Apontador"
+msgstr "새 갱도 · 기록원"
+
+#: scripts/game/logic_cap5.gd:35
+msgid "Galeria III · Apontador"
+msgstr "제3갱도 · 기록원"
+
+#: scripts/game/logic_cap5.gd:36
+msgid "Galeria nova · J. M."
+msgstr "새 갱도 · J. M."
+
+#: scripts/game/logic_cap5.gd:37 scripts/game/logic_cap5.gd:38
+msgid "14/08, 2h45"
+msgstr "8월 14일 2시 45분"
+
+#: scripts/game/logic_cap5.gd:54
+msgid "I · Desabamento"
+msgstr "I · 붕락"
+
+#: scripts/game/logic_cap5.gd:54
+msgid "II · Inundação"
+msgstr "II · 침수"
+
+#: scripts/game/logic_cap5.gd:54
+msgid "III · Incêndio"
+msgstr "III · 화재"
+
+#: scripts/game/logic_cap5.gd:54 scripts/game/logic_cap5.gd:55
+msgid "IV · Sinistro provocado"
+msgstr "IV · 고의 사고"
+
+#: scripts/game/logic_cap5.gd:54
+msgid "V · Aviso em 30 dias"
+msgstr "V · 30일 안에 통지"
+
+#: scripts/game/logic_cap5.gd:59
+msgid "Carbureto embaixo"
+msgstr "카바이드는 아래"
+
+#: scripts/game/logic_cap5.gd:59
+msgid "Carbureto em cima"
+msgstr "카바이드는 위"
+
+#: scripts/game/logic_cap5.gd:60
+msgid "Água embaixo"
+msgstr "물은 아래"
+
+#: scripts/game/logic_cap5.gd:60
+msgid "Água em cima"
+msgstr "물은 위"
+
+#: scripts/game/logic_cap5.gd:61
+msgid "Abrir o gotejador"
+msgstr "물방울 꼭지 열기"
+
+#: scripts/game/logic_cap5.gd:61
+msgid "Riscar a pederneira"
+msgstr "부싯돌 치기"
+
+#: scripts/game/logic_cap5.gd:62
+msgid "Regulamento das lamparinas"
+msgstr "등 사용 규칙"
+
+#: scripts/game/logic_cap5.gd:62
+msgid "Nunca risque a pederneira antes do chiado."
+msgstr "쉭 소리가 나기 전에는 절대 부싯돌을 치지 말 것."
+
+#: scripts/game/logic_cap5.gd:63
+msgid "O chiado vem quando a água pinga no carbureto."
+msgstr "쉭 소리는 물이 카바이드에 떨어질 때 난다."
+
+#: scripts/game/logic_cap5.gd:63
+msgid "A água fica sempre por cima."
+msgstr "물은 언제나 위에 둔다."
+
+#: scripts/game/logic_cap5.gd:64
+msgid "Toda entrada e saída se marca no quadro de chapas e no relógio de ponto."
+msgstr "모든 입갱과 출갱은 번호판 걸이와 출근 시계에 표시할 것."
+
+#: scripts/game/logic_cap5.gd:68
+msgid "Travessa, vedada em 10/08/99"
+msgstr "연락갱, 99년 8월 10일 폐쇄"
+
+#: scripts/game/logic_cap5.gd:68
+msgid "Galeria principal"
+msgstr "본갱도"
+
+#: scripts/game/logic_cap5.gd:82
+msgid "Amanhece. A carta do coronel fala da galeria nova. O lacre dela foi colado com linha amarela: Celeste leu antes de mim."
+msgstr "동이 튼다. 대령의 편지는 새 갱도를 말한다. 봉랍은 노란 실로 다시 붙어 있었다. Celeste가 나보다 먼저 읽었다."
+
+#: scripts/game/logic_cap5.gd:83
+msgid "Saí da capela antes de o sino parar. O caminho do morro termina na boca da Mina da Aurora. Amanhece."
+msgstr "종소리가 그치기 전에 경당을 나왔다. 언덕길은 아우로라 광산 갱구에서 끝난다. 동이 튼다."
+
+#: scripts/game/logic_cap5.gd:91
+msgid "Um bem-te-vi no arco da mina. Canta uma vez e fica olhando para mim."
+msgstr "갱구 아치 위에 bem-te-vi 한 마리. 한 번 울고는 나를 계속 바라본다."
+
+#: scripts/game/logic_cap5.gd:93
+msgid "Um cavalo selado, amarrado ao poste. Na sela, as iniciais J. M. O dono não deve estar longe."
+msgstr "안장을 얹은 말 한 마리가 기둥에 매여 있다. 안장에 J. M.이라는 머리글자. 주인은 멀리 있지 않을 것이다."
+
+#: scripts/game/logic_cap5.gd:113
+msgid "O mapa oficial da mina, pregado na parede: Galerias I, II e III. Nenhuma galeria nova."
+msgstr "벽에 박힌 광산의 공식 지도: 제1, 제2, 제3갱도. 새 갱도는 없다."
+
+#: scripts/game/logic_cap5.gd:117
+msgid "Lá fora, as casas da vila acesas e a torre do poço velho contra a lua."
+msgstr "밖에는 불 켜진 마을 집들과 달을 등진 낡은 수갱 탑."
+
+#: scripts/game/logic_cap5.gd:118
+msgid "Lá fora, o sol nasce atrás da torre do poço velho. A gaiola de descer está lá em cima, parada."
+msgstr "밖에서는 낡은 수갱 탑 뒤로 해가 뜬다. 내려가는 케이지가 저 위에 멈춰 있다."
+
+#: scripts/game/logic_cap5.gd:120
+msgid "Um chapéu de feltro na cadeira, ainda quente. O coronel acabou de sair."
+msgstr "의자에 펠트 모자, 아직 따뜻하다. 대령은 방금 나갔다."
+
+#: scripts/game/logic_cap5.gd:136
+msgid "Um vagonete vazio, encostado nos trilhos. Atrás dele caberia uma criança."
+msgstr "선로 위에 선 빈 광차. 그 뒤에 아이 하나가 숨을 수 있겠다."
+
+#: scripts/game/logic_cap5.gd:144
+msgid "O vagonete em pé nos trilhos, carregado de pedra. Ainda está quente do dia."
+msgstr "선로 위에 선 광차, 돌이 실려 있다. 아직 낮의 온기가 남아 있다."
+
+#: scripts/game/logic_cap5.gd:147
+msgid "O vagonete tombado, vazio. Uma roda ainda gira com o vento."
+msgstr "넘어진 빈 광차. 바퀴 하나가 아직 바람에 돈다."
+
+#: scripts/game/logic_cap5.gd:151
+msgid "Debaixo do vagonete tombado, entre ferramentas comidas de ferrugem, um pé de cabra inteiro."
+msgstr "넘어진 광차 밑, 녹슨 연장들 사이에 멀쩡한 쇠지렛대 하나."
+
+#: scripts/game/logic_cap5.gd:159
+msgid "A grade aberta, dois lampiões acesos. Lá de dentro vêm marteladas e vozes. Ninguém guarda a porta."
+msgstr "철창문은 열려 있고 등불 두 개가 켜져 있다. 안에서 망치 소리와 사람 목소리가 들린다. 문을 지키는 사람은 없다."
+
+#: scripts/game/logic_cap5.gd:164
+msgid "Tábuas pregadas em X sobre a boca da mina. Atrás delas, uma grade de ferro."
+msgstr "갱구 위에 X자로 박힌 판자. 그 뒤에 쇠창살 문."
+
+#: scripts/game/logic_cap5.gd:168
+msgid "Atrás das tábuas, uma grade com corrente e cadeado. Na corrente, o lacre sanitário de Augusto, de 15/08/1899, rompido e amarrado de novo com linha amarela."
+msgstr "판자 뒤에 쇠사슬과 자물쇠가 달린 철창문. 쇠사슬에는 1899년 8월 15일 자 Augusto의 위생 봉인. 뜯겼다가 노란 실로 다시 묶여 있다."
+
+#: scripts/game/logic_cap5.gd:170
+msgid "Os pregos gemem e cedem. Atrás das tábuas, a grade, a corrente e um lacre de chumbo: \"Interditada por ordem sanitária. Dr. A. Monteverde, 15/08/1899.\" Rompido, e amarrado de novo com linha amarela."
+msgstr "못이 끙끙대며 빠진다. 판자 뒤에 철창문과 쇠사슬, 그리고 납 봉인: \"위생 명령에 따라 폐쇄. A. Monteverde 의사, 1899년 8월 15일.\" 뜯겼다가 노란 실로 다시 묶여 있다."
+
+#: scripts/game/logic_cap5.gd:175
+msgid "Puxei a linha amarela que entrava pela grade. Na ponta, a chave do cadeado e um retalho bordado: \"Conte as chapas.\""
+msgstr "철창문 안으로 들어간 노란 실을 당겼다. 끝에 자물쇠 열쇠와 수놓은 천 조각: \"번호판을 세어 봐.\""
+
+#: scripts/game/logic_cap5.gd:177
+msgid "A linha amarela entra pela grade, no escuro. Puxo devagar. Na ponta vêm a chave do cadeado e um retalho bordado."
+msgstr "노란 실이 철창문을 지나 어둠 속으로 들어간다. 천천히 당긴다. 끝에서 자물쇠 열쇠와 수놓은 천 조각이 딸려 나온다."
+
+#: scripts/game/logic_cap5.gd:185
+msgid "A grade, fechada com corrente e cadeado. Celeste deixou a chave para mim."
+msgstr "쇠사슬과 자물쇠로 잠긴 철창문. Celeste가 나를 위해 열쇠를 남겼다."
+
+#: scripts/game/logic_cap5.gd:190
+msgid "Abri a grade da mina. Lá dentro, escuro total: sem luz, não dou dez passos."
+msgstr "갱구 철창문을 열었다. 안은 칠흑 같다. 빛이 없으면 열 걸음도 못 간다."
+
+#: scripts/game/logic_cap5.gd:192
+msgid "O cadeado abre. A grade range e se abre para um escuro que respira frio."
+msgstr "자물쇠가 열린다. 철창문이 삐걱이며 찬 숨을 내쉬는 어둠 쪽으로 열린다."
+
+#: scripts/game/logic_cap5.gd:196
+msgid "A grade aberta. Lá dentro, escuro total. Sem luz, não dou dez passos."
+msgstr "열린 철창문. 안은 칠흑 같다. 빛이 없으면 열 걸음도 못 간다."
+
+#: scripts/game/logic_cap5.gd:198
+msgid "A grade aberta. A lamparina chia na minha mão."
+msgstr "열린 철창문. 등이 내 손에서 쉭쉭거린다."
+
+#: scripts/game/logic_cap5.gd:207
+msgid "Regulamento das lamparinas (guarita, 1899): nunca riscar a pederneira antes do chiado; o chiado vem quando a água pinga no carbureto; a água fica sempre por cima."
+msgstr "등 사용 규칙(초소, 1899년): 쉭 소리가 나기 전에는 부싯돌을 치지 말 것. 쉭 소리는 물이 카바이드에 떨어질 때 난다. 물은 언제나 위."
+
+#: scripts/game/logic_cap5.gd:211
+msgid "Pregado na guarita, ao lado do quadro de chapas, o regulamento novo, com o desenho de uma lamparina."
+msgstr "초소 번호판 걸이 옆에 붙은 새 규칙. 등 그림이 그려져 있다."
+
+#: scripts/game/logic_cap5.gd:216
+msgid "Lamparinas de carbureto, limpas e cheias, uma para cada turma."
+msgstr "깨끗하고 가득 찬 카바이드 등, 조마다 하나씩."
+
+#: scripts/game/logic_cap5.gd:219
+msgid "Três lamparinas e um gancho vazio. A minha é a quarta."
+msgstr "등 세 개와 빈 고리 하나. 내 것이 네 번째다."
+
+#: scripts/game/logic_cap5.gd:223
+msgid "Uma lamparina de carbureto de mineiro. Seca: o depósito de baixo está vazio."
+msgstr "광부의 카바이드 등. 말라 있다. 아래 통이 비었다."
+
+#: scripts/game/logic_cap5.gd:231
+msgid "A lata de carbureto. Dentro, só pó branco, sem cheiro: em vinte e cinco anos de umidade, o carbureto virou cal."
+msgstr "카바이드 통. 안에는 냄새 없는 흰 가루뿐. 스물다섯 해의 습기에 카바이드가 석회가 됐다."
+
+#: scripts/game/logic_cap5.gd:234
+msgid "A lata está vazia. Peguei o que precisava."
+msgstr "통이 비었다. 필요한 만큼 가져갔다."
+
+#: scripts/game/logic_cap5.gd:237
+msgid "Em 1924 o carbureto virou cal. Peguei carbureto novo em 1899: pedras cinzentas que cheiram a alho quando molham."
+msgstr "1924년의 카바이드는 석회가 되어 있었다. 1899년에서 새 카바이드를 가져왔다. 물에 젖으면 마늘 냄새가 나는 회색 덩어리."
+
+#: scripts/game/logic_cap5.gd:239
+msgid "Em 1899 a lata é nova: pedras cinzentas, ásperas. Pego um punhado."
+msgstr "1899년의 통은 새것이다. 거친 회색 덩어리. 한 줌 집는다."
+
+#: scripts/game/logic_cap5.gd:247
+msgid "A bica corre fria. Uma caneca de lata pendurada num prego."
+msgstr "샘물이 차갑게 흐른다. 양철 머그잔이 못에 걸려 있다."
+
+#: scripts/game/logic_cap5.gd:250
+msgid "A água da bica, fria como em 1899."
+msgstr "샘물은 1899년처럼 차갑다."
+
+#: scripts/game/logic_cap5.gd:253
+msgid "Água da serra, fria, correndo há vinte e cinco anos para ninguém."
+msgstr "산에서 내려오는 물, 차갑게, 스물다섯 해 동안 아무도 위하지 않고 흐른다."
+
+#: scripts/game/logic_cap5.gd:257
+msgid "Tenho água, mas a lamparina precisa de carbureto. O de hoje virou cal."
+msgstr "물은 있지만 등에는 카바이드가 필요하다. 지금 것은 석회가 됐다."
+
+#: scripts/game/logic_cap5.gd:259
+msgid "Montar a lamparina"
+msgstr "등 조립하기"
+
+#: scripts/game/logic_cap5.gd:260
+msgid "Dois depósitos, um gotejador, uma pederneira. Em que ordem?"
+msgstr "통 두 개, 물방울 꼭지 하나, 부싯돌 하나. 어떤 순서로?"
+
+#: scripts/game/logic_cap5.gd:261
+msgid "Acender"
+msgstr "불 붙이기"
+
+#: scripts/game/logic_cap5.gd:271
+msgid "Montei a lamparina na bica: carbureto embaixo, água em cima, o gotejador aberto, e só depois do chiado a pederneira. Agora posso descer e fotografar lá dentro."
+msgstr "샘물에서 등을 조립했다. 카바이드는 아래, 물은 위, 물방울 꼭지를 열고, 쉭 소리가 난 뒤에야 부싯돌. 이제 내려가서 안에서 사진도 찍을 수 있다."
+
+#: scripts/game/logic_cap5.gd:273
+msgid "A água pinga, o carbureto chia, a pederneira solta a faísca. Uma chama clara, com cheiro de alho."
+msgstr "물이 떨어지고, 카바이드가 쉭쉭거리고, 부싯돌이 불꽃을 튄다. 마늘 냄새가 나는 밝은 불꽃."
+
+#: scripts/game/logic_cap5.gd:278
+msgid "A água afogou o carbureto. Esvazio, seco e recomeço."
+msgstr "물이 카바이드를 잠기게 했다. 비우고, 말리고, 다시 한다."
+
+#: scripts/game/logic_cap5.gd:280
+msgid "Risco a pederneira: nada. Sem o chiado do gás, não há chama."
+msgstr "부싯돌을 친다. 아무 일도 없다. 가스의 쉭 소리가 없으면 불꽃도 없다."
+
+#: scripts/game/logic_cap5.gd:282
+msgid "O gás chia, mas ninguém riscou a pederneira."
+msgstr "가스는 쉭쉭거리지만 아무도 부싯돌을 치지 않았다."
+
+#: scripts/game/logic_cap5.gd:284
+msgid "Alguma coisa ficou fora de ordem. A chama não pega."
+msgstr "무언가 순서가 어긋났다. 불이 붙지 않는다."
+
+#: scripts/game/logic_cap5.gd:293
+msgid "Escala da noite de 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
+msgstr "1899년 8월 14일 밤 근무, 새 갱도 조(출근부): 번호판 %s. 모두 30개."
+
+#: scripts/game/logic_cap5.gd:295
+msgid "Turma da galeria nova"
+msgstr "새 갱도 조"
+
+#: scripts/game/logic_cap5.gd:295
+msgid "Noite de 14 de agosto de 1899"
+msgstr "1899년 8월 14일 밤"
+
+#: scripts/game/logic_cap5.gd:295
+msgid "Chapas:"
+msgstr "번호판:"
+
+#: scripts/game/logic_cap5.gd:306
+msgid "O livro de ponto, aberto na escala desta noite. O apontador anota as chapas, não os nomes."
+msgstr "출근부가 오늘 밤 근무표에 펼쳐져 있다. 기록원은 이름이 아니라 번호판을 적는다."
+
+#: scripts/game/logic_cap5.gd:316
+msgid "O quadro de chapas, quase três da manhã. Trinta ganchos vazios: a turma da galeria nova está lá dentro. A chapa 14 ainda está pendurada."
+msgstr "새벽 세 시가 다 된 번호판 걸이. 빈 고리가 서른 개: 새 갱도 조는 안에 있다. 번호판 14는 아직 걸려 있다."
+
+#: scripts/game/logic_cap5.gd:318
+msgid "O gancho 14, vazio. Meu pai pegou a chapa às 3h01 e não voltou para pendurá-la."
+msgstr "14번 고리, 비어 있다. 아버지는 3시 01분에 번호판을 가져갔고, 다시 걸러 돌아오지 않았다."
+
+#: scripts/game/logic_cap5.gd:322
+msgid "Quarenta ganchos numerados. Trinta e um vazios: as chapas desceram com os homens e não voltaram."
+msgstr "번호가 붙은 고리 마흔 개. 서른한 개가 비어 있다: 번호판은 사람들과 함께 내려가 돌아오지 않았다."
+
+#: scripts/game/logic_cap5.gd:346
+msgid "Gancho %d: a chapa ainda está aqui. Esse homem saiu da mina."
+msgstr "%d번 고리: 번호판이 아직 있다. 이 사람은 광산에서 나왔다."
+
+#: scripts/game/logic_cap5.gd:350
+msgid "Gancho %d: vazio. Estava na escala da noite."
+msgstr "%d번 고리: 비어 있다. 야간 근무표에 있었다."
+
+#: scripts/game/logic_cap5.gd:351 scripts/game/logic_cap5.gd:355
+msgid "Gancho %d: vazio, como outros trinta. Quem estava na escala daquela noite?"
+msgstr "%d번 고리: 비어 있다, 다른 서른 개처럼. 그날 밤 근무표에는 누가 있었을까?"
+
+#: scripts/game/logic_cap5.gd:358
+msgid "Morreram 31; a escala tinha 30. A chapa que falta é a 14, e não estava na escala. No relógio de ponto, a 14 deve ter deixado o cartão."
+msgstr "죽은 사람은 31명, 근무표엔 30명. 빠진 번호판은 14번이고 근무표에 없었다. 출근 시계에 14번 카드가 남아 있을 것이다."
+
+#: scripts/game/logic_cap5.gd:360
+msgid "Gancho 14: vazio, e fora da escala. Morreram trinta e um; escalaram trinta. Alguém entrou sem ser chamado."
+msgstr "14번 고리: 비어 있고 근무표에도 없다. 서른한 명이 죽었고, 근무는 서른 명. 누군가 부르지도 않았는데 들어갔다."
+
+#: scripts/game/logic_cap5.gd:367
+msgid "O relógio de ponto parou às 3h17, como todos os outros."
+msgstr "출근 시계는 다른 모든 시계처럼 3시 17분에 멈췄다."
+
+#: scripts/game/logic_cap5.gd:370
+msgid "O relógio de ponto, parado às 3h17. Na fenda, cartões numerados. Sem saber qual procurar, são só papéis."
+msgstr "3시 17분에 멈춘 출근 시계. 홈에 번호 붙은 카드들. 무엇을 찾을지 모르면 그냥 종이일 뿐이다."
+
+#: scripts/game/logic_cap5.gd:373
+msgid "Cartão de ponto 14: Tomás Vaz, entrada às 3h01, sem saída. Meu pai, afastado desde 1897, entrou na mina naquela noite."
+msgstr "출근 카드 14번: Tomás Vaz, 3시 01분 입갱, 출갱 없음. 1897년부터 쉬고 있던 아버지가 그날 밤 광산에 들어갔다."
+
+#: scripts/game/logic_cap5.gd:375
+msgid "Na fenda do relógio, o cartão 14. Tomás Vaz. Entrada: 3h01. Saída: nenhuma."
+msgstr "홈에 카드 14. Tomás Vaz. 입갱: 3시 01분. 출갱: 없음."
+
+#: scripts/game/logic_cap5.gd:386
+msgid "Acenderam o pavio às 3h00. Meu pai entrou às 3h01. Ele sabia, e entrou para tirar os homens."
+msgstr "도화선에 불을 붙인 건 3시 정각. 아버지가 들어간 건 3시 01분. 아버지는 알고 있었고, 사람들을 데리고 나오려고 들어갔다."
+
+#: scripts/game/logic_cap5.gd:391
+msgid "Um casaco de homem, puído nos cotovelos, num prego ao lado da grade nova."
+msgstr "새 철창문 옆 못에 팔꿈치가 해진 남자 외투."
+
+#: scripts/game/logic_cap5.gd:394
+msgid "O casaco do meu pai. Ele entrou sem ele, com pressa."
+msgstr "아버지의 외투. 서두르느라 입지도 않고 들어갔다."
+
+#: scripts/game/logic_cap5.gd:397
+msgid "Na galeria de 1899, o casaco do meu pai num prego. No bolso, um bilhete para mim: \"Lu, se o pai demorar, vai com a madrinha.\""
+msgstr "1899년 갱도, 못에 걸린 아버지의 외투. 주머니에 나에게 쓴 쪽지: \"루, 아빠가 늦으면 대모님이랑 가거라.\""
+
+#: scripts/game/logic_cap5.gd:399
+msgid "No bolso do casaco, um bilhete escrito com carvão, com o meu apelido de menina. O casaco é do meu pai."
+msgstr "외투 주머니에 숯으로 쓴 쪽지, 내 어릴 적 애칭이 적혀 있다. 아버지의 외투다."
+
+#: scripts/game/logic_cap5.gd:409
+msgid "Livro do paiol: que linha não fecha?"
+msgstr "화약고 장부: 맞지 않는 줄은?"
+
+#: scripts/game/logic_cap5.gd:410
+msgid "Saldo anterior menos a saída deve dar o saldo da linha. Uma perita confere antes de tudo."
+msgstr "이전 잔액에서 출고를 빼면 그 줄의 잔액이 나와야 한다. 조사관은 무엇보다 먼저 확인한다."
+
+#: scripts/game/logic_cap5.gd:416
+msgid "Livro do paiol, agosto de 1899:"
+msgstr "화약고 장부, 1899년 8월:"
+
+#: scripts/game/logic_cap5.gd:420
+msgid "O livro do paiol, com a tinta da última linha ainda fresca. Toque de novo para apontar a linha que não fecha."
+msgstr "화약고 장부, 마지막 줄의 잉크가 아직 마르지 않았다. 다시 눌러 맞지 않는 줄을 가리킨다."
+
+#: scripts/game/logic_cap5.gd:426
+msgid "%s: a conta fecha."
+msgstr "%s: 셈이 맞는다."
+
+#: scripts/game/logic_cap5.gd:429
+msgid "Auditoria do paiol: às 2h45 de 14/08 saíram 12 cartuchos e 8,5 m de pavio lento para a galeria nova, e o saldo não baixou. Assinado J. M.: o coronel tirou a dinamite com a própria mão."
+msgstr "화약고 감사: 8월 14일 2시 45분, 12개와 완연 도화선 8.5미터가 새 갱도로 나갔는데 잔액은 줄지 않았다. 서명 J. M.: 대령이 제 손으로 다이너마이트를 꺼내 갔다."
+
+#: scripts/game/logic_cap5.gd:431
+msgid "14 de agosto, 2h45: doze cartuchos e oito metros e meio de pavio, e o saldo continua 36. Assinado J. M. O coronel tirou a dinamite com a própria mão."
+msgstr "8월 14일 2시 45분: 열두 개와 도화선 여덟 미터 반, 그런데 잔액은 여전히 36. 서명 J. M. 대령이 제 손으로 다이너마이트를 꺼내 갔다."
+
+#: scripts/game/logic_cap5.gd:438
+msgid "O rolo de pavio, novo. Falta um bom pedaço; a ponta foi cortada há pouco."
+msgstr "새 도화선 타래. 꽤 긴 토막이 없다. 끝은 방금 잘렸다."
+
+#: scripts/game/logic_cap5.gd:442
+msgid "Rótulo do rolo de pavio: \"Pavio lento de segurança. Queima um metro a cada dois minutos.\""
+msgstr "도화선 타래의 라벨: \"완연 안전 도화선. 2분에 1미터씩 탐.\""
+
+#: scripts/game/logic_cap5.gd:444
+msgid "No rótulo do rolo: \"Pavio lento de segurança. Queima um metro a cada dois minutos.\""
+msgstr "타래 라벨에: \"완연 안전 도화선. 2분에 1미터씩 탐.\""
+
+#: scripts/game/logic_cap5.gd:450
+msgid "O relógio do escritório anda. Faltam cinco minutos para as três."
+msgstr "사무소 시계가 간다. 세 시 오 분 전."
+
+#: scripts/game/logic_cap5.gd:453
+msgid "O relógio marca 3h00, a hora em que acenderam o pavio. A portinhola do pêndulo está aberta."
+msgstr "시계는 도화선에 불을 붙인 시각, 3시 정각을 가리킨다. 추의 작은 문이 열려 있다."
+
+#: scripts/game/logic_cap5.gd:457
+msgid "No relógio do escritório, parado às 3h17, uma plaquinha: \"Acertar pela hora do último fogo.\""
+msgstr "3시 17분에 멈춘 사무소 시계에 작은 명판: \"마지막 발파 시각에 맞출 것.\""
+
+#: scripts/game/logic_cap5.gd:459
+msgid "Relógio do escritório"
+msgstr "사무소 시계"
+
+#: scripts/game/logic_cap5.gd:460
+msgid "Na plaquinha de latão: \"Acertar pela hora do último fogo.\""
+msgstr "놋쇠 명판에: \"마지막 발파 시각에 맞출 것.\""
+
+#: scripts/game/logic_cap5.gd:460 scripts/ui/panels/clock_set_panel.gd:19
+msgid "Soltar o pêndulo"
+msgstr "추 풀기"
+
+#: scripts/game/logic_cap5.gd:466
+msgid "O pêndulo balança, para, e nada acontece. Não é a hora do último fogo."
+msgstr "추가 흔들리다 멈추고, 아무 일도 없다. 마지막 발파 시각이 아니다."
+
+#: scripts/game/logic_cap5.gd:469
+msgid "Oito metros e meio de pavio, a dois minutos por metro: dezessete minutos. A explosão foi às 3h17; o pavio foi aceso às 3h00. No relógio do escritório, a chave da mesa."
+msgstr "도화선 여덟 미터 반, 1미터에 2분: 17분. 폭발은 3시 17분, 점화는 3시 정각. 사무소 시계 안에 책상 열쇠."
+
+#: scripts/game/logic_cap5.gd:471
+msgid "Três badaladas. A portinhola do pêndulo se abre: presa com cera, uma chavinha de gaveta."
+msgstr "세 번 울린다. 추의 작은 문이 열린다: 밀랍으로 붙인 작은 서랍 열쇠."
+
+#: scripts/game/logic_cap5.gd:480
+msgid "A gaveta da mesa, trancada. A chave está no bolso de alguém."
+msgstr "책상 서랍이 잠겨 있다. 열쇠는 누군가의 주머니에 있다."
+
+#: scripts/game/logic_cap5.gd:483
+msgid "A gaveta da mesa, vazia. A apólice e o recibo estão comigo."
+msgstr "책상 서랍은 비었다. 증권과 영수증은 내가 갖고 있다."
+
+#: scripts/game/logic_cap5.gd:488
+msgid "A gaveta da mesa do administrador, trancada."
+msgstr "관리인 책상 서랍, 잠겨 있다."
+
+#: scripts/game/logic_cap5.gd:493
+msgid "Na gaveta da mesa: a apólice da Companhia Guanabara de Seguros e o recibo da indenização de 1899, \"desabamento natural\". É a companhia em que eu trabalho."
+msgstr "책상 서랍에: 과나바라 보험회사의 증권과 1899년 보험금 영수증, \"자연 붕락\". 내가 일하는 회사다."
+
+#: scripts/game/logic_cap5.gd:495
+msgid "Na gaveta, dois papéis com um guarda-chuva gravado: a apólice da mina e o recibo da indenização. A Companhia Guanabara. A minha companhia."
+msgstr "서랍에 우산 문양이 찍힌 서류 두 장: 광산의 증권과 보험금 영수증. 과나바라 회사. 나의 회사."
+
+#: scripts/game/logic_cap5.gd:500
+msgid "Perícia: que cláusula o recibo violou?"
+msgstr "감정: 영수증은 어느 조항을 어겼나?"
+
+#: scripts/game/logic_cap5.gd:501
+msgid "O recibo pagou um \"desabamento natural\". A carta do coronel diz outra coisa."
+msgstr "영수증은 \"자연 붕락\"에 지급했다. 대령의 편지는 다른 말을 한다."
+
+#: scripts/game/logic_cap5.gd:507
+msgid "%s: essa cláusula não muda nada. O que a carta do coronel confessa?"
+msgstr "%s: 그 조항은 아무것도 바꾸지 못한다. 대령의 편지는 무엇을 자백하나?"
+
+#: scripts/game/logic_cap5.gd:510
+msgid "Perícia: a cláusula IV excluía sinistro provocado pelo segurado ou a seu mando. O coronel mandou explodir a galeria. A indenização de 1899 foi uma fraude."
+msgstr "감정: IV조는 피보험자가 일으켰거나 그의 지시로 일어난 사고를 제외했다. 대령은 갱도를 폭파하게 했다. 1899년 보험금은 사기였다."
+
+#: scripts/game/logic_cap5.gd:512
+msgid "Cláusula IV: sinistro provocado pelo segurado, ou a seu mando. \"Mandei fechar a galeria e acender o pavio.\" A companhia pagou uma fraude, e eu tenho a prova."
+msgstr "IV조: 피보험자가 일으켰거나 그의 지시로 일어난 사고. \"갱도를 막고 도화선에 불을 붙이게 했다.\" 회사는 사기에 돈을 냈고, 나는 그 증거를 갖고 있다."
+
+#: scripts/game/logic_cap5.gd:522
+msgid "Mapa verdadeiro, 1899: da encruzilhada saem as Galerias I, II, III e a galeria nova, que vai até debaixo da capela. Uma travessa liga a Galeria II à nova, vedada em 10/08/1899."
+msgstr "진짜 지도, 1899년: 갈림길에서 제1, 제2, 제3갱도와 경당 아래까지 이어지는 새 갱도가 갈라진다. 연락갱이 제2갱도와 새 갱도를 잇는데, 1899년 8월 10일에 막혔다."
+
+#: scripts/game/logic_cap5.gd:526
+msgid "O mapa verdadeiro, a lápis. A galeria nova corre até debaixo da capela. Uma travessa tracejada a liga à Galeria II, cortada por duas barras."
+msgstr "연필로 그린 진짜 지도. 새 갱도는 경당 아래까지 이어진다. 점선으로 그린 연락갱이 제2갱도와 이어지고, 두 줄로 끊겨 있다."
+
+#: scripts/game/logic_cap5.gd:533
+msgid "A galeria nova, de grade aberta. Lá no fundo, lamparinas acesas e vozes de homens trabalhando."
+msgstr "새 갱도, 철창문이 열려 있다. 깊은 곳에 등불이 켜져 있고 일하는 남자들 목소리가 들린다."
+
+#: scripts/game/logic_cap5.gd:535
+msgid "Uma galeria vazia a esta hora. A turma da noite está toda na nova."
+msgstr "이 시각에 빈 갱도. 야간조는 모두 새 갱도에 있다."
+
+#: scripts/game/logic_cap5.gd:538
+msgid "Escuro demais. Sem luz, não dou dez passos."
+msgstr "너무 어둡다. 빛이 없으면 열 걸음도 못 간다."
+
+#: scripts/game/logic_cap5.gd:541
+msgid "Alvenaria, com \"1899\" riscado na argamassa. Atrás dela, a galeria nova. Por aqui, não."
+msgstr "석벽, 회반죽에 \"1899\"가 새겨져 있다. 그 뒤가 새 갱도. 이쪽은 아니다."
+
+#: scripts/game/logic_cap5.gd:544
+msgid "A chama da lamparina fica de pé. Ar parado: atrás das tábuas, só pedra."
+msgstr "등불이 곧게 선다. 공기가 멈춰 있다. 판자 뒤에는 바위뿐."
+
+#: scripts/game/logic_cap5.gd:545
+msgid "A chama fica de pé aqui. Não vou arrancar tábuas às cegas."
+msgstr "여기서는 불꽃이 곧게 선다. 무턱대고 판자를 뜯지는 않겠다."
+
+#: scripts/game/logic_cap5.gd:550
+msgid "A chama da lamparina se deita para dentro, por entre as tábuas. Há ar do outro lado."
+msgstr "등불이 판자 사이로 안쪽을 향해 눕는다. 반대편에 공기가 있다."
+
+#: scripts/game/logic_cap5.gd:554
+msgid "A chama se deitou na boca da Galeria II. Arranquei as tábuas: é por ela que se chega à travessa da galeria nova."
+msgstr "불꽃이 제2갱도 입구에서 누웠다. 판자를 뜯었다. 이곳으로 새 갱도의 연락갱에 닿는다."
+
+#: scripts/game/logic_cap5.gd:556
+msgid "As tábuas da Galeria II cedem. A chama se deita, e o ar frio vem com cheiro de terra molhada, o mesmo do nicho da capela."
+msgstr "제2갱도 판자가 떨어져 나간다. 불꽃이 눕고, 찬 공기가 젖은 흙냄새를 싣고 온다. 경당 벽감과 같은 냄새다."
+
+#: scripts/game/logic_cap5.gd:563
+msgid "No fim da travessa, a alvenaria que o coronel mandou erguer. Um buraco pequeno, quebrado por dentro, a picareta. Não passava um homem. Passavam as chapas, uma a uma, para alguém saber quem estava lá."
+msgstr "연락갱 끝에 대령이 쌓게 한 석벽. 안쪽에서 곡괭이로 뚫은 작은 구멍. 사람은 지나갈 수 없다. 번호판은 지나갈 수 있었다. 하나씩, 누가 거기 있었는지 누군가 알도록."
+
+#: scripts/game/logic_cap5.gd:565
+msgid "Pegar a chapa 14"
+msgstr "번호판 14 집기"
+
+#: scripts/game/logic_cap5.gd:571
+msgid "Um pavio estendido no chão, da galeria nova até aqui. Ainda apagado."
+msgstr "새 갱도에서 여기까지 바닥을 따라 도화선이 깔려 있다. 아직 불은 붙지 않았다."
+
+#: scripts/game/logic_cap5.gd:574
+msgid "O pavio corre pelo chão até a grade da galeria nova. Daqui a pouco, alguém vai riscar um fósforo."
+msgstr "도화선은 바닥을 따라 새 갱도의 철창문까지 이어진다. 조금 뒤, 누군가 성냥을 그을 것이다."
+
+#: scripts/game/logic_cap5.gd:575
+msgid "Puxar o pavio"
+msgstr "도화선 당기기"
+
+#: scripts/game/logic_cap5.gd:584
+msgid "Na travessa vedada, 31 chapas de latão no chão. Os homens as passaram pelo buraco, uma a uma. Peguei a 14."
+msgstr "막힌 연락갱 바닥에 놋쇠 번호판 31개. 사람들이 구멍으로 하나씩 내보낸 것이다. 나는 14번을 집었다."
+
+#: scripts/game/logic_cap5.gd:586
+msgid "Conto trinta e uma chapas. A 14 está mais perto do buraco, como se tivesse sido a última. Fica comigo."
+msgstr "번호판을 센다. 서른한 개. 14번이 구멍에 가장 가깝다. 마지막이었던 것처럼. 이건 내가 간직한다."
+
+#: scripts/game/logic_cap5.gd:593
+msgid "Puxei o pavio em 1899 e ele não se soltou. O passado resiste. E eu me lembrei: eu estava atrás do vagonete. Eu vi."
+msgstr "1899년에서 도화선을 당겼지만 빠지지 않았다. 과거는 버틴다. 그리고 기억났다. 나는 광차 뒤에 있었다. 나는 보았다."
+
+#: scripts/game/logic_cap5.gd:595
+msgid "Puxo o pavio com as duas mãos. Ele não se solta. O passado resiste. E então eu me lembro."
+msgstr "두 손으로 도화선을 당긴다. 빠지지 않는다. 과거는 버틴다. 그리고, 나는 기억해 낸다."
+
+#: scripts/game/logic_cap5.gd:627
+msgid "Eu vi o pavio aceso às 3h00. Meu pai entrou às 3h01 para tirar os homens. A companhia em que trabalho pagou a fraude."
+msgstr "3시 정각에 도화선에 불이 붙는 것을 보았다. 아버지는 3시 01분에 사람들을 데리고 나오려고 들어갔다. 내가 일하는 회사가 그 사기에 돈을 냈다."
 
 #: scripts/game/logic_prologo.gd:28
 msgid "A mala está vazia. Só cheiro de viagem."
@@ -3335,7 +4511,7 @@ msgstr "1899년, 사진 속"
 msgid "Fotografar (%d)"
 msgstr "촬영 (%d)"
 
-#: scripts/main.gd:372
+#: scripts/main.gd:375
 msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
 msgstr "%s을(를) 손에 들었다. 장면을 눌러 사용하거나, 아이템을 다시 눌러 살펴보자."
 
@@ -3347,7 +4523,7 @@ msgstr "처음부터 다시 할까요?"
 msgid "Sim, apagar o jogo salvo"
 msgstr "네, 저장된 게임 삭제"
 
-#: scripts/ui/menus.gd:66 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:79
+#: scripts/ui/menus.gd:66 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
 msgid "Voltar"
 msgstr "뒤로"
 
@@ -3423,7 +4599,7 @@ msgstr "멈춘 시계 꼭대기에서 bem-te-vi가 한 번 운다."
 msgid "Fim do prólogo"
 msgstr "프롤로그 끝"
 
-#: scripts/ui/menus.gd:188 scripts/ui/menus.gd:200 scripts/ui/menus.gd:210
+#: scripts/ui/menus.gd:188 scripts/ui/menus.gd:200 scripts/ui/menus.gd:211
 msgid "Nomes dos mineiros encontrados: %d de 31."
 msgstr "찾은 광부 이름: %d / 31."
 
@@ -3480,82 +4656,122 @@ msgid "Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\".
 msgstr "서랍 속에 진단서 서른한 장. 모두 8월 14일. 모두 “열병”. 모두 Augusto의 서명."
 
 #: scripts/ui/menus.gd:209
+msgid "Embaixo da ordem do coronel, a letra de Augusto: \"Esquecer basta.\""
+msgstr "대령의 명령 아래에 Augusto의 글씨: \"잊는 것으로 충분합니다.\""
+
+#: scripts/ui/menus.gd:210
 msgid "No corredor, alguém pedala uma máquina de costura no escuro."
 msgstr "복도에서 누군가 어둠 속에서 재봉틀을 밟는다."
 
-#: scripts/ui/menus.gd:210
+#: scripts/ui/menus.gd:211
 msgid "Fim do Capítulo 2"
 msgstr "2장 끝"
 
-#: scripts/ui/menus.gd:211
+#: scripts/ui/menus.gd:212
 msgid "Seguir para o quarto de costura"
 msgstr "바느질 방으로 가기"
 
-#: scripts/ui/menus.gd:215
+#: scripts/ui/menus.gd:216
 msgid "Debaixo da mesa, a menina aperta as duas mãos contra a boca. Em cima, a máquina começa a correr — alto, mais alto, para cobrir o choro."
 msgstr "탁자 밑에서 여자아이가 두 손으로 입을 꽉 누른다. 위에서 재봉틀이 돌기 시작한다 — 크게, 더 크게, 울음소리를 덮으려고."
 
-#: scripts/ui/menus.gd:216
+#: scripts/ui/menus.gd:217
 msgid "Passos no corredor. A voz de Augusto: — Onde está a filha do Vaz?"
 msgstr "복도에 발소리. Augusto의 목소리: — Vaz의 딸은 어디 있지?"
 
-#: scripts/ui/menus.gd:217
+#: scripts/ui/menus.gd:218
 msgid "Celeste não responde. Celeste nunca mais respondeu."
 msgstr "Celeste는 대답하지 않는다. Celeste는 다시는 대답하지 않았다."
 
-#: scripts/ui/menus.gd:218
+#: scripts/ui/menus.gd:219
 msgid "De madrugada, uma mão me tira debaixo da mesa e me põe num trem. Na plataforma, um bem-te-vi canta."
 msgstr "새벽에 누군가의 손이 나를 탁자 밑에서 꺼내 기차에 태운다. 승강장에서 bem-te-vi가 운다."
 
-#: scripts/ui/menus.gd:219
+#: scripts/ui/menus.gd:220
 msgid "O vestidinho do baú é do meu tamanho de então. Na gola, em linha amarela: L. V."
 msgstr "트렁크의 작은 드레스는 그때의 내 치수다. 옷깃에 노란 실로: L. V."
 
-#: scripts/ui/menus.gd:220
+#: scripts/ui/menus.gd:221
 msgid "A menina sou eu."
 msgstr "그 여자아이는 나다."
 
-#: scripts/ui/menus.gd:221
+#: scripts/ui/menus.gd:222
 msgid "Fim do Capítulo 3"
 msgstr "3장 끝"
 
-#: scripts/ui/menus.gd:222
+#: scripts/ui/menus.gd:223
 msgid "Seguir para a capela"
 msgstr "경당으로 가기"
 
-#: scripts/ui/menus.gd:226
+#: scripts/ui/menus.gd:227
 msgid "A cruz de duas travessas range e gira. A carta pesa mais do que o papel."
 msgstr "가로대 둘인 십자가가 삐걱이며 돈다. 편지는 종이보다 무겁다."
 
-#: scripts/ui/menus.gd:227
+#: scripts/ui/menus.gd:228
 msgid "\"Bento, abrir só depois da minha morte.\" A dinamite foi ordem dele. Ele sabia que os homens estavam lá dentro."
 msgstr "“Bento에게, 내가 죽은 뒤에만 열 것.” 다이너마이트는 그의 명령이었다. 그는 사람들이 안에 있는 걸 알았다."
 
-#: scripts/ui/menus.gd:228
+#: scripts/ui/menus.gd:229
 msgid "No pé da página, a letra do padre: \"Que alguém de fora veja.\""
 msgstr "쪽 아래에 신부의 필체: “바깥의 누군가가 보기를.”"
 
-#: scripts/ui/menus.gd:229
+#: scripts/ui/menus.gd:230
 msgid "Eu sou de fora. E sou daqui: afilhada dos dois que guardaram o segredo."
 msgstr "나는 바깥사람이다. 그리고 이곳 사람이다. 비밀을 지킨 두 사람의 대녀다."
 
-#: scripts/ui/menus.gd:230
+#: scripts/ui/menus.gd:231
 msgid "Do nicho vem um vento frio, com cheiro de terra molhada. A mina passa por baixo desta casa."
 msgstr "벽감에서 젖은 흙냄새 나는 찬바람이 분다. 광산이 이 집 아래로 지나간다."
 
-#: scripts/ui/menus.gd:231
+#: scripts/ui/menus.gd:232
 msgid "Lá no alto, o sino grande ainda vibra pelos 31."
 msgstr "저 위에서 큰 종이 아직 31명을 위해 떨리고 있다."
 
-#: scripts/ui/menus.gd:232
+#: scripts/ui/menus.gd:233
 msgid "Fim do Capítulo 4"
 msgstr "4장 끝"
 
-#: scripts/ui/menus.gd:232
-msgid "Capítulo 5 — A Mina da Aurora: em breve. Nomes dos mineiros encontrados: %d de 31."
-msgstr "5장 — 아우로라 광산: 곧 공개. 찾은 광부 이름: %d / 31."
+#: scripts/ui/menus.gd:234
+msgid "Seguir para a mina"
+msgstr "광산으로 가기"
 
-#: scripts/ui/menus.gd:233
+#: scripts/ui/menus.gd:238
+msgid "Atrás do vagonete, uma menina de sete anos aperta uma boneca de madeira."
+msgstr "광차 뒤에서 일곱 살 여자아이가 나무 인형을 꼭 쥐고 있다."
+
+#: scripts/ui/menus.gd:239
+msgid "Um homem de chapéu, de costas, risca o fósforo. Ao lado dele, o coronel olha o relógio: três horas."
+msgstr "모자를 쓴 남자가 등을 돌린 채 성냥을 긋는다. 그 옆에서 대령이 시계를 본다. 세 시."
+
+#: scripts/ui/menus.gd:240
+msgid "Meu pai passa correndo, sem casaco, para dentro da galeria, gritando os nomes."
+msgstr "아버지가 외투도 없이 달려 지나간다. 이름들을 외치며 갱도 안으로."
+
+#: scripts/ui/menus.gd:241
+msgid "No arco da mina, um bem-te-vi canta. O coronel se vira para o vagonete. Ele me viu."
+msgstr "갱구 아치에서 bem-te-vi가 운다. 대령이 광차 쪽으로 돌아선다. 그가 나를 보았다."
+
+#: scripts/ui/menus.gd:242
+msgid "Às 3h17, a terra fecha a boca da galeria nova."
+msgstr "3시 17분, 흙이 새 갱도의 입구를 막는다."
+
+#: scripts/ui/menus.gd:243
+msgid "O atestado em branco da botica tinha o meu tamanho."
+msgstr "약방의 빈 사망 진단서는 내 몸에 맞춘 것이었다."
+
+#: scripts/ui/menus.gd:244
+msgid "Eu vi. O bem-te-vi viu. E agora eu lembro."
+msgstr "나는 보았다. bem-te-vi도 보았다. 그리고 이제 나는 기억한다."
+
+#: scripts/ui/menus.gd:245
+msgid "Fim do Capítulo 5"
+msgstr "5장 끝"
+
+#: scripts/ui/menus.gd:245
+msgid "Epílogo — A Gaiola: em breve. Nomes dos mineiros encontrados: %d de 31."
+msgstr "에필로그 — 새장: 곧 공개. 찾은 광부 이름: %d / 31."
+
+#: scripts/ui/menus.gd:246
 msgid "Jogar o capítulo de novo"
 msgstr "이 장 다시 하기"
 
@@ -3563,35 +4779,35 @@ msgstr "이 장 다시 하기"
 msgid "%s pronto para usar. Toque no lugar certo da cena."
 msgstr "%s을(를) 쓸 준비가 됐다. 장면의 알맞은 곳을 누르자."
 
-#: scripts/ui/modals.gd:212
+#: scripts/ui/modals.gd:214
 msgid "%s · revelada"
 msgstr "%s · 현상됨"
 
-#: scripts/ui/modals.gd:212
+#: scripts/ui/modals.gd:214
 msgid "%s · não revelada"
 msgstr "%s · 현상 안 됨"
 
-#: scripts/ui/modals.gd:213
+#: scripts/ui/modals.gd:215
 msgid "Entrar na foto"
 msgstr "사진 속으로"
 
-#: scripts/ui/modals.gd:213
+#: scripts/ui/modals.gd:215
 msgid "Revelar"
 msgstr "현상"
 
-#: scripts/ui/modals.gd:218
+#: scripts/ui/modals.gd:220
 msgid "Álbum · %d chapa(s) livre(s)"
 msgstr "앨범 · 남은 건판 %d장"
 
-#: scripts/ui/modals.gd:218
+#: scripts/ui/modals.gd:220
 msgid "Nenhuma foto ainda."
 msgstr "아직 사진이 없다."
 
-#: scripts/ui/modals.gd:244
+#: scripts/ui/modals.gd:246
 msgid "Caderno de Lúcia · nomes encontrados: %d de 31"
 msgstr "Lúcia의 수첩 · 찾은 이름: %d / 31"
 
-#: scripts/ui/modals.gd:244
+#: scripts/ui/modals.gd:246
 msgid "Ainda não anotei nada."
 msgstr "아직 아무것도 적지 않았다."
 
@@ -3623,21 +4839,17 @@ msgstr "약병 쪽으로 기운다."
 msgid "Pende para os pesos."
 msgstr "추 쪽으로 기운다."
 
-#: scripts/ui/panels/clock_set_panel.gd:45
+#: scripts/ui/panels/clock_set_panel.gd:18
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "받침에 새겨진 글: “공식 시각에 맞춰라.”"
 
-#: scripts/ui/panels/clock_set_panel.gd:48
+#: scripts/ui/panels/clock_set_panel.gd:70
 msgid "Horas"
 msgstr "시"
 
-#: scripts/ui/panels/clock_set_panel.gd:49
+#: scripts/ui/panels/clock_set_panel.gd:71
 msgid "Minutos"
 msgstr "분"
-
-#: scripts/ui/panels/clock_set_panel.gd:56
-msgid "Soltar o pêndulo"
-msgstr "추 풀기"
 
 #: scripts/ui/panels/darkroom_panel.gd:16
 msgid "Retire a chapa quando o marcador estiver na faixa clara."
@@ -3742,10 +4954,6 @@ msgstr "아우로라 광산에서 죽은 31명 중 한 사람. 수첩에 적었�
 #: scripts/ui/panels/item_panel.gd:161
 msgid "Frente"
 msgstr "앞면"
-
-#: scripts/ui/panels/lock_panel.gd:11
-msgid "Cadeado"
-msgstr "자물쇠"
 
 #: scripts/ui/panels/lock_panel.gd:64
 msgid "Abrir"
@@ -3886,6 +5094,9 @@ msgstr "가운데"
 #: scripts/ui/panels/zoom_panel.gd:303
 msgid "Direita"
 msgstr "오른쪽"
+
+#~ msgid "Capítulo 5 — A Mina da Aurora: em breve. Nomes dos mineiros encontrados: %d de 31."
+#~ msgstr "5장 — 아우로라 광산: 곧 공개. 찾은 광부 이름: %d / 31."
 
 #~ msgid "Passagem de trem"
 #~ msgstr "기차표"

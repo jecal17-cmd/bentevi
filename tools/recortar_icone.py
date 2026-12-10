@@ -25,6 +25,12 @@ FOLHAS = {
     "folha5_costura.jpg": ["tesoura", "carretel_amarelo", "passagem", "chave_bau", "vestido_menina"],
     # Capítulo 4 (prompt 117 de docs/prompts-arte-v0.7.0.md).
     "folha7_capela.jpg": ["folheto", "apagador", "cabeca", "chave_cruz", "boneca", "chave_fecho", "grade", "carta_coronel"],
+    # Capítulo 5 (0.8.0). Nomes com "_" no começo são objetos da folha que não viram ícone.
+    "folha8_mina.png": ["pe_de_cabra", "_retalho_liso", "chave_grade", "carbureto", "lamparina", "lamparina_acesa",
+                        "_placa", "_chave", "bilhete_tomas", "recibo", "chapa_14", "apolice"],
+    "folha9_mina.png": ["chave_mesa", "cartao_14", "retalho"],
+    # Capítulo 2, etapas novas (0.8.0): só o bilhete dobrado vira ícone.
+    "folha10_botica.png": ["_cartas", "bilhete_jm", "_limao", "_pena", "_frasco", "_tabela"],
 }
 ## Folhas de peças de painel (não ícones): mesma escala para todas as peças da folha,
 ## para manter o tamanho de uma em relação à outra. Saem em assets/art/<pasta>/.
@@ -94,6 +100,8 @@ if __name__ == "__main__":
             continue
         rgb, a = key(np.asarray(Image.open(SRC / sheet).convert("RGB")))
         for region, name in zip(split(a, len(names)), names):
+            if name.startswith("_"):
+                continue
             save(rgb, a, region, name)
             print(sheet, "->", name)
     for sheet, (folder, scale, names) in PECAS.items():

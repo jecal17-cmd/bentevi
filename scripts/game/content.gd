@@ -11,10 +11,10 @@ const CHAPTERS := {
 	2: {"title": "Capítulo 2 — A Botica", "start_view": "balcao", "plates": 3},
 	3: {"title": "Capítulo 3 — O Quarto de Costura", "start_view": "costura", "plates": 3},
 	4: {"title": "Capítulo 4 — A Capela", "start_view": "nave", "plates": 3},
-	5: {"title": "Capítulo 5 — A Mina da Aurora", "start_view": "", "plates": 3},
+	5: {"title": "Capítulo 5 — A Mina da Aurora", "start_view": "bocamina", "plates": 3},
 	6: {"title": "Epílogo — A Gaiola", "start_view": "", "plates": 0},
 }
-const LAST_PLAYABLE_CHAPTER := 4
+const LAST_PLAYABLE_CHAPTER := 5
 
 ## Vistas de cada capítulo formam um anel: as setas giram entre elas.
 const VIEWS := {
@@ -32,10 +32,14 @@ const VIEWS := {
 	"nave": {"chapter": 4, "title": "Altar", "next": "confessionario", "prev": "coro"},
 	"confessionario": {"chapter": 4, "title": "Confessionário", "next": "coro", "prev": "nave"},
 	"coro": {"chapter": 4, "title": "Campanário", "next": "nave", "prev": "confessionario"},
+	"bocamina": {"chapter": 5, "title": "Boca da mina", "next": "escritorio", "prev": "galeria"},
+	"escritorio": {"chapter": 5, "title": "Escritório da mina", "next": "galeria", "prev": "bocamina"},
+	"galeria": {"chapter": 5, "title": "Galeria", "next": "bocamina", "prev": "escritorio"},
 }
 
 ## Vistas trancadas até a marca: a seta não entra (o campanário só abre com a chave de dentro).
-const VIEW_LOCKS := {"coro": ["campanario_aberto", "A porta do campanário está trancada."]}
+const VIEW_LOCKS := {"coro": ["campanario_aberto", "A porta do campanário está trancada."],
+	"galeria": ["grade_aberta", "A grade da mina está fechada com corrente e cadeado."]}
 
 ## doc: true = documento, mostrado como papel. back = o que há no verso.
 const ITEMS := {
@@ -125,6 +129,50 @@ const ITEMS := {
 		"desc": "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na noite de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde",
 		"back": "Embaixo, outra letra:\n\"Não o absolvi. Guardei até a morte dele. A cabeça do mineiro de madeira ficou no sino grande: só a acha quem dobrar por eles. Que alguém de fora veja. — B.\"\n\nO lacre foi rompido uma vez e colado de novo com linha amarela.",
 	},
+	# Capítulo 2, etapas novas (0.8.0): a ordem do coronel e a resposta de Augusto, em tinta de limão.
+	"bilhete_jm": {
+		"name": "Bilhete do coronel", "short": "Bilhete", "doc": true,
+		"desc": "Estava debaixo do frasco de arsênico, dobrado em quatro:\n\n\"Para a menina. Hoje.\n— J. M.\"",
+		"back": "O verso parece em branco. Cheira a limão.",
+	},
+	"bilhete_jm_lido": {
+		"name": "Bilhete do coronel", "short": "Bilhete", "doc": true,
+		"desc": "Estava debaixo do frasco de arsênico, dobrado em quatro:\n\n\"Para a menina. Hoje.\n— J. M.\"",
+		"back": "No verso, o calor fez aparecer a letra de Augusto, em tinta de limão:\n\n\"Não. Dei a ela o chá. Esquecer basta.\n— A.\"",
+	},
+	# Capítulo 5 (0.8.0).
+	"pe_de_cabra": {"name": "Pé de cabra", "short": "Pé de cabra", "desc": "Ferro de mina, torto na ponta. Pesa como vinte e cinco anos."},
+	"retalho": {
+		"name": "Retalho bordado", "short": "Retalho", "doc": true,
+		"desc": "Um retalho de linho, preso à ponta da linha amarela.\nBordado: um pássaro de peito amarelo.",
+		"back": "Embaixo do pássaro, em ponto-cruz:\n\"Conte as chapas.\"",
+	},
+	"chave_grade": {"name": "Chave do cadeado", "short": "Cadeado", "desc": "Chave de cadeado, amarrada em linha amarela. Celeste trancou a grade e deixou a chave para quem soubesse puxar."},
+	"carbureto": {"name": "Carbureto", "desc": "Pedras cinzentas de carbureto, de uma lata nova de 1899. Molhadas, soltam um gás que cheira a alho e queima claro."},
+	"lamparina": {"name": "Lamparina de carbureto", "short": "Lamparina", "desc": "Lamparina de mineiro: carbureto no depósito de baixo, água no de cima, um gotejador, uma pederneira. Está seca."},
+	"lamparina_acesa": {"name": "Lamparina acesa", "short": "Lamparina", "desc": "A chama chia, clara e firme. Com ela, posso descer."},
+	"cartao_14": {
+		"name": "Cartão de ponto nº 14", "short": "Cartão 14", "doc": true,
+		"desc": "MINA DA AURORA · CARTÃO 14\nTomás Vaz\n14 de agosto de 1899\nEntrada: 3h01\nSaída: —",
+		"back": "Meu pai não estava na escala daquela noite.",
+	},
+	"chave_mesa": {"name": "Chave da mesa", "short": "Mesa", "desc": "Chavinha de gaveta, presa ao pêndulo com cera."},
+	"apolice": {
+		"name": "Apólice de seguro", "short": "Apólice", "doc": true,
+		"desc": "COMPANHIA GUANABARA DE SEGUROS · RIO DE JANEIRO\nApólice da Mina da Aurora.\nI. Cobre desabamento.\nII. Cobre inundação.\nIII. Cobre incêndio.\nIV. Não cobre sinistro provocado pelo segurado ou a seu mando.\nV. Aviso do sinistro em 30 dias.",
+		"back": "Segurado: Cel. Joaquim Monteverde.\nO emblema da companhia é um guarda-chuva. É a mesma companhia em que eu trabalho.",
+	},
+	"recibo": {
+		"name": "Recibo do seguro", "short": "Recibo", "doc": true,
+		"desc": "COMPANHIA GUANABARA DE SEGUROS\nIndenização paga: 300:000$000.\n20 de setembro de 1899.\nCausa: desabamento natural da galeria nova.\nLaudo: Dr. A. Monteverde.",
+		"back": "Os atestados da botica dizem \"febre\". O recibo diz \"desabamento\". As mesmas 31 mortes, duas causas.",
+	},
+	"chapa_14": {"name": "Chapa 14", "desc": "Chapa de latão, número 14. Ficou vinte e cinco anos no chão da travessa, junto das outras trinta."},
+	"bilhete_tomas": {
+		"name": "Bilhete do meu pai", "short": "Bilhete", "doc": true,
+		"desc": "\"Lu, se o pai demorar, vai com a madrinha.\n— T.\"",
+		"back": "Escrito às pressas, com carvão. Estava no bolso do casaco, num prego da galeria.",
+	},
 }
 
 ## Onde cada item pode ser usado (id do ponto de toque).
@@ -150,6 +198,11 @@ const ITEM_TARGETS := {
 	"chave_cruz": ["portinhola"],
 	"chave_fecho": ["estante"],
 	"grade": ["estante"],
+	"bilhete_jm": ["alambique"],
+	"pe_de_cabra": ["boca", "boca_2"],
+	"chave_grade": ["boca"],
+	"lamparina": ["bica"],
+	"chave_mesa": ["gaveta_mesa"],
 }
 
 ## Os 31 mineiros da Mina da Aurora (fictícios). O jogo completo esconde todos.
@@ -191,6 +244,12 @@ const NAME_SPOTS := {
 	"nome_corrimao": [17, "Riscado a canivete no corrimão da escada do campanário:"],
 	"nome_proclamas": [18, "Nos proclamas da porta: \"Querem casar-se Severino Matos e Ana do Carmo\":"],
 	"nome_vela": [20, "No cartãozinho de uma vela aos pés da santa: \"Pela saúde de Lázaro Santana\":"],
+	"nome_vagonete": [21, "Riscado a prego na roda do vagonete tombado:"],
+	"nome_poste": [22, "Riscado no poste onde o cavalo está amarrado: \"Santa Bárbara, guarde o Zacarias\":"],
+	"nome_banco": [23, "Marcado a ferro quente no banco da guarita, com o sinal do ferreiro:"],
+	"nome_parede_escritorio": [24, "A giz na parede do escritório, entre contas de vales:"],
+	"nome_marmita": [25, "Riscado na tampa de uma marmita, ao lado do casaco:"],
+	"nome_vagonete_galeria": [26, "A giz no vagonete da galeria: \"Capataz da turma da noite\":"],
 }
 
 ## Três níveis por etapa: um empurrão, uma direção, a solução.
@@ -242,6 +301,21 @@ const HINTS := {
 	"c4_portinhola": ["A portinhola do padre tem uma fechadura em forma de cruz.", "A chave saiu do peito do mineiro de madeira.", "Use a chave da cruz na portinhola e pegue a grade."],
 	"c4_grade": ["\"O que ouvi pela grade, só pela grade se lê.\"", "Ponha a grade sobre a página do Livro de Tombo.", "Gire até a cruz de duas travessas ficar em cima, como a da página."],
 	"c4_cruz": ["Há quatro cruzes nesta capela.", "A grade tem a marca do padre: uma cruz de duas travessas.", "Toque na cruz de duas travessas, no alto do confessionário."],
+	"c2_frascos": ["Augusto separava os venenos pelo vidro, não pelo rótulo.", "A tabela de vidros na parede do balcão diz o relevo de cada uso. Em 1924 ela está mofada; em 1899, nova.", "Na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."],
+	"c2_tinta": ["O verso do bilhete parece em branco, mas cheira a limão.", "Sumo de limão só aparece com calor. Em 1899, algo ferve na bancada de Augusto.", "Entre na foto da bancada e use o bilhete no alambique."],
+	"c5_pe_de_cabra": ["A boca da mina foi pregada. Preciso de ferro.", "O vagonete tombado ainda tem ferramentas.", "Toque no vagonete tombado e pegue o pé de cabra."],
+	"c5_tabuas": ["Tábuas velhas, pregos velhos.", "Selecione o pé de cabra no inventário.", "Use o pé de cabra nas tábuas da boca da mina."],
+	"c5_grade": ["Alguém esteve aqui antes de mim. A linha amarela é a voz dela.", "A linha entra pela grade. O que há na outra ponta?", "Toque na grade para puxar a linha amarela; depois use a chave no cadeado."],
+	"c5_carbureto": ["Sem luz, não dou dez passos lá dentro.", "A lata de carbureto de hoje virou pó. Em 1899 ela era nova.", "Fotografe o escritório, entre na foto e pegue o carbureto na prateleira."],
+	"c5_lamparina": ["A lamparina precisa de carbureto, de água e de uma ordem.", "O regulamento da guarita, em 1899, explica. A água fica sempre por cima.", "Com a lamparina, toque na bica: carbureto embaixo, água em cima, abrir o gotejador, riscar a pederneira."],
+	"c5_chapa": ["Celeste bordou: \"Conte as chapas.\"", "A escala da noite, no livro de ponto de 1899, tem 30 chapas. No quadro de hoje há 31 ganchos vazios.", "O gancho 14 está vazio e não está na escala. Toque nele no quadro da guarita."],
+	"c5_auditoria": ["Uma perita confere o saldo antes de tudo.", "No livro do paiol de 1899, confira linha a linha: saldo anterior menos a saída.", "A linha de 14/08, 2h45: saíram 12 cartuchos e o saldo continuou 36."],
+	"c5_pavio": ["\"Acertar pela hora do último fogo.\"", "O rótulo do rolo diz quanto o pavio queima por minuto; o paiol diz quantos metros saíram; os relógios dizem a hora da explosão.", "8,5 metros a 2 minutos por metro: 17 minutos antes das 3h17. Acerte o relógio do escritório em 3h00."],
+	"c5_clausula": ["Uma apólice paga o que promete, e só isso.", "Leia o que a apólice exclui e o que o coronel confessou na carta.", "Na gaveta da mesa, marque a cláusula IV: sinistro provocado pelo segurado ou a seu mando."],
+	"c5_boca": ["A galeria nova não tinha uma só entrada.", "O mapa de 1899 mostra uma travessa. Com a lamparina acesa, veja para onde a chama se deita.", "A segunda boca da esquerda, a Galeria II: use o pé de cabra nas tábuas."],
+	"c5_chapas": ["Do outro lado da travessa, alguém bateu na parede por dentro.", "Olhe o chão diante da alvenaria quebrada.", "Na travessa da Galeria II, toque em Pegar a chapa 14."],
+	"c5_casaco": ["Na noite de 1899, um casaco ficou num prego da galeria.", "Ele bateu o cartão 14 e entrou sem o casaco.", "Na foto da galeria, toque no casaco e leia o bilhete do bolso."],
+	"c5_lembranca": ["O pavio ainda está apagado em 1899.", "Eu sei a hora, sei quem entrou e onde eles ficaram. Falta lembrar.", "Na foto da galeria, toque no pavio e tente puxá-lo."],
 	"fim": ["Bem-te-vi! Escute...", "Bem-te-vi! Alguém está vindo.", "Bem-te-vi! Não há mais nada aqui."],
 }
 
