@@ -265,6 +265,16 @@ func _scene_extras() -> Array:
 
 func _overlays() -> Array:
 	var result: Array = []
+	# Marcas dos nomes escondidos: primeiro, para a escuridão da galeria ficar por cima delas.
+	var marks: Array = []
+	for h in Content.hotspots_for(GameState.view, GameState.era, GameState):
+		if Hotspots.NAME_MARKS.has(h["id"]):
+			var m: Dictionary = Hotspots.NAME_MARKS[h["id"]].duplicate()
+			m["id"] = h["id"]
+			m["found"] = GameState.names_found.has(Content.NAME_SPOTS[h["id"]][0])
+			marks.append(m)
+	if not marks.is_empty():
+		result.append({"type": "name_marks", "marks": marks})
 	for o in Hotspots.OVERLAYS:
 		if o["view"] != GameState.view or o["era"] != GameState.era:
 			continue
