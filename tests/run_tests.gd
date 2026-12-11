@@ -718,6 +718,7 @@ func test_epilogo_walkthrough() -> void:
 	check(Logic.interact(gs, "frasco").get("open") == "zoom" and gs.has_flag("leu_gotas"), "vidro de dedaleira: 10 gotas às 2h40")
 	var clock: Dictionary = Logic.interact(gs, "relogio_quarto")
 	check(clock.get("open") == "clock_set" and clock.get("id") == "quarto", "relógio do quarto")
+	check(clock.get("minute_step") == 1, "o relógio do quarto anda de minuto em minuto (3h17)")
 	check(not Logic.set_clock(gs, 2, 40, "quarto"), "2h40 é a hora do atestado")
 	check(Logic.set_clock(gs, 3, 17, "quarto") and gs.has_item("chave_portao"), "3h17: bilhete de Ester e a chave")
 	Logic.select_item(gs, "relatorio")
