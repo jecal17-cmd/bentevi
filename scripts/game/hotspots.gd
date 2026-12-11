@@ -275,6 +275,36 @@ const OVERLAYS := [
 	{"view": "galeria", "era": 1899, "type": "plaques"},
 ]
 
+## Marcas dos nomes escondidos (0.8.1): a arte não traz o nome escrito, então o jogo desenha
+## um rabisco curto no lugar, no material que o texto do achado descreve. Só uma pista de onde
+## olhar: o nome continua legível só no caderno. id do ponto → centro, largura (px), tipo e
+## ângulo (radianos). Tipos: "risco" (canivete, prego, gravado), "giz", "lapis", "bordado",
+## "ferro" (marca a ferro quente). ink "claro" ou "escuro" escolhe a cor do bordado.
+## Sem marca: nome_laboratorio (os rabiscos a lápis já vêm na arte), nome_vela (o cartãozinho
+## aparece aos pés da santa) e os pontos com objeto
+## visível (proclamas, marmita).
+const NAME_MARKS := {
+	"nome_peitoril": {"at": Vector2(255, 547), "w": 110, "kind": "risco", "angle": -0.06},
+	"nome_fogao": {"at": Vector2(1658, 882), "w": 60, "kind": "risco", "angle": 0.0},
+	"nome_cerca": {"at": Vector2(205, 702), "w": 90, "kind": "risco", "angle": -0.08},
+	"nome_portinha": {"at": Vector2(1742, 690), "w": 100, "kind": "giz", "angle": -0.04},
+	"nome_cavalete": {"at": Vector2(765, 836), "w": 62, "kind": "risco", "angle": 0.0},
+	"nome_toalha": {"at": Vector2(1530, 709), "w": 90, "kind": "bordado", "angle": 0.0, "ink": "escuro"},
+	"nome_balcao": {"at": Vector2(300, 775), "w": 120, "kind": "risco", "angle": 0.0},
+	"nome_herbario": {"at": Vector2(563, 84), "w": 56, "kind": "lapis", "angle": 0.0},
+	"nome_maquina": {"at": Vector2(400, 702), "w": 82, "kind": "risco", "angle": 0.0},
+	"nome_pedal": {"at": Vector2(507, 690), "w": 56, "kind": "risco", "angle": -1.35},
+	"nome_molde": {"at": Vector2(330, 576), "w": 110, "kind": "lapis", "angle": 0.0},
+	"nome_cadeira": {"at": Vector2(1470, 800), "w": 100, "kind": "bordado", "angle": -0.05, "ink": "claro"},
+	"nome_perna": {"at": Vector2(500, 688), "w": 48, "kind": "lapis", "angle": 0.2},
+	"nome_corrimao": {"at": Vector2(1645, 205), "w": 70, "kind": "risco", "angle": 0.75},
+	"nome_vagonete": {"at": Vector2(680, 745), "w": 42, "kind": "risco", "angle": -0.3},
+	"nome_poste": {"at": Vector2(312, 640), "w": 72, "kind": "risco", "angle": -1.5708},
+	"nome_banco": {"at": Vector2(1715, 852), "w": 80, "kind": "ferro", "angle": -0.03},
+	"nome_parede_escritorio": {"at": Vector2(1420, 462), "w": 50, "kind": "giz", "angle": -0.05},
+	"nome_vagonete_galeria": {"at": Vector2(62, 738), "w": 80, "kind": "giz", "angle": 0.0},
+}
+
 ## Relógio de parede do escritório da mina: centro e raio do mostrador (base 1924 e 1899).
 const OFFICE_CLOCK := Vector3(1227, 228, 58)
 ## Placas das bocas em galeria_1899 (Galeria I, II, III). A galeria nova não tem placa.

@@ -9,6 +9,7 @@ const ClockFace := preload("res://scripts/ui/clock_face.gd")
 const ThemeFactory := preload("res://scripts/ui/theme_factory.gd")
 const Art := preload("res://scripts/ui/art.gd")
 const MantleNames := preload("res://scripts/ui/mantle_names.gd")
+const NameMarks := preload("res://scripts/ui/name_marks.gd")
 const PatchPos := preload("res://scripts/ui/remendos_pos.gd")
 
 const BG := {1924: Color("2b221b"), 1899: Color("6b5236")}
@@ -143,6 +144,8 @@ func _draw_overlays() -> void:
 						fs = int(fs * r.size.x * 0.9 / w)
 					_overlay_layer.draw_string(ThemeFactory.FONT_SEMIBOLD, Vector2(r.position.x, r.position.y + r.size.y * 0.5 + fs * 0.35),
 						text, HORIZONTAL_ALIGNMENT_CENTER, r.size.x, fs, Color(0.2, 0.12, 0.07, 0.9))
+			"name_marks":
+				NameMarks.draw(_overlay_layer, o["marks"])
 			"mantle_names":
 				if _texture_rect.visible:
 					MantleNames.draw(_overlay_layer, MantleNames.SCENE_AREA, o["names"], o["marks"], false)

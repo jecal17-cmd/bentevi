@@ -744,6 +744,22 @@ func test_content() -> void:
 	for spot in Content.NAME_SPOTS:
 		used[Content.NAME_SPOTS[spot][0]] = true
 	check(used.size() == Content.NAME_SPOTS.size(), "cada ponto de nome guarda um mineiro diferente")
+	# 0.8.1: todo nome escondido sem nada na arte ganha uma marca, dentro da própria área de toque.
+	var painted := ["nome_laboratorio", "nome_vela"]
+	var kinds := ["risco", "giz", "lapis", "bordado", "ferro"]
+	var hidden := {}
+	for view in Hotspots.HOTSPOTS:
+		for h in Hotspots.HOTSPOTS[view]:
+			if h["shape"] == "hidden" and Content.NAME_SPOTS.has(h["id"]):
+				hidden[h["id"]] = h["rect"]
+	for spot in hidden:
+		check(Hotspots.NAME_MARKS.has(spot) or painted.has(spot), "nome escondido %s tem marca" % spot)
+	for spot in Hotspots.NAME_MARKS:
+		var m: Dictionary = Hotspots.NAME_MARKS[spot]
+		check(hidden.has(spot), "marca %s fica num nome escondido" % spot)
+		check(kinds.has(m["kind"]), "marca %s de tipo conhecido" % spot)
+		if hidden.has(spot):
+			check(hidden[spot].has_point(m["at"]), "marca %s dentro da área de toque" % spot)
 
 
 ## Remendos (0.7.5): cada um tem marca, posição gravada e imagem.
