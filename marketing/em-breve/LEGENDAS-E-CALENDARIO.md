@@ -20,6 +20,8 @@ Os posts do feed são publicados sozinhos pelo publicador do repositório `feira
 
 Stories, para postar à mão no mesmo dia: s1 com o Reel (13/12), s4 com o carrossel (17/12), s2 com o post 02 (20/12), s3 com o post 06 (06/01).
 
+Versão horizontal do teaser (YouTube, Steam, apresentações): `youtube/bentevi-teaser-em-breve-16x9.mp4`, 1920x1080, mesma narração e legendas; gerada por `fonte/teaser_horizontal.py`.
+
 Capas da loja e do canal: `play/feature-graphic*_1024x500.png` (Google Play), `play/capa-youtube*_2560x1440.png`.
 
 ## Legendas
