@@ -132,6 +132,9 @@ func _draw_overlays() -> void:
 			"office_clock":
 				var c: Vector3 = Hotspots.OFFICE_CLOCK
 				ClockFace.draw_clock(_overlay_layer, Vector2(c.x, c.y), c.z, o["time"][0], o["time"][1], Color.WHITE, false)
+			"bedroom_clock":
+				var c: Vector3 = Hotspots.BEDROOM_CLOCK
+				ClockFace.draw_clock(_overlay_layer, Vector2(c.x, c.y), c.z, o["time"][0], o["time"][1], Color.WHITE, false)
 			"plaques":
 				# Placas lisas na arte (sem texto pintado): o nome de cada galeria é escrito aqui.
 				var names := ["Galeria I", "Galeria II", "Galeria III"]

@@ -232,7 +232,7 @@ func show_chapter_end() -> void:
 			"Lá no alto, o sino grande ainda vibra pelos 31.",
 		], "Fim do Capítulo 4", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
 			[["Menu", "title"], ["Seguir para a mina", "next"]], "fim_capela")
-	else:
+	elif GameState.chapter == 5:
 		Settings.unlock(6)
 		panel.setup([
 			"Atrás do vagonete, uma menina de sete anos aperta uma boneca de madeira.",
@@ -242,8 +242,21 @@ func show_chapter_end() -> void:
 			"Às 3h17, a terra fecha a boca da galeria nova.",
 			"O atestado em branco da botica tinha o meu tamanho.",
 			"Eu vi. O bem-te-vi viu. E agora eu lembro.",
-		], "Fim do Capítulo 5", tr("Epílogo — A Gaiola: em breve. Nomes dos mineiros encontrados: %d de 31.") % names,
-			[["Menu", "title"], ["Jogar o capítulo de novo", "replay"]], "fim_mina")
+		], "Fim do Capítulo 5", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
+			[["Menu", "title"], ["Seguir para o casarão", "next"]], "fim_mina")
+	else:
+		var lines := [
+			"O bem-te-vi canta no alto da torre. Atrás de mim, Celeste, de luto, com um carretel de linha amarela na mão.",
+			"— Lu. — A voz dela falha, como uma porta que ninguém abre há vinte e cinco anos.",
+			"Eu não sabia que lembrava do cheiro dela. Lembro.",
+			"O relatório vai para o Rio no trem das 5h10. A Companhia vai cobrar o que pagou, e a família de cada um dos 31 vai saber a causa certa.",
+			"No casarão, um por um, os relógios voltam a andar.",
+			"O pássaro viu tudo. Agora, todo mundo vai ver.",
+		]
+		if names >= Content.MINERS.size():
+			lines.append("Celeste me entrega o manto dos nomes, dobrado. Os 31 estão comigo: eu achei cada um.")
+		panel.setup(lines, "Fim", tr("Nomes dos mineiros encontrados: %d de 31.") % names,
+			[["Menu", "title"], ["Créditos", "credits"]], "fim_epilogo")
 	panel.chosen.connect(_on_chapter_end_choice)
 	main.open_modal(panel, "chapter_end")
 	Audio.bed("music_menu")
@@ -259,3 +272,5 @@ func _on_chapter_end_choice(id: String) -> void:
 			Logic.start_chapter(GameState, GameState.chapter + 1)
 		"replay":
 			start_chapter_fresh(GameState.chapter)
+		"credits":
+			show_credits()

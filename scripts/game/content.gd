@@ -12,9 +12,9 @@ const CHAPTERS := {
 	3: {"title": "Capítulo 3 — O Quarto de Costura", "start_view": "costura", "plates": 3},
 	4: {"title": "Capítulo 4 — A Capela", "start_view": "nave", "plates": 3},
 	5: {"title": "Capítulo 5 — A Mina da Aurora", "start_view": "bocamina", "plates": 3},
-	6: {"title": "Epílogo — A Gaiola", "start_view": "", "plates": 0},
+	6: {"title": "Epílogo — A Gaiola", "start_view": "cocheira", "plates": 3},
 }
-const LAST_PLAYABLE_CHAPTER := 5
+const LAST_PLAYABLE_CHAPTER := 6
 
 ## Vistas de cada capítulo formam um anel: as setas giram entre elas.
 const VIEWS := {
@@ -35,11 +35,15 @@ const VIEWS := {
 	"bocamina": {"chapter": 5, "title": "Boca da mina", "next": "escritorio", "prev": "galeria"},
 	"escritorio": {"chapter": 5, "title": "Escritório da mina", "next": "galeria", "prev": "bocamina"},
 	"galeria": {"chapter": 5, "title": "Galeria", "next": "bocamina", "prev": "escritorio"},
+	"cocheira": {"chapter": 6, "title": "Cocheira", "next": "quarto", "prev": "poco"},
+	"quarto": {"chapter": 6, "title": "Quarto do coronel", "next": "poco", "prev": "cocheira"},
+	"poco": {"chapter": 6, "title": "Poço velho", "next": "cocheira", "prev": "quarto"},
 }
 
 ## Vistas trancadas até a marca: a seta não entra (o campanário só abre com a chave de dentro).
 const VIEW_LOCKS := {"coro": ["campanario_aberto", "A porta do campanário está trancada."],
-	"galeria": ["grade_aberta", "A grade da mina está fechada com corrente e cadeado."]}
+	"galeria": ["grade_aberta", "A grade da mina está fechada com corrente e cadeado."],
+	"poco": ["portao_aberto", "O portão do quintal está trancado."]}
 
 ## doc: true = documento, mostrado como papel. back = o que há no verso.
 const ITEMS := {
@@ -173,6 +177,23 @@ const ITEMS := {
 		"desc": "\"Lu, se o pai demorar, vai com a madrinha.\n— T.\"",
 		"back": "Escrito às pressas, com carvão. Estava no bolso do casaco, num prego da galeria.",
 	},
+	"relatorio": {
+		"name": "Relatório de perícia", "short": "Relatório", "doc": true,
+		"desc": "COMPANHIA GUANABARA DE SEGUROS\nRelatório de perícia · Sinistro da Mina da Aurora, 14/08/1899.\nProvocado por: ______\nAceso por: ______\nAtestado por: ______\nPerita: Lúcia Vaz",
+		"back": "Em branco. Uma perita só escreve um nome quando tem a prova.",
+	},
+	"relatorio_pronto": {
+		"name": "Relatório assinado", "short": "Relatório", "doc": true,
+		"desc": "COMPANHIA GUANABARA DE SEGUROS\nRelatório de perícia · Sinistro da Mina da Aurora, 14/08/1899.\nProvocado por: Joaquim Monteverde.\nAceso por: Damião Ramos, a mando dele.\nAtestado por: Augusto Monteverde.\nCláusula IV: a indenização de 1899 é nula.\nPerita: Lúcia Vaz",
+		"back": "Anexo: os nomes dos 31 homens da galeria nova.",
+	},
+	"vale": {
+		"name": "Vale de uma pepita", "short": "Vale", "doc": true,
+		"desc": "VALE\nUma pepita de ouro.\nPelo serviço da madrugada de 14/08/99.\n— J. M.",
+		"back": "No verso, outra letra, grossa: \"Devolvido. — D.\"",
+	},
+	"manivela": {"name": "Manivela do sarilho", "short": "Manivela", "desc": "Manivela de ferro, de ponta quadrada. Damião a tirou do sarilho do poço em 1899 e nunca mais a pôs de volta."},
+	"chave_portao": {"name": "Chave do portão", "short": "Portão", "desc": "Chave grande e enferrujada, amarrada com fita de luto. Estava escondida no relógio do quarto, com o bilhete de Ester."},
 }
 
 ## Onde cada item pode ser usado (id do ponto de toque).
@@ -203,6 +224,10 @@ const ITEM_TARGETS := {
 	"chave_grade": ["boca"],
 	"lamparina": ["bica"],
 	"chave_mesa": ["gaveta_mesa"],
+	"vale": ["carruagem"],
+	"chave_portao": ["portao"],
+	"manivela": ["sarilho"],
+	"relatorio": ["escrivaninha_quarto"],
 }
 
 ## Os 31 mineiros da Mina da Aurora (fictícios). O jogo completo esconde todos.
@@ -250,6 +275,10 @@ const NAME_SPOTS := {
 	"nome_parede_escritorio": [24, "A giz na parede do escritório, entre contas de vales:"],
 	"nome_marmita": [25, "Riscado na tampa de uma marmita, ao lado do casaco:"],
 	"nome_vagonete_galeria": [26, "A giz no vagonete da galeria: \"Capataz da turma da noite\":"],
+	"nome_estribo": [27, "Riscado a canivete no estribo da carruagem:"],
+	"nome_batente": [28, "A lápis no batente da janela do coronel, bem pequeno, como numa conta:"],
+	"nome_torre": [29, "Riscado a prego na perna da torre do poço, na altura de um homem:"],
+	"nome_mureta": [30, "Riscado na pedra da mureta do poço, quase apagado pela chuva:"],
 }
 
 ## Três níveis por etapa: um empurrão, uma direção, a solução.
@@ -316,6 +345,17 @@ const HINTS := {
 	"c5_chapas": ["Do outro lado da travessa, alguém bateu na parede por dentro.", "Olhe o chão diante da alvenaria quebrada.", "Na travessa da Galeria II, toque em Pegar a chapa 14."],
 	"c5_casaco": ["Na noite de 1899, um casaco ficou num prego da galeria.", "Ele bateu o cartão 14 e entrou sem o casaco.", "Na foto da galeria, toque no casaco e leia o bilhete do bolso."],
 	"c5_lembranca": ["O pavio ainda está apagado em 1899.", "Eu sei a hora, sei quem entrou e onde eles ficaram. Falta lembrar.", "Na foto da galeria, toque no pavio e tente puxá-lo."],
+	"e_caixa": ["Em cima do banco da cocheira há uma caixa de lata com cadeado.", "Na tampa: \"A hora que não esqueço.\" Que hora ninguém desta história esquece?", "O pavio foi aceso às 3h00. Abra a caixa com 3-0-0."],
+	"e_chapeu": ["O chapéu do prego da cocheira tem dono.", "Em 1899, a cocheira tinha quatro chapéus, cada um sobre uma plaquinha. Fotografe a cocheira e entre na foto.", "Em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."],
+	"e_cocheiro": ["O cocheiro não quer conversa. Talvez mude de ideia diante de um papel.", "Agora sei quem ele foi em 1899. Mostre a ele o que estava na caixa.", "Com o vale na mão, toque na carruagem, em 1924."],
+	"e_gotas": ["O quarto do coronel guarda o remédio da última noite.", "Olhe a mesinha ao lado da cama.", "Toque no vidro da mesinha e leia o rótulo de Augusto."],
+	"e_relogio": ["Um só relógio desta casa não marca 3h17.", "O rótulo diz 2h40, e 2h40 é a hora do atestado. No verso do atestado: \"Os relógios não mentem.\"", "Acerte o relógio do quarto em 3h17."],
+	"e_portao": ["A chave do bilhete de Ester tem fita de luto.", "Na cocheira há um portão trancado, com a torre do poço do outro lado.", "Use a chave do portão no portão da cocheira."],
+	"e_sinais": ["O sarilho do poço tinha regras de uso.", "Em 1899, uma placa nova estava pregada no poste do sino. Fotografe o poço e entre na foto.", "Em 1899, toque na placa do poste do sarilho e leia os sinais."],
+	"e_gaiola": ["A gaiola de descer está presa lá no alto.", "O sarilho precisa da manivela que Damião guardou e dos sinais da placa.", "Com a manivela, toque no sarilho: 1 batida, soltar a trava, 3 batidas, girar a manivela, frear."],
+	"e_livro": ["O ouro da galeria nova ia para algum lugar.", "Em 1899, a escrivaninha do quarto estava aberta, com uma balança. Fotografe o quarto e entre na foto.", "Em 1899, toque no livro aberto na escrivaninha do coronel."],
+	"e_relatorio": ["O relatório da perícia ainda está em branco.", "Ele pede três nomes. Uma escrivaninha ajuda a escrever.", "Com o relatório na mão, toque na escrivaninha do quarto: Joaquim, Damião, Augusto."],
+	"e_passaro": ["Algo vive dentro da gaiola do poço.", "O relatório está assinado. Falta abrir uma portinhola.", "No poço, toque na gaiola que desceu."],
 	"fim": ["Bem-te-vi! Escute...", "Bem-te-vi! Alguém está vindo.", "Bem-te-vi! Não há mais nada aqui."],
 }
 

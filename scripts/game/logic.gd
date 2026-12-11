@@ -21,6 +21,7 @@ const Cap2 := preload("res://scripts/game/logic_cap2.gd")
 const Cap3 := preload("res://scripts/game/logic_cap3.gd")
 const Cap4 := preload("res://scripts/game/logic_cap4.gd")
 const Cap5 := preload("res://scripts/game/logic_cap5.gd")
+const Epilogo := preload("res://scripts/game/logic_epilogo.gd")
 const Names := preload("res://scripts/game/names.gd")
 
 
@@ -46,6 +47,8 @@ static func interact(gs, id: String) -> Dictionary:
 			return Cap3.interact(gs, id)
 		4:
 			return Cap4.interact(gs, id)
+		6:
+			return Epilogo.interact(gs, id)
 	return Cap5.interact(gs, id)
 
 
@@ -59,6 +62,8 @@ static func try_code(gs, lock_id: String, code: String) -> bool:
 			return Cap2.try_code(gs, code)
 		"cordas":
 			return Cap4.try_ropes(gs, code)
+		"caixa":
+			return Epilogo.try_code(gs, code)
 	return false
 
 
@@ -75,7 +80,7 @@ static func zoom_action(gs, action_id: String) -> void:
 	Cap1.zoom_action(gs, action_id)
 
 
-## Escolha numa grade de opções (escaninhos do prólogo).
+## Escolha numa grade de opções (escaninhos do prólogo, chapéus e relatório do epílogo).
 static func choose(gs, choice_id: String, option: String) -> Dictionary:
 	if choice_id == "escaninhos":
 		return Prologo.choose(gs, option)
@@ -93,6 +98,10 @@ static func choose(gs, choice_id: String, option: String) -> Dictionary:
 		return Cap5.choose_paiol(gs, option)
 	if choice_id == "clausula":
 		return Cap5.choose_clause(gs, option)
+	if choice_id == "chapeus":
+		return Epilogo.choose_hat(gs, option)
+	if choice_id.begins_with("relatorio_"):
+		return Epilogo.choose_report(gs, choice_id, option)
 	if choice_id == "frascos":
 		return Cap2.choose_flask(gs, option)
 	if choice_id.begins_with("batismo_mes_"):
@@ -107,6 +116,8 @@ static func try_sequence(gs, sequence_id: String, sequence: Array) -> bool:
 		return Cap4.try_dobre(gs, sequence)
 	if sequence_id == "lamparina":
 		return Cap5.try_lamp(gs, sequence)
+	if sequence_id == "sarilho":
+		return Epilogo.try_descida(gs, sequence)
 	return false
 
 
@@ -135,6 +146,8 @@ static func try_spools(gs, order: Array) -> bool:
 static func set_clock(gs, hour: int, minute: int, clock_id: String = "pendulo") -> bool:
 	if clock_id == "escritorio":
 		return Cap5.set_clock(gs, hour, minute)
+	if clock_id == "quarto":
+		return Epilogo.set_clock(gs, hour, minute)
 	return Cap1.set_clock(gs, hour, minute)
 
 
@@ -232,6 +245,8 @@ static func start_chapter(gs, chapter: int) -> void:
 		Cap3.apply_completed(gs)
 	if chapter >= 5:
 		Cap4.apply_completed(gs)
+	if chapter >= 6:
+		Cap5.apply_completed(gs)
 	gs.chapter = chapter
 	gs.view = Content.CHAPTERS[chapter]["start_view"]
 	gs.era = 1924
@@ -250,6 +265,8 @@ static func start_chapter(gs, chapter: int) -> void:
 		Cap4.on_start(gs)
 	elif chapter == 5:
 		Cap5.on_start(gs)
+	elif chapter == 6:
+		Epilogo.on_start(gs)
 	gs.commit()
 
 
@@ -265,6 +282,8 @@ static func stage(gs) -> String:
 			return Cap3.stage(gs)
 		4:
 			return Cap4.stage(gs)
+		6:
+			return Epilogo.stage(gs)
 	return Cap5.stage(gs)
 
 
@@ -296,6 +315,8 @@ static func chapter_complete(gs) -> bool:
 			return Cap3.complete(gs)
 		4:
 			return Cap4.complete(gs)
+		6:
+			return Epilogo.complete(gs)
 	return Cap5.complete(gs)
 
 

@@ -32,6 +32,7 @@ func _init() -> void:
 	test_chapter4_rules()
 	test_chapter5_walkthrough()
 	test_chapter5_rules()
+	test_epilogo_walkthrough()
 	test_review_adjustments()
 	test_save_roundtrip()
 	test_content()
@@ -683,6 +684,87 @@ func test_chapter5_walkthrough() -> void:
 	gs.free()
 
 
+func test_epilogo_walkthrough() -> void:
+	var gs = fresh()
+	Logic.start_chapter(gs, 6)
+	check(gs.chapter == 6 and gs.view == "cocheira" and gs.plates == 3, "epílogo começa na cocheira com 3 chapas")
+	check(gs.has_item("relatorio") and gs.has_flag("lembranca"), "relatório em branco; o capítulo 5 conta como feito")
+	check(Logic.stage(gs) == "e_caixa", "primeira etapa: a caixa de lata")
+	Logic.go_view(gs, "prev")
+	check(gs.view == "cocheira", "portão trancado: a seta não chega ao poço")
+
+	# A caixa e o chapéu.
+	check(Logic.interact(gs, "caixa").get("open") == "lock", "caixa de lata com cadeado")
+	check(not Logic.try_code(gs, "caixa", "317"), "3h17 não abre a caixa")
+	check(Logic.try_code(gs, "caixa", "300") and gs.has_item("vale"), "3h00 abre a caixa: o vale")
+	Logic.select_item(gs, "vale")
+	Logic.interact(gs, "carruagem")
+	check(not gs.has_flag("cocheiro_falou") and gs.has_item("vale"), "sem saber quem é, o cocheiro nega")
+	check(Logic.take_photo(gs), "fotografa a cocheira")
+	Logic.develop(gs, "cocheira")
+	Logic.enter_photo(gs, "cocheira")
+	var hats: Dictionary = Logic.interact(gs, "chapeus")
+	check(hats.get("open") == "choice" and hats.get("cells").size() == 4, "quatro chapéus de 1899")
+	check(Logic.choose(gs, "chapeus", "Bastião").is_empty(), "Bastião: chapéu sem pena")
+	check(Logic.choose(gs, "chapeus", "D. Ramos").get("close") == true and gs.has_flag("chapeu_certo"), "D. Ramos, apontador")
+	Logic.leave_photo(gs)
+	Logic.select_item(gs, "vale")
+	Logic.interact(gs, "carruagem")
+	check(gs.has_flag("cocheiro_falou") and gs.has_item("manivela") and not gs.has_item("vale"), "Damião confessa e dá a manivela")
+
+	# O quarto.
+	gs.view = "quarto"
+	check(Logic.interact(gs, "relogio_quarto").is_empty(), "antes do vidro, o relógio é só um relógio parado")
+	check(Logic.interact(gs, "frasco").get("open") == "zoom" and gs.has_flag("leu_gotas"), "vidro de dedaleira: 10 gotas às 2h40")
+	var clock: Dictionary = Logic.interact(gs, "relogio_quarto")
+	check(clock.get("open") == "clock_set" and clock.get("id") == "quarto", "relógio do quarto")
+	check(not Logic.set_clock(gs, 2, 40, "quarto"), "2h40 é a hora do atestado")
+	check(Logic.set_clock(gs, 3, 17, "quarto") and gs.has_item("chave_portao"), "3h17: bilhete de Ester e a chave")
+	Logic.select_item(gs, "relatorio")
+	check(Logic.interact(gs, "escrivaninha_quarto").is_empty(), "sem o livro de ouro, o relatório espera")
+
+	# O poço.
+	gs.view = "cocheira"
+	Logic.select_item(gs, "chave_portao")
+	Logic.interact(gs, "portao")
+	check(gs.has_flag("portao_aberto") and not gs.has_item("chave_portao"), "portão aberto")
+	Logic.go_view(gs, "prev")
+	check(gs.view == "poco", "a seta chega ao poço")
+	Logic.select_item(gs, "manivela")
+	check(Logic.interact(gs, "sarilho").get("open") == "sequence", "manivela no sarilho")
+	check(not Logic.try_sequence(gs, "sarilho", ["trava", "sino_1", "sino_3", "manivela", "freio"]) and gs.has_item("manivela"), "fora da ordem, a corda trava")
+	check(Logic.take_photo(gs), "fotografa o poço")
+	Logic.develop(gs, "poco")
+	Logic.enter_photo(gs, "poco")
+	check(Logic.interact(gs, "placa_sarilho").get("overlay") == "paper" and gs.has_flag("leu_sinais"), "placa dos sinais")
+	Logic.leave_photo(gs)
+	check(Logic.try_sequence(gs, "sarilho", ["sino_1", "trava", "sino_3", "manivela", "freio"]) and gs.has_flag("gaiola_desceu"), "a gaiola desce")
+	Logic.interact(gs, "gaiola_poco")
+	check(not gs.has_flag("passaro_solto"), "antes do relatório, Lúcia não abre a gaiola")
+
+	# O livro de ouro e o relatório.
+	gs.view = "quarto"
+	check(Logic.take_photo(gs), "fotografa o quarto")
+	Logic.develop(gs, "quarto")
+	Logic.enter_photo(gs, "quarto")
+	check(Logic.interact(gs, "livro_ouro").get("overlay") == "paper" and gs.has_flag("leu_livro_ouro"), "livro de ouro: a pepita do apontador")
+	Logic.leave_photo(gs)
+	Logic.select_item(gs, "relatorio")
+	var q1: Dictionary = Logic.interact(gs, "escrivaninha_quarto")
+	check(q1.get("open") == "choice" and q1.get("id") == "relatorio_1", "relatório: primeira pergunta")
+	check(Logic.choose(gs, "relatorio_1", "Augusto Monteverde").is_empty(), "nome errado não entra no relatório")
+	check(Logic.choose(gs, "relatorio_1", "Joaquim Monteverde").get("id") == "relatorio_2", "Joaquim mandou")
+	check(Logic.choose(gs, "relatorio_2", "Damião Ramos").get("id") == "relatorio_3", "Damião acendeu")
+	check(Logic.choose(gs, "relatorio_3", "Augusto Monteverde").get("close") == true and gs.has_item("relatorio_pronto"), "Augusto encobriu")
+	check(not Logic.chapter_complete(gs), "relatório pronto, mas a gaiola ainda está fechada")
+
+	# O pássaro.
+	gs.view = "poco"
+	Logic.interact(gs, "gaiola_poco")
+	check(gs.has_flag("passaro_solto") and Logic.chapter_complete(gs) and Logic.stage(gs) == "fim", "epílogo completo")
+	gs.free()
+
+
 func test_chapter5_rules() -> void:
 	var gs = fresh()
 	Logic.start_chapter(gs, 5)
@@ -723,7 +805,8 @@ func test_content() -> void:
 		"c4_porta", "c4_tabela", "c4_cordas", "c4_dobre", "c4_mineiro", "c4_exvoto", "c4_batismo", "c4_voz", "c4_exame",
 		"c4_tombo", "c4_portinhola", "c4_grade", "c4_cruz", "c2_frascos", "c2_tinta",
 		"c5_pe_de_cabra", "c5_tabuas", "c5_grade", "c5_carbureto", "c5_lamparina", "c5_chapa", "c5_auditoria", "c5_pavio",
-		"c5_clausula", "c5_boca", "c5_chapas", "c5_casaco", "c5_lembranca", "fim"]
+		"c5_clausula", "c5_boca", "c5_chapas", "c5_casaco", "c5_lembranca",
+		"e_caixa", "e_chapeu", "e_cocheiro", "e_gotas", "e_relogio", "e_portao", "e_sinais", "e_gaiola", "e_livro", "e_relatorio", "e_passaro", "fim"]
 	for s in stages:
 		check(Content.HINTS.has(s) and Content.HINTS[s].size() == 3, "3 dicas para " + s)
 	var ids := {}
