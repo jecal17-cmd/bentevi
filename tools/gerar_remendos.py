@@ -63,6 +63,11 @@ REMENDOS = {
 	"balcao_1924_bandeja": ("balcao_1924", [(55, 560, 540, 150)]),
 	"balcao_1899_tabela": ("balcao_1899", [(1035, 112, 425, 400)]),
 	"balcao_1899_bandeja": ("balcao_1899", [(55, 560, 540, 150)]),
+	# 0.9.1. Epílogo: a caixa de lata, o portão e a gaiola abrem em qualquer ordem (edições do Gemini).
+	"cocheira_1924_caixa_aberta": ("cocheira_1924", [(820, 615, 270, 225)]),
+	# Portão aberto: inclui o chão, para sumir a sombra das grades do portão fechado.
+	"cocheira_1924_portao_aberto": ("cocheira_1924", [(1370, 425, 470, 465)]),
+	"poco_1924_gaiola_aberta": ("poco_1924_gaiola_baixa", [(975, 650, 265, 215)]),
 }
 
 LIMIAR = 28      # diferença mínima (0-255) para contar como mudança; abaixo é ruído do JPEG

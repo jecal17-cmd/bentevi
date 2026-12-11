@@ -240,7 +240,7 @@ static func _relogio(gs, past: bool) -> Dictionary:
 	if not gs.has_flag("leu_gotas"):
 		gs.say("O relógio do quarto parou às 2h40. É a única hora diferente nesta casa.")
 		return {}
-	return {"open": "clock_set", "id": "quarto", "art": "relogio_quarto_zoom", "region": BEDROOM_DIAL, "title": "Relógio do quarto",
+	return {"open": "clock_set", "id": "quarto", "art": "relogio_quarto_zoom", "region": BEDROOM_DIAL, "title": "Relógio do quarto", "minute_step": 1,
 		"caption": "Parado às 2h40, a hora do remédio e do atestado. No verso do atestado, a letra tremida: \"Os relógios não mentem.\""}
 
 

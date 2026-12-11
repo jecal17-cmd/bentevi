@@ -17,6 +17,8 @@ var art_region := Rect2()
 var title_text := "Relógio de pêndulo"
 var caption := "Na base, gravado: \"Marque a hora oficial.\""
 var submit_text := "Soltar o pêndulo"
+## Quanto cada toque em "Minutos" anda: 5 nos relógios dos Caps. 1 e 5; 1 no do quarto (3h17).
+var minute_step := 5
 
 
 func setup(params: Dictionary) -> void:
@@ -25,6 +27,7 @@ func setup(params: Dictionary) -> void:
 	title_text = params.get("title", title_text)
 	caption = params.get("caption", caption)
 	submit_text = params.get("submit", submit_text)
+	minute_step = params.get("minute_step", minute_step)
 var _clock: Control
 var _readout: Label
 
@@ -68,7 +71,7 @@ func _ready() -> void:
 	_readout = ThemeFactory.label("", 72)
 	v.add_child(_readout)
 	v.add_child(_adjuster("Horas", func(d): _change(d, 0)))
-	v.add_child(_adjuster("Minutos", func(d): _change(0, d * 5)))
+	v.add_child(_adjuster("Minutos", func(d): _change(0, d * minute_step)))
 
 	var actions := HBoxContainer.new()
 	actions.add_theme_constant_override("separation", 20)

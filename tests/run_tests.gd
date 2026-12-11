@@ -718,6 +718,7 @@ func test_epilogo_walkthrough() -> void:
 	check(Logic.interact(gs, "frasco").get("open") == "zoom" and gs.has_flag("leu_gotas"), "vidro de dedaleira: 10 gotas às 2h40")
 	var clock: Dictionary = Logic.interact(gs, "relogio_quarto")
 	check(clock.get("open") == "clock_set" and clock.get("id") == "quarto", "relógio do quarto")
+	check(clock.get("minute_step") == 1, "o relógio do quarto anda de minuto em minuto (3h17)")
 	check(not Logic.set_clock(gs, 2, 40, "quarto"), "2h40 é a hora do atestado")
 	check(Logic.set_clock(gs, 3, 17, "quarto") and gs.has_item("chave_portao"), "3h17: bilhete de Ester e a chave")
 	Logic.select_item(gs, "relatorio")
@@ -854,7 +855,8 @@ func test_art_patches() -> void:
 		check(ResourceLoader.exists(png) == PatchPos.POS.has(p["patch"]), "remendo %s: imagem e posição andam juntas" % p["patch"])
 	for n in ["nave_1924_sem_boneca", "nave_1924_sem_folheto", "nave_1924_sem_apagador", "nave_1924_campanario_aberto",
 			"nave_1924_cabeca", "nave_1924_braco", "nave_1924_perna", "nave_1924_peito_aberto",
-			"coro_1924_cabeca_caida", "coro_1924_tombo_aberto"]:
+			"coro_1924_cabeca_caida", "coro_1924_tombo_aberto",
+			"cocheira_1924_caixa_aberta", "cocheira_1924_portao_aberto", "poco_1924_gaiola_aberta"]:
 		check(PatchPos.POS.has(n), "remendo %s gerado" % n)
 	var gs = fresh()
 	var ids := func(): return Content.hotspots_for("espelho", 1924, gs).map(func(h): return h["id"])

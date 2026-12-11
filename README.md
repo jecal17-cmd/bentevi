@@ -6,7 +6,12 @@ Protótipo jogável do **prólogo**, dos **Capítulos 1 a 5** e do **Epílogo** 
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.9.0)
+## O que tem nesta versão (0.9.1)
+
+- Epílogo: a caixa de lata aberta, o portão aberto e a gaiola aberta agora aparecem na arte (remendos feitos no Gemini), em qualquer ordem.
+- O relógio do quarto anda de 1 em 1 minuto, para dar para acertar 3h17 (os relógios dos Caps. 1 e 5 continuam de 5 em 5).
+
+## Versão 0.9.0
 
 - **Epílogo — A Gaiola** jogável, com arte gerada no Gemini (Nano Banana): cocheira, quarto do coronel e poço velho, em 1924 e 1899. 11 etapas e 6 puzzles: a caixa de lata do cocheiro (3-0-0), os chapéus de 1899, a confissão de Damião Ramos, o relógio do quarto acertado na hora verdadeira, os sinais do sarilho e o relatório da perícia com três nomes. No fim, o bem-te-vi sai da gaiola. Os 4 últimos nomes de mineiros (31 de 31).
 - O fim do Capítulo 5 leva ao epílogo; a tela final tem botão de créditos.
