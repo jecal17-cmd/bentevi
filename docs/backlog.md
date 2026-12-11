@@ -19,7 +19,7 @@
 - [ ] Testar o APK em aparelho Android simples (desempenho e toque).
 - [ ] Trilha sonora composta e efeitos gravados no lugar dos sons sintetizados.
 - [x] Mais 6 nomes no Capítulo 5 (27 de 31 na 0.8.0).
-- [ ] Últimos 4 nomes de mineiros no Epílogo.
+- [x] Últimos 4 nomes de mineiros no Epílogo (31 de 31 na 0.9.0).
 - [x] Inglês, chinês (simplificado e tradicional), japonês e coreano (0.6.2).
 - [ ] **Arte final desenhada à mão** no lugar da arte gerada por IA. Sem orçamento em 29/11/2026: reavaliar a cada nova versão. Ao trocar, voltar a citar a arte à mão nos créditos (`content.gd`, `CREDITS`) e no README.
 
@@ -66,7 +66,10 @@
 
 ## Epílogo — A Gaiola
 
-- [ ] Roteiro, puzzles e os 4 últimos nomes.
+- [x] Roteiro, puzzles e os 4 últimos nomes (0.9.0, `docs/epilogo-a-gaiola.md`), com arte gerada no Gemini.
+- [ ] Aprovação do roteiro pelo Jean.
+- [x] Fontes CJK recortadas de novo com os caracteres novos do epílogo (0.9.0).
+- [ ] Revisão de jogo no aparelho.
 
 ## Tamanho
 

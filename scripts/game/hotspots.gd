@@ -185,6 +185,37 @@ const HOTSPOTS := {
 		{"id": "pavio", "label": "Pavio", "rect": Rect2(1000, 700, 640, 220), "shape": "rect", "only": 1899},
 		{"id": "vagonete_galeria", "label": "Vagonete", "rect": Rect2(1660, 560, 260, 320), "shape": "rect", "only": 1899},
 	],
+	# Epílogo (0.9.0): medido sobre a arte gerada; 1899 é uma edição da base, no mesmo enquadramento.
+	"cocheira": [
+		{"id": "carruagem", "label": "Carruagem", "rect": Rect2(20, 300, 560, 480), "shape": "rect"},
+		{"id": "nome_estribo", "label": "", "rect": Rect2(270, 830, 130, 70), "shape": "hidden", "only": 1924},
+		{"id": "arreios", "label": "Arreios", "rect": Rect2(700, 350, 240, 380), "shape": "rect"},
+		{"id": "chapeu_prego", "label": "Chapéu", "rect": Rect2(945, 340, 120, 160), "shape": "rect", "only": 1924},
+		{"id": "chapeus", "label": "Chapéus", "rect": Rect2(790, 330, 300, 200), "shape": "rect", "only": 1899},
+		{"id": "banco", "label": "Banco", "rect": Rect2(700, 760, 470, 115), "shape": "rect"},
+		{"id": "caixa", "label": "Caixa de lata", "rect": Rect2(890, 700, 195, 120), "shape": "rect", "only": 1924},
+		{"id": "cavalo_cocheira", "label": "Cavalo", "rect": Rect2(1120, 380, 290, 220), "shape": "rect"},
+		{"id": "portao", "label": "Portão", "rect": Rect2(1560, 440, 270, 360), "shape": "rect"},
+	],
+	"quarto": [
+		{"id": "cama", "label": "Cama", "rect": Rect2(230, 480, 620, 380), "shape": "rect"},
+		{"id": "frasco", "label": "Mesinha", "rect": Rect2(30, 620, 190, 130), "shape": "rect"},
+		{"id": "gaiola_quarto", "label": "Gaiola", "rect": Rect2(955, 230, 170, 265), "shape": "rect", "only": 1924},
+		{"id": "nome_batente", "label": "", "rect": Rect2(1040, 600, 80, 180), "shape": "hidden", "only": 1899},
+		{"id": "janela_quarto", "label": "Janela", "rect": Rect2(1180, 220, 230, 390), "shape": "rect"},
+		{"id": "relogio_quarto", "label": "Relógio", "rect": Rect2(1600, 195, 165, 265), "shape": "rect"},
+		{"id": "escrivaninha_quarto", "label": "Escrivaninha", "rect": Rect2(1480, 560, 380, 220), "shape": "rect", "only": 1924},
+		{"id": "livro_ouro", "label": "Livro", "rect": Rect2(1480, 560, 380, 220), "shape": "rect", "only": 1899},
+	],
+	"poco": [
+		{"id": "sarilho", "label": "Sarilho", "rect": Rect2(495, 700, 310, 215), "shape": "rect"},
+		{"id": "placa_sarilho", "label": "Placa", "rect": Rect2(465, 640, 110, 85), "shape": "rect", "only": 1899},
+		{"id": "poco", "label": "Poço", "rect": Rect2(940, 770, 480, 90), "shape": "rect"},
+		{"id": "nome_mureta", "label": "", "rect": Rect2(880, 800, 150, 70), "shape": "hidden", "only": 1924},
+		{"id": "nome_torre", "label": "", "rect": Rect2(1150, 650, 60, 120), "shape": "hidden", "only": 1899},
+		# A gaiola desce pela torre até a boca do poço: um só ponto cobre o alto e o chão.
+		{"id": "gaiola_poco", "label": "Gaiola", "rect": Rect2(990, 330, 180, 510), "shape": "rect"},
+	],
 }
 
 ## Arte alternativa quando algo muda na cena (ex.: item pego). Vale a primeira da
@@ -216,6 +247,7 @@ const ART_VARIANTS := [
 	{"view": "bocamina", "era": 1924, "flag": "tabuas_soltas", "art": "bocamina_1924_sem_tabuas"},
 	{"view": "escritorio", "era": 1924, "flag": "lamparina_pega", "art": "escritorio_1924_sem_lamparina"},
 	{"view": "galeria", "era": 1924, "flag": "boca_certa", "art": "galeria_1924_galeria2"},
+	{"view": "poco", "era": 1924, "flag": "gaiola_desceu", "art": "poco_1924_gaiola_baixa"},
 ]
 
 ## Remendos: pedaços de arte desenhados sobre a cena quando a marca está ativa (0.7.5).
@@ -273,6 +305,10 @@ const OVERLAYS := [
 	{"view": "escritorio", "era": 1899, "type": "office_clock"},
 	{"view": "galeria", "era": 1924, "unless": "lamparina_acesa", "type": "dark"},
 	{"view": "galeria", "era": 1899, "type": "plaques"},
+	# Epílogo: o relógio do quarto vem sem ponteiros; em 1924 marca a hora oficial até ser acertado.
+	{"view": "quarto", "era": 1924, "unless": "hora_morte", "type": "bedroom_clock", "time": [2, 40]},
+	{"view": "quarto", "era": 1924, "flag": "hora_morte", "type": "bedroom_clock", "time": [3, 17]},
+	{"view": "quarto", "era": 1899, "type": "bedroom_clock", "time": [2, 50]},
 ]
 
 ## Marcas dos nomes escondidos (0.8.1): a arte não traz o nome escrito, então o jogo desenha
@@ -303,10 +339,16 @@ const NAME_MARKS := {
 	"nome_banco": {"at": Vector2(1715, 852), "w": 80, "kind": "ferro", "angle": -0.03},
 	"nome_parede_escritorio": {"at": Vector2(1420, 462), "w": 50, "kind": "giz", "angle": -0.05},
 	"nome_vagonete_galeria": {"at": Vector2(62, 738), "w": 80, "kind": "giz", "angle": 0.0},
+	"nome_estribo": {"at": Vector2(332, 864), "w": 70, "kind": "risco", "angle": -0.04},
+	"nome_batente": {"at": Vector2(1075, 690), "w": 64, "kind": "lapis", "angle": -1.5708},
+	"nome_torre": {"at": Vector2(1176, 712), "w": 70, "kind": "risco", "angle": -1.25},
+	"nome_mureta": {"at": Vector2(955, 836), "w": 90, "kind": "risco", "angle": -0.05},
 }
 
 ## Relógio de parede do escritório da mina: centro e raio do mostrador (base 1924 e 1899).
 const OFFICE_CLOCK := Vector3(1227, 228, 58)
+## Relógio de parede do quarto do coronel (epílogo): centro e raio do mostrador (1924 e 1899).
+const BEDROOM_CLOCK := Vector3(1677, 277, 50)
 ## Placas das bocas em galeria_1899 (Galeria I, II, III). A galeria nova não tem placa.
 const GALLERY_PLAQUES := [Rect2(190, 135, 185, 55), Rect2(635, 135, 175, 55), Rect2(1080, 145, 170, 50)]
 

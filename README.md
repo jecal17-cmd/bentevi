@@ -1,12 +1,19 @@
 # BENTEVI — O pássaro viu tudo
 
-Protótipo jogável do **prólogo** e dos **Capítulos 1 a 5** de BENTEVI, um jogo de quebra-cabeças e suspense em estilo *escape room*, da Bentevi Apps.
+Protótipo jogável do **prólogo**, dos **Capítulos 1 a 5** e do **Epílogo** de BENTEVI, um jogo de quebra-cabeças e suspense em estilo *escape room*, da Bentevi Apps.
 
 > Minas Gerais, 1924. Lúcia Vaz, perita de seguros, chega a uma estação vazia. Toda foto que ela revela mostra o lugar como era em 14 de agosto de 1899 — e ela pode entrar nelas.
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.8.0)
+## O que tem nesta versão (0.9.0)
+
+- **Epílogo — A Gaiola** jogável, com arte gerada no Gemini (Nano Banana): cocheira, quarto do coronel e poço velho, em 1924 e 1899. 11 etapas e 6 puzzles: a caixa de lata do cocheiro (3-0-0), os chapéus de 1899, a confissão de Damião Ramos, o relógio do quarto acertado na hora verdadeira, os sinais do sarilho e o relatório da perícia com três nomes. No fim, o bem-te-vi sai da gaiola. Os 4 últimos nomes de mineiros (31 de 31).
+- O fim do Capítulo 5 leva ao epílogo; a tela final tem botão de créditos.
+- Textos novos nos 6 idiomas; fontes chinesas, japonesa e coreana recortadas de novo com os caracteres do epílogo.
+- Desenho em `docs/epilogo-a-gaiola.md`; prompts em `docs/prompts-arte-v0.9.0.md`.
+
+## Versão 0.8.0
 
 - **Capítulo 5 — A Mina da Aurora** jogável, já com a arte final: 13 etapas e 7 puzzles de dedução (lamparina de carbureto, escala × quadro de chapas, auditoria do paiol, relógio pela hora do último fogo, perícia da apólice, mapa verdadeiro e a lembrança no pavio). Mais 6 nomes de mineiros (27 de 31).
 - Capítulo 2 com duas etapas novas: a tabela de vidros e o frasco de caneluras e losangos (tato), e a tinta de limão no alambique de 1899 com a resposta de Augusto.

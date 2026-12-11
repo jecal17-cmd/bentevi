@@ -99,1587 +99,1819 @@ msgstr "矿上办公室"
 msgid "Galeria"
 msgstr "坑道"
 
-#: scripts/game/content.gd:41
+#: scripts/game/content.gd:38
+msgid "Cocheira"
+msgstr "马车房"
+
+#: scripts/game/content.gd:39
+msgid "Quarto do coronel"
+msgstr "上校的卧室"
+
+#: scripts/game/content.gd:40
+msgid "Poço velho"
+msgstr "旧竖井"
+
+#: scripts/game/content.gd:44
 msgid "A porta do campanário está trancada."
 msgstr "钟楼的门锁着。"
 
-#: scripts/game/content.gd:42
+#: scripts/game/content.gd:45
 msgid "A grade da mina está fechada com corrente e cadeado."
 msgstr "矿井的铁栅门被铁链和挂锁锁着。"
 
 #: scripts/game/content.gd:46
+msgid "O portão do quintal está trancado."
+msgstr "院子的铁门锁着。"
+
+#: scripts/game/content.gd:50
 msgid "Câmera"
 msgstr "相机"
 
-#: scripts/game/content.gd:46
+#: scripts/game/content.gd:50
 msgid "Minha câmera de fole. Cada chapa guarda um lugar como ele é... ou como foi."
 msgstr "我的折叠式相机。每块底片都会留住一个地方现在的样子……或是它曾经的样子。"
 
-#: scripts/game/content.gd:48 scripts/game/content.gd:134 scripts/game/content.gd:139
+#: scripts/game/content.gd:52 scripts/game/content.gd:138 scripts/game/content.gd:143
 msgid "Bilhete"
 msgstr "车票"
 
-#: scripts/game/content.gd:49
+#: scripts/game/content.gd:53
 msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n14 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
 msgstr "米纳斯西部铁路。\n里约热内卢 → São Lázaro das Cinzas。\n1899年8月14日。\n乘客：Lúcia Vaz，7岁。"
 
-#: scripts/game/content.gd:50
+#: scripts/game/content.gd:54
 msgid "No verso, a lápis:\n\"Assento 14. Acompanhante: C. Monteverde.\""
 msgstr "背面用铅笔写着：\n“14号座位。陪同人：C. Monteverde。”"
 
-#: scripts/game/content.gd:52 scripts/game/content.gd:91 scripts/game/content.gd:119
+#: scripts/game/content.gd:56 scripts/game/content.gd:95 scripts/game/content.gd:123
 msgid "Chave"
 msgstr "钥匙"
 
-#: scripts/game/content.gd:52
+#: scripts/game/content.gd:56
 msgid "Uma chave de latão. Em 1899 ela ainda brilhava."
 msgstr "一把黄铜钥匙。1899年时它还闪闪发亮。"
 
-#: scripts/game/content.gd:53
+#: scripts/game/content.gd:57
 msgid "Pinça de revelação"
 msgstr "显影夹"
 
-#: scripts/game/content.gd:53
+#: scripts/game/content.gd:57
 msgid "Pinça"
 msgstr "夹子"
 
-#: scripts/game/content.gd:53
+#: scripts/game/content.gd:57
 msgid "A pinça de bambu da câmara escura. Tira a chapa do banho sem queimar os dedos."
 msgstr "暗房用的竹制夹子。能把底片从药水里夹出来，不烫手指。"
 
-#: scripts/game/content.gd:55
+#: scripts/game/content.gd:59
 msgid "Telegrama"
 msgstr "电报"
 
-#: scripts/game/content.gd:56
+#: scripts/game/content.gd:60
 msgid "TELEGRAMMA · S. LÁZARO DAS CINZAS · 14 AGO 1899\nAO CHEFE DA ESTAÇÃO:\nO CARRO DO CASARÃO SÓ VEM AO SINAL DE SEMPRE PT\nO APITO REPETE O SINO DA MATRIZ PT\nNINGUÉM SOBE SEM O CARRO PT\n— J. M."
 msgstr "电报 · S. LÁZARO DAS CINZAS · 1899年8月14日\n致站长：\n庄园马车只认老规矩的信号 STOP\n哨声要重复教堂的钟声 STOP\n没有马车谁也上不去 STOP\n— J. M."
 
-#: scripts/game/content.gd:57
+#: scripts/game/content.gd:61
 msgid "As bordas estão queimadas. No canto, a lápis:\n\"O sino toca fora de hora para quem sabe ouvir.\""
 msgstr "边缘烧焦了。角落里用铅笔写着：\n“钟声会在不该响的时候响起，只给懂得聆听的人。”"
 
-#: scripts/game/content.gd:59 scripts/game/logic_prologo.gd:73
+#: scripts/game/content.gd:63 scripts/game/logic_prologo.gd:73
 msgid "Apito do chefe da estação"
 msgstr "站长的哨子"
 
-#: scripts/game/content.gd:59
+#: scripts/game/content.gd:63
 msgid "Apito"
 msgstr "哨子"
 
-#: scripts/game/content.gd:59
+#: scripts/game/content.gd:63
 msgid "Apito de latão, preso a uma corrente. Ainda tem gosto de ferrugem."
 msgstr "一只拴着链子的黄铜哨子。还带着铁锈的味道。"
 
-#: scripts/game/content.gd:61 scripts/game/content.gd:128
+#: scripts/game/content.gd:65 scripts/game/content.gd:132
 msgid "Carta"
 msgstr "信"
 
-#: scripts/game/content.gd:62
+#: scripts/game/content.gd:66
 msgid "Não há tinta. A mensagem foi bordada em linha amarela:\n\n\"O bem-te-vi viu.\nVolte para casa.\n— C.\""
 msgstr "没有墨水。这段话是用黄线绣出来的：\n\n“Bem-te-vi 看见了。\n回家吧。\n— C.”"
 
-#: scripts/game/content.gd:63
+#: scripts/game/content.gd:67
 msgid "No avesso do bordado, um pequeno pássaro de peito amarelo... e um número em ponto-cruz: 14."
 msgstr "刺绣的背面，有一只黄胸脯的小鸟……还有一个十字绣的数字：14。"
 
-#: scripts/game/content.gd:66
+#: scripts/game/content.gd:70
 msgid "Recado de Ester"
 msgstr "Ester 的便条"
 
-#: scripts/game/content.gd:66 scripts/game/hotspots.gd:57
+#: scripts/game/content.gd:70 scripts/game/hotspots.gd:57
 msgid "Recado"
 msgstr "便条"
 
-#: scripts/game/content.gd:67
+#: scripts/game/content.gd:71
 msgid "\"Seja bem-vinda, senhora Vaz.\nA família repousa.\nPor respeito ao meu marido,\nnão descubra o espelho.\n— Ester Monteverde\""
 msgstr "“欢迎您，Vaz 女士。\n家人正在安息。\n出于对我丈夫的尊重，\n请不要揭开镜子上的布。\n— Ester Monteverde”"
 
-#: scripts/game/content.gd:69
+#: scripts/game/content.gd:73
 msgid "Fósforos"
 msgstr "火柴"
 
-#: scripts/game/content.gd:69
+#: scripts/game/content.gd:73
 msgid "Uma caixa de fósforos de pau. Restam poucos."
 msgstr "一盒木杆火柴。所剩无几。"
 
-#: scripts/game/content.gd:70
+#: scripts/game/content.gd:74
 msgid "Medalha (torre)"
 msgstr "圣牌（塔）"
 
-#: scripts/game/content.gd:70
+#: scripts/game/content.gd:74
 msgid "Torre"
 msgstr "塔"
 
-#: scripts/game/content.gd:70
+#: scripts/game/content.gd:74
 msgid "Medalha de Santa Bárbara, padroeira dos mineiros. Uma torre gravada."
 msgstr "圣芭芭拉圣牌，矿工的主保圣人。上面刻着一座塔。"
 
-#: scripts/game/content.gd:71
+#: scripts/game/content.gd:75
 msgid "Medalha (muleta)"
 msgstr "圣牌（拐杖）"
 
-#: scripts/game/content.gd:71
+#: scripts/game/content.gd:75
 msgid "Muleta"
 msgstr "拐杖"
 
-#: scripts/game/content.gd:71
+#: scripts/game/content.gd:75
 msgid "Medalha de São Lázaro. Uma muleta gravada. Fria, como se ninguém a tocasse há anos."
 msgstr "圣拉匝禄圣牌。上面刻着一根拐杖。冰冷，仿佛多年没人碰过。"
 
-#: scripts/game/content.gd:72
+#: scripts/game/content.gd:76
 msgid "Medalha (sol)"
 msgstr "圣牌（太阳）"
 
-#: scripts/game/content.gd:72
+#: scripts/game/content.gd:76
 msgid "Sol"
 msgstr "太阳"
 
-#: scripts/game/content.gd:72
+#: scripts/game/content.gd:76
 msgid "Medalha de Nossa Senhora da Aurora. Um sol nascente — o mesmo nome da mina."
 msgstr "曙光圣母圣牌。一轮初升的太阳——和那座矿同名：曙光矿。"
 
-#: scripts/game/content.gd:74
+#: scripts/game/content.gd:78
 msgid "Atestado"
 msgstr "证明"
 
-#: scripts/game/content.gd:75
+#: scripts/game/content.gd:79
 msgid "ATESTADO DE ÓBITO\nJoaquim Monteverde, 71 anos.\nCausa: o coração.\nHora oficial: 2h40.\n\nDr. Augusto Monteverde, médico e filho."
 msgstr "死亡证明\nJoaquim Monteverde，71岁。\n死因：心脏。\n官方时间：2点40分。\n\nAugusto Monteverde 医生，医生兼儿子。"
 
-#: scripts/game/content.gd:76
+#: scripts/game/content.gd:80
 msgid "No verso, outra letra, tremida:\n\"Os relógios não mentem.\""
 msgstr "背面是另一种笔迹，颤抖着：\n“钟不会说谎。”"
 
-#: scripts/game/content.gd:78
+#: scripts/game/content.gd:82
 msgid "Chave de corda"
 msgstr "上弦钥匙"
 
-#: scripts/game/content.gd:78
+#: scripts/game/content.gd:82
 msgid "Corda"
 msgstr "上弦"
 
-#: scripts/game/content.gd:78
+#: scripts/game/content.gd:82
 msgid "Chave de dar corda, de latão. Veio de 1899 e ainda está morna."
 msgstr "一把黄铜上弦钥匙。它来自1899年，还带着余温。"
 
-#: scripts/game/content.gd:79
+#: scripts/game/content.gd:83
 msgid "Pepita"
 msgstr "金块"
 
-#: scripts/game/content.gd:79
+#: scripts/game/content.gd:83
 msgid "Uma pepita de ouro coberta de terra escura. Terra da Mina da Aurora."
 msgstr "一块沾满黑土的金块。是曙光矿的土。"
 
-#: scripts/game/content.gd:80
+#: scripts/game/content.gd:84
 msgid "Chavinha"
 msgstr "小钥匙"
 
-#: scripts/game/content.gd:80
+#: scripts/game/content.gd:84
 msgid "Uma chave miúda, de cômoda. Cheira a sachê de alfazema."
 msgstr "一把小小的五斗柜钥匙。有薰衣草香包的味道。"
 
-#: scripts/game/content.gd:81
+#: scripts/game/content.gd:85
 msgid "Chave da porta"
 msgstr "门钥匙"
 
-#: scripts/game/content.gd:81 scripts/game/hotspots.gd:58 scripts/game/hotspots.gd:69
+#: scripts/game/content.gd:85 scripts/game/hotspots.gd:58 scripts/game/hotspots.gd:69
 msgid "Porta"
 msgstr "门"
 
-#: scripts/game/content.gd:81
+#: scripts/game/content.gd:85
 msgid "Chave grande, de ferro. Em 1899 ela estava na fechadura, do lado de dentro."
 msgstr "一把大铁钥匙。1899年时它插在锁里，在门的内侧。"
 
-#: scripts/game/content.gd:83
+#: scripts/game/content.gd:87
 msgid "Página arrancada"
 msgstr "撕下的一页"
 
-#: scripts/game/content.gd:83
+#: scripts/game/content.gd:87
 msgid "Receita"
 msgstr "药方"
 
-#: scripts/game/content.gd:84
+#: scripts/game/content.gd:88
 msgid "Receituário de A. M. — 14 de agosto de 1899.\n\nPara fazer esquecer.\nQuatro ervas, moídas nesta ordem:\nalface-brava, mulungu, tília\ne papoula-da-califórnia.\nAdoçar com mel. A dose, pela idade."
 msgstr "A. M. 的处方簿 — 1899年8月14日。\n\n用来让人遗忘。\n四种草药，按此顺序研磨：\n野莴苣、刺桐、椴树\n和花菱草。\n加蜂蜜调味。剂量按年龄。"
 
-#: scripts/game/content.gd:85
+#: scripts/game/content.gd:89
 msgid "No verso, um passarinho desenhado a lápis, com letra de criança."
 msgstr "背面有一只铅笔画的小鸟，是孩子的笔迹。"
 
-#: scripts/game/content.gd:88
+#: scripts/game/content.gd:92
 msgid "Atestado em branco"
 msgstr "空白证明"
 
-#: scripts/game/content.gd:88
+#: scripts/game/content.gd:92
 msgid "Em branco"
 msgstr "空白"
 
-#: scripts/game/content.gd:89
+#: scripts/game/content.gd:93
 msgid "ATESTADO DE ÓBITO\nNome: ____________\nCausa: febre.\n\nDr. Augusto Monteverde.\n\nAssinado antes de alguém morrer."
 msgstr "死亡证明\n姓名：____________\n死因：发烧。\n\nAugusto Monteverde 医生。\n\n在有人死去之前就已签好。"
 
-#: scripts/game/content.gd:91
+#: scripts/game/content.gd:95
 msgid "Chave da escrivaninha"
 msgstr "书桌钥匙"
 
-#: scripts/game/content.gd:91
+#: scripts/game/content.gd:95
 msgid "Chave de latão, com uma etiqueta: \"Escr.\". Estava na gavetinha da balança."
 msgstr "一把挂着标签的黄铜钥匙：“书桌”。它在天平的小抽屉里。"
 
-#: scripts/game/content.gd:93
+#: scripts/game/content.gd:97
 msgid "Trinta e um atestados"
 msgstr "三十一份证明"
 
-#: scripts/game/content.gd:93
+#: scripts/game/content.gd:97
 msgid "Atestados"
 msgstr "证明"
 
-#: scripts/game/content.gd:94
+#: scripts/game/content.gd:98
 msgid "Um maço amarrado com barbante preto.\nTrinta e um atestados de óbito.\nTodos de 14 de agosto de 1899.\nTodos com a mesma causa: febre.\nTodos assinados por Augusto."
 msgstr "一沓用黑绳捆着的文件。\n三十一份死亡证明。\n全都是1899年8月14日。\n死因全都一样：发烧。\n全都由 Augusto 签字。"
 
-#: scripts/game/content.gd:95
+#: scripts/game/content.gd:99
 msgid "No último, a mesma letra tremida do atestado do coronel:\n\"Não foi febre.\""
 msgstr "最后一份上，是和上校死亡证明上同样颤抖的笔迹：\n“不是发烧。”"
 
-#: scripts/game/content.gd:97
+#: scripts/game/content.gd:101
 msgid "Mão de pilão"
 msgstr "杵"
 
-#: scripts/game/content.gd:97
+#: scripts/game/content.gd:101
 msgid "Pilão"
 msgstr "杵"
 
-#: scripts/game/content.gd:97
+#: scripts/game/content.gd:101
 msgid "Mão de pilão de bronze, gasta de tanto moer. Cheira a ervas amargas."
 msgstr "一根青铜杵，磨得光滑。有苦涩草药的味道。"
 
-#: scripts/game/content.gd:98
+#: scripts/game/content.gd:102
 msgid "Tesoura de costureira"
 msgstr "裁缝剪刀"
 
-#: scripts/game/content.gd:98
+#: scripts/game/content.gd:102
 msgid "Tesoura"
 msgstr "剪刀"
 
-#: scripts/game/content.gd:98
+#: scripts/game/content.gd:102
 msgid "Tesoura de ferro, pesada, de cabos pretos. Ainda corta fino."
 msgstr "沉重的铁剪刀，黑色手柄。依然剪得很利落。"
 
-#: scripts/game/content.gd:99
+#: scripts/game/content.gd:103
 msgid "Carretel amarelo"
 msgstr "黄色线轴"
 
-#: scripts/game/content.gd:99 scripts/game/logic_cap3.gd:22 scripts/game/logic_cap3.gd:35
+#: scripts/game/content.gd:103 scripts/game/logic_cap3.gd:22 scripts/game/logic_cap3.gd:35
 msgid "Amarelo"
 msgstr "黄"
 
-#: scripts/game/content.gd:99
+#: scripts/game/content.gd:103
 msgid "Um carretel de linha amarela, quase no fim. A mesma linha da carta que me trouxe até aqui."
 msgstr "一卷黄线，快用完了。和把我带到这里的那封信用的是同一种线。"
 
-#: scripts/game/content.gd:103
+#: scripts/game/content.gd:107
 msgid "Canhoto da passagem"
 msgstr "车票存根"
 
-#: scripts/game/content.gd:103
+#: scripts/game/content.gd:107
 msgid "Canhoto"
 msgstr "存根"
 
-#: scripts/game/content.gd:104
+#: scripts/game/content.gd:108
 msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança."
 msgstr "西米纳斯铁路。存根。\nSão Lázaro das Cinzas → 里约热内卢。\n1899年8月15日，5点10分的火车。\n儿童一名。"
 
-#: scripts/game/content.gd:105
+#: scripts/game/content.gd:109
 msgid "No verso, a lápis, na letra de Celeste:\n\"Rua do Catete, 112.\nQue não volte nunca.\""
 msgstr "背面用铅笔，是 Celeste 的笔迹：\n“Rua do Catete, 112。\n永远别再回来。”"
 
-#: scripts/game/content.gd:107
+#: scripts/game/content.gd:111
 msgid "Chave do baú"
 msgstr "箱子钥匙"
 
-#: scripts/game/content.gd:107 scripts/game/hotspots.gd:108
+#: scripts/game/content.gd:111 scripts/game/hotspots.gd:108
 msgid "Baú"
 msgstr "箱子"
 
-#: scripts/game/content.gd:107
+#: scripts/game/content.gd:111
 msgid "Chave redonda, de baú de viagem. Estava enrolada em linha amarela no fundo da caixa de carretéis."
 msgstr "一把圆形的旅行箱钥匙。它缠着黄线，藏在线轴盒的底部。"
 
-#: scripts/game/content.gd:109
+#: scripts/game/content.gd:113
 msgid "Vestidinho de viagem"
 msgstr "小旅行裙"
 
-#: scripts/game/content.gd:109
+#: scripts/game/content.gd:113
 msgid "Vestido"
 msgstr "裙子"
 
-#: scripts/game/content.gd:110
+#: scripts/game/content.gd:114
 msgid "Um vestido de viagem de criança, de lã escura.\nNunca foi usado: a barra está só alinhavada.\nNão deu tempo de terminar."
 msgstr "一条深色羊毛的儿童旅行裙。\n从没穿过：下摆只是粗缝着。\n来不及做完。"
 
-#: scripts/game/content.gd:111
+#: scripts/game/content.gd:115
 msgid "Na gola, bordado em linha amarela:\nL. V."
 msgstr "领口上用黄线绣着：\nL. V."
 
-#: scripts/game/content.gd:114
+#: scripts/game/content.gd:118
 msgid "Folheto da missa"
 msgstr "弥撒传单"
 
-#: scripts/game/content.gd:114
+#: scripts/game/content.gd:118
 msgid "Folheto"
 msgstr "传单"
 
-#: scripts/game/content.gd:115
+#: scripts/game/content.gd:119
 msgid "Missa de sétimo dia pela alma do\nCel. Joaquim Monteverde.\nCapela de Santa Bárbara."
 msgstr "为Joaquim Monteverde上校\n灵魂举行的第七日弥撒。\n圣芭芭拉小教堂。"
 
-#: scripts/game/content.gd:117
+#: scripts/game/content.gd:121
 msgid "Apagador de velas"
 msgstr "灭烛器"
 
-#: scripts/game/content.gd:117
+#: scripts/game/content.gd:121
 msgid "Apagador"
 msgstr "灭烛器"
 
-#: scripts/game/content.gd:117
+#: scripts/game/content.gd:121
 msgid "Um apagador de velas de latão, de haste comprida e fina. Cabe num buraco de fechadura."
 msgstr "一根黄铜灭烛器，柄又长又细。能伸进锁眼。"
 
-#: scripts/game/content.gd:118
+#: scripts/game/content.gd:122
 msgid "Cabeça de madeira"
 msgstr "木头脑袋"
 
-#: scripts/game/content.gd:118
+#: scripts/game/content.gd:122
 msgid "Cabeça"
 msgstr "脑袋"
 
-#: scripts/game/content.gd:118
+#: scripts/game/content.gd:122
 msgid "A cabeça de um mineiro de madeira, de chapéu e lamparina. Estava enrolada num pano, dentro do sino grande."
 msgstr "一个木头矿工的脑袋，戴着帽子和矿灯。它裹在布里，藏在大钟里面。"
 
-#: scripts/game/content.gd:119
+#: scripts/game/content.gd:123
 msgid "Chave da cruz"
 msgstr "十字钥匙"
 
-#: scripts/game/content.gd:119
+#: scripts/game/content.gd:123
 msgid "Chave de ferro com uma cruz no anel. Estava no peito oco do mineiro de madeira."
 msgstr "一把铁钥匙，钥匙环上有个十字。它在木头矿工空心的胸膛里。"
 
-#: scripts/game/content.gd:121 scripts/game/logic_cap4.gd:30 scripts/game/logic_cap4.gd:31
+#: scripts/game/content.gd:125 scripts/game/logic_cap4.gd:30 scripts/game/logic_cap4.gd:31
 msgid "Boneca de madeira"
 msgstr "木娃娃"
 
-#: scripts/game/content.gd:121
+#: scripts/game/content.gd:125
 msgid "Boneca"
 msgstr "娃娃"
 
-#: scripts/game/content.gd:122
+#: scripts/game/content.gd:126
 msgid "Uma boneca de madeira, do tamanho de uma mão.\nNo pescoço, uma volta de linha amarela."
 msgstr "一个巴掌大的木娃娃。\n脖子上绕着一圈黄线。"
 
-#: scripts/game/content.gd:123
+#: scripts/game/content.gd:127
 msgid "Na base, entalhado:\n\"L., nascida no dia da santa.\nQue viva longe.\""
 msgstr "底座上刻着：\n“L.，生于圣人之日。\n愿她远走他乡。”"
 
-#: scripts/game/content.gd:125
+#: scripts/game/content.gd:129
 msgid "Chave do fecho"
 msgstr "书扣钥匙"
 
-#: scripts/game/content.gd:125
+#: scripts/game/content.gd:129
 msgid "Fecho"
 msgstr "书扣"
 
-#: scripts/game/content.gd:125
+#: scripts/game/content.gd:129
 msgid "Chavinha de latão, de fecho de livro. Estava na gaveta do genuflexório."
 msgstr "一把黄铜小钥匙，是开书扣用的。它在跪凳的抽屉里。"
 
-#: scripts/game/content.gd:126
+#: scripts/game/content.gd:130
 msgid "Grade do confessionário"
 msgstr "告解亭的格栅"
 
-#: scripts/game/content.gd:126
+#: scripts/game/content.gd:130
 msgid "Grade"
 msgstr "格栅"
 
-#: scripts/game/content.gd:126
+#: scripts/game/content.gd:130
 msgid "A grade de madeira que separa o padre de quem se confessa. Furos irregulares. Numa borda, uma cruz de duas travessas entalhada."
 msgstr "隔开神父和告解者的木格栅。孔洞不规则。一侧边缘刻着一个双横杠的十字。"
 
-#: scripts/game/content.gd:128
+#: scripts/game/content.gd:132
 msgid "Carta do coronel"
 msgstr "上校的信"
 
-#: scripts/game/content.gd:129
+#: scripts/game/content.gd:133
 msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na noite de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
 msgstr "Bento：\n我死后才可拆开，家里任何人都不许看。\n新坑道会暴露我私吞的金子。矿上的保险赔得更多。8月14日夜里，我下令封住坑道、点燃引信，人还在里面。我知道。\nAugusto签了字，Ester闭了嘴，都是我下的令。我不求宽恕。我只求沉默。\n—— Joaquim Monteverde"
 
-#: scripts/game/content.gd:130
+#: scripts/game/content.gd:134
 msgid "Embaixo, outra letra:\n\"Não o absolvi. Guardei até a morte dele. A cabeça do mineiro de madeira ficou no sino grande: só a acha quem dobrar por eles. Que alguém de fora veja. — B.\"\n\nO lacre foi rompido uma vez e colado de novo com linha amarela."
 msgstr "下面是另一个人的笔迹：\n“我没有赦免他。我一直保存到他死去。木头矿工的脑袋留在大钟里：只有为他们敲丧钟的人才找得到。愿外面的人看见。—— B.”\n\n火漆封印曾被拆开过一次，又用黄线粘了回去。"
 
-#: scripts/game/content.gd:134 scripts/game/content.gd:139
+#: scripts/game/content.gd:138 scripts/game/content.gd:143
 msgid "Bilhete do coronel"
 msgstr "上校的便条"
 
-#: scripts/game/content.gd:135 scripts/game/content.gd:140
+#: scripts/game/content.gd:139 scripts/game/content.gd:144
 msgid "Estava debaixo do frasco de arsênico, dobrado em quatro:\n\n\"Para a menina. Hoje.\n— J. M.\""
 msgstr "压在砒霜瓶底下，叠成四折：\n\n“给那个女孩。今天。\n— J. M.”"
 
-#: scripts/game/content.gd:136
+#: scripts/game/content.gd:140
 msgid "O verso parece em branco. Cheira a limão."
 msgstr "背面看上去是空白的。有柠檬味。"
 
-#: scripts/game/content.gd:141
+#: scripts/game/content.gd:145
 msgid "No verso, o calor fez aparecer a letra de Augusto, em tinta de limão:\n\n\"Não. Dei a ela o chá. Esquecer basta.\n— A.\""
 msgstr "背面受热后，显出了Augusto用柠檬汁写的字：\n\n“不。我给她喝了茶。忘记就够了。\n— A.”"
 
-#: scripts/game/content.gd:144 scripts/game/content.gd:144
+#: scripts/game/content.gd:148 scripts/game/content.gd:148
 msgid "Pé de cabra"
 msgstr "撬棍"
 
-#: scripts/game/content.gd:144
+#: scripts/game/content.gd:148
 msgid "Ferro de mina, torto na ponta. Pesa como vinte e cinco anos."
 msgstr "矿上的铁家伙，头是弯的。沉得像二十五年。"
 
-#: scripts/game/content.gd:146
+#: scripts/game/content.gd:150
 msgid "Retalho bordado"
 msgstr "刺绣布头"
 
-#: scripts/game/content.gd:146
+#: scripts/game/content.gd:150
 msgid "Retalho"
 msgstr "布头"
 
-#: scripts/game/content.gd:147
+#: scripts/game/content.gd:151
 msgid "Um retalho de linho, preso à ponta da linha amarela.\nBordado: um pássaro de peito amarelo."
 msgstr "一块亚麻布头，系在黄线的末端。\n绣着：一只黄胸脯的鸟。"
 
-#: scripts/game/content.gd:148
+#: scripts/game/content.gd:152
 msgid "Embaixo do pássaro, em ponto-cruz:\n\"Conte as chapas.\""
 msgstr "鸟的下面，用十字绣绣着：\n“数一数铜牌。”"
 
-#: scripts/game/content.gd:150
+#: scripts/game/content.gd:154
 msgid "Chave do cadeado"
 msgstr "挂锁钥匙"
 
-#: scripts/game/content.gd:150 scripts/ui/panels/lock_panel.gd:11
+#: scripts/game/content.gd:154 scripts/ui/panels/lock_panel.gd:11
 msgid "Cadeado"
 msgstr "挂锁"
 
-#: scripts/game/content.gd:150
+#: scripts/game/content.gd:154
 msgid "Chave de cadeado, amarrada em linha amarela. Celeste trancou a grade e deixou a chave para quem soubesse puxar."
 msgstr "一把挂锁钥匙，用黄线系着。Celeste锁上了铁栅门，把钥匙留给懂得去拉线的人。"
 
-#: scripts/game/content.gd:151
+#: scripts/game/content.gd:155
 msgid "Carbureto"
 msgstr "电石"
 
-#: scripts/game/content.gd:151
+#: scripts/game/content.gd:155
 msgid "Pedras cinzentas de carbureto, de uma lata nova de 1899. Molhadas, soltam um gás que cheira a alho e queima claro."
 msgstr "灰色的电石块，来自1899年的一罐新货。一沾水就冒出一股蒜味的气，烧得很亮。"
 
-#: scripts/game/content.gd:152
+#: scripts/game/content.gd:156
 msgid "Lamparina de carbureto"
 msgstr "电石灯"
 
-#: scripts/game/content.gd:152 scripts/game/content.gd:153
+#: scripts/game/content.gd:156 scripts/game/content.gd:157
 msgid "Lamparina"
 msgstr "矿灯"
 
-#: scripts/game/content.gd:152
+#: scripts/game/content.gd:156
 msgid "Lamparina de mineiro: carbureto no depósito de baixo, água no de cima, um gotejador, uma pederneira. Está seca."
 msgstr "矿工用的灯：下层装电石，上层装水，一个滴水阀，一块火石。现在是干的。"
 
-#: scripts/game/content.gd:153
+#: scripts/game/content.gd:157
 msgid "Lamparina acesa"
 msgstr "点亮的矿灯"
 
-#: scripts/game/content.gd:153
+#: scripts/game/content.gd:157
 msgid "A chama chia, clara e firme. Com ela, posso descer."
 msgstr "火苗嘶嘶作响，又亮又稳。有了它，我就能下去了。"
 
-#: scripts/game/content.gd:155
+#: scripts/game/content.gd:159
 msgid "Cartão de ponto nº 14"
 msgstr "第14号考勤卡"
 
-#: scripts/game/content.gd:155
+#: scripts/game/content.gd:159
 msgid "Cartão 14"
 msgstr "14号卡"
 
-#: scripts/game/content.gd:156
+#: scripts/game/content.gd:160
 msgid "MINA DA AURORA · CARTÃO 14\nTomás Vaz\n14 de agosto de 1899\nEntrada: 3h01\nSaída: —"
 msgstr "曙光矿 · 第14号卡\nTomás Vaz\n1899年8月14日\n进：3点01分\n出：—"
 
-#: scripts/game/content.gd:157
+#: scripts/game/content.gd:161
 msgid "Meu pai não estava na escala daquela noite."
 msgstr "那天夜里，我父亲不在排班表上。"
 
-#: scripts/game/content.gd:159
+#: scripts/game/content.gd:163
 msgid "Chave da mesa"
 msgstr "书桌钥匙"
 
-#: scripts/game/content.gd:159
+#: scripts/game/content.gd:163
 msgid "Mesa"
 msgstr "书桌"
 
-#: scripts/game/content.gd:159
+#: scripts/game/content.gd:163
 msgid "Chavinha de gaveta, presa ao pêndulo com cera."
 msgstr "一把抽屉小钥匙，用蜡粘在钟摆上。"
 
-#: scripts/game/content.gd:161
+#: scripts/game/content.gd:165
 msgid "Apólice de seguro"
 msgstr "保险单"
 
-#: scripts/game/content.gd:161
+#: scripts/game/content.gd:165
 msgid "Apólice"
 msgstr "保单"
 
-#: scripts/game/content.gd:162
+#: scripts/game/content.gd:166
 msgid "COMPANHIA GUANABARA DE SEGUROS · RIO DE JANEIRO\nApólice da Mina da Aurora.\nI. Cobre desabamento.\nII. Cobre inundação.\nIII. Cobre incêndio.\nIV. Não cobre sinistro provocado pelo segurado ou a seu mando.\nV. Aviso do sinistro em 30 dias."
 msgstr "瓜纳巴拉保险公司 · 里约热内卢\n曙光矿保险单。\n一、承保坍塌。\n二、承保水淹。\n三、承保火灾。\n四、不承保由投保人造成或奉其命令造成的事故。\n五、事故须于30天内通知。"
 
-#: scripts/game/content.gd:163
+#: scripts/game/content.gd:167
 msgid "Segurado: Cel. Joaquim Monteverde.\nO emblema da companhia é um guarda-chuva. É a mesma companhia em que eu trabalho."
 msgstr "投保人：Joaquim Monteverde上校。\n公司的徽记是一把伞。正是我工作的那家公司。"
 
-#: scripts/game/content.gd:166
+#: scripts/game/content.gd:170
 msgid "Recibo do seguro"
 msgstr "保险收据"
 
-#: scripts/game/content.gd:166
+#: scripts/game/content.gd:170
 msgid "Recibo"
 msgstr "收据"
 
-#: scripts/game/content.gd:167
+#: scripts/game/content.gd:171
 msgid "COMPANHIA GUANABARA DE SEGUROS\nIndenização paga: 300:000$000.\n20 de setembro de 1899.\nCausa: desabamento natural da galeria nova.\nLaudo: Dr. A. Monteverde."
 msgstr "瓜纳巴拉保险公司\n已付赔款：300:000$000。\n1899年9月20日。\n原因：新坑道自然坍塌。\n鉴定：A. Monteverde医生。"
 
-#: scripts/game/content.gd:168
+#: scripts/game/content.gd:172
 msgid "Os atestados da botica dizem \"febre\". O recibo diz \"desabamento\". As mesmas 31 mortes, duas causas."
 msgstr "药房里的死亡证明写的是“热病”。收据写的是“坍塌”。同样的31条人命，两种死因。"
 
-#: scripts/game/content.gd:170
+#: scripts/game/content.gd:174
 msgid "Chapa 14"
 msgstr "14号铜牌"
 
-#: scripts/game/content.gd:170
+#: scripts/game/content.gd:174
 msgid "Chapa de latão, número 14. Ficou vinte e cinco anos no chão da travessa, junto das outras trinta."
 msgstr "一块黄铜牌，14号。它在横巷的地上躺了二十五年，和另外三十块在一起。"
 
-#: scripts/game/content.gd:172
+#: scripts/game/content.gd:176
 msgid "Bilhete do meu pai"
 msgstr "父亲的便条"
 
-#: scripts/game/content.gd:173
+#: scripts/game/content.gd:177
 msgid "\"Lu, se o pai demorar, vai com a madrinha.\n— T.\""
 msgstr "“露，要是爸爸回来晚了，就跟教母走。\n— T.”"
 
-#: scripts/game/content.gd:174
+#: scripts/game/content.gd:178
 msgid "Escrito às pressas, com carvão. Estava no bolso do casaco, num prego da galeria."
 msgstr "用木炭匆匆写成。它在坑道里一根钉子上挂着的外套口袋里。"
 
-#: scripts/game/content.gd:210
+#: scripts/game/content.gd:181
+msgid "Relatório de perícia"
+msgstr "查勘报告"
+
+#: scripts/game/content.gd:181 scripts/game/content.gd:186
+msgid "Relatório"
+msgstr "报告"
+
+#: scripts/game/content.gd:182
+msgid "COMPANHIA GUANABARA DE SEGUROS\nRelatório de perícia · Sinistro da Mina da Aurora, 14/08/1899.\nProvocado por: ______\nAceso por: ______\nAtestado por: ______\nPerita: Lúcia Vaz"
+msgstr "瓜纳巴拉保险公司\n查勘报告 · 曙光矿事故，1899年8月14日。\n肇事者：______\n点燃者：______\n证明者：______\n查勘员：Lúcia Vaz"
+
+#: scripts/game/content.gd:183
+msgid "Em branco. Uma perita só escreve um nome quando tem a prova."
+msgstr "空白。查勘员只有拿到证据才会写下名字。"
+
+#: scripts/game/content.gd:186
+msgid "Relatório assinado"
+msgstr "签好的报告"
+
+#: scripts/game/content.gd:187
+msgid "COMPANHIA GUANABARA DE SEGUROS\nRelatório de perícia · Sinistro da Mina da Aurora, 14/08/1899.\nProvocado por: Joaquim Monteverde.\nAceso por: Damião Ramos, a mando dele.\nAtestado por: Augusto Monteverde.\nCláusula IV: a indenização de 1899 é nula.\nPerita: Lúcia Vaz"
+msgstr "瓜纳巴拉保险公司\n查勘报告 · 曙光矿事故，1899年8月14日。\n肇事者：Joaquim Monteverde。\n点燃者：Damião Ramos，受他指使。\n证明者：Augusto Monteverde。\n第四条：1899年的赔款无效。\n查勘员：Lúcia Vaz"
+
+#: scripts/game/content.gd:188
+msgid "Anexo: os nomes dos 31 homens da galeria nova."
+msgstr "附件：新坑道里31个人的名字。"
+
+#: scripts/game/content.gd:191
+msgid "Vale de uma pepita"
+msgstr "一块金块的凭条"
+
+#: scripts/game/content.gd:191
+msgid "Vale"
+msgstr "凭条"
+
+#: scripts/game/content.gd:192
+msgid "VALE\nUma pepita de ouro.\nPelo serviço da madrugada de 14/08/99.\n— J. M."
+msgstr "凭条\n金块一块。\n酬谢99年8月14日凌晨的差事。\n— J. M."
+
+#: scripts/game/content.gd:193
+msgid "No verso, outra letra, grossa: \"Devolvido. — D.\""
+msgstr "背面是另一种粗重的笔迹：“已退回。— D.”"
+
+#: scripts/game/content.gd:195
+msgid "Manivela do sarilho"
+msgstr "绞车摇把"
+
+#: scripts/game/content.gd:195
+msgid "Manivela"
+msgstr "摇把"
+
+#: scripts/game/content.gd:195
+msgid "Manivela de ferro, de ponta quadrada. Damião a tirou do sarilho do poço em 1899 e nunca mais a pôs de volta."
+msgstr "方头的铁摇把。1899年Damião把它从竖井绞车上卸下来，再也没装回去。"
+
+#: scripts/game/content.gd:196
+msgid "Chave do portão"
+msgstr "铁门钥匙"
+
+#: scripts/game/content.gd:196 scripts/game/hotspots.gd:198
+msgid "Portão"
+msgstr "铁门"
+
+#: scripts/game/content.gd:196
+msgid "Chave grande e enferrujada, amarrada com fita de luto. Estava escondida no relógio do quarto, com o bilhete de Ester."
+msgstr "一把生锈的大钥匙，系着黑色丧带。它藏在卧室的钟里，和Ester的字条在一起。"
+
+#: scripts/game/content.gd:235
 msgid "José Firmino da Silva, 34 anos, britador"
 msgstr "José Firmino da Silva, 34岁, 碎石工"
 
-#: scripts/game/content.gd:210
+#: scripts/game/content.gd:235
 msgid "Benedito Alves, 41 anos, carregador"
 msgstr "Benedito Alves, 41岁, 搬运工"
 
-#: scripts/game/content.gd:211
+#: scripts/game/content.gd:236
 msgid "Antônio Ribeiro, o Tonico, 19 anos, ajudante"
 msgstr "Antônio Ribeiro（Tonico）, 19岁, 学徒"
 
-#: scripts/game/content.gd:211
+#: scripts/game/content.gd:236
 msgid "Sebastião Moreira, 52 anos, capataz"
 msgstr "Sebastião Moreira, 52岁, 工头"
 
-#: scripts/game/content.gd:212
+#: scripts/game/content.gd:237
 msgid "Joaquim Pereira Lima, 28 anos, perfurador"
 msgstr "Joaquim Pereira Lima, 28岁, 钻孔工"
 
-#: scripts/game/content.gd:212
+#: scripts/game/content.gd:237
 msgid "Raimundo Nonato, 37 anos, foguista"
 msgstr "Raimundo Nonato, 37岁, 爆破工"
 
-#: scripts/game/content.gd:213
+#: scripts/game/content.gd:238
 msgid "Francisco das Chagas, 23 anos, carregador"
 msgstr "Francisco das Chagas, 23岁, 搬运工"
 
-#: scripts/game/content.gd:213
+#: scripts/game/content.gd:238
 msgid "Manoel Bento, 45 anos, britador"
 msgstr "Manoel Bento, 45岁, 碎石工"
 
-#: scripts/game/content.gd:214
+#: scripts/game/content.gd:239
 msgid "Luiz Gonzaga Prado, 31 anos, ferreiro"
 msgstr "Luiz Gonzaga Prado, 31岁, 铁匠"
 
-#: scripts/game/content.gd:214
+#: scripts/game/content.gd:239
 msgid "Pedro Cândido, 26 anos, perfurador"
 msgstr "Pedro Cândido, 26岁, 钻孔工"
 
-#: scripts/game/content.gd:215
+#: scripts/game/content.gd:240
 msgid "João Batista Cruz, 39 anos, madeireiro"
 msgstr "João Batista Cruz, 39岁, 支护木工"
 
-#: scripts/game/content.gd:215
+#: scripts/game/content.gd:240
 msgid "Geraldo Souza, 17 anos, ajudante"
 msgstr "Geraldo Souza, 17岁, 学徒"
 
-#: scripts/game/content.gd:216
+#: scripts/game/content.gd:241
 msgid "Cícero Antunes, 48 anos, britador"
 msgstr "Cícero Antunes, 48岁, 碎石工"
 
-#: scripts/game/content.gd:216
+#: scripts/game/content.gd:241
 msgid "Domingos Ferreira, 33 anos, carregador"
 msgstr "Domingos Ferreira, 33岁, 搬运工"
 
-#: scripts/game/content.gd:217
+#: scripts/game/content.gd:242
 msgid "Tomás Vaz, 36 anos, perfurador"
 msgstr "Tomás Vaz, 36岁, 钻孔工"
 
-#: scripts/game/content.gd:217
+#: scripts/game/content.gd:242
 msgid "Vicente Paulo, 29 anos, foguista"
 msgstr "Vicente Paulo, 29岁, 爆破工"
 
-#: scripts/game/content.gd:218
+#: scripts/game/content.gd:243
 msgid "Expedito Gomes, 44 anos, carregador"
 msgstr "Expedito Gomes, 44岁, 搬运工"
 
-#: scripts/game/content.gd:218
+#: scripts/game/content.gd:243
 msgid "Olímpio Barbosa, 50 anos, britador"
 msgstr "Olímpio Barbosa, 50岁, 碎石工"
 
-#: scripts/game/content.gd:219
+#: scripts/game/content.gd:244
 msgid "Severino Matos, 22 anos, ajudante"
 msgstr "Severino Matos, 22岁, 学徒"
 
-#: scripts/game/content.gd:219
+#: scripts/game/content.gd:244
 msgid "Belmiro Castro, 38 anos, madeireiro"
 msgstr "Belmiro Castro, 38岁, 支护木工"
 
-#: scripts/game/content.gd:220
+#: scripts/game/content.gd:245
 msgid "Lázaro Santana, 27 anos, perfurador"
 msgstr "Lázaro Santana, 27岁, 钻孔工"
 
-#: scripts/game/content.gd:220
+#: scripts/game/content.gd:245
 msgid "Inácio Rocha, 35 anos, carregador"
 msgstr "Inácio Rocha, 35岁, 搬运工"
 
-#: scripts/game/content.gd:221
+#: scripts/game/content.gd:246
 msgid "Zacarias Lopes, 42 anos, britador"
 msgstr "Zacarias Lopes, 42岁, 碎石工"
 
-#: scripts/game/content.gd:221
+#: scripts/game/content.gd:246
 msgid "Firmino Teles, 30 anos, ferreiro"
 msgstr "Firmino Teles, 30岁, 铁匠"
 
-#: scripts/game/content.gd:222
+#: scripts/game/content.gd:247
 msgid "Bernardino Reis, 46 anos, carregador"
 msgstr "Bernardino Reis, 46岁, 搬运工"
 
-#: scripts/game/content.gd:222
+#: scripts/game/content.gd:247
 msgid "Agenor Dias, 24 anos, perfurador"
 msgstr "Agenor Dias, 24岁, 钻孔工"
 
-#: scripts/game/content.gd:223
+#: scripts/game/content.gd:248
 msgid "Hilário Campos, 55 anos, capataz"
 msgstr "Hilário Campos, 55岁, 工头"
 
-#: scripts/game/content.gd:223
+#: scripts/game/content.gd:248
 msgid "Teodoro Nunes, 32 anos, foguista"
 msgstr "Teodoro Nunes, 32岁, 爆破工"
 
-#: scripts/game/content.gd:224
+#: scripts/game/content.gd:249
 msgid "Valdomiro Assis, 20 anos, ajudante"
 msgstr "Valdomiro Assis, 20岁, 学徒"
 
-#: scripts/game/content.gd:224
+#: scripts/game/content.gd:249
 msgid "Arlindo Prates, 40 anos, britador"
 msgstr "Arlindo Prates, 40岁, 碎石工"
 
-#: scripts/game/content.gd:225
+#: scripts/game/content.gd:250
 msgid "Cândido Mendes, 18 anos, ajudante"
 msgstr "Cândido Mendes, 18岁, 学徒"
 
-#: scripts/game/content.gd:230
+#: scripts/game/content.gd:255
 msgid "Riscado a canivete na cerca:"
 msgstr "用小刀刻在栅栏上："
 
-#: scripts/game/content.gd:231
+#: scripts/game/content.gd:256
 msgid "Escrito a giz na porta da bilheteria:"
 msgstr "用粉笔写在售票处的门上："
 
-#: scripts/game/content.gd:232
+#: scripts/game/content.gd:257
 msgid "Riscado no peitoril da janela:"
 msgstr "刻在窗台上："
 
-#: scripts/game/content.gd:233
+#: scripts/game/content.gd:258
 msgid "Gravado na porta do fogão, ainda quente:"
 msgstr "刻在炉门上，还是热的："
 
-#: scripts/game/content.gd:234
+#: scripts/game/content.gd:259
 msgid "Entalhado no cavalete do caixão:"
 msgstr "刻在棺材的支架上："
 
-#: scripts/game/content.gd:235
+#: scripts/game/content.gd:260
 msgid "Bordado na barra da toalha:"
 msgstr "绣在桌布的边上："
 
-#: scripts/game/content.gd:236
+#: scripts/game/content.gd:261
 msgid "Riscado no tampo do balcão, sob a poeira:"
 msgstr "刻在柜台台面上，埋在灰尘下："
 
-#: scripts/game/content.gd:237
+#: scripts/game/content.gd:262
 msgid "Numa etiqueta de gavetinha, no lugar do nome da erva:"
 msgstr "在一个小抽屉的标签上，本该写草药名的地方："
 
-#: scripts/game/content.gd:238
+#: scripts/game/content.gd:263
 msgid "Na parede, a lápis, entre contas de cabeça:"
 msgstr "在墙上，用铅笔，夹在一堆算式中间："
 
-#: scripts/game/content.gd:239
+#: scripts/game/content.gd:264
 msgid "A lápis, na borda do molde, entre as medidas:"
 msgstr "用铅笔写在纸样的边上，夹在尺寸之间："
 
-#: scripts/game/content.gd:240
+#: scripts/game/content.gd:265
 msgid "Gravado na base de ferro da máquina de costura:"
 msgstr "刻在缝纫机的铁底座上："
 
-#: scripts/game/content.gd:241
+#: scripts/game/content.gd:266
 msgid "Bordado por baixo do assento da cadeira de Celeste:"
 msgstr "绣在 Celeste 椅子的坐垫底下："
 
-#: scripts/game/content.gd:242
+#: scripts/game/content.gd:267
 msgid "Riscado na roda de ferro do pedal, gasta de tanto girar:"
 msgstr "刻在踏板的铁轮上，转得都磨平了："
 
-#: scripts/game/content.gd:243
+#: scripts/game/content.gd:268
 msgid "Na sola de uma perna de cera: \"Por Expedito, que volte inteiro\":"
 msgstr "在一条蜡腿的脚底：“为Expedito，愿他完好归来”："
 
-#: scripts/game/content.gd:244
+#: scripts/game/content.gd:269
 msgid "Riscado a canivete no corrimão da escada do campanário:"
 msgstr "用小刀刻在钟楼楼梯的扶手上："
 
-#: scripts/game/content.gd:245
+#: scripts/game/content.gd:270
 msgid "Nos proclamas da porta: \"Querem casar-se Severino Matos e Ana do Carmo\":"
 msgstr "门上的结婚公告：“Severino Matos 与 Ana do Carmo 愿结为夫妻”："
 
-#: scripts/game/content.gd:246
+#: scripts/game/content.gd:271
 msgid "No cartãozinho de uma vela aos pés da santa: \"Pela saúde de Lázaro Santana\":"
 msgstr "圣像脚下一支蜡烛的小卡片上：“为Lázaro Santana的健康”："
 
-#: scripts/game/content.gd:247
+#: scripts/game/content.gd:272
 msgid "Riscado a prego na roda do vagonete tombado:"
 msgstr "用钉子刻在翻倒的矿车轮子上："
 
-#: scripts/game/content.gd:248
+#: scripts/game/content.gd:273
 msgid "Riscado no poste onde o cavalo está amarrado: \"Santa Bárbara, guarde o Zacarias\":"
 msgstr "刻在拴马的木桩上：“圣芭芭拉，保佑Zacarias”："
 
-#: scripts/game/content.gd:249
+#: scripts/game/content.gd:274
 msgid "Marcado a ferro quente no banco da guarita, com o sinal do ferreiro:"
 msgstr "用烙铁烙在岗亭的长凳上，带着铁匠的记号："
 
-#: scripts/game/content.gd:250
+#: scripts/game/content.gd:275
 msgid "A giz na parede do escritório, entre contas de vales:"
 msgstr "用粉笔写在办公室墙上，夹在借支的账目中间："
 
-#: scripts/game/content.gd:251
+#: scripts/game/content.gd:276
 msgid "Riscado na tampa de uma marmita, ao lado do casaco:"
 msgstr "刻在饭盒的盖子上，就在外套旁边："
 
-#: scripts/game/content.gd:252
+#: scripts/game/content.gd:277
 msgid "A giz no vagonete da galeria: \"Capataz da turma da noite\":"
 msgstr "用粉笔写在坑道里的矿车上：“夜班工头”："
 
-#: scripts/game/content.gd:257
+#: scripts/game/content.gd:278
+msgid "Riscado a canivete no estribo da carruagem:"
+msgstr "用小刀刻在马车踏板上："
+
+#: scripts/game/content.gd:279
+msgid "A lápis no batente da janela do coronel, bem pequeno, como numa conta:"
+msgstr "用铅笔写在上校卧室的窗框上，很小，像在记账："
+
+#: scripts/game/content.gd:280
+msgid "Riscado a prego na perna da torre do poço, na altura de um homem:"
+msgstr "用钉子刻在竖井井架的腿上，一人高的地方："
+
+#: scripts/game/content.gd:281
+msgid "Riscado na pedra da mureta do poço, quase apagado pela chuva:"
+msgstr "刻在竖井矮墙的石头上，几乎被雨水冲掉了："
+
+#: scripts/game/content.gd:286
 msgid "O relógio lá fora parou numa hora estranha."
 msgstr "外面的钟停在一个奇怪的时间。"
 
-#: scripts/game/content.gd:257
+#: scripts/game/content.gd:286
 msgid "A mala pede três números. Que horas o relógio marca?"
 msgstr "手提箱要三个数字。那座钟指着几点？"
 
-#: scripts/game/content.gd:257
+#: scripts/game/content.gd:286
 msgid "Abra a mala com o código 3-1-7."
 msgstr "用密码 3-1-7 打开手提箱。"
 
-#: scripts/game/content.gd:258
+#: scripts/game/content.gd:287
 msgid "Minha câmera guarda lugares. Talvez guarde mais do que isso."
 msgstr "我的相机能留住地方。也许不只是地方。"
 
-#: scripts/game/content.gd:258
+#: scripts/game/content.gd:287
 msgid "Toque em Fotografar para gastar uma chapa neste lugar."
 msgstr "点击“拍照”，在这里用掉一块底片。"
 
-#: scripts/game/content.gd:258
+#: scripts/game/content.gd:287
 msgid "Vá até a plataforma e toque em Fotografar."
 msgstr "去站台，点击“拍照”。"
 
-#: scripts/game/content.gd:259
+#: scripts/game/content.gd:288
 msgid "A chapa guardou o lugar, mas a imagem ainda está escondida."
 msgstr "底片留住了这个地方，但影像还藏着。"
 
-#: scripts/game/content.gd:259
+#: scripts/game/content.gd:288
 msgid "Abra o Álbum e toque em Revelar."
 msgstr "打开“相册”，点击“冲洗”。"
 
-#: scripts/game/content.gd:259
+#: scripts/game/content.gd:288
 msgid "Na câmara escura, toque em Retirar quando o marcador estiver na faixa clara."
 msgstr "在暗房里，当指针停在亮带上时点击“取出”。"
 
-#: scripts/game/content.gd:260
+#: scripts/game/content.gd:289
 msgid "O banco da plataforma já foi novo um dia."
 msgstr "站台的长椅也曾是新的。"
 
-#: scripts/game/content.gd:260
+#: scripts/game/content.gd:289
 msgid "Revele a foto da plataforma e entre nela."
 msgstr "冲洗站台的照片，然后走进去。"
 
-#: scripts/game/content.gd:260
+#: scripts/game/content.gd:289
 msgid "Dentro da foto de 1899, toque no bilhete sobre o banco."
 msgstr "在1899年的照片里，点击长椅上的车票。"
 
-#: scripts/game/content.gd:261
+#: scripts/game/content.gd:290
 msgid "A gaveta da bilheteria nem sempre esteve trancada."
 msgstr "售票处的抽屉并不是一直锁着的。"
 
-#: scripts/game/content.gd:261
+#: scripts/game/content.gd:290
 msgid "Fotografe a bilheteria, revele a chapa e entre na foto."
 msgstr "给售票处拍照，冲洗底片，然后走进照片。"
 
-#: scripts/game/content.gd:261
+#: scripts/game/content.gd:290
 msgid "Em 1899, toque na chave sobre o balcão."
 msgstr "在1899年，点击柜台上的钥匙。"
 
-#: scripts/game/content.gd:262
+#: scripts/game/content.gd:291
 msgid "Uma chave antiga para uma gaveta antiga."
 msgstr "一把旧钥匙，配一个旧抽屉。"
 
-#: scripts/game/content.gd:262
+#: scripts/game/content.gd:291
 msgid "Volte para 1924 e toque na chave no inventário."
 msgstr "回到1924年，在物品栏里点击钥匙。"
 
-#: scripts/game/content.gd:262
+#: scripts/game/content.gd:291
 msgid "Com a chave selecionada, toque na gaveta da bilheteria."
 msgstr "选中钥匙后，点击售票处的抽屉。"
 
-#: scripts/game/content.gd:263
+#: scripts/game/content.gd:292
 msgid "Um número se repete no bilhete e no avesso da carta."
 msgstr "车票上和信的背面都出现了同一个数字。"
 
-#: scripts/game/content.gd:263
+#: scripts/game/content.gd:292
 msgid "O bilhete diz \"Assento 14\"; a carta tem um 14 em ponto-cruz. Os escaninhos da bilheteria são numerados."
 msgstr "车票上写着“14号座位”；信上有一个十字绣的14。售票处的信格是编了号的。"
 
-#: scripts/game/content.gd:263
+#: scripts/game/content.gd:292
 msgid "Abra o escaninho XIV, na bilheteria de 1924."
 msgstr "在1924年的售票处，打开第 XIV 号信格。"
 
-#: scripts/game/content.gd:264
+#: scripts/game/content.gd:293
 msgid "Em 1899, o fogão da bilheteria estava aceso. Alguém queimava papéis."
 msgstr "1899年，售票处的炉子生着火。有人在烧纸。"
 
-#: scripts/game/content.gd:264
+#: scripts/game/content.gd:293
 msgid "O papel está quente demais para os dedos. O que mais veio na mala?"
 msgstr "纸太烫了，手指拿不了。手提箱里还有什么？"
 
-#: scripts/game/content.gd:264
+#: scripts/game/content.gd:293
 msgid "Entre na foto da bilheteria e use a pinça no fogão."
 msgstr "走进售票处的照片，用夹子去夹炉子里的东西。"
 
-#: scripts/game/content.gd:265
+#: scripts/game/content.gd:294
 msgid "O telegrama fala do sino da matriz."
 msgstr "电报提到了教堂的钟。"
 
-#: scripts/game/content.gd:265
+#: scripts/game/content.gd:294
 msgid "Em 1924 o sino não toca. Em 1899 ele tocava fora de hora."
 msgstr "1924年钟不响了。1899年它会在不该响的时候响起。"
 
-#: scripts/game/content.gd:265
+#: scripts/game/content.gd:294
 msgid "Entre na foto da plataforma e toque na igreja. O sino toca: longo, curto, curto, longo."
 msgstr "走进站台的照片，点击教堂。钟声响起：长、短、短、长。"
 
-#: scripts/game/content.gd:266
+#: scripts/game/content.gd:295
 msgid "\"O apito repete o sino da matriz.\""
 msgstr "“哨声要重复教堂的钟声。”"
 
-#: scripts/game/content.gd:266
+#: scripts/game/content.gd:295
 msgid "Com o apito na mão, toque nos trilhos da plataforma, em 1924."
 msgstr "拿着哨子，在1924年点击站台的铁轨。"
 
-#: scripts/game/content.gd:266
+#: scripts/game/content.gd:295
 msgid "Apite longo, curto, curto, longo."
 msgstr "吹：长、短、短、长。"
 
-#: scripts/game/content.gd:267
+#: scripts/game/content.gd:296
 msgid "Flores de velório guardam mais do que saudade."
 msgstr "葬礼的花圈藏着的不只是哀思。"
 
-#: scripts/game/content.gd:267
+#: scripts/game/content.gd:296
 msgid "Olhe de perto a coroa de flores."
 msgstr "仔细看看花圈。"
 
-#: scripts/game/content.gd:267
+#: scripts/game/content.gd:296
 msgid "Na coroa, toque em Pegar a medalha."
 msgstr "在花圈上，点击“取下圣牌”。"
 
-#: scripts/game/content.gd:268
+#: scripts/game/content.gd:297
 msgid "O aparador do espelho tem uma fechadura de flores."
 msgstr "镜子下的边柜有一把花朵锁。"
 
-#: scripts/game/content.gd:268
+#: scripts/game/content.gd:297
 msgid "Na plaquinha do aparador: \"Saudades eternas\". A mesma frase está na fita da coroa, e o cartão da coroa diz a flor de cada um."
 msgstr "边柜的小铭牌上写着：“Forever missed”（永远怀念）。花圈的缎带上也写着同样的话，而花圈的卡片写明了每个人的花。"
 
-#: scripts/game/content.gd:268
+#: scripts/game/content.gd:297
 msgid "Gire para Lírio, Cravo e Rosa: Ester, Augusto e Celeste, na ordem da fita."
 msgstr "转到百合、康乃馨和玫瑰：Ester、Augusto 和 Celeste，按缎带上的顺序。"
 
-#: scripts/game/content.gd:269
+#: scripts/game/content.gd:298
 msgid "O salão está escuro demais. Onde se guardam fósforos numa casa assim?"
 msgstr "大厅太暗了。这样的房子会把火柴放在哪里？"
 
-#: scripts/game/content.gd:269
+#: scripts/game/content.gd:298
 msgid "A gaveta de cima da cômoda tem uma fechadura miúda."
 msgstr "五斗柜最上面的抽屉有一把小锁。"
 
-#: scripts/game/content.gd:269
+#: scripts/game/content.gd:298
 msgid "Use a chavinha do aparador na gaveta de cima da cômoda."
 msgstr "用边柜里的小钥匙打开五斗柜最上面的抽屉。"
 
-#: scripts/game/content.gd:270
+#: scripts/game/content.gd:299
 msgid "Sem luz, a câmera não guarda nada."
 msgstr "没有光，相机什么也留不住。"
 
-#: scripts/game/content.gd:270
+#: scripts/game/content.gd:299
 msgid "Selecione os fósforos no inventário."
 msgstr "在物品栏里选中火柴。"
 
-#: scripts/game/content.gd:270
+#: scripts/game/content.gd:299
 msgid "Com os fósforos selecionados, toque no castiçal."
 msgstr "选中火柴后，点击烛台。"
 
-#: scripts/game/content.gd:271
+#: scripts/game/content.gd:300
 msgid "Ela pediu para não descobrir o espelho. Em 1899 ninguém pediu nada."
 msgstr "她让我别揭开镜子。1899年可没人提这个要求。"
 
-#: scripts/game/content.gd:271
+#: scripts/game/content.gd:300
 msgid "Fotografe o espelho, revele e entre na foto."
 msgstr "给镜子拍照，冲洗，然后走进照片。"
 
-#: scripts/game/content.gd:271
+#: scripts/game/content.gd:300
 msgid "Em 1899, toque no espelho e leia o que está escrito no reflexo."
 msgstr "在1899年，点击镜子，读一读倒影里写的字。"
 
-#: scripts/game/content.gd:272
+#: scripts/game/content.gd:301
 msgid "Números escritos ao contrário, vistos num espelho."
 msgstr "倒着写的数字，在镜子里看。"
 
-#: scripts/game/content.gd:272
+#: scripts/game/content.gd:301
 msgid "No reflexo, lê-se 1408 — a data do bilhete: 14 de agosto."
 msgstr "倒影里写着 1408——就是车票上的日期：8月14日。"
 
-#: scripts/game/content.gd:272
+#: scripts/game/content.gd:301
 msgid "Na gaveta do meio da cômoda, use o código 1-4-0-8."
 msgstr "在五斗柜中间的抽屉上，输入密码 1-4-0-8。"
 
-#: scripts/game/content.gd:273
+#: scripts/game/content.gd:302
 msgid "O relógio grande está sem corda há 25 anos."
 msgstr "那座大钟已经25年没上弦了。"
 
-#: scripts/game/content.gd:273
+#: scripts/game/content.gd:302
 msgid "Fotografe a parede dos relógios e entre na foto."
 msgstr "给挂钟墙拍照，然后走进照片。"
 
-#: scripts/game/content.gd:273
+#: scripts/game/content.gd:302
 msgid "Em 1899, toque no relógio de pêndulo e pegue a chave de corda."
 msgstr "在1899年，点击摆钟，拿走上弦钥匙。"
 
-#: scripts/game/content.gd:274
+#: scripts/game/content.gd:303
 msgid "Na base do relógio: \"Marque a hora oficial.\""
 msgstr "钟座上写着：“拨到官方时间。”"
 
-#: scripts/game/content.gd:274
+#: scripts/game/content.gd:303
 msgid "A hora oficial está num documento assinado pelo filho."
 msgstr "官方时间写在一份由儿子签字的文件上。"
 
-#: scripts/game/content.gd:274
+#: scripts/game/content.gd:303
 msgid "Dê corda no pêndulo e acerte os ponteiros em 2h40."
 msgstr "给摆钟上弦，把指针拨到2点40分。"
 
-#: scripts/game/content.gd:275
+#: scripts/game/content.gd:304
 msgid "Três medalhas, três encaixes."
 msgstr "三枚圣牌，三个凹槽。"
 
-#: scripts/game/content.gd:275
+#: scripts/game/content.gd:304
 msgid "Selecione uma medalha e toque no caixão. Repita com as outras."
 msgstr "选中一枚圣牌，点击棺材。其他的也照做。"
 
-#: scripts/game/content.gd:275
+#: scripts/game/content.gd:304
 msgid "Use as medalhas da torre, da muleta e do sol no fecho do caixão."
 msgstr "把塔、拐杖和太阳三枚圣牌放进棺材的锁扣。"
 
-#: scripts/game/content.gd:276
+#: scripts/game/content.gd:305
 msgid "Passos atrás da porta trancada. Em 1899, ela estava aberta."
 msgstr "锁着的门后有脚步声。1899年时，它是开着的。"
 
-#: scripts/game/content.gd:276
+#: scripts/game/content.gd:305
 msgid "Entre na foto do espelho e olhe a porta de perto."
 msgstr "走进镜子的照片，仔细看看那扇门。"
 
-#: scripts/game/content.gd:276
+#: scripts/game/content.gd:305
 msgid "Pegue a chave na fechadura em 1899 e use-a na porta de 1924."
 msgstr "在1899年从锁上取下钥匙，用它打开1924年的门。"
 
-#: scripts/game/content.gd:277
+#: scripts/game/content.gd:306
 msgid "Augusto anotava tudo. Falta uma página no receituário do balcão."
 msgstr "Augusto 什么都会记下来。柜台上的处方簿少了一页。"
 
-#: scripts/game/content.gd:277
+#: scripts/game/content.gd:306
 msgid "Procure na bancada de Augusto."
 msgstr "去 Augusto 的工作台找找。"
 
-#: scripts/game/content.gd:277
+#: scripts/game/content.gd:306
 msgid "Pegue a página arrancada sobre a bancada, no laboratório."
 msgstr "拿走实验室工作台上那张撕下的纸。"
 
-#: scripts/game/content.gd:278
+#: scripts/game/content.gd:307
 msgid "O cadeado do armário pede letras, não números."
 msgstr "柜子的挂锁要的是字母，不是数字。"
 
-#: scripts/game/content.gd:278
+#: scripts/game/content.gd:307
 msgid "A receita dá as ervas em português; o armário fala latim. O herbário de 1899 traduz."
 msgstr "药方上写的是草药的俗名；柜子说的是拉丁文。1899年的植物标本册可以翻译。"
 
-#: scripts/game/content.gd:278
+#: scripts/game/content.gd:307
 msgid "As iniciais em latim, na ordem da receita: L-E-T-E."
 msgstr "拉丁名的首字母，按药方的顺序：L-E-T-E。"
 
-#: scripts/game/content.gd:279
+#: scripts/game/content.gd:308
 msgid "A balança espera o peso certo do frasco escuro."
 msgstr "天平在等那只深色药瓶的准确重量。"
 
-#: scripts/game/content.gd:279
+#: scripts/game/content.gd:308
 msgid "Em 1924 o rótulo apodreceu. Em 1899 ele era novo."
 msgstr "1924年标签已经烂了。1899年它还是新的。"
 
-#: scripts/game/content.gd:279
+#: scripts/game/content.gd:308
 msgid "Ponha 20, 10, 5 e 2 gramas: 37 gr."
 msgstr "放上20、10、5和2克：37 gr。"
 
-#: scripts/game/content.gd:280
+#: scripts/game/content.gd:309
 msgid "Uma gavetinha se abriu na base da balança."
 msgstr "天平底座上弹开了一个小抽屉。"
 
-#: scripts/game/content.gd:280
+#: scripts/game/content.gd:309
 msgid "A chave tem uma etiqueta: \"Escr.\"."
 msgstr "钥匙上挂着标签：“书桌”。"
 
-#: scripts/game/content.gd:280
+#: scripts/game/content.gd:309
 msgid "Use a chave na escrivaninha do laboratório."
 msgstr "用钥匙打开实验室里的书桌。"
 
-#: scripts/game/content.gd:281
+#: scripts/game/content.gd:310
 msgid "A receita diz: \"A dose, pela idade.\""
 msgstr "药方上写着：“剂量按年龄。”"
 
-#: scripts/game/content.gd:281
+#: scripts/game/content.gd:310
 msgid "Augusto anotava as doses. Em 1899, o livro dele estava aberto na bancada."
 msgstr "Augusto 会记下剂量。1899年，他的本子摊开在工作台上。"
 
-#: scripts/game/content.gd:281
+#: scripts/game/content.gd:310
 msgid "Fotografe a bancada, entre na foto e leia o livro de registro: três colheres."
 msgstr "给工作台拍照，走进照片，读一读记录簿：三勺。"
 
-#: scripts/game/content.gd:282
+#: scripts/game/content.gd:311
 msgid "Está tudo aqui para refazer o chá."
 msgstr "重新调制那杯茶所需的一切都在这里。"
 
-#: scripts/game/content.gd:282
+#: scripts/game/content.gd:311
 msgid "Ponha a mão de pilão no almofariz e moa as ervas do armário na ordem da receita."
 msgstr "把杵放进研钵，按药方的顺序研磨柜子里的草药。"
 
-#: scripts/game/content.gd:282
+#: scripts/game/content.gd:311
 msgid "Lactuca, Erythrina, Tilia, Eschscholzia — três colheres."
 msgstr "Lactuca、Erythrina、Tilia、Eschscholzia——三勺。"
 
-#: scripts/game/content.gd:283
+#: scripts/game/content.gd:312
 msgid "Uma costureira nunca guarda a tesoura longe da mesa."
 msgstr "裁缝从不把剪刀放得离桌子太远。"
 
-#: scripts/game/content.gd:283
+#: scripts/game/content.gd:312
 msgid "Procure no cesto de costura, sobre a mesa da máquina."
 msgstr "找找缝纫机台上的针线篮。"
 
-#: scripts/game/content.gd:283
+#: scripts/game/content.gd:312
 msgid "Toque no cesto e pegue a tesoura."
 msgstr "点击针线篮，拿走剪刀。"
 
-#: scripts/game/content.gd:284
+#: scripts/game/content.gd:313
 msgid "Celeste repete os próprios hábitos. Em 1899, ela deixava tudo anotado no papel."
 msgstr "Celeste 总是重复自己的习惯。1899年，她什么都会写在纸上。"
 
-#: scripts/game/content.gd:284
+#: scripts/game/content.gd:313
 msgid "Na parede do manequim ficou a marca de um molde. Fotografe o manequim e entre na foto."
 msgstr "人台旁的墙上留着纸样的印子。给人台拍照，然后走进照片。"
 
-#: scripts/game/content.gd:284
+#: scripts/game/content.gd:313
 msgid "Em 1899, toque no molde pregado ao lado do manequim e leia a margem."
 msgstr "在1899年，点击钉在人台旁的纸样，读一读页边。"
 
-#: scripts/game/content.gd:285
+#: scripts/game/content.gd:314
 msgid "O molde diz onde Celeste sempre põe o bolso secreto."
 msgstr "纸样写着 Celeste 总把暗袋缝在哪里。"
 
-#: scripts/game/content.gd:285
+#: scripts/game/content.gd:314
 msgid "\"Do lado do coração de quem veste.\" O manequim está de frente para você: o lado dele é o contrário do seu."
 msgstr "“在穿衣人心脏的那一侧。”人台面对着你：它的左右和你相反。"
 
-#: scripts/game/content.gd:285
+#: scripts/game/content.gd:314
 msgid "Com a tesoura, descosture o peito, à direita."
 msgstr "用剪刀拆开胸口右侧的缝线。"
 
-#: scripts/game/content.gd:286
+#: scripts/game/content.gd:315
 msgid "Os carretéis precisam conversar com os desenhos da tampa."
 msgstr "线轴要和盒盖上的图案对应。"
 
-#: scripts/game/content.gd:286
+#: scripts/game/content.gd:315
 msgid "O dechado da parede perdeu as etiquetas. Em 1899, elas ainda estavam lá."
 msgstr "墙上的刺绣样本丢了标签。1899年时它们还在。"
 
-#: scripts/game/content.gd:286
+#: scripts/game/content.gd:315
 msgid "Fotografe o manto dos nomes, entre na foto e leia o dechado: cada motivo tem a sua linha."
 msgstr "给名字斗篷拍照，走进照片，读一读刺绣样本：每个图案都有自己的线。"
 
-#: scripts/game/content.gd:287
+#: scripts/game/content.gd:316
 msgid "Lua, flor, pássaro, folha, estrela: cada desenho tem a sua cor."
 msgstr "月亮、花、鸟、叶子、星星：每个图案都有它的颜色。"
 
-#: scripts/game/content.gd:287
+#: scripts/game/content.gd:316
 msgid "Pelo dechado: lua = marfim, flor = carmim, pássaro = amarelo, folha = musgo, estrela = anil."
 msgstr "按刺绣样本：月亮 = 象牙白，花 = 胭脂红，鸟 = 黄，叶子 = 苔绿，星星 = 靛蓝。"
 
-#: scripts/game/content.gd:287
+#: scripts/game/content.gd:316
 msgid "Ponha na caixa: marfim, carmim, amarelo, musgo e anil."
 msgstr "按顺序放进盒子：象牙白、胭脂红、黄、苔绿、靛蓝。"
 
-#: scripts/game/content.gd:288
+#: scripts/game/content.gd:317
 msgid "Uma chave redonda para uma fechadura redonda."
 msgstr "圆钥匙配圆锁。"
 
-#: scripts/game/content.gd:288
+#: scripts/game/content.gd:317
 msgid "O baú fica aos pés do manto."
 msgstr "箱子就在斗篷脚下。"
 
-#: scripts/game/content.gd:288
+#: scripts/game/content.gd:317
 msgid "Selecione a chave do baú e toque no baú."
 msgstr "选中箱子钥匙，点击箱子。"
 
-#: scripts/game/content.gd:289
+#: scripts/game/content.gd:318
 msgid "Celeste não fala. Ela borda — e a linha amarela é a voz dela."
 msgstr "Celeste 不说话。她刺绣——黄线就是她的声音。"
 
-#: scripts/game/content.gd:289
+#: scripts/game/content.gd:318
 msgid "No manto, algumas letras dos nomes são amarelas. Leia só essas, na ordem."
 msgstr "斗篷上，有些名字的字母是黄色的。只读这些，按顺序。"
 
-#: scripts/game/content.gd:289
+#: scripts/game/content.gd:318
 msgid "As letras amarelas dizem: SOB A MESA."
 msgstr "黄色字母拼出 SOB A MESA——葡萄牙语的“在桌子底下”。"
 
-#: scripts/game/content.gd:290
+#: scripts/game/content.gd:319
 msgid "\"Sob a mesa.\" Mas qual mesa, e quando?"
 msgstr "“Sob a mesa”：在桌子底下。可是哪张桌子，什么时候？"
 
-#: scripts/game/content.gd:290
+#: scripts/game/content.gd:319
 msgid "Debaixo da mesa de 1924 só há riscos de unha. Em 1899, havia alguém ali."
 msgstr "1924年的桌子底下只有指甲的划痕。1899年，那里有人。"
 
-#: scripts/game/content.gd:290
+#: scripts/game/content.gd:319
 msgid "Fotografe a mesa da máquina, entre na foto e toque embaixo da toalha."
 msgstr "给缝纫机台拍照，走进照片，点击桌布底下。"
 
-#: scripts/game/content.gd:291
+#: scripts/game/content.gd:320
 msgid "A chave está na fechadura, do lado errado."
 msgstr "钥匙插在锁里，在错的那一边。"
 
-#: scripts/game/content.gd:291
+#: scripts/game/content.gd:320
 msgid "Algo fino empurra a chave; algo largo, passado por baixo da porta, a recebe."
 msgstr "细的东西能把钥匙推出去；宽的东西从门下塞进去，能接住它。"
 
-#: scripts/game/content.gd:291
+#: scripts/game/content.gd:320
 msgid "Folheto sob a porta, apagador de velas na fechadura, depois toque na porta para puxar o folheto."
 msgstr "把传单塞到门下，用灭烛器捅锁眼，然后点击门把传单拉回来。"
 
-#: scripts/game/content.gd:292
+#: scripts/game/content.gd:321
 msgid "Os sinos desta casa não tocam há 25 anos. Em 1899 havia regras para eles."
 msgstr "这座宅子的钟已经25年没响过了。1899年时，敲钟是有规矩的。"
 
-#: scripts/game/content.gd:292
+#: scripts/game/content.gd:321
 msgid "Fotografe o campanário, revele e entre na foto."
 msgstr "给钟楼拍照，冲洗出来，走进照片。"
 
-#: scripts/game/content.gd:292
+#: scripts/game/content.gd:321
 msgid "Em 1899, leia a tabela de sinais na parede do campanário."
 msgstr "在1899年，读钟楼墙上的敲钟表。"
 
-#: scripts/game/content.gd:293
+#: scripts/game/content.gd:322
 msgid "Três cordas, três sinos. Qual é qual?"
 msgstr "三根绳子，三口钟。哪根连哪口？"
 
-#: scripts/game/content.gd:293
+#: scripts/game/content.gd:322
 msgid "Olhe a viga de perto e siga cada corda até o seu sino."
 msgstr "近看横梁，顺着每根绳子找到它的钟。"
 
-#: scripts/game/content.gd:293
+#: scripts/game/content.gd:322
 msgid "Esquerda: grande. Meio: pequeno. Direita: médio."
 msgstr "左：大钟。中：小钟。右：中钟。"
 
-#: scripts/game/content.gd:294
+#: scripts/game/content.gd:323
 msgid "Ninguém dobrou os sinos por eles."
 msgstr "没有人为他们敲过丧钟。"
 
-#: scripts/game/content.gd:294
+#: scripts/game/content.gd:323
 msgid "O grande conta as dezenas, o pequeno as unidades, o médio fecha. Quantos morreram? Está no caderno."
 msgstr "大钟数十位，小钟数个位，中钟收尾。死了多少人？笔记本里有。"
 
-#: scripts/game/content.gd:294
+#: scripts/game/content.gd:323
 msgid "Grande, grande, grande, pequeno, médio."
 msgstr "大、大、大、小、中。"
 
-#: scripts/game/content.gd:295
+#: scripts/game/content.gd:324
 msgid "O mineiro de madeira ao pé do altar está incompleto."
 msgstr "祭坛脚下的木头矿工缺了几块。"
 
-#: scripts/game/content.gd:295
+#: scripts/game/content.gd:324
 msgid "Em 1899 ele estava inteiro. Compare com as partes soltas ao pé da parede."
 msgstr "1899年时它是完整的。和墙脚下那些散落的部件比一比。"
 
-#: scripts/game/content.gd:295
+#: scripts/game/content.gd:324
 msgid "Cabeça do sino, braço erguendo a picareta, perna com a botina remendada."
 msgstr "钟里的脑袋，举着镐的手臂，穿补丁靴子的腿。"
 
-#: scripts/game/content.gd:296
+#: scripts/game/content.gd:325
 msgid "A parede dos milagres mudou em 25 anos."
 msgstr "还愿墙在25年里变了。"
 
-#: scripts/game/content.gd:296
+#: scripts/game/content.gd:325
 msgid "Compare a parede de hoje com a da foto de 1899."
 msgstr "把今天的墙和1899年照片里的墙比一比。"
 
-#: scripts/game/content.gd:296
+#: scripts/game/content.gd:325
 msgid "A boneca de madeira não estava lá em 1899. Pegue-a."
 msgstr "木娃娃在1899年时并不在那里。把它拿下来。"
 
-#: scripts/game/content.gd:297
+#: scripts/game/content.gd:326
 msgid "\"Nascida no dia da santa.\" Que dia é esse?"
 msgstr "“生于圣人之日。”那是哪一天？"
 
-#: scripts/game/content.gd:297
+#: scripts/game/content.gd:326
 msgid "A tabela de sinais diz a festa de Santa Bárbara. O bilhete do prólogo diz a idade de Lúcia em 1899."
 msgstr "敲钟表上写着圣芭芭拉的节日。序章的车票写着Lúcia在1899年的年龄。"
 
-#: scripts/game/content.gd:297
+#: scripts/game/content.gd:326
 msgid "No Livro de Batismos, abra dezembro de 1891."
 msgstr "在洗礼簿里，翻到1891年12月。"
 
-#: scripts/game/content.gd:298
+#: scripts/game/content.gd:327
 msgid "Em 1899, o confessionário não estava vazio."
 msgstr "1899年，告解亭里不是空的。"
 
-#: scripts/game/content.gd:298
+#: scripts/game/content.gd:327
 msgid "Fotografe o confessionário, revele e entre na foto."
 msgstr "给告解亭拍照，冲洗出来，走进照片。"
 
-#: scripts/game/content.gd:298
+#: scripts/game/content.gd:327
 msgid "Em 1899, toque na cortina do penitente."
 msgstr "在1899年，点击告解者那一侧的帘子。"
 
-#: scripts/game/content.gd:299
+#: scripts/game/content.gd:328
 msgid "A gaveta do genuflexório pede um exame de consciência."
 msgstr "跪凳的抽屉要人省察良心。"
 
-#: scripts/game/content.gd:299
+#: scripts/game/content.gd:328
 msgid "Você ouviu as culpas dele em 1899. \"O que ele fez, não o que desejou.\""
 msgstr "你在1899年听到了他的罪。“他做过的，不是他想过的。”"
 
-#: scripts/game/content.gd:299
+#: scripts/game/content.gd:328
 msgid "Abas V, VII e VIII."
 msgstr "按下 V、VII 和 VIII。"
 
-#: scripts/game/content.gd:300
+#: scripts/game/content.gd:329
 msgid "O Livro de Tombo está fechado por um fecho de latão."
 msgstr "教区纪事簿用黄铜书扣锁着。"
 
-#: scripts/game/content.gd:300
+#: scripts/game/content.gd:329
 msgid "A chave saiu da gaveta do genuflexório."
 msgstr "钥匙是从跪凳抽屉里来的。"
 
-#: scripts/game/content.gd:300
+#: scripts/game/content.gd:329
 msgid "Use a chave do fecho na estante do campanário e leia a página de 15 de agosto de 1899."
 msgstr "在钟楼的书架上用书扣钥匙，读1899年8月15日那一页。"
 
-#: scripts/game/content.gd:301
+#: scripts/game/content.gd:330
 msgid "A portinhola do padre tem uma fechadura em forma de cruz."
 msgstr "神父那侧的小门有一把十字形的锁。"
 
-#: scripts/game/content.gd:301
+#: scripts/game/content.gd:330
 msgid "A chave saiu do peito do mineiro de madeira."
 msgstr "钥匙是从木头矿工的胸膛里来的。"
 
-#: scripts/game/content.gd:301
+#: scripts/game/content.gd:330
 msgid "Use a chave da cruz na portinhola e pegue a grade."
 msgstr "用十字钥匙开小门，拿走格栅。"
 
-#: scripts/game/content.gd:302
+#: scripts/game/content.gd:331
 msgid "\"O que ouvi pela grade, só pela grade se lê.\""
 msgstr "“我隔着格栅听到的，只能隔着格栅读到。”"
 
-#: scripts/game/content.gd:302
+#: scripts/game/content.gd:331
 msgid "Ponha a grade sobre a página do Livro de Tombo."
 msgstr "把格栅盖在教区纪事簿的那一页上。"
 
-#: scripts/game/content.gd:302
+#: scripts/game/content.gd:331
 msgid "Gire até a cruz de duas travessas ficar em cima, como a da página."
 msgstr "转动格栅，直到双横杠的十字朝上，和那一页上的一样。"
 
-#: scripts/game/content.gd:303
+#: scripts/game/content.gd:332
 msgid "Há quatro cruzes nesta capela."
 msgstr "这座小教堂里有四个十字。"
 
-#: scripts/game/content.gd:303
+#: scripts/game/content.gd:332
 msgid "A grade tem a marca do padre: uma cruz de duas travessas."
 msgstr "格栅上有神父的记号：一个双横杠的十字。"
 
-#: scripts/game/content.gd:303
+#: scripts/game/content.gd:332
 msgid "Toque na cruz de duas travessas, no alto do confessionário."
 msgstr "点击告解亭顶上那个双横杠的十字。"
 
-#: scripts/game/content.gd:304
+#: scripts/game/content.gd:333
 msgid "Augusto separava os venenos pelo vidro, não pelo rótulo."
 msgstr "Augusto是靠玻璃瓶来区分毒药的，而不是靠标签。"
 
-#: scripts/game/content.gd:304
+#: scripts/game/content.gd:333
 msgid "A tabela de vidros na parede do balcão diz o relevo de cada uso. Em 1924 ela está mofada; em 1899, nova."
 msgstr "柜台墙上的玻璃瓶图表写明了每种用途对应的纹路。1924年它已发霉；1899年还是新的。"
 
-#: scripts/game/content.gd:304
+#: scripts/game/content.gd:333
 msgid "Na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."
 msgstr "在药瓶托盘上，点那只有竖纹又有菱格的：第八只。"
 
-#: scripts/game/content.gd:305
+#: scripts/game/content.gd:334
 msgid "O verso do bilhete parece em branco, mas cheira a limão."
 msgstr "便条的背面看上去是空白的，可是有柠檬味。"
 
-#: scripts/game/content.gd:305
+#: scripts/game/content.gd:334
 msgid "Sumo de limão só aparece com calor. Em 1899, algo ferve na bancada de Augusto."
 msgstr "柠檬汁只有受热才会显出来。1899年，Augusto的工作台上有东西在沸腾。"
 
-#: scripts/game/content.gd:305
+#: scripts/game/content.gd:334
 msgid "Entre na foto da bancada e use o bilhete no alambique."
 msgstr "进入工作台的照片，把便条用在蒸馏器上。"
 
-#: scripts/game/content.gd:306
+#: scripts/game/content.gd:335
 msgid "A boca da mina foi pregada. Preciso de ferro."
 msgstr "矿井入口被钉死了。我需要铁家伙。"
 
-#: scripts/game/content.gd:306
+#: scripts/game/content.gd:335
 msgid "O vagonete tombado ainda tem ferramentas."
 msgstr "翻倒的矿车里还有工具。"
 
-#: scripts/game/content.gd:306
+#: scripts/game/content.gd:335
 msgid "Toque no vagonete tombado e pegue o pé de cabra."
 msgstr "点翻倒的矿车，拿起撬棍。"
 
-#: scripts/game/content.gd:307
+#: scripts/game/content.gd:336
 msgid "Tábuas velhas, pregos velhos."
 msgstr "旧木板，旧钉子。"
 
-#: scripts/game/content.gd:307
+#: scripts/game/content.gd:336
 msgid "Selecione o pé de cabra no inventário."
 msgstr "在物品栏里选中撬棍。"
 
-#: scripts/game/content.gd:307
+#: scripts/game/content.gd:336
 msgid "Use o pé de cabra nas tábuas da boca da mina."
 msgstr "把撬棍用在矿井入口的木板上。"
 
-#: scripts/game/content.gd:308
+#: scripts/game/content.gd:337
 msgid "Alguém esteve aqui antes de mim. A linha amarela é a voz dela."
 msgstr "有人比我先来过。黄线就是她的声音。"
 
-#: scripts/game/content.gd:308
+#: scripts/game/content.gd:337
 msgid "A linha entra pela grade. O que há na outra ponta?"
 msgstr "黄线从铁栅门穿了进去。另一头是什么？"
 
-#: scripts/game/content.gd:308
+#: scripts/game/content.gd:337
 msgid "Toque na grade para puxar a linha amarela; depois use a chave no cadeado."
 msgstr "点铁栅门把黄线拉出来；然后把钥匙用在挂锁上。"
 
-#: scripts/game/content.gd:309
+#: scripts/game/content.gd:338
 msgid "Sem luz, não dou dez passos lá dentro."
 msgstr "没有光，我在里面连十步都走不了。"
 
-#: scripts/game/content.gd:309
+#: scripts/game/content.gd:338
 msgid "A lata de carbureto de hoje virou pó. Em 1899 ela era nova."
 msgstr "如今那罐电石已经成了粉末。1899年它还是新的。"
 
-#: scripts/game/content.gd:309
+#: scripts/game/content.gd:338
 msgid "Fotografe o escritório, entre na foto e pegue o carbureto na prateleira."
 msgstr "给办公室拍照，进入照片，从架子上拿电石。"
 
-#: scripts/game/content.gd:310
+#: scripts/game/content.gd:339
 msgid "A lamparina precisa de carbureto, de água e de uma ordem."
 msgstr "这盏灯需要电石、水，还有正确的顺序。"
 
-#: scripts/game/content.gd:310
+#: scripts/game/content.gd:339
 msgid "O regulamento da guarita, em 1899, explica. A água fica sempre por cima."
 msgstr "1899年岗亭里的规章写得很清楚。水永远在上面。"
 
-#: scripts/game/content.gd:310
+#: scripts/game/content.gd:339
 msgid "Com a lamparina, toque na bica: carbureto embaixo, água em cima, abrir o gotejador, riscar a pederneira."
 msgstr "拿着矿灯点泉水口：电石在下，水在上，打开滴水阀，再擦火石。"
 
-#: scripts/game/content.gd:311
+#: scripts/game/content.gd:340
 msgid "Celeste bordou: \"Conte as chapas.\""
 msgstr "Celeste绣着：“数一数铜牌。”"
 
-#: scripts/game/content.gd:311
+#: scripts/game/content.gd:340
 msgid "A escala da noite, no livro de ponto de 1899, tem 30 chapas. No quadro de hoje há 31 ganchos vazios."
 msgstr "1899年考勤簿上的夜班排班有30块牌子。如今的牌板上有31个空钩子。"
 
-#: scripts/game/content.gd:311
+#: scripts/game/content.gd:340
 msgid "O gancho 14 está vazio e não está na escala. Toque nele no quadro da guarita."
 msgstr "14号钩子是空的，又不在排班表上。到岗亭的牌板上点它。"
 
-#: scripts/game/content.gd:312
+#: scripts/game/content.gd:341
 msgid "Uma perita confere o saldo antes de tudo."
 msgstr "保险查勘员首先要核对的是结余。"
 
-#: scripts/game/content.gd:312
+#: scripts/game/content.gd:341
 msgid "No livro do paiol de 1899, confira linha a linha: saldo anterior menos a saída."
 msgstr "在1899年的炸药库账簿里逐行核对：上一行结余减去发出。"
 
-#: scripts/game/content.gd:312
+#: scripts/game/content.gd:341
 msgid "A linha de 14/08, 2h45: saíram 12 cartuchos e o saldo continuou 36."
 msgstr "8月14日2点45分那一行：发出12根炸药，结余却还是36。"
 
-#: scripts/game/content.gd:313
+#: scripts/game/content.gd:342
 msgid "\"Acertar pela hora do último fogo.\""
 msgstr "“按最后一次爆破的时刻对准。”"
 
-#: scripts/game/content.gd:313
+#: scripts/game/content.gd:342
 msgid "O rótulo do rolo diz quanto o pavio queima por minuto; o paiol diz quantos metros saíram; os relógios dizem a hora da explosão."
 msgstr "线卷上的标签写着导火索每分钟烧多少；账簿写着发出了几米；钟表给出了爆炸的时刻。"
 
-#: scripts/game/content.gd:313
+#: scripts/game/content.gd:342
 msgid "8,5 metros a 2 minutos por metro: 17 minutos antes das 3h17. Acerte o relógio do escritório em 3h00."
 msgstr "8.5米，每米2分钟：3点17分之前17分钟。把办公室的钟拨到3点整。"
 
-#: scripts/game/content.gd:314
+#: scripts/game/content.gd:343
 msgid "Uma apólice paga o que promete, e só isso."
 msgstr "保险单只赔它承诺的，别的一概不赔。"
 
-#: scripts/game/content.gd:314
+#: scripts/game/content.gd:343
 msgid "Leia o que a apólice exclui e o que o coronel confessou na carta."
 msgstr "读一读保险单不承保什么，再看看上校在信里招认了什么。"
 
-#: scripts/game/content.gd:314
+#: scripts/game/content.gd:343
 msgid "Na gaveta da mesa, marque a cláusula IV: sinistro provocado pelo segurado ou a seu mando."
 msgstr "在书桌抽屉那里选第四条：由投保人造成或奉其命令造成的事故。"
 
-#: scripts/game/content.gd:315
+#: scripts/game/content.gd:344
 msgid "A galeria nova não tinha uma só entrada."
 msgstr "新坑道的入口不止一个。"
 
-#: scripts/game/content.gd:315
+#: scripts/game/content.gd:344
 msgid "O mapa de 1899 mostra uma travessa. Com a lamparina acesa, veja para onde a chama se deita."
 msgstr "1899年的地图上有一条横巷。点着矿灯，看火苗往哪边倒。"
 
-#: scripts/game/content.gd:315
+#: scripts/game/content.gd:344
 msgid "A segunda boca da esquerda, a Galeria II: use o pé de cabra nas tábuas."
 msgstr "左边第二个洞口，二号坑道：把撬棍用在木板上。"
 
-#: scripts/game/content.gd:316
+#: scripts/game/content.gd:345
 msgid "Do outro lado da travessa, alguém bateu na parede por dentro."
 msgstr "横巷的另一头，有人从里面敲打过墙。"
 
-#: scripts/game/content.gd:316
+#: scripts/game/content.gd:345
 msgid "Olhe o chão diante da alvenaria quebrada."
 msgstr "看看破损砖墙前面的地上。"
 
-#: scripts/game/content.gd:316
+#: scripts/game/content.gd:345
 msgid "Na travessa da Galeria II, toque em Pegar a chapa 14."
 msgstr "在二号坑道的横巷里，点“拿起14号铜牌”。"
 
-#: scripts/game/content.gd:317
+#: scripts/game/content.gd:346
 msgid "Na noite de 1899, um casaco ficou num prego da galeria."
 msgstr "1899年的那个夜里，一件外套挂在坑道的钉子上。"
 
-#: scripts/game/content.gd:317
+#: scripts/game/content.gd:346
 msgid "Ele bateu o cartão 14 e entrou sem o casaco."
 msgstr "他打了14号卡，没穿外套就进去了。"
 
-#: scripts/game/content.gd:317
+#: scripts/game/content.gd:346
 msgid "Na foto da galeria, toque no casaco e leia o bilhete do bolso."
 msgstr "在坑道的照片里点外套，读口袋里的便条。"
 
-#: scripts/game/content.gd:318
+#: scripts/game/content.gd:347
 msgid "O pavio ainda está apagado em 1899."
 msgstr "1899年，导火索还没有点燃。"
 
-#: scripts/game/content.gd:318
+#: scripts/game/content.gd:347
 msgid "Eu sei a hora, sei quem entrou e onde eles ficaram. Falta lembrar."
 msgstr "我知道时刻，知道谁进去了，知道他们留在了哪里。只差想起来了。"
 
-#: scripts/game/content.gd:318
+#: scripts/game/content.gd:347
 msgid "Na foto da galeria, toque no pavio e tente puxá-lo."
 msgstr "在坑道的照片里点导火索，试着把它拉走。"
 
-#: scripts/game/content.gd:319
+#: scripts/game/content.gd:348
+msgid "Em cima do banco da cocheira há uma caixa de lata com cadeado."
+msgstr "马车房的长凳上有一个带锁的铁皮盒。"
+
+#: scripts/game/content.gd:348
+msgid "Na tampa: \"A hora que não esqueço.\" Que hora ninguém desta história esquece?"
+msgstr "盒盖上写着：“我忘不了的那个时刻。”这个故事里，谁都忘不了的是哪个时刻？"
+
+#: scripts/game/content.gd:348
+msgid "O pavio foi aceso às 3h00. Abra a caixa com 3-0-0."
+msgstr "引信是3点整点燃的。用3-0-0打开盒子。"
+
+#: scripts/game/content.gd:349
+msgid "O chapéu do prego da cocheira tem dono."
+msgstr "马车房钉子上的帽子有主人。"
+
+#: scripts/game/content.gd:349
+msgid "Em 1899, a cocheira tinha quatro chapéus, cada um sobre uma plaquinha. Fotografe a cocheira e entre na foto."
+msgstr "1899年，马车房里有四顶帽子，每顶下面都有一块小名牌。给马车房拍照，走进照片。"
+
+#: scripts/game/content.gd:349
+msgid "Em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."
+msgstr "在1899年，点一下那些帽子：压瘪的毡帽、帽檐朝下、插着羽毛的那顶，是“D. Ramos”的。"
+
+#: scripts/game/content.gd:350
+msgid "O cocheiro não quer conversa. Talvez mude de ideia diante de um papel."
+msgstr "车夫不肯说话。也许一张纸能让他改变主意。"
+
+#: scripts/game/content.gd:350
+msgid "Agora sei quem ele foi em 1899. Mostre a ele o que estava na caixa."
+msgstr "现在我知道他1899年是谁了。把盒子里的东西给他看。"
+
+#: scripts/game/content.gd:350
+msgid "Com o vale na mão, toque na carruagem, em 1924."
+msgstr "拿着凭条，在1924年点一下马车。"
+
+#: scripts/game/content.gd:351
+msgid "O quarto do coronel guarda o remédio da última noite."
+msgstr "上校的卧室里留着最后一夜的药。"
+
+#: scripts/game/content.gd:351
+msgid "Olhe a mesinha ao lado da cama."
+msgstr "看看床边的小桌。"
+
+#: scripts/game/content.gd:351
+msgid "Toque no vidro da mesinha e leia o rótulo de Augusto."
+msgstr "点一下小桌上的药瓶，读一读Augusto写的标签。"
+
+#: scripts/game/content.gd:352
+msgid "Um só relógio desta casa não marca 3h17."
+msgstr "这座宅子里只有一座钟不是3点17分。"
+
+#: scripts/game/content.gd:352
+msgid "O rótulo diz 2h40, e 2h40 é a hora do atestado. No verso do atestado: \"Os relógios não mentem.\""
+msgstr "标签上写着2点40分，而2点40分正是证明上的时间。证明背面写着：“钟不会说谎。”"
+
+#: scripts/game/content.gd:352
+msgid "Acerte o relógio do quarto em 3h17."
+msgstr "把卧室的钟拨到3点17分。"
+
+#: scripts/game/content.gd:353
+msgid "A chave do bilhete de Ester tem fita de luto."
+msgstr "Ester字条旁的钥匙系着丧带。"
+
+#: scripts/game/content.gd:353
+msgid "Na cocheira há um portão trancado, com a torre do poço do outro lado."
+msgstr "马车房里有一道锁着的铁门，门那边就是竖井的井架。"
+
+#: scripts/game/content.gd:353
+msgid "Use a chave do portão no portão da cocheira."
+msgstr "在马车房的铁门上使用铁门钥匙。"
+
+#: scripts/game/content.gd:354
+msgid "O sarilho do poço tinha regras de uso."
+msgstr "竖井的绞车有使用规矩。"
+
+#: scripts/game/content.gd:354
+msgid "Em 1899, uma placa nova estava pregada no poste do sino. Fotografe o poço e entre na foto."
+msgstr "1899年，敲钟的柱子上钉着一块新牌子。给竖井拍照，走进照片。"
+
+#: scripts/game/content.gd:354
+msgid "Em 1899, toque na placa do poste do sarilho e leia os sinais."
+msgstr "在1899年，点一下绞车柱子上的牌子，读一读信号。"
+
+#: scripts/game/content.gd:355
+msgid "A gaiola de descer está presa lá no alto."
+msgstr "升降罐笼卡在最上面。"
+
+#: scripts/game/content.gd:355
+msgid "O sarilho precisa da manivela que Damião guardou e dos sinais da placa."
+msgstr "绞车需要Damião留着的摇把，还有牌子上的信号。"
+
+#: scripts/game/content.gd:355
+msgid "Com a manivela, toque no sarilho: 1 batida, soltar a trava, 3 batidas, girar a manivela, frear."
+msgstr "拿着摇把点一下绞车：敲1下，松开卡锁，敲3下，转动摇把，刹车。"
+
+#: scripts/game/content.gd:356
+msgid "O ouro da galeria nova ia para algum lugar."
+msgstr "新坑道的金子总得流到什么地方去。"
+
+#: scripts/game/content.gd:356
+msgid "Em 1899, a escrivaninha do quarto estava aberta, com uma balança. Fotografe o quarto e entre na foto."
+msgstr "1899年，卧室的写字台是打开的，上面有一架天平。给卧室拍照，走进照片。"
+
+#: scripts/game/content.gd:356
+msgid "Em 1899, toque no livro aberto na escrivaninha do coronel."
+msgstr "在1899年，点一下上校写字台上摊开的本子。"
+
+#: scripts/game/content.gd:357
+msgid "O relatório da perícia ainda está em branco."
+msgstr "查勘报告还是空白的。"
+
+#: scripts/game/content.gd:357
+msgid "Ele pede três nomes. Uma escrivaninha ajuda a escrever."
+msgstr "它要三个名字。写字台能帮上忙。"
+
+#: scripts/game/content.gd:357
+msgid "Com o relatório na mão, toque na escrivaninha do quarto: Joaquim, Damião, Augusto."
+msgstr "拿着报告，点一下卧室的写字台：Joaquim、Damião、Augusto。"
+
+#: scripts/game/content.gd:358
+msgid "Algo vive dentro da gaiola do poço."
+msgstr "竖井的罐笼里住着什么。"
+
+#: scripts/game/content.gd:358
+msgid "O relatório está assinado. Falta abrir uma portinhola."
+msgstr "报告签好了。还剩一扇小门要打开。"
+
+#: scripts/game/content.gd:358
+msgid "No poço, toque na gaiola que desceu."
+msgstr "在竖井边，点一下降下来的罐笼。"
+
+#: scripts/game/content.gd:359
 msgid "Bem-te-vi! Escute..."
 msgstr "Bem-te-vi！听……"
 
-#: scripts/game/content.gd:319
+#: scripts/game/content.gd:359
 msgid "Bem-te-vi! Alguém está vindo."
 msgstr "Bem-te-vi！有人来了。"
 
-#: scripts/game/content.gd:319
+#: scripts/game/content.gd:359
 msgid "Bem-te-vi! Não há mais nada aqui."
 msgstr "Bem-te-vi！这里已经没有别的了。"
 
-#: scripts/game/content.gd:323
+#: scripts/game/content.gd:363
 msgid "BENTEVI — O pássaro viu tudo"
 msgstr "BENTEVI — 鸟儿看见了一切"
 
-#: scripts/game/content.gd:324
+#: scripts/game/content.gd:364
 msgid "Uma produção Bentevi Apps."
 msgstr "Bentevi Apps 出品。"
 
-#: scripts/game/content.gd:325
+#: scripts/game/content.gd:365
 msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
 msgstr "剧本、程序和临时音效：Bentevi Apps 与 Claude。"
 
-#: scripts/game/content.gd:326
+#: scripts/game/content.gd:366
 msgid "Arte gerada com inteligência artificial (Nano Banana)."
 msgstr "美术由人工智能生成（Nano Banana）。"
 
-#: scripts/game/content.gd:327
+#: scripts/game/content.gd:367
 msgid "Fonte: Crimson Text (SIL Open Font License)."
 msgstr "字体：Crimson Text（SIL Open Font License）。"
 
-#: scripts/game/content.gd:328
+#: scripts/game/content.gd:368
 msgid "Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License)."
 msgstr "中文、日文和韩文字体：Noto Serif CJK（SIL Open Font License）。"
 
-#: scripts/game/content.gd:329
+#: scripts/game/content.gd:369
 msgid "Feito com o motor Godot."
 msgstr "使用 Godot 引擎制作。"
 
-#: scripts/game/content.gd:330
+#: scripts/game/content.gd:370
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr "谨以此纪念米纳斯吉拉斯州的矿工们。"
 
@@ -1711,7 +1943,7 @@ msgstr "手提箱"
 msgid "Igreja"
 msgstr "教堂"
 
-#: scripts/game/hotspots.gd:29
+#: scripts/game/hotspots.gd:29 scripts/game/hotspots.gd:195
 msgid "Banco"
 msgstr "长椅"
 
@@ -1719,7 +1951,7 @@ msgstr "长椅"
 msgid "Trilhos"
 msgstr "铁轨"
 
-#: scripts/game/hotspots.gd:36
+#: scripts/game/hotspots.gd:36 scripts/game/hotspots.gd:203 scripts/game/hotspots.gd:217
 msgid "Gaiola"
 msgstr "鸟笼"
 
@@ -1791,7 +2023,7 @@ msgstr "小抽屉柜"
 msgid "Herbário"
 msgstr "植物标本册"
 
-#: scripts/game/hotspots.gd:78
+#: scripts/game/hotspots.gd:78 scripts/game/hotspots.gd:207
 msgid "Escrivaninha"
 msgstr "书桌"
 
@@ -1927,7 +2159,7 @@ msgstr "结婚公告"
 msgid "Vagonete"
 msgstr "矿车"
 
-#: scripts/game/hotspots.gd:152
+#: scripts/game/hotspots.gd:152 scripts/game/hotspots.gd:197
 msgid "Cavalo"
 msgstr "马"
 
@@ -1963,11 +2195,11 @@ msgstr "导火索线卷"
 msgid "Mapa da mina"
 msgstr "矿井地图"
 
-#: scripts/game/hotspots.gd:168
+#: scripts/game/hotspots.gd:168 scripts/game/hotspots.gd:206
 msgid "Relógio"
 msgstr "钟"
 
-#: scripts/game/hotspots.gd:171
+#: scripts/game/hotspots.gd:171 scripts/game/hotspots.gd:193
 msgid "Chapéu"
 msgstr "帽子"
 
@@ -2011,43 +2243,83 @@ msgstr "饭盒"
 msgid "Pavio"
 msgstr "导火索"
 
-#: scripts/game/logic.gd:30
+#: scripts/game/hotspots.gd:190
+msgid "Carruagem"
+msgstr "马车"
+
+#: scripts/game/hotspots.gd:192
+msgid "Arreios"
+msgstr "马具"
+
+#: scripts/game/hotspots.gd:194
+msgid "Chapéus"
+msgstr "帽子"
+
+#: scripts/game/hotspots.gd:196
+msgid "Caixa de lata"
+msgstr "铁皮盒"
+
+#: scripts/game/hotspots.gd:201
+msgid "Cama"
+msgstr "床"
+
+#: scripts/game/hotspots.gd:202
+msgid "Mesinha"
+msgstr "小桌"
+
+#: scripts/game/hotspots.gd:208
+msgid "Livro"
+msgstr "本子"
+
+#: scripts/game/hotspots.gd:211
+msgid "Sarilho"
+msgstr "绞车"
+
+#: scripts/game/hotspots.gd:212
+msgid "Placa"
+msgstr "牌子"
+
+#: scripts/game/hotspots.gd:213
+msgid "Poço"
+msgstr "竖井"
+
+#: scripts/game/logic.gd:31
 msgid "Isso não parece servir aqui."
 msgstr "这个好像用不上。"
 
-#: scripts/game/logic.gd:154
+#: scripts/game/logic.gd:167
 msgid "Dentro de uma foto, a câmera não funciona."
 msgstr "在照片里，相机不起作用。"
 
-#: scripts/game/logic.gd:159
+#: scripts/game/logic.gd:172
 msgid "Já tenho uma chapa deste lugar."
 msgstr "这个地方我已经拍过了。"
 
-#: scripts/game/logic.gd:162
+#: scripts/game/logic.gd:175
 msgid "Acabaram as chapas."
 msgstr "底片用完了。"
 
-#: scripts/game/logic.gd:166
+#: scripts/game/logic.gd:179
 msgid "Escuro demais. A chapa não guardaria nada sem luz."
 msgstr "太暗了。没有光，底片什么也留不住。"
 
-#: scripts/game/logic.gd:171
+#: scripts/game/logic.gd:184
 msgid "Clique. A chapa guardou: %s. Revele no Álbum."
 msgstr "咔嚓。底片留住了：%s。去相册里冲洗吧。"
 
-#: scripts/game/logic.gd:179
+#: scripts/game/logic.gd:192
 msgid "A imagem surge na chapa... mas não é o lugar de hoje."
 msgstr "影像在底片上浮现……但那不是今天的样子。"
 
-#: scripts/game/logic.gd:192
+#: scripts/game/logic.gd:205
 msgid "As fotos reveladas mostram 14 de agosto de 1899. Posso entrar nelas."
 msgstr "冲洗出的照片显示的是1899年8月14日。我可以走进去。"
 
-#: scripts/game/logic.gd:193
+#: scripts/game/logic.gd:206
 msgid "O cheiro de verniz novo. O relógio anda. Isto é 1899."
 msgstr "新清漆的气味。钟在走。这里是1899年。"
 
-#: scripts/game/logic.gd:282
+#: scripts/game/logic.gd:301
 msgid "Bem-te-vi (%d/3): %s"
 msgstr "Bem-te-vi（%d/3）：%s"
 
@@ -4291,6 +4563,462 @@ msgstr "我用两只手拉导火索。它纹丝不动。过去在抗拒。然后
 msgid "Eu vi o pavio aceso às 3h00. Meu pai entrou às 3h01 para tirar os homens. A companhia em que trabalho pagou a fraude."
 msgstr "我看见导火索在3点整被点燃。我父亲3点01分进去，要把人带出来。我工作的那家公司为那场诈骗付了钱。"
 
+#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:154
+msgid "Tonho"
+msgstr "Tonho"
+
+#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:157
+msgid "Dr. Augusto"
+msgstr "Dr. Augusto"
+
+#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:21
+msgid "D. Ramos"
+msgstr "D. Ramos"
+
+#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:160
+msgid "Bastião"
+msgstr "Bastião"
+
+#: scripts/game/logic_epilogo.gd:32
+msgid "Ouro da galeria nova, por fora dos livros da Companhia"
+msgstr "新坑道的金子，不入公司的账"
+
+#: scripts/game/logic_epilogo.gd:33
+msgid "Junho de 1899 · 3 libras"
+msgstr "1899年6月 · 3磅"
+
+#: scripts/game/logic_epilogo.gd:33
+msgid "Julho de 1899 · 5 libras"
+msgstr "1899年7月 · 5磅"
+
+#: scripts/game/logic_epilogo.gd:33
+msgid "Agosto de 1899 · 2 libras"
+msgstr "1899年8月 · 2磅"
+
+#: scripts/game/logic_epilogo.gd:34
+msgid "14/08 · Uma pepita ao apontador D. R., pelo serviço da madrugada."
+msgstr "8月14日 · 金块一块给记工员D. R.，酬谢凌晨的差事。"
+
+#: scripts/game/logic_epilogo.gd:35
+msgid "Seguro da mina: 300 contos. A galeria nova, fechada para sempre."
+msgstr "矿山保险：300康托。新坑道，永远封闭。"
+
+#: scripts/game/logic_epilogo.gd:39
+msgid "Sinais do sarilho"
+msgstr "绞车信号"
+
+#: scripts/game/logic_epilogo.gd:39
+msgid "1 batida no sino: atenção, a gaiola vai mexer."
+msgstr "敲钟1下：注意，罐笼要动了。"
+
+#: scripts/game/logic_epilogo.gd:40
+msgid "Solte a trava antes de girar."
+msgstr "转动之前先松开卡锁。"
+
+#: scripts/game/logic_epilogo.gd:40
+msgid "3 batidas: a gaiola desce."
+msgstr "敲3下：罐笼下降。"
+
+#: scripts/game/logic_epilogo.gd:40
+msgid "Gire a manivela e desça no freio."
+msgstr "转动摇把，靠刹车慢慢放下。"
+
+#: scripts/game/logic_epilogo.gd:43
+msgid "Bater 1 vez no sino"
+msgstr "敲钟1下"
+
+#: scripts/game/logic_epilogo.gd:43
+msgid "Bater 3 vezes no sino"
+msgstr "敲钟3下"
+
+#: scripts/game/logic_epilogo.gd:44
+msgid "Soltar a trava"
+msgstr "松开卡锁"
+
+#: scripts/game/logic_epilogo.gd:44
+msgid "Girar a manivela"
+msgstr "转动摇把"
+
+#: scripts/game/logic_epilogo.gd:44
+msgid "Frear"
+msgstr "刹车"
+
+#: scripts/game/logic_epilogo.gd:47 scripts/game/logic_epilogo.gd:49
+msgid "Joaquim Monteverde"
+msgstr "Joaquim Monteverde"
+
+#: scripts/game/logic_epilogo.gd:47 scripts/game/logic_epilogo.gd:53
+msgid "Augusto Monteverde"
+msgstr "Augusto Monteverde"
+
+#: scripts/game/logic_epilogo.gd:47
+msgid "Ester Monteverde"
+msgstr "Ester Monteverde"
+
+#: scripts/game/logic_epilogo.gd:47
+msgid "Celeste Monteverde"
+msgstr "Celeste Monteverde"
+
+#: scripts/game/logic_epilogo.gd:47 scripts/game/logic_epilogo.gd:51
+msgid "Damião Ramos"
+msgstr "Damião Ramos"
+
+#: scripts/game/logic_epilogo.gd:49
+msgid "Relatório: quem provocou o sinistro?"
+msgstr "报告：谁造成了事故？"
+
+#: scripts/game/logic_epilogo.gd:50
+msgid "Quem mandou fechar a galeria e acender o pavio com os homens lá dentro?"
+msgstr "是谁下令封住坑道、在人还在里面时点燃引信？"
+
+#: scripts/game/logic_epilogo.gd:51
+msgid "Relatório: quem acendeu o pavio, a mando dele?"
+msgstr "报告：谁受他指使点燃了引信？"
+
+#: scripts/game/logic_epilogo.gd:52
+msgid "Às 3h00, um homem de chapéu riscou o fósforo. Quem recebeu a pepita pelo serviço?"
+msgstr "3点整，一个戴帽子的人划着了火柴。是谁为这件差事拿了金块？"
+
+#: scripts/game/logic_epilogo.gd:53
+msgid "Relatório: quem atestou em falso?"
+msgstr "报告：谁做了假证明？"
+
+#: scripts/game/logic_epilogo.gd:54
+msgid "O laudo de 1899 diz \"desabamento natural\". Os atestados da botica dizem \"febre\". Quem assinou?"
+msgstr "1899年的鉴定写着“自然坍塌”。药房的证明写着“发烧”。是谁签的字？"
+
+#: scripts/game/logic_epilogo.gd:60
+msgid "Saí da mina com o dia claro. A carruagem me esperava na estrada e me trouxe de volta ao casarão, pela cocheira."
+msgstr "我走出矿井时天已大亮。马车在路上等我，把我从马车房那边送回了宅子。"
+
+#: scripts/game/logic_epilogo.gd:61
+msgid "O relatório da perícia está em branco. Para a Companhia pagar ou cobrar, preciso de três nomes: quem provocou, quem acendeu, quem atestou."
+msgstr "查勘报告是空白的。公司要赔还是要追讨，我都需要三个名字：谁造成的，谁点燃的，谁作的证明。"
+
+#: scripts/game/logic_epilogo.gd:62
+msgid "A carruagem para na cocheira do casarão. O cocheiro desce sem uma palavra e some atrás dos cavalos."
+msgstr "马车停在宅子的马车房里。车夫一言不发地下来，消失在马匹后面。"
+
+#: scripts/game/logic_epilogo.gd:71
+msgid "Arreios, rédeas e um chicote, engraxados para uma noite de festa."
+msgstr "马具、缰绳和一根鞭子，为一个喜庆的夜晚擦得锃亮。"
+
+#: scripts/game/logic_epilogo.gd:72
+msgid "Arreios e rédeas gastos, ainda bem cuidados. Alguém continua engraxando o couro."
+msgstr "马具和缰绳都旧了，但保养得很好。有人一直在给皮子上油。"
+
+#: scripts/game/logic_epilogo.gd:74
+msgid "Um chapéu de feltro surrado, pendurado num prego: copa amassada no meio, aba virada para baixo na frente e uma pena cinzenta na fita."
+msgstr "一顶破旧的毡帽挂在钉子上：帽顶中间压瘪了，前面的帽檐朝下翻，帽带上插着一根灰色羽毛。"
+
+#: scripts/game/logic_epilogo.gd:78
+msgid "Um banco comprido, liso de tanto uso."
+msgstr "一条长凳，被用得很光滑。"
+
+#: scripts/game/logic_epilogo.gd:79
+msgid "Um banco comprido. Em cima dele, uma caixa de lata amassada, de cadeado."
+msgstr "一条长凳。凳子上有一个压瘪的铁皮盒，挂着锁。"
+
+#: scripts/game/logic_epilogo.gd:83
+msgid "O cavalo come o feno sem pressa. Lá fora, a torre do poço está acesa."
+msgstr "马不慌不忙地吃着干草。外面，竖井的井架亮着灯。"
+
+#: scripts/game/logic_epilogo.gd:84
+msgid "O cavalo da carruagem, ainda suado da estrada. Ele me olha e volta ao feno."
+msgstr "拉车的马，赶路的汗还没干。它看了我一眼，又回去吃草。"
+
+#: scripts/game/logic_epilogo.gd:88
+msgid "A cama do coronel, feita para uma noite que ainda não acabou. A vela da mesinha está acesa."
+msgstr "上校的床，为一个还没结束的夜晚铺好了。小桌上的蜡烛点着。"
+
+#: scripts/game/logic_epilogo.gd:89
+msgid "A cama do coronel, arrumada. Uma fita preta no espaldar. Ninguém dormiu aqui depois dele."
+msgstr "上校的床，整整齐齐。床头系着一条黑带。他死后再没人在这里睡过。"
+
+#: scripts/game/logic_epilogo.gd:94
+msgid "A gaiola do bem-te-vi, de portinhola aberta. Na madeira, uma linha amarela amarrada num nó."
+msgstr "Bem-te-vi的鸟笼，小门开着。木头上系着一根黄线，打了个结。"
+
+#: scripts/game/logic_epilogo.gd:95
+msgid "A gaiola de onde o bem-te-vi cantou às 3h17. Celeste abriu a portinhola na manhã seguinte."
+msgstr "3点17分Bem-te-vi在这个笼子里叫过。第二天早上，Celeste打开了笼门。"
+
+#: scripts/game/logic_epilogo.gd:97
+msgid "Lá fora, o quintal escuro e a torre do poço, com a gaiola de descer lá em cima."
+msgstr "外面是漆黑的院子和竖井的井架，升降罐笼在最上面。"
+
+#: scripts/game/logic_epilogo.gd:98
+msgid "Pela janela, o quintal e a torre do poço velho. A gaiola de descer está presa lá no alto."
+msgstr "窗外是院子和旧竖井的井架。升降罐笼卡在最上面。"
+
+#: scripts/game/logic_epilogo.gd:110
+msgid "A boca do poço, escura. Lá embaixo, água correndo, e ar frio com cheiro de terra molhada."
+msgstr "井口一片漆黑。下面有流水声，冷风带着湿土的气味。"
+
+#: scripts/game/logic_epilogo.gd:111
+msgid "A boca do poço, acesa por um lampião. Daqui se desce à galeria nova, por dentro da terra."
+msgstr "井口被一盏马灯照亮。从这里穿过地下，可以下到新坑道。"
+
+#: scripts/game/logic_epilogo.gd:121
+msgid "O banco está vazio. A caixa de lata ainda não está aqui."
+msgstr "长凳上空空的。铁皮盒还不在这里。"
+
+#: scripts/game/logic_epilogo.gd:124
+msgid "A caixa de lata do cocheiro, aberta e vazia. O vale está comigo."
+msgstr "车夫的铁皮盒，开着，空了。凭条在我手里。"
+
+#: scripts/game/logic_epilogo.gd:126
+msgid "Caixa de lata. Na tampa, riscado: \"A hora que não esqueço.\""
+msgstr "铁皮盒。盒盖上刻着：“我忘不了的那个时刻。”"
+
+#: scripts/game/logic_epilogo.gd:132
+msgid "O cadeado não cede. Que hora um homem não esqueceria?"
+msgstr "锁打不开。一个人忘不了的会是哪个时刻？"
+
+#: scripts/game/logic_epilogo.gd:135
+msgid "A caixa de lata do cocheiro abriu com 3-0-0, a hora em que o pavio foi aceso. Dentro, um vale de uma pepita de ouro, assinado J. M."
+msgstr "车夫的铁皮盒用3-0-0打开了，正是引信点燃的时刻。里面是一张一块金块的凭条，署名J. M.。"
+
+#: scripts/game/logic_epilogo.gd:137
+msgid "3h00. O cadeado cede. Dentro, embrulhado num lenço, um vale de papel com o selo do coronel."
+msgstr "3点整。锁开了。里面用手帕包着一张纸凭条，盖着上校的印。"
+
+#: scripts/game/logic_epilogo.gd:145
+msgid "O chapéu de feltro com a pena, sobre a plaquinha \"D. Ramos, apontador\"."
+msgstr "那顶插着羽毛的毡帽，下面的小牌子写着“D. Ramos，记工员”。"
+
+#: scripts/game/logic_epilogo.gd:147
+msgid "De quem é o chapéu do prego?"
+msgstr "钉子上的帽子是谁的？"
+
+#: scripts/game/logic_epilogo.gd:149
+msgid "Quatro chapéus, cada um sobre a sua plaquinha. Em 1924, só um deles ficou no prego da cocheira."
+msgstr "四顶帽子，每顶下面都有一块小名牌。到了1924年，只剩一顶挂在马车房的钉子上。"
+
+#: scripts/game/logic_epilogo.gd:155
+msgid "Tonho, tratador: um chapéu de palha. O do prego é de feltro."
+msgstr "Tonho，马夫：一顶草帽。钉子上的是毡帽。"
+
+#: scripts/game/logic_epilogo.gd:158
+msgid "Um chapéu-coco, preto e duro. Augusto nunca usou outro."
+msgstr "一顶圆顶礼帽，又黑又硬。Augusto从没戴过别的帽子。"
+
+#: scripts/game/logic_epilogo.gd:161
+msgid "Bastião, cocheiro: feltro e aba virada, mas sem pena. O do prego tem uma pena cinzenta na fita."
+msgstr "Bastião，车夫：毡帽、帽檐朝下，但没有羽毛。钉子上那顶的帽带上插着灰色羽毛。"
+
+#: scripts/game/logic_epilogo.gd:164
+msgid "Em 1899, o chapéu de feltro com a pena era de D. Ramos, apontador da mina. Em 1924, está no prego da cocheira: o apontador virou o cocheiro do coronel."
+msgstr "1899年，那顶插着羽毛的毡帽属于矿上的记工员D. Ramos。1924年，它挂在马车房的钉子上：记工员成了上校的车夫。"
+
+#: scripts/game/logic_epilogo.gd:166
+msgid "\"D. Ramos, apontador.\" O apontador da mina, o homem do livro de ponto. Vinte e cinco anos depois, ele dirige a carruagem do coronel."
+msgstr "“D. Ramos，记工员。”矿上的记工员，管考勤簿的人。二十五年后，他给上校赶马车。"
+
+#: scripts/game/logic_epilogo.gd:173
+msgid "A carruagem nova, de lanterna acesa, pronta para sair. O cocheiro de hoje não é o de 1924."
+msgstr "新马车，车灯点着，随时可以出发。今晚的车夫不是1924年的那个。"
+
+#: scripts/game/logic_epilogo.gd:176
+msgid "Damião ficou sentado no estribo, olhando o chão. Já disse tudo o que tinha para dizer."
+msgstr "Damião坐在踏板上，看着地面。该说的他都说了。"
+
+#: scripts/game/logic_epilogo.gd:179
+msgid "Alguém respira dentro da carruagem, de cortina fechada. O cocheiro não quer conversa."
+msgstr "马车里有人在呼吸，帘子拉着。车夫不肯说话。"
+
+#: scripts/game/logic_epilogo.gd:183
+msgid "Mostro o vale pela janela. A cortina não se mexe. — Não sei ler, senhora. Não sei de vale nenhum."
+msgstr "我把凭条举到车窗前。帘子一动不动。——我不识字，太太。什么凭条我都不知道。"
+
+#: scripts/game/logic_epilogo.gd:189
+msgid "Damião Ramos, apontador em 1899 e cocheiro do coronel desde então: às 3h00 de 14/08/1899 ele riscou o fósforo do pavio, a mando do coronel. Foi pago com uma pepita."
+msgstr "Damião Ramos，1899年的记工员，从那以后一直是上校的车夫：1899年8月14日3点整，他受上校指使，划着火柴点燃了引信。报酬是一块金块。"
+
+#: scripts/game/logic_epilogo.gd:190
+msgid "Damião pôs a pepita e um punhado de terra da mina na boca do coronel, no velório: \"Para ele levar o ouro que custou os homens.\""
+msgstr "守灵时，Damião把金块和一把矿井的土放进了上校嘴里：“让他把那些人用命换来的金子带走。”"
+
+#: scripts/game/logic_epilogo.gd:192
+msgid "Damião Ramos desce da carruagem e tira o chapéu. — Fui eu que risquei o fósforo, às três. Ele me pagou com uma pepita. No velório, devolvi: pus a pepita e a terra da mina na boca dele, para ele levar. Tome. Tirei isto do poço em 1899, para ninguém mais descer."
+msgstr "Damião Ramos从马车上下来，摘下帽子。——火柴是我划的，三点整。他用一块金块付了我。守灵那天，我还给他了：把金块和矿上的土放进他嘴里，让他带走。拿着。这是我1899年从竖井上卸下来的，好让谁也别再下去。"
+
+#: scripts/game/logic_epilogo.gd:200
+msgid "O portão do quintal, aberto. Lá fora, a torre do poço tem um lampião aceso."
+msgstr "院子的铁门开着。外面，竖井的井架上点着一盏马灯。"
+
+#: scripts/game/logic_epilogo.gd:203
+msgid "O portão do quintal, aberto. A seta leva ao poço velho."
+msgstr "院子的铁门开着。箭头通往旧竖井。"
+
+#: scripts/game/logic_epilogo.gd:207
+msgid "O portão do quintal, trancado com um cadeado grande. Pelas grades, a torre do poço velho."
+msgstr "院子的铁门挂着一把大锁。透过栏杆，能看见旧竖井的井架。"
+
+#: scripts/game/logic_epilogo.gd:212
+msgid "Abri o portão do quintal com a chave de Ester. O caminho leva ao poço velho da mina."
+msgstr "我用Ester的钥匙打开了院子的铁门。小路通向矿上的旧竖井。"
+
+#: scripts/game/logic_epilogo.gd:214
+msgid "O cadeado cede com um estalo de ferrugem. O portão do quintal se abre para o poço velho."
+msgstr "锁咔嚓一声，铁锈掉落。院子的铁门向旧竖井打开了。"
+
+#: scripts/game/logic_epilogo.gd:223
+msgid "Na mesinha, só a vela acesa. O remédio ainda não está aqui."
+msgstr "小桌上只有点着的蜡烛。药还不在这里。"
+
+#: scripts/game/logic_epilogo.gd:227
+msgid "No quarto do coronel, um vidro de dedaleira com o rótulo na letra de Augusto: \"10 gotas às 2h40. — A.\" A hora do atestado é a hora do remédio."
+msgstr "上校的卧室里有一瓶洋地黄，标签是Augusto的笔迹：“2点40分，10滴。— A.”证明上的时间，就是吃药的时间。"
+
+#: scripts/game/logic_epilogo.gd:230
+msgid "Um vidro de dedaleira, quase vazio, e uma colher. No rótulo, a letra de Augusto: \"10 gotas às 2h40. — A.\""
+msgstr "一瓶洋地黄，几乎空了，还有一把勺子。标签上是Augusto的笔迹：“2点40分，10滴。— A.”"
+
+#: scripts/game/logic_epilogo.gd:235
+msgid "O relógio do quarto anda: quase três da manhã. O coronel ainda não se deitou."
+msgstr "卧室的钟在走：快凌晨三点了。上校还没睡下。"
+
+#: scripts/game/logic_epilogo.gd:238
+msgid "O relógio do quarto marca 3h17, como todos os outros da casa."
+msgstr "卧室的钟指着3点17分，和宅子里所有的钟一样。"
+
+#: scripts/game/logic_epilogo.gd:241
+msgid "O relógio do quarto parou às 2h40. É a única hora diferente nesta casa."
+msgstr "卧室的钟停在2点40分。这是这座宅子里唯一不同的时刻。"
+
+#: scripts/game/logic_epilogo.gd:243
+msgid "Relógio do quarto"
+msgstr "卧室的钟"
+
+#: scripts/game/logic_epilogo.gd:244
+msgid "Parado às 2h40, a hora do remédio e do atestado. No verso do atestado, a letra tremida: \"Os relógios não mentem.\""
+msgstr "停在2点40分，吃药和开证明的时间。证明背面，颤抖的笔迹写着：“钟不会说谎。”"
+
+#: scripts/game/logic_epilogo.gd:250
+msgid "2h40 é a hora que Augusto escreveu. O relógio não se mexe."
+msgstr "2点40分是Augusto写下的时间。钟一动不动。"
+
+#: scripts/game/logic_epilogo.gd:254
+msgid "O pêndulo balança e para. Não é essa a hora."
+msgstr "钟摆晃了晃，停了。不是这个时间。"
+
+#: scripts/game/logic_epilogo.gd:257
+msgid "Bilhete de Ester, escondido no relógio do quarto: às 2h40 Augusto deu o remédio. Às 3h17 o bem-te-vi cantou na gaiola, Joaquim acordou gritando os nomes dos homens e o coração parou. Augusto escreveu 2h40."
+msgstr "Ester的字条，藏在卧室的钟里：2点40分Augusto给了药。3点17分Bem-te-vi在笼子里叫了，Joaquim惊醒，喊着那些人的名字，心脏停了。Augusto写的是2点40分。"
+
+#: scripts/game/logic_epilogo.gd:258
+msgid "Ester deixou a chave do portão do quintal com o bilhete: \"Celeste está no poço.\""
+msgstr "Ester把院子铁门的钥匙和字条放在一起：“Celeste在竖井那里。”"
+
+#: scripts/game/logic_epilogo.gd:260
+msgid "3h17. Atrás do mostrador, uma portinhola se abre. Um bilhete de letra tremida e uma chave: \"Às 3h17 o pássaro cantou e ele gritou os nomes. Augusto escreveu 2h40. A chave é do portão. Celeste está no poço. — E.\""
+msgstr "3点17分。表盘后面，一扇小门打开了。一张笔迹颤抖的字条和一把钥匙：“3点17分鸟叫了，他喊出了那些名字。Augusto写的是2点40分。钥匙是铁门的。Celeste在竖井那里。— E.”"
+
+#: scripts/game/logic_epilogo.gd:269
+msgid "Livro do ouro do coronel, 1899: dez libras de ouro da galeria nova, por fora dos livros da Companhia. Em 14/08, uma pepita ao apontador D. R., pelo serviço da madrugada."
+msgstr "上校的金账，1899年：新坑道出了十磅金子，不入公司的账。8月14日，一块金块给记工员D. R.，酬谢凌晨的差事。"
+
+#: scripts/game/logic_epilogo.gd:273
+msgid "O livro do ouro, aberto ao lado da balança. A galeria nova dava ouro, e o ouro não ia para a Companhia."
+msgstr "金账摊在天平旁边。新坑道在出金子，而金子没有进公司。"
+
+#: scripts/game/logic_epilogo.gd:278
+msgid "O relatório está assinado e lacrado. Falta só uma coisa nesta casa."
+msgstr "报告已经签好封好。这座宅子里只剩一件事。"
+
+#: scripts/game/logic_epilogo.gd:281
+msgid "A escrivaninha do coronel, de tampa fechada. Um bom lugar para escrever um relatório."
+msgstr "上校的写字台，盖子合着。写报告的好地方。"
+
+#: scripts/game/logic_epilogo.gd:285
+msgid "Ainda não. Tenho a confissão de uma carta, mas um relatório pede provas: quem acendeu, quem ganhou com o ouro, quando ele morreu."
+msgstr "还不行。我有一封信里的认罪，但报告需要证据：谁点的火，谁从金子里得了好处，他是几点死的。"
+
+#: scripts/game/logic_epilogo.gd:306
+msgid "%s: uma perita não escreve um nome sem prova."
+msgstr "%s：查勘员不会在没有证据时写下名字。"
+
+#: scripts/game/logic_epilogo.gd:314
+msgid "Relatório assinado: sinistro provocado por Joaquim Monteverde; pavio aceso por Damião Ramos, a mando dele; laudo e atestados falsos de Augusto Monteverde. A cláusula IV anula a indenização de 1899."
+msgstr "报告已签：事故由Joaquim Monteverde造成；引信由Damião Ramos受其指使点燃；鉴定和证明由Augusto Monteverde伪造。第四条使1899年的赔款无效。"
+
+#: scripts/game/logic_epilogo.gd:316
+msgid "Assino: Lúcia Vaz, perita. A cláusula IV anula a indenização de 1899. Pela primeira vez, os 31 estão num papel oficial com a causa certa."
+msgstr "我签下：Lúcia Vaz，查勘员。第四条使1899年的赔款无效。这是第一次，那31个人以正确的死因写在了一份正式文件上。"
+
+#: scripts/game/logic_epilogo.gd:326
+msgid "Placa do sarilho, 1899: 1 batida no sino (atenção), soltar a trava, 3 batidas (desce), girar a manivela e descer no freio."
+msgstr "绞车牌子，1899年：敲钟1下（注意），松开卡锁，敲3下（下降），转动摇把，靠刹车放下。"
+
+#: scripts/game/logic_epilogo.gd:330
+msgid "Uma placa de madeira pregada no poste do sarilho, pintada de novo."
+msgstr "一块木牌钉在绞车的柱子上，刚刷过漆。"
+
+#: scripts/game/logic_epilogo.gd:335
+msgid "O sarilho, com a manivela no lugar e a corda esticada. Um sino pequeno no poste, para os sinais."
+msgstr "绞车，摇把装在上面，绳子绷紧。柱子上有一个小钟，用来打信号。"
+
+#: scripts/game/logic_epilogo.gd:338
+msgid "O sarilho travado de novo. A gaiola está aqui embaixo."
+msgstr "绞车又锁住了。罐笼已经降到下面。"
+
+#: scripts/game/logic_epilogo.gd:341
+msgid "O sarilho do poço, sem a manivela: só um buraco quadrado no eixo. A gaiola ficou presa lá no alto."
+msgstr "竖井的绞车没有摇把：轴上只有一个方孔。罐笼卡在最上面。"
+
+#: scripts/game/logic_epilogo.gd:344
+msgid "O eixo do sarilho tem um buraco quadrado do tamanho da manivela de Damião."
+msgstr "绞车的轴上有个方孔，正好是Damião那根摇把的大小。"
+
+#: scripts/game/logic_epilogo.gd:346
+msgid "Descer a gaiola"
+msgstr "放下罐笼"
+
+#: scripts/game/logic_epilogo.gd:346
+msgid "Descer"
+msgstr "放下"
+
+#: scripts/game/logic_epilogo.gd:347
+msgid "Manivela encaixada. O sino do poste ainda tem badalo."
+msgstr "摇把装好了。柱子上的钟还有钟舌。"
+
+#: scripts/game/logic_epilogo.gd:353
+msgid "A corda range e trava. Não foi assim que a placa mandou."
+msgstr "绳子吱嘎作响，卡住了。牌子上不是这么说的。"
+
+#: scripts/game/logic_epilogo.gd:358
+msgid "Desci a gaiola do poço pelos sinais de 1899. Dentro dela, um ninho de bem-te-vi, amarrado com linha amarela."
+msgstr "我按1899年的信号放下了竖井的罐笼。里面有一个Bem-te-vi的鸟窝，用黄线绑着。"
+
+#: scripts/game/logic_epilogo.gd:360
+msgid "Uma batida, a trava, três batidas. A manivela gira e a gaiola desce devagar, no freio, até a boca do poço. Dentro dela, um ninho."
+msgstr "敲一下，松开卡锁，敲三下。摇把转动，罐笼靠着刹车慢慢降到井口。里面有一个鸟窝。"
+
+#: scripts/game/logic_epilogo.gd:367
+msgid "A gaiola de descer, lá no alto da torre, pronta para a turma da madrugada."
+msgstr "升降罐笼在井架最上面，等着夜班的工人。"
+
+#: scripts/game/logic_epilogo.gd:370
+msgid "A gaiola de descer, presa lá no alto da torre. Daqui não alcanço."
+msgstr "升降罐笼卡在井架最上面。从这里够不着。"
+
+#: scripts/game/logic_epilogo.gd:373
+msgid "A gaiola, de portinhola aberta. O ninho ficou; o pássaro voltou ao alto da torre."
+msgstr "罐笼的小门开着。鸟窝留下了；鸟回到了井架顶上。"
+
+#: scripts/game/logic_epilogo.gd:377
+msgid "Um bem-te-vi choca num ninho, dentro da gaiola de ferro. Antes de abrir a portinhola, quero terminar o meu relatório."
+msgstr "一只Bem-te-vi在铁罐笼里的窝上孵蛋。打开小门之前，我想先写完我的报告。"
+
+#: scripts/game/logic_epilogo.gd:380
+msgid "Abri a gaiola do poço. O bem-te-vi voou para o alto da torre e cantou. Atrás de mim, Celeste disse o meu nome."
+msgstr "我打开了竖井的罐笼。Bem-te-vi飞上井架顶端，叫了一声。在我身后，Celeste叫了我的名字。"
+
+#: scripts/game/logic_epilogo.gd:382
+msgid "Abro a portinhola. O bem-te-vi sai, sobe até a roda da torre e canta uma vez. Atrás de mim, uma voz que não fala há vinte e cinco anos: — Lu."
+msgstr "我打开小门。Bem-te-vi飞出来，落到井架的轮子上，叫了一声。在我身后，一个二十五年没开过口的声音：——Lu。"
+
 #: scripts/game/logic_prologo.gd:28
 msgid "A mala está vazia. Só cheiro de viagem."
 msgstr "手提箱空了。只剩旅途的气味。"
@@ -4511,7 +5239,7 @@ msgstr "1899年，照片之中"
 msgid "Fotografar (%d)"
 msgstr "拍照（%d）"
 
-#: scripts/main.gd:375
+#: scripts/main.gd:385
 msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
 msgstr "%s已拿在手上。点击场景使用，或再次点击物品查看。"
 
@@ -4567,7 +5295,7 @@ msgstr " · 请先完成上一章"
 msgid "Capítulos"
 msgstr "章节"
 
-#: scripts/ui/menus.gd:149 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:149 scripts/ui/menus.gd:259 scripts/ui/panels/title_screen.gd:65
 msgid "Créditos"
 msgstr "制作人员"
 
@@ -4603,7 +5331,7 @@ msgstr "序章完"
 msgid "Nomes dos mineiros encontrados: %d de 31."
 msgstr "找到的矿工名字：%d / 31。"
 
-#: scripts/ui/menus.gd:189
+#: scripts/ui/menus.gd:189 scripts/ui/menus.gd:246
 msgid "Seguir para o casarão"
 msgstr "前往庄园"
 
@@ -4767,13 +5495,37 @@ msgstr "我看见了。bem-te-vi看见了。现在，我想起来了。"
 msgid "Fim do Capítulo 5"
 msgstr "第五章完"
 
-#: scripts/ui/menus.gd:245
-msgid "Epílogo — A Gaiola: em breve. Nomes dos mineiros encontrados: %d de 31."
-msgstr "尾声 — 鸟笼：敬请期待。找到的矿工名字：%d / 31。"
+#: scripts/ui/menus.gd:249
+msgid "O bem-te-vi canta no alto da torre. Atrás de mim, Celeste, de luto, com um carretel de linha amarela na mão."
+msgstr "Bem-te-vi在井架顶上鸣叫。在我身后，Celeste穿着丧服，手里拿着一卷黄线。"
 
-#: scripts/ui/menus.gd:246
-msgid "Jogar o capítulo de novo"
-msgstr "再玩一次本章"
+#: scripts/ui/menus.gd:250
+msgid "— Lu. — A voz dela falha, como uma porta que ninguém abre há vinte e cinco anos."
+msgstr "——Lu。——她的声音发颤，像一扇二十五年没人推开的门。"
+
+#: scripts/ui/menus.gd:251
+msgid "Eu não sabia que lembrava do cheiro dela. Lembro."
+msgstr "我不知道自己还记得她的气味。我记得。"
+
+#: scripts/ui/menus.gd:252
+msgid "O relatório vai para o Rio no trem das 5h10. A Companhia vai cobrar o que pagou, e a família de cada um dos 31 vai saber a causa certa."
+msgstr "报告搭5点10分的火车去里约。公司会追回赔款，那31个人的每一个家庭都会知道真正的死因。"
+
+#: scripts/ui/menus.gd:253
+msgid "No casarão, um por um, os relógios voltam a andar."
+msgstr "宅子里，一座接一座，钟又走了起来。"
+
+#: scripts/ui/menus.gd:254
+msgid "O pássaro viu tudo. Agora, todo mundo vai ver."
+msgstr "那只鸟看见了一切。现在，所有人都会看见。"
+
+#: scripts/ui/menus.gd:257
+msgid "Celeste me entrega o manto dos nomes, dobrado. Os 31 estão comigo: eu achei cada um."
+msgstr "Celeste把叠好的名字斗篷交给我。那31个人都在我这里：每一个都是我找到的。"
+
+#: scripts/ui/menus.gd:258
+msgid "Fim"
+msgstr "完"
 
 #: scripts/ui/modals.gd:59
 msgid "%s pronto para usar. Toque no lugar certo da cena."
@@ -4995,7 +5747,7 @@ msgstr "长"
 msgid "Apitar o sinal"
 msgstr "吹出信号"
 
-#: scripts/ui/panels/sequence_panel.gd:59
+#: scripts/ui/panels/sequence_panel.gd:63
 msgid "Apagar"
 msgstr "清除"
 
@@ -5094,6 +5846,12 @@ msgstr "中"
 #: scripts/ui/panels/zoom_panel.gd:303
 msgid "Direita"
 msgstr "右"
+
+#~ msgid "Epílogo — A Gaiola: em breve. Nomes dos mineiros encontrados: %d de 31."
+#~ msgstr "尾声 — 鸟笼：敬请期待。找到的矿工名字：%d / 31。"
+
+#~ msgid "Jogar o capítulo de novo"
+#~ msgstr "再玩一次本章"
 
 #~ msgid "Capítulo 5 — A Mina da Aurora: em breve. Nomes dos mineiros encontrados: %d de 31."
 #~ msgstr "第五章 — 曙光矿：敬请期待。找到的矿工名字：%d / 31。"
