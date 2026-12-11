@@ -68,7 +68,7 @@
 
 - [x] Roteiro, puzzles e os 4 últimos nomes (0.9.0, `docs/epilogo-a-gaiola.md`), com arte gerada no Gemini.
 - [ ] Aprovação do roteiro pelo Jean.
-- [ ] Fontes CJK: recortar de novo com os caracteres novos do epílogo (`tools/recortar_fonte_cjk.py`).
+- [x] Fontes CJK recortadas de novo com os caracteres novos do epílogo (0.9.0).
 - [ ] Revisão de jogo no aparelho.
 
 ## Tamanho

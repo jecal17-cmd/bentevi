@@ -10,7 +10,7 @@ Protótipo jogável do **prólogo**, dos **Capítulos 1 a 5** e do **Epílogo** 
 
 - **Epílogo — A Gaiola** jogável, com arte gerada no Gemini (Nano Banana): cocheira, quarto do coronel e poço velho, em 1924 e 1899. 11 etapas e 6 puzzles: a caixa de lata do cocheiro (3-0-0), os chapéus de 1899, a confissão de Damião Ramos, o relógio do quarto acertado na hora verdadeira, os sinais do sarilho e o relatório da perícia com três nomes. No fim, o bem-te-vi sai da gaiola. Os 4 últimos nomes de mineiros (31 de 31).
 - O fim do Capítulo 5 leva ao epílogo; a tela final tem botão de créditos.
-- Textos novos nos 6 idiomas. **Pendente:** as fontes chinesas, japonesa e coreana ainda não têm todos os caracteres novos (`tools/recortar_fonte_cjk.py`).
+- Textos novos nos 6 idiomas; fontes chinesas, japonesa e coreana recortadas de novo com os caracteres do epílogo.
 - Desenho em `docs/epilogo-a-gaiola.md`; prompts em `docs/prompts-arte-v0.9.0.md`.
 
 ## Versão 0.8.0
