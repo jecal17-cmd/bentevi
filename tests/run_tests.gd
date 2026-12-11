@@ -855,7 +855,8 @@ func test_art_patches() -> void:
 		check(ResourceLoader.exists(png) == PatchPos.POS.has(p["patch"]), "remendo %s: imagem e posição andam juntas" % p["patch"])
 	for n in ["nave_1924_sem_boneca", "nave_1924_sem_folheto", "nave_1924_sem_apagador", "nave_1924_campanario_aberto",
 			"nave_1924_cabeca", "nave_1924_braco", "nave_1924_perna", "nave_1924_peito_aberto",
-			"coro_1924_cabeca_caida", "coro_1924_tombo_aberto"]:
+			"coro_1924_cabeca_caida", "coro_1924_tombo_aberto",
+			"cocheira_1924_caixa_aberta", "cocheira_1924_portao_aberto", "poco_1924_gaiola_aberta"]:
 		check(PatchPos.POS.has(n), "remendo %s gerado" % n)
 	var gs = fresh()
 	var ids := func(): return Content.hotspots_for("espelho", 1924, gs).map(func(h): return h["id"])

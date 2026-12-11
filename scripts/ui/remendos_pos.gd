@@ -29,4 +29,7 @@ const POS := {
 	"balcao_1924_bandeja": Vector2(45, 550),
 	"balcao_1899_tabela": Vector2(1025, 102),
 	"balcao_1899_bandeja": Vector2(45, 550),
+	"cocheira_1924_caixa_aberta": Vector2(836, 616),
+	"cocheira_1924_portao_aberto": Vector2(1376, 426),
+	"poco_1924_gaiola_aberta": Vector2(1063, 671),
 }

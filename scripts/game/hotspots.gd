@@ -287,6 +287,10 @@ const ART_PATCHES := [
 	{"view": "balcao", "era": 1899, "unless": "_nunca", "patch": "balcao_1899_tabela"},
 	{"view": "balcao", "era": 1899, "unless": "_nunca", "patch": "balcao_1899_bandeja"},
 	{"view": "escritorio", "era": 1899, "flag": "carbureto_pego", "patch": "escritorio_1899_sem_carbureto"},
+	# 0.9.1. Epílogo: a caixa e o portão da cocheira, e a gaiola aberta (sobre a gaiola baixa).
+	{"view": "cocheira", "era": 1924, "flag": "caixa_aberta", "patch": "cocheira_1924_caixa_aberta"},
+	{"view": "cocheira", "era": 1924, "flag": "portao_aberto", "patch": "cocheira_1924_portao_aberto"},
+	{"view": "poco", "era": 1924, "flag": "passaro_solto", "patch": "poco_1924_gaiola_aberta"},
 ]
 
 ## Efeitos desenhados por cima da cena. flag = só com a marca; unless = só sem ela;
