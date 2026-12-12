@@ -76,7 +76,7 @@ const EX_VOTO_CELLS := [Rect2(270, 90, 280, 420), Rect2(690, 100, 230, 400), Rec
 
 const SIGNALS_TABLE := ["Missa: o médio, três vezes.", "Ângelus: o pequeno, três vezes três.",
 	"Festa de Santa Bárbara, 4 de dezembro: todos os sinos, ao meio-dia.",
-	"Morte na mina: conte os mortos.", "O grande, uma vez por dezena;", "o pequeno, uma vez por unidade.",
+	"Morte na mina: conte os mortos.", "Primeiro o grande, uma vez por dezena;", "depois o pequeno, uma vez por unidade.",
 	"O médio fecha o dobre."]
 
 
@@ -210,7 +210,7 @@ static func _tabela(gs, past: bool) -> Dictionary:
 		return {}
 	if not gs.has_flag("leu_tabela"):
 		gs.set_flag("leu_tabela")
-		gs.add_note("Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: o sino grande uma vez por dezena de mortos, o pequeno uma vez por unidade; o médio fecha o dobre.")
+		gs.add_note("Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: primeiro o sino grande, uma vez por dezena de mortos; depois o pequeno, uma vez por unidade; o médio fecha o dobre.")
 		gs.commit()
 	return {"open": "zoom", "art": "tabela_zoom_1899", "overlay": "paper",
 		"data": {"lines": ["Sinais da Capela de Santa Bárbara"] + SIGNALS_TABLE, "rects": [TABELA_RECT], "rules": TABELA_RULES, "wrap": true, "max_size": 64},
@@ -434,10 +434,10 @@ static func _cortina(gs, past: bool) -> Dictionary:
 		return {}
 	if not gs.has_flag("ouviu_voz"):
 		gs.set_flag("ouviu_voz")
-		gs.add_note("Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\"")
+		gs.add_note("Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\"")
 		gs.commit()
 	return {"open": "zoom", "art": "confessionario_zoom_1899", "fallback": {"art": "confessionario_1899", "region": Rect2(500, 470, 1000, 565)},
-		"caption": "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\"",
+		"caption": "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\"",
 		"action": {"label": "Abrir a cortina", "id": "c4_cortina"}}
 
 

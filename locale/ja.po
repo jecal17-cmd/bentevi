@@ -3492,12 +3492,12 @@ msgid "Morte na mina: conte os mortos."
 msgstr "鉱山で死者が出たら：死者を数えよ。"
 
 #: scripts/game/logic_cap4.gd:79
-msgid "O grande, uma vez por dezena;"
-msgstr "大の鐘は、十人ごとに一回。"
+msgid "Primeiro o grande, uma vez por dezena;"
+msgstr "まず大の鐘を、十人ごとに一回。"
 
 #: scripts/game/logic_cap4.gd:79
-msgid "o pequeno, uma vez por unidade."
-msgstr "小の鐘は、一人ごとに一回。"
+msgid "depois o pequeno, uma vez por unidade."
+msgstr "次に小の鐘を、一人ごとに一回。"
 
 #: scripts/game/logic_cap4.gd:80
 msgid "O médio fecha o dobre."
@@ -3592,8 +3592,8 @@ msgid "Uma tabela pregada na parede, comida pelo mofo. Só leio \"Sinais\" no al
 msgstr "壁に打ちつけられた表は、かびに食われている。上の「鐘の合図」しか読めない。"
 
 #: scripts/game/logic_cap4.gd:213
-msgid "Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: o sino grande uma vez por dezena de mortos, o pequeno uma vez por unidade; o médio fecha o dobre."
-msgstr "1899年の鐘の表：聖バルバラの祝日は12月4日。鉱山で死者が出たら、大の鐘を十人ごとに一回、小の鐘を一人ごとに一回、中の鐘で締める。"
+msgid "Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: primeiro o sino grande, uma vez por dezena de mortos; depois o pequeno, uma vez por unidade; o médio fecha o dobre."
+msgstr "1899年の鐘の表：聖バルバラの祝日は12月4日。鉱山で死者が出たら、まず大の鐘を十人ごとに一回、次に小の鐘を一人ごとに一回、最後に中の鐘で締める。"
 
 #: scripts/game/logic_cap4.gd:216
 msgid "Sinais da Capela de Santa Bárbara"
@@ -3848,12 +3848,12 @@ msgid "A cortina do penitente, desbotada. Cheira a mofo e a incenso velho."
 msgstr "告解する者の側のカーテンは色あせ、かびと古い香の匂いがする。"
 
 #: scripts/game/logic_cap4.gd:437
-msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\""
-msgstr "1899年、告解室の格子の向こうで大佐の声：「神父さま、出てこさせるつもりはなかった。一人もだ。新しい坑道が開けば、足りない金が見つかる。Augusto が『熱病』と書けば、誰も聞かない」"
+msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\""
+msgstr "1899年、告解室の格子の向こうで大佐の声：「神父さま、出てこさせるつもりはなかった。一人もだ。新しい坑道が開けば、足りない金が見つかる。Augusto に『熱病』と書かせた。誰も聞かない」"
 
 #: scripts/game/logic_cap4.gd:440
-msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
-msgstr "カーテンの下に乗馬靴。低い男の声：「……出てこさせるつもりはなかった、神父さま。一人もだ。新しい坑道が開けば、足りない金が見つかる。Augusto が『熱病』と書けば、誰も聞かない」。別の声：「それは赦されない、Joaquim」"
+msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
+msgstr "カーテンの下に乗馬靴。低い男の声：「……出てこさせるつもりはなかった、神父さま。一人もだ。新しい坑道が開けば、足りない金が見つかる。Augusto に『熱病』と書かせた。誰も聞かない」。別の声：「それは赦されない、Joaquim」"
 
 #: scripts/game/logic_cap4.gd:441
 msgid "Abrir a cortina"
@@ -5595,11 +5595,11 @@ msgstr "分銅のほうに傾く。"
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "台座に刻印：「公式の時刻に合わせよ」"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "時"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "分"
 
