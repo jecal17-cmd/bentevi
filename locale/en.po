@@ -1076,8 +1076,8 @@ msgid "O bilhete diz \"Assento 14\"; a carta tem um 14 em ponto-cruz. Os escanin
 msgstr "The ticket says “Seat 14”; the letter has a 14 in cross-stitch. The pigeonholes in the ticket office are numbered."
 
 #: scripts/game/content.gd:292
-msgid "Abra o escaninho XIV, na bilheteria de 1924."
-msgstr "Open pigeonhole XIV, in the 1924 ticket office."
+msgid "Vire o bilhete e leia \"Assento 14\". Depois abra o escaninho XIV, na bilheteria de 1924."
+msgstr "Turn the ticket over and read \"Seat 14\". Then open pigeonhole XIV, in the 1924 ticket office."
 
 #: scripts/game/content.gd:293
 msgid "Em 1899, o fogão da bilheteria estava aceso. Alguém queimava papéis."
@@ -1472,8 +1472,8 @@ msgid "Compare a parede de hoje com a da foto de 1899."
 msgstr "Compare today's wall with the one in the 1899 photo."
 
 #: scripts/game/content.gd:325
-msgid "A boneca de madeira não estava lá em 1899. Pegue-a."
-msgstr "The wooden doll wasn't there in 1899. Take it."
+msgid "Veja a parede em 1899: a boneca de madeira não estava lá. Pegue-a em 1924."
+msgstr "Look at the wall in 1899: the wooden doll wasn't there. Take it in 1924."
 
 #: scripts/game/content.gd:326
 msgid "\"Nascida no dia da santa.\" Que dia é esse?"
@@ -1568,8 +1568,8 @@ msgid "A tabela de vidros na parede do balcão diz o relevo de cada uso. Em 1924
 msgstr "The glass chart on the counter wall gives the relief for each use. In 1924 it is mouldy; in 1899, new."
 
 #: scripts/game/content.gd:333
-msgid "Na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."
-msgstr "On the bottle tray, touch the one with ribs and diamonds: the eighth."
+msgid "Em 1899, leia a tabela de vidros. Depois, na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."
+msgstr "In 1899, read the glass chart. Then, on the bottle tray, touch the one with ribs and diamonds: the eighth."
 
 #: scripts/game/content.gd:334
 msgid "O verso do bilhete parece em branco, mas cheira a limão."
@@ -1760,8 +1760,8 @@ msgid "Em 1899, a cocheira tinha quatro chapéus, cada um sobre uma plaquinha. F
 msgstr "In 1899, the coach house had four hats, each above a little name plate. Photograph the coach house and step into the photo."
 
 #: scripts/game/content.gd:349
-msgid "Em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."
-msgstr "In 1899, touch the hats: the battered felt one, brim turned down, with the feather, belongs to \"D. Ramos\"."
+msgid "Olhe o chapéu do prego, em 1924. Depois, em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."
+msgstr "Look at the hat on the nail, in 1924. Then, in 1899, touch the hats: the battered felt one, brim turned down, with the feather, belongs to \"D. Ramos\"."
 
 #: scripts/game/content.gd:350
 msgid "O cocheiro não quer conversa. Talvez mude de ideia diante de um papel."
@@ -2840,6 +2840,10 @@ msgid "Oito frascos cinzentos de pó, rótulos podres. Só o relevo do vidro ain
 msgstr "Eight bottles grey with dust, labels rotten. Only the relief of the glass still says anything."
 
 #: scripts/game/logic_cap2.gd:158
+msgid "%s: %s ao toque. Sem saber o que esse relevo quer dizer, não abro frasco de botica."
+msgstr "%s: %s to the touch. Without knowing what that relief means, I won't open an apothecary bottle."
+
+#: scripts/game/logic_cap2.gd:158
 msgid "%s: %s ao toque. Não é o que procuro."
 msgstr "%s: %s to the touch. Not what I'm looking for."
 
@@ -3778,6 +3782,10 @@ msgstr "Ex-votos of wax and wood, one per nail. Did any of them arrive after 189
 #: scripts/game/logic_cap4.gd:371
 msgid "%s: a cera é antiga, o prego enferrujou com ela. Já estava aqui."
 msgstr "%s: the wax is old, the nail rusted along with it. It was already here."
+
+#: scripts/game/logic_cap4.gd:375
+msgid "%s: não sei dizer se já estava aqui em 1899. Só vendo a parede como era."
+msgstr "%s: I can't tell whether it was already here in 1899. Only by seeing the wall as it was."
 
 #: scripts/game/logic_cap4.gd:374
 msgid "Na parede dos milagres, uma boneca de madeira que não estava lá em 1899. Linha amarela no pescoço. Na base: \"L., nascida no dia da santa. Que viva longe.\""
@@ -4807,6 +4815,10 @@ msgstr "A bowler hat, black and stiff. Augusto never wore any other."
 msgid "Bastião, cocheiro: feltro e aba virada, mas sem pena. O do prego tem uma pena cinzenta na fita."
 msgstr "Bastião, coachman: felt and a turned-down brim, but no feather. The one on the nail has a grey feather in the band."
 
+#: scripts/game/logic_epilogo.gd:167
+msgid "D. Ramos, apontador: feltro amassado, aba virada e uma pena cinzenta na fita. E o chapéu do prego da cocheira, em 1924, como é mesmo?"
+msgstr "D. Ramos, timekeeper: dented felt, turned-down brim and a grey feather in the band. And the hat on the nail in the coach house, in 1924, what was it like again?"
+
 #: scripts/game/logic_epilogo.gd:164
 msgid "Em 1899, o chapéu de feltro com a pena era de D. Ramos, apontador da mina. Em 1924, está no prego da cocheira: o apontador virou o cocheiro do coronel."
 msgstr "In 1899, the felt hat with the feather belonged to D. Ramos, the mine's timekeeper. In 1924, it hangs on the coach house nail: the timekeeper became the colonel's coachman."
@@ -5126,6 +5138,10 @@ msgstr "With the tongs, I pull the paper from the embers. The edges are still sm
 #: scripts/game/logic_prologo.gd:108
 msgid "No fogo, um telegrama começa a queimar. Quente demais para os dedos."
 msgstr "In the fire, a telegram is starting to burn. Too hot for my fingers."
+
+#: scripts/game/logic_prologo.gd:116
+msgid "Escaninho XIV: papéis de algum passageiro. Não é meu para revirar."
+msgstr "Pigeonhole XIV: some passenger's papers. Not mine to rummage through."
 
 #: scripts/game/logic_prologo.gd:116
 msgid "No escaninho XIV, o do meu assento, estava o apito do chefe da estação."

@@ -1076,8 +1076,8 @@ msgid "O bilhete diz \"Assento 14\"; a carta tem um 14 em ponto-cruz. Os escanin
 msgstr "기차표에는 “14번 좌석”, 편지에는 십자수 14. 매표소의 우편함 칸에는 번호가 매겨져 있다."
 
 #: scripts/game/content.gd:292
-msgid "Abra o escaninho XIV, na bilheteria de 1924."
-msgstr "1924년 매표소에서 XIV번 칸을 열자."
+msgid "Vire o bilhete e leia \"Assento 14\". Depois abra o escaninho XIV, na bilheteria de 1924."
+msgstr "기차표를 뒤집어 \"14번 좌석\"을 읽자. 그다음 1924년 매표소에서 XIV번 칸을 열자."
 
 #: scripts/game/content.gd:293
 msgid "Em 1899, o fogão da bilheteria estava aceso. Alguém queimava papéis."
@@ -1472,8 +1472,8 @@ msgid "Compare a parede de hoje com a da foto de 1899."
 msgstr "오늘의 벽과 1899년 사진 속 벽을 비교해 보자."
 
 #: scripts/game/content.gd:325
-msgid "A boneca de madeira não estava lá em 1899. Pegue-a."
-msgstr "나무 인형은 1899년에는 없었다. 집어 들자."
+msgid "Veja a parede em 1899: a boneca de madeira não estava lá. Pegue-a em 1924."
+msgstr "1899년의 벽을 보자. 나무 인형은 없었다. 1924년에서 집어 들자."
 
 #: scripts/game/content.gd:326
 msgid "\"Nascida no dia da santa.\" Que dia é esse?"
@@ -1568,8 +1568,8 @@ msgid "A tabela de vidros na parede do balcão diz o relevo de cada uso. Em 1924
 msgstr "계산대 벽의 유리병 표에 쓰임새마다 무늬가 적혀 있다. 1924년엔 곰팡이투성이, 1899년엔 새것이다."
 
 #: scripts/game/content.gd:333
-msgid "Na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."
-msgstr "병 쟁반에서 세로 홈과 마름모가 있는 병을 만진다: 여덟 번째."
+msgid "Em 1899, leia a tabela de vidros. Depois, na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."
+msgstr "1899년에서 유리병 표를 읽자. 그다음 병 쟁반에서 세로 홈과 마름모가 있는 병을 만진다: 여덟 번째."
 
 #: scripts/game/content.gd:334
 msgid "O verso do bilhete parece em branco, mas cheira a limão."
@@ -1760,8 +1760,8 @@ msgid "Em 1899, a cocheira tinha quatro chapéus, cada um sobre uma plaquinha. F
 msgstr "1899년의 마차 창고에는 모자가 네 개, 각각 작은 이름표 위에 걸려 있었다. 마차 창고를 촬영하고 사진 안으로 들어가자."
 
 #: scripts/game/content.gd:349
-msgid "Em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."
-msgstr "1899년에서 모자를 만져 보자. 찌그러진 펠트에 챙이 아래로 꺾이고 깃털이 달린 것이 \"D. Ramos\"의 것이다."
+msgid "Olhe o chapéu do prego, em 1924. Depois, em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."
+msgstr "1924년에서 못에 걸린 모자를 보자. 그다음 1899년에서 모자를 만져 보자. 찌그러진 펠트에 챙이 아래로 꺾이고 깃털이 달린 것이 \"D. Ramos\"의 것이다."
 
 #: scripts/game/content.gd:350
 msgid "O cocheiro não quer conversa. Talvez mude de ideia diante de um papel."
@@ -2840,6 +2840,10 @@ msgid "Oito frascos cinzentos de pó, rótulos podres. Só o relevo do vidro ain
 msgstr "먼지로 잿빛이 된 병 여덟 개, 라벨은 썩었다. 유리의 무늬만이 아직 무언가를 말해 준다."
 
 #: scripts/game/logic_cap2.gd:158
+msgid "%s: %s ao toque. Sem saber o que esse relevo quer dizer, não abro frasco de botica."
+msgstr "%s: 만져 보니 %s. 이 무늬가 무슨 뜻인지 모르고서는 약방 병을 열지 않는다."
+
+#: scripts/game/logic_cap2.gd:158
 msgid "%s: %s ao toque. Não é o que procuro."
 msgstr "%s: 만져 보니 %s. 내가 찾는 게 아니다."
 
@@ -3778,6 +3782,10 @@ msgstr "밀랍과 나무로 된 봉헌물이 못마다 하나씩. 1899년 이후
 #: scripts/game/logic_cap4.gd:371
 msgid "%s: a cera é antiga, o prego enferrujou com ela. Já estava aqui."
 msgstr "%s: 밀랍은 오래됐고 못도 함께 녹슬었다. 원래 여기 있었다."
+
+#: scripts/game/logic_cap4.gd:375
+msgid "%s: não sei dizer se já estava aqui em 1899. Só vendo a parede como era."
+msgstr "%s: 1899년에 이미 여기 있었는지 알 수 없다. 그때의 벽을 봐야 한다."
 
 #: scripts/game/logic_cap4.gd:374
 msgid "Na parede dos milagres, uma boneca de madeira que não estava lá em 1899. Linha amarela no pescoço. Na base: \"L., nascida no dia da santa. Que viva longe.\""
@@ -4807,6 +4815,10 @@ msgstr "검고 딱딱한 중산모. Augusto는 다른 모자를 쓴 적이 없�
 msgid "Bastião, cocheiro: feltro e aba virada, mas sem pena. O do prego tem uma pena cinzenta na fita."
 msgstr "Bastião, 마부: 펠트에 챙도 꺾였지만 깃털이 없다. 못에 걸린 모자의 띠에는 회색 깃털이 있다."
 
+#: scripts/game/logic_epilogo.gd:167
+msgid "D. Ramos, apontador: feltro amassado, aba virada e uma pena cinzenta na fita. E o chapéu do prego da cocheira, em 1924, como é mesmo?"
+msgstr "D. Ramos, 기록원: 찌그러진 펠트, 꺾인 챙, 띠에 회색 깃털. 1924년 마차 창고의 못에 걸린 모자는 어떻게 생겼더라?"
+
 #: scripts/game/logic_epilogo.gd:164
 msgid "Em 1899, o chapéu de feltro com a pena era de D. Ramos, apontador da mina. Em 1924, está no prego da cocheira: o apontador virou o cocheiro do coronel."
 msgstr "1899년, 깃털 달린 펠트 모자는 광산 기록원 D. Ramos의 것이었다. 1924년, 그것은 마차 창고 못에 걸려 있다. 기록원이 대령의 마부가 된 것이다."
@@ -5126,6 +5138,10 @@ msgstr "집게로 종이를 숯불에서 꺼낸다. 가장자리에서 아직 �
 #: scripts/game/logic_prologo.gd:108
 msgid "No fogo, um telegrama começa a queimar. Quente demais para os dedos."
 msgstr "불 속에서 전보가 타기 시작한다. 손가락으로 잡기엔 너무 뜨겁다."
+
+#: scripts/game/logic_prologo.gd:116
+msgid "Escaninho XIV: papéis de algum passageiro. Não é meu para revirar."
+msgstr "XIV번 칸: 어느 승객의 서류. 내가 뒤질 것이 아니다."
 
 #: scripts/game/logic_prologo.gd:116
 msgid "No escaninho XIV, o do meu assento, estava o apito do chefe da estação."

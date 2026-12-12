@@ -157,6 +157,10 @@ func _draw_chalk_name(c: Control, r: Rect2) -> void:
 
 func _toggle_back() -> void:
 	_showing_back = not _showing_back
+	# O verso é pista (o 14 do bilhete e da carta abre o escaninho do prólogo).
+	if _showing_back and not GameState.has_flag("verso_" + item_id):
+		GameState.set_flag("verso_" + item_id)
+		GameState.save_game()
 	_text.text = Content.item_back(item_id) if _showing_back else Content.item_desc(item_id)
 	_flip.text = "Frente" if _showing_back else "Virar"
 	GameState.play("page")

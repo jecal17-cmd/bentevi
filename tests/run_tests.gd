@@ -84,6 +84,8 @@ func test_prologue_walkthrough() -> void:
 	check(esc.get("open") == "choice" and esc["options"].size() == 8, "escaninhos abrem a grade de 8")
 	check(Logic.choose(gs, "escaninhos", "XI").is_empty(), "escaninho errado: vazio")
 	check(Logic.choose(gs, "escaninhos", "XII").get("open") == "name", "escaninho XII guarda um nome")
+	check(Logic.choose(gs, "escaninhos", "XIV").is_empty() and not gs.has_item("apito"), "sem ver o 14 no verso, o XIV é de outro passageiro")
+	gs.set_flag("verso_bilhete")  # o painel de item marca isto ao virar o bilhete
 	check(not Logic.choose(gs, "escaninhos", "XIV").is_empty() and gs.has_item("apito"), "escaninho XIV dá o apito")
 
 	# 0.7.8: o toque no telegrama (à esquerda do fogão, na porta aberta) abre o fogão,
@@ -305,6 +307,7 @@ func test_chapter2_walkthrough() -> void:
 	var tray: Dictionary = Logic.interact(gs, "bandeja")
 	check(tray.get("open") == "choice" and tray.get("options").size() == 8, "bandeja com 8 frascos")
 	check(Logic.choose(gs, "frascos", "Quinto frasco").is_empty() and not gs.has_flag("frasco_lacrado"), "só losangos: o contraveneno, não serve")
+	check(Logic.choose(gs, "frascos", "Oitavo frasco").is_empty() and not gs.has_flag("frasco_lacrado"), "sem a tabela de vidros, o relevo não diz nada")
 	Logic.enter_photo(gs, "balcao")
 	check(Logic.interact(gs, "tabela_vidros").get("overlay") == "paper" and gs.has_flag("leu_tabela_vidros"), "tabela de vidros legível em 1899")
 	Logic.leave_photo(gs)
@@ -480,6 +483,9 @@ func test_chapter4_walkthrough() -> void:
 	var wall: Dictionary = Logic.interact(gs, "parede_milagres")
 	check(wall.get("open") == "choice" and wall.get("options").size() == 8, "a parede de 1924 tem oito ex-votos")
 	check(Logic.choose(gs, "ex_votos", "Casinha de madeira").is_empty(), "a casinha já estava lá")
+	gs.flags.erase("viu_parede_1899")
+	check(Logic.choose(gs, "ex_votos", "Boneca de madeira").is_empty() and not gs.has_item("boneca"), "sem a parede de 1899, não dá para saber o que chegou depois")
+	gs.set_flag("viu_parede_1899")
 	check(not Logic.choose(gs, "ex_votos", "Boneca de madeira").is_empty() and gs.has_item("boneca"), "a boneca não estava lá em 1899")
 	gs.view = "confessionario"
 	var years: Dictionary = Logic.interact(gs, "comoda_paramentos")
@@ -706,6 +712,11 @@ func test_epilogo_walkthrough() -> void:
 	var hats: Dictionary = Logic.interact(gs, "chapeus")
 	check(hats.get("open") == "choice" and hats.get("cells").size() == 4, "quatro chapéus de 1899")
 	check(Logic.choose(gs, "chapeus", "Bastião").is_empty(), "Bastião: chapéu sem pena")
+	check(Logic.choose(gs, "chapeus", "D. Ramos").is_empty() and not gs.has_flag("chapeu_certo"), "sem ver o chapéu do prego, nenhum dono é certo")
+	Logic.leave_photo(gs)
+	Logic.interact(gs, "chapeu_prego")
+	check(gs.has_flag("viu_chapeu_prego"), "o chapéu do prego, visto em 1924")
+	Logic.enter_photo(gs, "cocheira")
 	check(Logic.choose(gs, "chapeus", "D. Ramos").get("close") == true and gs.has_flag("chapeu_certo"), "D. Ramos, apontador")
 	Logic.leave_photo(gs)
 	Logic.select_item(gs, "vale")

@@ -1076,8 +1076,8 @@ msgid "O bilhete diz \"Assento 14\"; a carta tem um 14 em ponto-cruz. Os escanin
 msgstr "切符には「14番席」、手紙にはクロスステッチの14。切符売り場の整理棚には番号がついている。"
 
 #: scripts/game/content.gd:292
-msgid "Abra o escaninho XIV, na bilheteria de 1924."
-msgstr "1924年の切符売り場で、XIV 番の棚を開けよう。"
+msgid "Vire o bilhete e leia \"Assento 14\". Depois abra o escaninho XIV, na bilheteria de 1924."
+msgstr "切符を裏返して「14番席」を読もう。それから1924年の切符売り場で、XIV 番の棚を開けよう。"
 
 #: scripts/game/content.gd:293
 msgid "Em 1899, o fogão da bilheteria estava aceso. Alguém queimava papéis."
@@ -1472,8 +1472,8 @@ msgid "Compare a parede de hoje com a da foto de 1899."
 msgstr "今の壁と1899年の写真の壁を比べよう。"
 
 #: scripts/game/content.gd:325
-msgid "A boneca de madeira não estava lá em 1899. Pegue-a."
-msgstr "木の人形は1899年にはなかった。手に取ろう。"
+msgid "Veja a parede em 1899: a boneca de madeira não estava lá. Pegue-a em 1924."
+msgstr "1899年の壁を見よう。木の人形はなかった。1924年で手に取ろう。"
 
 #: scripts/game/content.gd:326
 msgid "\"Nascida no dia da santa.\" Que dia é esse?"
@@ -1568,8 +1568,8 @@ msgid "A tabela de vidros na parede do balcão diz o relevo de cada uso. Em 1924
 msgstr "カウンターの壁の瓶の表に、用途ごとの浮き彫りが書いてある。1924年はかびだらけ、1899年は新しい。"
 
 #: scripts/game/content.gd:333
-msgid "Na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."
-msgstr "瓶のトレイで、縦溝と菱形のある瓶に触れる：八番目。"
+msgid "Em 1899, leia a tabela de vidros. Depois, na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."
+msgstr "1899年で瓶の表を読もう。それから瓶のトレイで、縦溝と菱形のある瓶に触れる：八番目。"
 
 #: scripts/game/content.gd:334
 msgid "O verso do bilhete parece em branco, mas cheira a limão."
@@ -1760,8 +1760,8 @@ msgid "Em 1899, a cocheira tinha quatro chapéus, cada um sobre uma plaquinha. F
 msgstr "1899年の馬車小屋には帽子が四つあり、それぞれ小さな名札の上にかかっていた。馬車小屋を撮影して写真に入ろう。"
 
 #: scripts/game/content.gd:349
-msgid "Em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."
-msgstr "1899年で帽子に触れよう。つぶれたフェルトで、つばを下に折り、羽根のついたものが「D. Ramos」のものだ。"
+msgid "Olhe o chapéu do prego, em 1924. Depois, em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."
+msgstr "1924年で釘の帽子を見よう。それから1899年で帽子に触れよう。つぶれたフェルトで、つばを下に折り、羽根のついたものが「D. Ramos」のものだ。"
 
 #: scripts/game/content.gd:350
 msgid "O cocheiro não quer conversa. Talvez mude de ideia diante de um papel."
@@ -2840,6 +2840,10 @@ msgid "Oito frascos cinzentos de pó, rótulos podres. Só o relevo do vidro ain
 msgstr "埃で灰色の八本の瓶、ラベルは朽ちている。ガラスの浮き彫りだけが、まだ何かを語る。"
 
 #: scripts/game/logic_cap2.gd:158
+msgid "%s: %s ao toque. Sem saber o que esse relevo quer dizer, não abro frasco de botica."
+msgstr "%s：触ると%s。この浮き彫りの意味がわからないうちは、薬局の瓶は開けない。"
+
+#: scripts/game/logic_cap2.gd:158
 msgid "%s: %s ao toque. Não é o que procuro."
 msgstr "%s：触ると%s。探しているものではない。"
 
@@ -3778,6 +3782,10 @@ msgstr "蝋と木の奉納物が、釘ひとつにひとつ。1899年より後�
 #: scripts/game/logic_cap4.gd:371
 msgid "%s: a cera é antiga, o prego enferrujou com ela. Já estava aqui."
 msgstr "%s：蝋は古く、釘も一緒に錆びている。前からここにあった。"
+
+#: scripts/game/logic_cap4.gd:375
+msgid "%s: não sei dizer se já estava aqui em 1899. Só vendo a parede como era."
+msgstr "%s：1899年にもうここにあったのか、わからない。当時の壁を見なければ。"
 
 #: scripts/game/logic_cap4.gd:374
 msgid "Na parede dos milagres, uma boneca de madeira que não estava lá em 1899. Linha amarela no pescoço. Na base: \"L., nascida no dia da santa. Que viva longe.\""
@@ -4807,6 +4815,10 @@ msgstr "黒くて硬い山高帽。Augusto はほかの帽子をかぶったこ�
 msgid "Bastião, cocheiro: feltro e aba virada, mas sem pena. O do prego tem uma pena cinzenta na fita."
 msgstr "Bastião、御者：フェルトでつばも下向きだが、羽根がない。釘の帽子のリボンには灰色の羽根がある。"
 
+#: scripts/game/logic_epilogo.gd:167
+msgid "D. Ramos, apontador: feltro amassado, aba virada e uma pena cinzenta na fita. E o chapéu do prego da cocheira, em 1924, como é mesmo?"
+msgstr "D. Ramos、記録係：つぶれたフェルト、下向きのつば、リボンに灰色の羽根。1924年の馬車小屋の釘にかかった帽子は、どんなだったか？"
+
 #: scripts/game/logic_epilogo.gd:164
 msgid "Em 1899, o chapéu de feltro com a pena era de D. Ramos, apontador da mina. Em 1924, está no prego da cocheira: o apontador virou o cocheiro do coronel."
 msgstr "1899年、羽根のついたフェルト帽は鉱山の記録係 D. Ramos のものだった。1924年、それは馬車小屋の釘にかかっている。記録係は大佐の御者になったのだ。"
@@ -5126,6 +5138,10 @@ msgstr "ピンセットで、紙を燠火から引き出す。縁はまだくす
 #: scripts/game/logic_prologo.gd:108
 msgid "No fogo, um telegrama começa a queimar. Quente demais para os dedos."
 msgstr "火の中で、電報が燃えはじめている。指で持つには熱すぎる。"
+
+#: scripts/game/logic_prologo.gd:116
+msgid "Escaninho XIV: papéis de algum passageiro. Não é meu para revirar."
+msgstr "XIV 番の棚：誰か乗客の書類。私が引っかき回すものではない。"
 
 #: scripts/game/logic_prologo.gd:116
 msgid "No escaninho XIV, o do meu assento, estava o apito do chefe da estação."
