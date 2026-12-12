@@ -3492,12 +3492,12 @@ msgid "Morte na mina: conte os mortos."
 msgstr "Death in the mine: count the dead."
 
 #: scripts/game/logic_cap4.gd:79
-msgid "O grande, uma vez por dezena;"
-msgstr "The large bell, once for every ten;"
+msgid "Primeiro o grande, uma vez por dezena;"
+msgstr "First the large bell, once for every ten;"
 
 #: scripts/game/logic_cap4.gd:79
-msgid "o pequeno, uma vez por unidade."
-msgstr "the small bell, once for every one."
+msgid "depois o pequeno, uma vez por unidade."
+msgstr "then the small bell, once for every one."
 
 #: scripts/game/logic_cap4.gd:80
 msgid "O médio fecha o dobre."
@@ -3592,8 +3592,8 @@ msgid "Uma tabela pregada na parede, comida pelo mofo. Só leio \"Sinais\" no al
 msgstr "A chart nailed to the wall, eaten by mould. I can only read \"Signals\" at the top."
 
 #: scripts/game/logic_cap4.gd:213
-msgid "Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: o sino grande uma vez por dezena de mortos, o pequeno uma vez por unidade; o médio fecha o dobre."
-msgstr "Signal chart, 1899: feast of Saint Barbara on 4 December. Death in the mine: the large bell once for every ten dead, the small one once for every one; the medium one closes the toll."
+msgid "Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: primeiro o sino grande, uma vez por dezena de mortos; depois o pequeno, uma vez por unidade; o médio fecha o dobre."
+msgstr "Signal chart, 1899: feast of Saint Barbara on 4 December. Death in the mine: first the large bell, once for every ten dead; then the small one, once for every one; the medium one closes the toll."
 
 #: scripts/game/logic_cap4.gd:216
 msgid "Sinais da Capela de Santa Bárbara"
@@ -3848,12 +3848,12 @@ msgid "A cortina do penitente, desbotada. Cheira a mofo e a incenso velho."
 msgstr "The penitent's curtain, faded. It smells of mould and old incense."
 
 #: scripts/game/logic_cap4.gd:437
-msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\""
-msgstr "In 1899, behind the confessional grille, the colonel's voice: \"They weren't meant to come out, Father. None of them. If the new gallery opened, they'd see the missing gold. Augusto writes 'fever' and nobody asks.\""
+msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\""
+msgstr "In 1899, behind the confessional grille, the colonel's voice: \"They weren't meant to come out, Father. None of them. If the new gallery opened, they'd see the missing gold. I had Augusto write 'fever', and nobody asks.\""
 
 #: scripts/game/logic_cap4.gd:440
-msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
-msgstr "Under the curtain, riding boots. A man's voice, low: \"...they weren't meant to come out, Father. None of them. If the new gallery opened, they'd see the missing gold. Augusto writes 'fever' and nobody asks.\" Another voice: \"That cannot be absolved, Joaquim.\""
+msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
+msgstr "Under the curtain, riding boots. A man's voice, low: \"...they weren't meant to come out, Father. None of them. If the new gallery opened, they'd see the missing gold. I had Augusto write 'fever', and nobody asks.\" Another voice: \"That cannot be absolved, Joaquim.\""
 
 #: scripts/game/logic_cap4.gd:441
 msgid "Abrir a cortina"

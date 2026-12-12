@@ -3491,11 +3491,11 @@ msgid "Morte na mina: conte os mortos."
 msgstr ""
 
 #: scripts/game/logic_cap4.gd:79
-msgid "O grande, uma vez por dezena;"
+msgid "Primeiro o grande, uma vez por dezena;"
 msgstr ""
 
 #: scripts/game/logic_cap4.gd:79
-msgid "o pequeno, uma vez por unidade."
+msgid "depois o pequeno, uma vez por unidade."
 msgstr ""
 
 #: scripts/game/logic_cap4.gd:80
@@ -3591,7 +3591,7 @@ msgid "Uma tabela pregada na parede, comida pelo mofo. Só leio \"Sinais\" no al
 msgstr ""
 
 #: scripts/game/logic_cap4.gd:213
-msgid "Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: o sino grande uma vez por dezena de mortos, o pequeno uma vez por unidade; o médio fecha o dobre."
+msgid "Tabela de sinais, 1899: festa de Santa Bárbara em 4 de dezembro. Morte na mina: primeiro o sino grande, uma vez por dezena de mortos; depois o pequeno, uma vez por unidade; o médio fecha o dobre."
 msgstr ""
 
 #: scripts/game/logic_cap4.gd:216
@@ -3847,11 +3847,11 @@ msgid "A cortina do penitente, desbotada. Cheira a mofo e a incenso velho."
 msgstr ""
 
 #: scripts/game/logic_cap4.gd:437
-msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\""
+msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\""
 msgstr ""
 
 #: scripts/game/logic_cap4.gd:440
-msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. O Augusto escreve 'febre' e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
+msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
 msgstr ""
 
 #: scripts/game/logic_cap4.gd:441
