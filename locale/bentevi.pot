@@ -1075,7 +1075,7 @@ msgid "O bilhete diz \"Assento 14\"; a carta tem um 14 em ponto-cruz. Os escanin
 msgstr ""
 
 #: scripts/game/content.gd:292
-msgid "Abra o escaninho XIV, na bilheteria de 1924."
+msgid "Vire o bilhete e leia \"Assento 14\". Depois abra o escaninho XIV, na bilheteria de 1924."
 msgstr ""
 
 #: scripts/game/content.gd:293
@@ -1471,7 +1471,7 @@ msgid "Compare a parede de hoje com a da foto de 1899."
 msgstr ""
 
 #: scripts/game/content.gd:325
-msgid "A boneca de madeira não estava lá em 1899. Pegue-a."
+msgid "Veja a parede em 1899: a boneca de madeira não estava lá. Pegue-a em 1924."
 msgstr ""
 
 #: scripts/game/content.gd:326
@@ -1567,7 +1567,7 @@ msgid "A tabela de vidros na parede do balcão diz o relevo de cada uso. Em 1924
 msgstr ""
 
 #: scripts/game/content.gd:333
-msgid "Na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."
+msgid "Em 1899, leia a tabela de vidros. Depois, na bandeja de frascos, toque no que tem caneluras e losangos: o oitavo."
 msgstr ""
 
 #: scripts/game/content.gd:334
@@ -1759,7 +1759,7 @@ msgid "Em 1899, a cocheira tinha quatro chapéus, cada um sobre uma plaquinha. F
 msgstr ""
 
 #: scripts/game/content.gd:349
-msgid "Em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."
+msgid "Olhe o chapéu do prego, em 1924. Depois, em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."
 msgstr ""
 
 #: scripts/game/content.gd:350
@@ -2839,6 +2839,10 @@ msgid "Oito frascos cinzentos de pó, rótulos podres. Só o relevo do vidro ain
 msgstr ""
 
 #: scripts/game/logic_cap2.gd:158
+msgid "%s: %s ao toque. Sem saber o que esse relevo quer dizer, não abro frasco de botica."
+msgstr ""
+
+#: scripts/game/logic_cap2.gd:158
 msgid "%s: %s ao toque. Não é o que procuro."
 msgstr ""
 
@@ -3776,6 +3780,10 @@ msgstr ""
 
 #: scripts/game/logic_cap4.gd:371
 msgid "%s: a cera é antiga, o prego enferrujou com ela. Já estava aqui."
+msgstr ""
+
+#: scripts/game/logic_cap4.gd:375
+msgid "%s: não sei dizer se já estava aqui em 1899. Só vendo a parede como era."
 msgstr ""
 
 #: scripts/game/logic_cap4.gd:374
@@ -4806,6 +4814,10 @@ msgstr ""
 msgid "Bastião, cocheiro: feltro e aba virada, mas sem pena. O do prego tem uma pena cinzenta na fita."
 msgstr ""
 
+#: scripts/game/logic_epilogo.gd:167
+msgid "D. Ramos, apontador: feltro amassado, aba virada e uma pena cinzenta na fita. E o chapéu do prego da cocheira, em 1924, como é mesmo?"
+msgstr ""
+
 #: scripts/game/logic_epilogo.gd:164
 msgid "Em 1899, o chapéu de feltro com a pena era de D. Ramos, apontador da mina. Em 1924, está no prego da cocheira: o apontador virou o cocheiro do coronel."
 msgstr ""
@@ -5124,6 +5136,10 @@ msgstr ""
 
 #: scripts/game/logic_prologo.gd:108
 msgid "No fogo, um telegrama começa a queimar. Quente demais para os dedos."
+msgstr ""
+
+#: scripts/game/logic_prologo.gd:116
+msgid "Escaninho XIV: papéis de algum passageiro. Não é meu para revirar."
 msgstr ""
 
 #: scripts/game/logic_prologo.gd:116

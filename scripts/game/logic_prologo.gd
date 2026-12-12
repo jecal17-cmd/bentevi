@@ -111,6 +111,10 @@ static func _fogao(gs, past: bool) -> Dictionary:
 
 ## Escaninhos: só o XIV guarda o apito; o XII guarda um nome.
 static func choose(gs, option: String) -> Dictionary:
+	if option == CUBBY_APITO and not gs.has_flag("apito_pego") and not knows_seat(gs):
+		gs.play("drawer")
+		gs.say("Escaninho XIV: papéis de algum passageiro. Não é meu para revirar.")
+		return {}
 	if option == CUBBY_APITO and not gs.has_flag("apito_pego"):
 		gs.set_flag("apito_pego")
 		gs.add_note("No escaninho XIV, o do meu assento, estava o apito do chefe da estação.")
@@ -124,6 +128,11 @@ static func choose(gs, option: String) -> Dictionary:
 	gs.play("drawer")
 	gs.say(I18n.f("Escaninho %s: vazio. Só poeira.", option))
 	return {}
+
+
+## O 14 está no verso do bilhete e no avesso da carta: sem virar um deles, o XIV é de outro.
+static func knows_seat(gs) -> bool:
+	return gs.has_flag("verso_bilhete") or gs.has_flag("verso_carta")
 
 
 static func try_sequence(gs, sequence: Array) -> bool:

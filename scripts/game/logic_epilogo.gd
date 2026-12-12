@@ -71,6 +71,9 @@ static func interact(gs, id: String) -> Dictionary:
 			gs.say("Arreios, rédeas e um chicote, engraxados para uma noite de festa." if past
 				else "Arreios e rédeas gastos, ainda bem cuidados. Alguém continua engraxando o couro.")
 		"chapeu_prego":
+			if not gs.has_flag("viu_chapeu_prego"):
+				gs.set_flag("viu_chapeu_prego")
+				gs.commit()
 			gs.say("Um chapéu de feltro surrado, pendurado num prego: copa amassada no meio, aba virada para baixo na frente e uma pena cinzenta na fita.")
 		"chapeus":
 			return _chapeus(gs)
@@ -160,6 +163,9 @@ static func choose_hat(gs, option: String) -> Dictionary:
 		"Bastião":
 			gs.say("Bastião, cocheiro: feltro e aba virada, mas sem pena. O do prego tem uma pena cinzenta na fita.")
 			return {}
+	if not gs.has_flag("viu_chapeu_prego"):
+		gs.say("D. Ramos, apontador: feltro amassado, aba virada e uma pena cinzenta na fita. E o chapéu do prego da cocheira, em 1924, como é mesmo?")
+		return {}
 	gs.set_flag("chapeu_certo")
 	gs.add_note("Em 1899, o chapéu de feltro com a pena era de D. Ramos, apontador da mina. Em 1924, está no prego da cocheira: o apontador virou o cocheiro do coronel.")
 	gs.play("lock_open")

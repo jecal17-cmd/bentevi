@@ -153,6 +153,10 @@ static func choose_flask(gs, option: String) -> Dictionary:
 	var i := FLASK_NAMES.find(option)
 	if i < 0:
 		return {}
+	if FLASKS[i] == POISON and not gs.has_flag("leu_tabela_vidros"):
+		gs.play("tick")
+		gs.say(I18n.f("%s: %s ao toque. Sem saber o que esse relevo quer dizer, não abro frasco de botica.", [I18n.t(option), I18n.t(FLASKS[i])]))
+		return {}
 	if FLASKS[i] != POISON:
 		gs.play("tick")
 		gs.say(I18n.f("%s: %s ao toque. Não é o que procuro.", [I18n.t(option), I18n.t(FLASKS[i])]))

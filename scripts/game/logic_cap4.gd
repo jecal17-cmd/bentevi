@@ -370,6 +370,10 @@ static func choose_ex_voto(gs, option: String) -> Dictionary:
 		gs.play("drawer")
 		gs.say(I18n.f("%s: a cera é antiga, o prego enferrujou com ela. Já estava aqui.", I18n.t(option)))
 		return {}
+	if not gs.has_flag("viu_parede_1899"):
+		gs.play("drawer")
+		gs.say(I18n.f("%s: não sei dizer se já estava aqui em 1899. Só vendo a parede como era.", I18n.t(option)))
+		return {}
 	gs.set_flag("boneca_pega")
 	gs.add_note("Na parede dos milagres, uma boneca de madeira que não estava lá em 1899. Linha amarela no pescoço. Na base: \"L., nascida no dia da santa. Que viva longe.\"")
 	gs.play("pickup")
