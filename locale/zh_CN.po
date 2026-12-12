@@ -1728,8 +1728,8 @@ msgid "Na foto da galeria, toque no casaco e leia o bilhete do bolso."
 msgstr "在坑道的照片里点外套，读口袋里的便条。"
 
 #: scripts/game/content.gd:347
-msgid "O pavio ainda está apagado em 1899."
-msgstr "1899年，导火索还没有点燃。"
+msgid "Em 1899, o pavio já foi aceso e queima por dentro, sem chama."
+msgstr "1899年，导火索已经点燃，在里面燃烧，没有火苗。"
 
 #: scripts/game/content.gd:347
 msgid "Eu sei a hora, sei quem entrou e onde eles ficaram. Falta lembrar."
@@ -4532,12 +4532,12 @@ msgid "Pegar a chapa 14"
 msgstr "拿起14号铜牌"
 
 #: scripts/game/logic_cap5.gd:571
-msgid "Um pavio estendido no chão, da galeria nova até aqui. Ainda apagado."
-msgstr "一根导火索沿着地面铺开，从新坑道一直到这里。还没点燃。"
+msgid "Um pavio estendido no chão, da galeria nova até aqui. Não se vê chama, mas há cheiro de pólvora: já está aceso."
+msgstr "一根导火索沿着地面铺开，从新坑道一直到这里。看不见火苗，但闻得到火药味：已经点燃了。"
 
 #: scripts/game/logic_cap5.gd:574
-msgid "O pavio corre pelo chão até a grade da galeria nova. Daqui a pouco, alguém vai riscar um fósforo."
-msgstr "导火索沿着地面一直通到新坑道的铁栅门。过一会儿，就会有人划亮一根火柴。"
+msgid "O pavio corre pelo chão até a grade da galeria nova. Já riscaram o fósforo: o pavio lento queima por dentro, sem chama, um metro a cada dois minutos."
+msgstr "导火索沿着地面一直通到新坑道的铁栅门。火柴已经划过了：慢燃导火索在里面燃烧，没有火苗，每两分钟一米。"
 
 #: scripts/game/logic_cap5.gd:575
 msgid "Puxar o pavio"
