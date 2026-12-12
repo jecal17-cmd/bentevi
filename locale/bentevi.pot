@@ -1339,7 +1339,7 @@ msgid "\"Do lado do coração de quem veste.\" O manequim está de frente para v
 msgstr ""
 
 #: scripts/game/content.gd:314
-msgid "Com a tesoura, descosture o peito, à direita."
+msgid "Com a tesoura, descosture o peito, à sua direita."
 msgstr ""
 
 #: scripts/game/content.gd:315
@@ -2979,19 +2979,19 @@ msgid "Gola"
 msgstr ""
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Peito, à esquerda"
+msgid "Peito, à sua esquerda"
 msgstr ""
 
 #: scripts/game/logic_cap3.gd:14 scripts/game/logic_cap3.gd:16
-msgid "Peito, à direita"
+msgid "Peito, à sua direita"
 msgstr ""
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à esquerda"
+msgid "Cintura, à sua esquerda"
 msgstr ""
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à direita"
+msgid "Cintura, à sua direita"
 msgstr ""
 
 #: scripts/game/logic_cap3.gd:14
@@ -5594,11 +5594,11 @@ msgstr ""
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr ""
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr ""
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr ""
 

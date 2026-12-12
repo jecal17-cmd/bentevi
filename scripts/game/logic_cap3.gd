@@ -11,9 +11,9 @@ const I18n := preload("res://scripts/game/i18n.gd")
 const Content := preload("res://scripts/game/content.gd")
 
 ## Costuras do vestido, vistas de frente (como o jogador vê o manequim).
-const POCKETS := ["Gola", "Peito, à esquerda", "Peito, à direita", "Cintura, à esquerda", "Cintura, à direita", "Barra"]
+const POCKETS := ["Gola", "Peito, à sua esquerda", "Peito, à sua direita", "Cintura, à sua esquerda", "Cintura, à sua direita", "Barra"]
 ## O manequim está de frente: o coração de quem veste fica à direita de quem olha.
-const SECRET_POCKET := "Peito, à direita"
+const SECRET_POCKET := "Peito, à sua direita"
 ## Posições das costuras em vestido_zoom (1920x1080), na ordem de POCKETS.
 const POCKET_CELLS := [Rect2(860, 60, 200, 200), Rect2(720, 360, 220, 160), Rect2(1000, 360, 220, 160),
 	Rect2(720, 660, 220, 170), Rect2(1000, 660, 220, 170), Rect2(640, 950, 660, 120)]

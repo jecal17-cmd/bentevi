@@ -1340,8 +1340,8 @@ msgid "\"Do lado do coração de quem veste.\" O manequim está de frente para v
 msgstr "“在穿衣人心脏的那一侧。”人台面对着你：它的左右和你相反。"
 
 #: scripts/game/content.gd:314
-msgid "Com a tesoura, descosture o peito, à direita."
-msgstr "用剪刀拆开胸口右侧的缝线。"
+msgid "Com a tesoura, descosture o peito, à sua direita."
+msgstr "用剪刀拆开胸口你右手边的缝线。"
 
 #: scripts/game/content.gd:315
 msgid "Os carretéis precisam conversar com os desenhos da tampa."
@@ -2980,20 +2980,20 @@ msgid "Gola"
 msgstr "领口"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Peito, à esquerda"
-msgstr "胸口，左侧"
+msgid "Peito, à sua esquerda"
+msgstr "胸口，你的左手边"
 
 #: scripts/game/logic_cap3.gd:14 scripts/game/logic_cap3.gd:16
-msgid "Peito, à direita"
-msgstr "胸口，右侧"
+msgid "Peito, à sua direita"
+msgstr "胸口，你的右手边"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à esquerda"
-msgstr "腰部，左侧"
+msgid "Cintura, à sua esquerda"
+msgstr "腰部，你的左手边"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à direita"
-msgstr "腰部，右侧"
+msgid "Cintura, à sua direita"
+msgstr "腰部，你的右手边"
 
 #: scripts/game/logic_cap3.gd:14
 msgid "Barra"
@@ -5595,11 +5595,11 @@ msgstr "偏向砝码一边。"
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "钟座上刻着：“拨到官方时间。”"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "时"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "分"
 

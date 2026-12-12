@@ -311,7 +311,7 @@ const HINTS := {
 	"c2_cha": ["Está tudo aqui para refazer o chá.", "Ponha a mão de pilão no almofariz e moa as ervas do armário na ordem da receita.", "Lactuca, Erythrina, Tilia, Eschscholzia — três colheres."],
 	"c3_tesoura": ["Uma costureira nunca guarda a tesoura longe da mesa.", "Procure no cesto de costura, sobre a mesa da máquina.", "Toque no cesto e pegue a tesoura."],
 	"c3_molde": ["Celeste repete os próprios hábitos. Em 1899, ela deixava tudo anotado no papel.", "Na parede do manequim ficou a marca de um molde. Fotografe o manequim e entre na foto.", "Em 1899, toque no molde pregado ao lado do manequim e leia a margem."],
-	"c3_bolso": ["O molde diz onde Celeste sempre põe o bolso secreto.", "\"Do lado do coração de quem veste.\" O manequim está de frente para você: o lado dele é o contrário do seu.", "Com a tesoura, descosture o peito, à direita."],
+	"c3_bolso": ["O molde diz onde Celeste sempre põe o bolso secreto.", "\"Do lado do coração de quem veste.\" O manequim está de frente para você: o lado dele é o contrário do seu.", "Com a tesoura, descosture o peito, à sua direita."],
 	"c3_dechado": ["Os carretéis precisam conversar com os desenhos da tampa.", "O dechado da parede perdeu as etiquetas. Em 1899, elas ainda estavam lá.", "Fotografe o manto dos nomes, entre na foto e leia o dechado: cada motivo tem a sua linha."],
 	"c3_carreteis": ["Lua, flor, pássaro, folha, estrela: cada desenho tem a sua cor.", "Pelo dechado: lua = marfim, flor = carmim, pássaro = amarelo, folha = musgo, estrela = anil.", "Ponha na caixa: marfim, carmim, amarelo, musgo e anil."],
 	"c3_bau": ["Uma chave redonda para uma fechadura redonda.", "O baú fica aos pés do manto.", "Selecione a chave do baú e toque no baú."],

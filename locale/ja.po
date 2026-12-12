@@ -1340,8 +1340,8 @@ msgid "\"Do lado do coração de quem veste.\" O manequim está de frente para v
 msgstr "「着る人の心臓の側」。トルソーはあなたのほうを向いている。左右はあなたと逆だ。"
 
 #: scripts/game/content.gd:314
-msgid "Com a tesoura, descosture o peito, à direita."
-msgstr "はさみで、胸の右側の縫い目をほどこう。"
+msgid "Com a tesoura, descosture o peito, à sua direita."
+msgstr "はさみで、あなたから見て胸の右側の縫い目をほどこう。"
 
 #: scripts/game/content.gd:315
 msgid "Os carretéis precisam conversar com os desenhos da tampa."
@@ -2980,20 +2980,20 @@ msgid "Gola"
 msgstr "襟"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Peito, à esquerda"
-msgstr "胸、左"
+msgid "Peito, à sua esquerda"
+msgstr "胸、あなたから見て左"
 
 #: scripts/game/logic_cap3.gd:14 scripts/game/logic_cap3.gd:16
-msgid "Peito, à direita"
-msgstr "胸、右"
+msgid "Peito, à sua direita"
+msgstr "胸、あなたから見て右"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à esquerda"
-msgstr "腰、左"
+msgid "Cintura, à sua esquerda"
+msgstr "腰、あなたから見て左"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à direita"
-msgstr "腰、右"
+msgid "Cintura, à sua direita"
+msgstr "腰、あなたから見て右"
 
 #: scripts/game/logic_cap3.gd:14
 msgid "Barra"
@@ -5595,11 +5595,11 @@ msgstr "分銅のほうに傾く。"
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "台座に刻印：「公式の時刻に合わせよ」"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "時"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "分"
 

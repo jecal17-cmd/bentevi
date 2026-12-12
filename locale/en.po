@@ -1340,8 +1340,8 @@ msgid "\"Do lado do coração de quem veste.\" O manequim está de frente para v
 msgstr "“On the heart side of the one who wears it.” The dress form is facing you: its side is the opposite of yours."
 
 #: scripts/game/content.gd:314
-msgid "Com a tesoura, descosture o peito, à direita."
-msgstr "With the scissors, unpick the chest, on the right."
+msgid "Com a tesoura, descosture o peito, à sua direita."
+msgstr "With the scissors, unpick the chest, on your right."
 
 #: scripts/game/content.gd:315
 msgid "Os carretéis precisam conversar com os desenhos da tampa."
@@ -2980,20 +2980,20 @@ msgid "Gola"
 msgstr "Collar"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Peito, à esquerda"
-msgstr "Chest, left"
+msgid "Peito, à sua esquerda"
+msgstr "Chest, on your left"
 
 #: scripts/game/logic_cap3.gd:14 scripts/game/logic_cap3.gd:16
-msgid "Peito, à direita"
-msgstr "Chest, right"
+msgid "Peito, à sua direita"
+msgstr "Chest, on your right"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à esquerda"
-msgstr "Waist, left"
+msgid "Cintura, à sua esquerda"
+msgstr "Waist, on your left"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à direita"
-msgstr "Waist, right"
+msgid "Cintura, à sua direita"
+msgstr "Waist, on your right"
 
 #: scripts/game/logic_cap3.gd:14
 msgid "Barra"
@@ -5595,11 +5595,11 @@ msgstr "Tips towards the weights."
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "On the base, engraved: “Set the official time.”"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "Hours"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "Minutes"
 

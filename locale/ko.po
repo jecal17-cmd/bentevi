@@ -1340,8 +1340,8 @@ msgid "\"Do lado do coração de quem veste.\" O manequim está de frente para v
 msgstr "“입는 사람의 심장 쪽.” 마네킹은 당신을 마주 보고 있다. 좌우가 당신과 반대다."
 
 #: scripts/game/content.gd:314
-msgid "Com a tesoura, descosture o peito, à direita."
-msgstr "가위로 가슴 오른쪽 솔기를 뜯자."
+msgid "Com a tesoura, descosture o peito, à sua direita."
+msgstr "가위로, 보는 쪽에서 가슴 오른쪽 솔기를 뜯자."
 
 #: scripts/game/content.gd:315
 msgid "Os carretéis precisam conversar com os desenhos da tampa."
@@ -2980,20 +2980,20 @@ msgid "Gola"
 msgstr "옷깃"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Peito, à esquerda"
-msgstr "가슴, 왼쪽"
+msgid "Peito, à sua esquerda"
+msgstr "가슴, 보는 쪽에서 왼쪽"
 
 #: scripts/game/logic_cap3.gd:14 scripts/game/logic_cap3.gd:16
-msgid "Peito, à direita"
-msgstr "가슴, 오른쪽"
+msgid "Peito, à sua direita"
+msgstr "가슴, 보는 쪽에서 오른쪽"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à esquerda"
-msgstr "허리, 왼쪽"
+msgid "Cintura, à sua esquerda"
+msgstr "허리, 보는 쪽에서 왼쪽"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à direita"
-msgstr "허리, 오른쪽"
+msgid "Cintura, à sua direita"
+msgstr "허리, 보는 쪽에서 오른쪽"
 
 #: scripts/game/logic_cap3.gd:14
 msgid "Barra"
@@ -5595,11 +5595,11 @@ msgstr "추 쪽으로 기운다."
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "받침에 새겨진 글: “공식 시각에 맞춰라.”"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "시"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "분"
 

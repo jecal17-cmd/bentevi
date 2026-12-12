@@ -488,7 +488,7 @@ static func _chapter3(main: Node) -> void:
 	var pockets = _find(main, ChoicePanel)
 	_expect(pockets != null, "tesoura no vestido abre as costuras")
 	await _shot(main, "34_costuras")
-	pockets.chosen.emit("Peito, à direita")
+	pockets.chosen.emit("Peito, à sua direita")
 	await _frames()
 	await _dismiss_items(main)
 	_expect(GameState.has_item("carretel_amarelo") and GameState.has_item("passagem"), "bolso secreto: carretel e passagem")
