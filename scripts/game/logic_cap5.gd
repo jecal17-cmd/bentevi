@@ -568,10 +568,10 @@ static func _travessa(gs) -> Dictionary:
 
 static func _pavio(gs) -> Dictionary:
 	if not (gs.has_flag("hora_pavio") and gs.has_flag("chapas_achadas") and gs.has_flag("casaco_pai")):
-		gs.say("Um pavio estendido no chão, da galeria nova até aqui. Ainda apagado.")
+		gs.say("Um pavio estendido no chão, da galeria nova até aqui. Não se vê chama, mas há cheiro de pólvora: já está aceso.")
 		return {}
 	return {"open": "zoom", "art": "galeria_1899", "region": Rect2(900, 380, 1020, 560),
-		"caption": "O pavio corre pelo chão até a grade da galeria nova. Daqui a pouco, alguém vai riscar um fósforo.",
+		"caption": "O pavio corre pelo chão até a grade da galeria nova. Já riscaram o fósforo: o pavio lento queima por dentro, sem chama, um metro a cada dois minutos.",
 		"action": {"label": "Puxar o pavio", "id": "c5_pavio"}}
 
 

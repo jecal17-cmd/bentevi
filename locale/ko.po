@@ -1728,8 +1728,8 @@ msgid "Na foto da galeria, toque no casaco e leia o bilhete do bolso."
 msgstr "갱도 사진에서 외투를 만져 주머니의 쪽지를 읽는다."
 
 #: scripts/game/content.gd:347
-msgid "O pavio ainda está apagado em 1899."
-msgstr "1899년, 도화선은 아직 불이 붙지 않았다."
+msgid "Em 1899, o pavio já foi aceso e queima por dentro, sem chama."
+msgstr "1899년, 도화선은 이미 불이 붙어 불꽃 없이 안에서 타고 있다."
 
 #: scripts/game/content.gd:347
 msgid "Eu sei a hora, sei quem entrou e onde eles ficaram. Falta lembrar."
@@ -4532,12 +4532,12 @@ msgid "Pegar a chapa 14"
 msgstr "번호판 14 집기"
 
 #: scripts/game/logic_cap5.gd:571
-msgid "Um pavio estendido no chão, da galeria nova até aqui. Ainda apagado."
-msgstr "새 갱도에서 여기까지 바닥을 따라 도화선이 깔려 있다. 아직 불은 붙지 않았다."
+msgid "Um pavio estendido no chão, da galeria nova até aqui. Não se vê chama, mas há cheiro de pólvora: já está aceso."
+msgstr "새 갱도에서 여기까지 바닥을 따라 도화선이 깔려 있다. 불꽃은 보이지 않지만 화약 냄새가 난다. 이미 불이 붙었다."
 
 #: scripts/game/logic_cap5.gd:574
-msgid "O pavio corre pelo chão até a grade da galeria nova. Daqui a pouco, alguém vai riscar um fósforo."
-msgstr "도화선은 바닥을 따라 새 갱도의 철창문까지 이어진다. 조금 뒤, 누군가 성냥을 그을 것이다."
+msgid "O pavio corre pelo chão até a grade da galeria nova. Já riscaram o fósforo: o pavio lento queima por dentro, sem chama, um metro a cada dois minutos."
+msgstr "도화선은 바닥을 따라 새 갱도의 철창문까지 이어진다. 성냥은 이미 그어졌다. 완연 도화선은 불꽃 없이 안에서 타며 2분에 1미터씩 나아간다."
 
 #: scripts/game/logic_cap5.gd:575
 msgid "Puxar o pavio"
@@ -5595,11 +5595,11 @@ msgstr "추 쪽으로 기운다."
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "받침에 새겨진 글: “공식 시각에 맞춰라.”"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "시"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "분"
 

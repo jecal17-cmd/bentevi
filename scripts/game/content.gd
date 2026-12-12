@@ -344,7 +344,7 @@ const HINTS := {
 	"c5_boca": ["A galeria nova não tinha uma só entrada.", "O mapa de 1899 mostra uma travessa. Com a lamparina acesa, veja para onde a chama se deita.", "A segunda boca da esquerda, a Galeria II: use o pé de cabra nas tábuas."],
 	"c5_chapas": ["Do outro lado da travessa, alguém bateu na parede por dentro.", "Olhe o chão diante da alvenaria quebrada.", "Na travessa da Galeria II, toque em Pegar a chapa 14."],
 	"c5_casaco": ["Na noite de 1899, um casaco ficou num prego da galeria.", "Ele bateu o cartão 14 e entrou sem o casaco.", "Na foto da galeria, toque no casaco e leia o bilhete do bolso."],
-	"c5_lembranca": ["O pavio ainda está apagado em 1899.", "Eu sei a hora, sei quem entrou e onde eles ficaram. Falta lembrar.", "Na foto da galeria, toque no pavio e tente puxá-lo."],
+	"c5_lembranca": ["Em 1899, o pavio já foi aceso e queima por dentro, sem chama.", "Eu sei a hora, sei quem entrou e onde eles ficaram. Falta lembrar.", "Na foto da galeria, toque no pavio e tente puxá-lo."],
 	"e_caixa": ["Em cima do banco da cocheira há uma caixa de lata com cadeado.", "Na tampa: \"A hora que não esqueço.\" Que hora ninguém desta história esquece?", "O pavio foi aceso às 3h00. Abra a caixa com 3-0-0."],
 	"e_chapeu": ["O chapéu do prego da cocheira tem dono.", "Em 1899, a cocheira tinha quatro chapéus, cada um sobre uma plaquinha. Fotografe a cocheira e entre na foto.", "Em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."],
 	"e_cocheiro": ["O cocheiro não quer conversa. Talvez mude de ideia diante de um papel.", "Agora sei quem ele foi em 1899. Mostre a ele o que estava na caixa.", "Com o vale na mão, toque na carruagem, em 1924."],

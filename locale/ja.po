@@ -1728,8 +1728,8 @@ msgid "Na foto da galeria, toque no casaco e leia o bilhete do bolso."
 msgstr "坑道の写真で上着に触れ、ポケットの書きつけを読む。"
 
 #: scripts/game/content.gd:347
-msgid "O pavio ainda está apagado em 1899."
-msgstr "1899年、導火線はまだ火がついていない。"
+msgid "Em 1899, o pavio já foi aceso e queima por dentro, sem chama."
+msgstr "1899年、導火線にはもう火がつき、炎を見せずに内側で燃えている。"
 
 #: scripts/game/content.gd:347
 msgid "Eu sei a hora, sei quem entrou e onde eles ficaram. Falta lembrar."
@@ -4532,12 +4532,12 @@ msgid "Pegar a chapa 14"
 msgstr "札14番を取る"
 
 #: scripts/game/logic_cap5.gd:571
-msgid "Um pavio estendido no chão, da galeria nova até aqui. Ainda apagado."
-msgstr "新しい坑道からここまで、地面に導火線が伸びている。まだ火はついていない。"
+msgid "Um pavio estendido no chão, da galeria nova até aqui. Não se vê chama, mas há cheiro de pólvora: já está aceso."
+msgstr "新しい坑道からここまで、地面に導火線が伸びている。炎は見えないが、火薬の匂いがする。もう火がついている。"
 
 #: scripts/game/logic_cap5.gd:574
-msgid "O pavio corre pelo chão até a grade da galeria nova. Daqui a pouco, alguém vai riscar um fósforo."
-msgstr "導火線は地面を這って新しい坑道の鉄格子まで続く。もうすぐ、誰かがマッチを擦る。"
+msgid "O pavio corre pelo chão até a grade da galeria nova. Já riscaram o fósforo: o pavio lento queima por dentro, sem chama, um metro a cada dois minutos."
+msgstr "導火線は地面を這って新しい坑道の鉄格子まで続く。マッチはもう擦られた。緩燃導火線は炎を見せず内側で燃え、2分で1メートル進む。"
 
 #: scripts/game/logic_cap5.gd:575
 msgid "Puxar o pavio"
@@ -5595,11 +5595,11 @@ msgstr "分銅のほうに傾く。"
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "台座に刻印：「公式の時刻に合わせよ」"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "時"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "分"
 

@@ -1727,7 +1727,7 @@ msgid "Na foto da galeria, toque no casaco e leia o bilhete do bolso."
 msgstr ""
 
 #: scripts/game/content.gd:347
-msgid "O pavio ainda está apagado em 1899."
+msgid "Em 1899, o pavio já foi aceso e queima por dentro, sem chama."
 msgstr ""
 
 #: scripts/game/content.gd:347
@@ -4531,11 +4531,11 @@ msgid "Pegar a chapa 14"
 msgstr ""
 
 #: scripts/game/logic_cap5.gd:571
-msgid "Um pavio estendido no chão, da galeria nova até aqui. Ainda apagado."
+msgid "Um pavio estendido no chão, da galeria nova até aqui. Não se vê chama, mas há cheiro de pólvora: já está aceso."
 msgstr ""
 
 #: scripts/game/logic_cap5.gd:574
-msgid "O pavio corre pelo chão até a grade da galeria nova. Daqui a pouco, alguém vai riscar um fósforo."
+msgid "O pavio corre pelo chão até a grade da galeria nova. Já riscaram o fósforo: o pavio lento queima por dentro, sem chama, um metro a cada dois minutos."
 msgstr ""
 
 #: scripts/game/logic_cap5.gd:575
@@ -5594,11 +5594,11 @@ msgstr ""
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr ""
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr ""
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr ""
 
