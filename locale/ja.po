@@ -136,8 +136,8 @@ msgid "Bilhete"
 msgstr "切符"
 
 #: scripts/game/content.gd:53
-msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n14 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
-msgstr "西ミナス鉄道。\nリオデジャネイロ → São Lázaro das Cinzas。\n1899年8月14日。\n乗客：Lúcia Vaz、7歳。"
+msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n13 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
+msgstr "西ミナス鉄道。\nリオデジャネイロ → São Lázaro das Cinzas。\n1899年8月13日。\n乗客：Lúcia Vaz、7歳。"
 
 #: scripts/game/content.gd:54
 msgid "No verso, a lápis:\n\"Assento 14. Acompanhante: C. Monteverde.\""
@@ -404,8 +404,8 @@ msgid "Canhoto"
 msgstr "控え"
 
 #: scripts/game/content.gd:108
-msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança."
-msgstr "西ミナス鉄道。控え。\nSão Lázaro das Cinzas → リオデジャネイロ。\n1899年8月15日、5時10分の列車。\n子ども一名。"
+msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n14 de agosto de 1899, trem das 5h10.\nUma criança."
+msgstr "西ミナス鉄道。控え。\nSão Lázaro das Cinzas → リオデジャネイロ。\n1899年8月14日、5時10分の列車。\n子ども一名。"
 
 #: scripts/game/content.gd:109
 msgid "No verso, a lápis, na letra de Celeste:\n\"Rua do Catete, 112.\nQue não volte nunca.\""
@@ -528,8 +528,8 @@ msgid "Carta do coronel"
 msgstr "大佐の手紙"
 
 #: scripts/game/content.gd:133
-msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na noite de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
-msgstr "Bento へ\n私の死後にのみ開けること。家族の誰にも見せるな。\n新しい坑道ができれば、私が横流ししていた金が露見した。鉱山の保険のほうが多く払う。8月14日の夜、私は坑道を塞ぎ、男たちが中にいるまま導火線に火をつけさせた。知っていた。\nAugusto は署名し、Ester は黙った。私が命じたからだ。許しは請わない。沈黙を請う。\n—— Joaquim Monteverde"
+msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na madrugada de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
+msgstr "Bento へ\n私の死後にのみ開けること。家族の誰にも見せるな。\n新しい坑道ができれば、私が横流ししていた金が露見した。鉱山の保険のほうが多く払う。8月14日の未明、私は坑道を塞ぎ、男たちが中にいるまま導火線に火をつけさせた。知っていた。\nAugusto は署名し、Ester は黙った。私が命じたからだ。許しは請わない。沈黙を請う。\n—— Joaquim Monteverde"
 
 #: scripts/game/content.gd:134
 msgid "Embaixo, outra letra:\n\"Não o absolvi. Guardei até a morte dele. A cabeça do mineiro de madeira ficou no sino grande: só a acha quem dobrar por eles. Que alguém de fora veja. — B.\"\n\nO lacre foi rompido uma vez e colado de novo com linha amarela."
@@ -1180,8 +1180,8 @@ msgid "Números escritos ao contrário, vistos num espelho."
 msgstr "逆さに書かれた数字を、鏡で見る。"
 
 #: scripts/game/content.gd:301
-msgid "No reflexo, lê-se 1408 — a data do bilhete: 14 de agosto."
-msgstr "鏡の中には 1408——切符の日付、8月14日。"
+msgid "No reflexo, lê-se 1408 — a data da tragédia: 14 de agosto."
+msgstr "鏡の中には 1408——惨事の日付、8月14日。"
 
 #: scripts/game/content.gd:301
 msgid "Na gaveta do meio da cômoda, use o código 1-4-0-8."
@@ -4276,16 +4276,16 @@ msgid "Alguma coisa ficou fora de ordem. A chama não pega."
 msgstr "何かの順番が違った。炎がつかない。"
 
 #: scripts/game/logic_cap5.gd:293
-msgid "Escala da noite de 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
-msgstr "1899年8月14日の夜番、新しい坑道の組（出勤簿）：札 %s。30枚。"
+msgid "Escala da noite de 13 para 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
+msgstr "1899年8月13日から14日にかけての夜番、新しい坑道の組（出勤簿）：札 %s。30枚。"
 
 #: scripts/game/logic_cap5.gd:295
 msgid "Turma da galeria nova"
 msgstr "新しい坑道の組"
 
 #: scripts/game/logic_cap5.gd:295
-msgid "Noite de 14 de agosto de 1899"
-msgstr "1899年8月14日の夜"
+msgid "Noite de 13 para 14 de agosto de 1899"
+msgstr "1899年8月13日から14日にかけての夜"
 
 #: scripts/game/logic_cap5.gd:295
 msgid "Chapas:"
@@ -5595,11 +5595,11 @@ msgstr "分銅のほうに傾く。"
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "台座に刻印：「公式の時刻に合わせよ」"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "時"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "分"
 

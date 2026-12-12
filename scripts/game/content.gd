@@ -50,7 +50,7 @@ const ITEMS := {
 	"camera": {"name": "Câmera", "desc": "Minha câmera de fole. Cada chapa guarda um lugar como ele é... ou como foi."},
 	"bilhete": {
 		"name": "Bilhete", "doc": true,
-		"desc": "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n14 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos.",
+		"desc": "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n13 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos.",
 		"back": "No verso, a lápis:\n\"Assento 14. Acompanhante: C. Monteverde.\"",
 	},
 	"chave": {"name": "Chave", "desc": "Uma chave de latão. Em 1899 ela ainda brilhava."},
@@ -105,7 +105,7 @@ const ITEMS := {
 	# canhoto. A passagem de volta do aparador (Cap. 1) é a da própria Celeste, nunca usada.
 	"passagem": {
 		"name": "Canhoto da passagem", "short": "Canhoto", "doc": true,
-		"desc": "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança.",
+		"desc": "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n14 de agosto de 1899, trem das 5h10.\nUma criança.",
 		"back": "No verso, a lápis, na letra de Celeste:\n\"Rua do Catete, 112.\nQue não volte nunca.\"",
 	},
 	"chave_bau": {"name": "Chave do baú", "short": "Baú", "desc": "Chave redonda, de baú de viagem. Estava enrolada em linha amarela no fundo da caixa de carretéis."},
@@ -130,7 +130,7 @@ const ITEMS := {
 	"grade": {"name": "Grade do confessionário", "short": "Grade", "desc": "A grade de madeira que separa o padre de quem se confessa. Furos irregulares. Numa borda, uma cruz de duas travessas entalhada."},
 	"carta_coronel": {
 		"name": "Carta do coronel", "short": "Carta", "doc": true,
-		"desc": "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na noite de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde",
+		"desc": "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na madrugada de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde",
 		"back": "Embaixo, outra letra:\n\"Não o absolvi. Guardei até a morte dele. A cabeça do mineiro de madeira ficou no sino grande: só a acha quem dobrar por eles. Que alguém de fora veja. — B.\"\n\nO lacre foi rompido uma vez e colado de novo com linha amarela.",
 	},
 	# Capítulo 2, etapas novas (0.8.0): a ordem do coronel e a resposta de Augusto, em tinta de limão.
@@ -298,7 +298,7 @@ const HINTS := {
 	"c1_fosforos": ["O salão está escuro demais. Onde se guardam fósforos numa casa assim?", "A gaveta de cima da cômoda tem uma fechadura miúda.", "Use a chavinha do aparador na gaveta de cima da cômoda."],
 	"c1_velas": ["Sem luz, a câmera não guarda nada.", "Selecione os fósforos no inventário.", "Com os fósforos selecionados, toque no castiçal."],
 	"c1_espelho": ["Ela pediu para não descobrir o espelho. Em 1899 ninguém pediu nada.", "Fotografe o espelho, revele e entre na foto.", "Em 1899, toque no espelho e leia o que está escrito no reflexo."],
-	"c1_comoda": ["Números escritos ao contrário, vistos num espelho.", "No reflexo, lê-se 1408 — a data do bilhete: 14 de agosto.", "Na gaveta do meio da cômoda, use o código 1-4-0-8."],
+	"c1_comoda": ["Números escritos ao contrário, vistos num espelho.", "No reflexo, lê-se 1408 — a data da tragédia: 14 de agosto.", "Na gaveta do meio da cômoda, use o código 1-4-0-8."],
 	"c1_corda": ["O relógio grande está sem corda há 25 anos.", "Fotografe a parede dos relógios e entre na foto.", "Em 1899, toque no relógio de pêndulo e pegue a chave de corda."],
 	"c1_pendulo": ["Na base do relógio: \"Marque a hora oficial.\"", "A hora oficial está num documento assinado pelo filho.", "Dê corda no pêndulo e acerte os ponteiros em 2h40."],
 	"c1_caixao": ["Três medalhas, três encaixes.", "Selecione uma medalha e toque no caixão. Repita com as outras.", "Use as medalhas da torre, da muleta e do sol no fecho do caixão."],
