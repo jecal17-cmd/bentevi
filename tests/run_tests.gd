@@ -344,8 +344,8 @@ func test_chapter3_walkthrough() -> void:
 	Logic.select_item(gs, "tesoura")
 	var pockets: Dictionary = Logic.interact(gs, "manequim")
 	check(pockets.get("open") == "choice" and pockets.get("options").size() == 6, "tesoura no vestido abre as seis costuras")
-	check(Logic.choose(gs, "bolsos", "Peito, à esquerda").is_empty() and not gs.has_flag("bolso_aberto"), "o lado de quem olha não é o do coração")
-	check(not Logic.choose(gs, "bolsos", "Peito, à direita").is_empty(), "peito, à direita: bolso secreto")
+	check(Logic.choose(gs, "bolsos", "Peito, à sua esquerda").is_empty() and not gs.has_flag("bolso_aberto"), "o lado de quem olha não é o do coração")
+	check(not Logic.choose(gs, "bolsos", "Peito, à sua direita").is_empty(), "peito, à sua direita: bolso secreto")
 	check(gs.has_item("carretel_amarelo") and gs.has_item("passagem") and not gs.has_item("tesoura"), "carretel amarelo e passagem; tesoura sai")
 
 	Logic.go_next_view(gs)

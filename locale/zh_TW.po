@@ -1340,8 +1340,8 @@ msgid "\"Do lado do coração de quem veste.\" O manequim está de frente para v
 msgstr "「在穿衣人心臟的那一側。」人檯面對著你：它的左右和你相反。"
 
 #: scripts/game/content.gd:314
-msgid "Com a tesoura, descosture o peito, à direita."
-msgstr "用剪刀拆開胸口右側的縫線。"
+msgid "Com a tesoura, descosture o peito, à sua direita."
+msgstr "用剪刀拆開胸口你右手邊的縫線。"
 
 #: scripts/game/content.gd:315
 msgid "Os carretéis precisam conversar com os desenhos da tampa."
@@ -2980,20 +2980,20 @@ msgid "Gola"
 msgstr "領口"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Peito, à esquerda"
-msgstr "胸口，左側"
+msgid "Peito, à sua esquerda"
+msgstr "胸口，你的左手邊"
 
 #: scripts/game/logic_cap3.gd:14 scripts/game/logic_cap3.gd:16
-msgid "Peito, à direita"
-msgstr "胸口，右側"
+msgid "Peito, à sua direita"
+msgstr "胸口，你的右手邊"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à esquerda"
-msgstr "腰部，左側"
+msgid "Cintura, à sua esquerda"
+msgstr "腰部，你的左手邊"
 
 #: scripts/game/logic_cap3.gd:14
-msgid "Cintura, à direita"
-msgstr "腰部，右側"
+msgid "Cintura, à sua direita"
+msgstr "腰部，你的右手邊"
 
 #: scripts/game/logic_cap3.gd:14
 msgid "Barra"
