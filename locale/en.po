@@ -136,8 +136,8 @@ msgid "Bilhete"
 msgstr "Ticket"
 
 #: scripts/game/content.gd:53
-msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n14 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
-msgstr "Oeste de Minas Railway.\nRio de Janeiro → São Lázaro das Cinzas.\n14 August 1899.\nPassenger: Lúcia Vaz, aged 7."
+msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n13 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
+msgstr "Oeste de Minas Railway.\nRio de Janeiro → São Lázaro das Cinzas.\n13 August 1899.\nPassenger: Lúcia Vaz, aged 7."
 
 #: scripts/game/content.gd:54
 msgid "No verso, a lápis:\n\"Assento 14. Acompanhante: C. Monteverde.\""
@@ -404,8 +404,8 @@ msgid "Canhoto"
 msgstr "Stub"
 
 #: scripts/game/content.gd:108
-msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança."
-msgstr "Oeste de Minas Railway. Stub.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 August 1899, the 5:10 train.\nOne child."
+msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n14 de agosto de 1899, trem das 5h10.\nUma criança."
+msgstr "Oeste de Minas Railway. Stub.\nSão Lázaro das Cinzas → Rio de Janeiro.\n14 August 1899, the 5:10 train.\nOne child."
 
 #: scripts/game/content.gd:109
 msgid "No verso, a lápis, na letra de Celeste:\n\"Rua do Catete, 112.\nQue não volte nunca.\""
@@ -528,8 +528,8 @@ msgid "Carta do coronel"
 msgstr "The colonel's letter"
 
 #: scripts/game/content.gd:133
-msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na noite de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
-msgstr "Bento,\nTo be opened only after my death, and by no one of the family.\nThe new gallery would have exposed the gold I was diverting. The mine's insurance paid more. On the night of 14 August I had the gallery sealed and the fuse lit with the men inside. I knew.\nAugusto signed and Ester kept quiet because I ordered it. I do not ask forgiveness. I ask for silence.\n— Joaquim Monteverde"
+msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na madrugada de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
+msgstr "Bento,\nTo be opened only after my death, and by no one of the family.\nThe new gallery would have exposed the gold I was diverting. The mine's insurance paid more. In the small hours of 14 August I had the gallery sealed and the fuse lit with the men inside. I knew.\nAugusto signed and Ester kept quiet because I ordered it. I do not ask forgiveness. I ask for silence.\n— Joaquim Monteverde"
 
 #: scripts/game/content.gd:134
 msgid "Embaixo, outra letra:\n\"Não o absolvi. Guardei até a morte dele. A cabeça do mineiro de madeira ficou no sino grande: só a acha quem dobrar por eles. Que alguém de fora veja. — B.\"\n\nO lacre foi rompido uma vez e colado de novo com linha amarela."
@@ -1180,8 +1180,8 @@ msgid "Números escritos ao contrário, vistos num espelho."
 msgstr "Numbers written backwards, seen in a mirror."
 
 #: scripts/game/content.gd:301
-msgid "No reflexo, lê-se 1408 — a data do bilhete: 14 de agosto."
-msgstr "In the reflection it reads 1408 — the date on the ticket: 14 August."
+msgid "No reflexo, lê-se 1408 — a data da tragédia: 14 de agosto."
+msgstr "In the reflection it reads 1408 — the date of the disaster: 14 August."
 
 #: scripts/game/content.gd:301
 msgid "Na gaveta do meio da cômoda, use o código 1-4-0-8."
@@ -4276,16 +4276,16 @@ msgid "Alguma coisa ficou fora de ordem. A chama não pega."
 msgstr "Something was out of order. The flame won't catch."
 
 #: scripts/game/logic_cap5.gd:293
-msgid "Escala da noite de 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
-msgstr "Night roster of 14/08/1899, new gallery shift (time book): tags %s. That makes 30."
+msgid "Escala da noite de 13 para 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
+msgstr "Roster for the night of 13 to 14/08/1899, new gallery shift (time book): tags %s. That makes 30."
 
 #: scripts/game/logic_cap5.gd:295
 msgid "Turma da galeria nova"
 msgstr "New gallery shift"
 
 #: scripts/game/logic_cap5.gd:295
-msgid "Noite de 14 de agosto de 1899"
-msgstr "Night of 14 August 1899"
+msgid "Noite de 13 para 14 de agosto de 1899"
+msgstr "Night of 13 to 14 August 1899"
 
 #: scripts/game/logic_cap5.gd:295
 msgid "Chapas:"
@@ -5595,11 +5595,11 @@ msgstr "Tips towards the weights."
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "On the base, engraved: “Set the official time.”"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "Hours"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "Minutes"
 

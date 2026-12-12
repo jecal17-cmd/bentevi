@@ -17,7 +17,7 @@ extends RefCounted
 const Names := preload("res://scripts/game/names.gd")
 const I18n := preload("res://scripts/game/i18n.gd")
 
-## Quadro de chapas: 40 ganchos, 8 por fileira. Escala da noite de 14/08/1899 (30 chapas).
+## Quadro de chapas: 40 ganchos, 8 por fileira. Escala da noite de 13 para 14/08/1899 (30 chapas).
 const HOOKS := 40
 const ESCALA := [1, 2, 3, 4, 5, 6, 8, 9, 11, 12, 13, 15, 16, 17, 19, 20, 21, 22, 23, 25, 26, 27, 28, 30, 31, 33, 34, 36, 37, 39]
 ## Ganchos com chapa em 1924 (homens de outras turmas, que saíram); em 1899 também o 14.
@@ -290,9 +290,9 @@ static func try_lamp(gs, sequence: Array) -> bool:
 static func _livro_ponto(gs) -> Dictionary:
 	if not gs.has_flag("leu_escala"):
 		gs.set_flag("leu_escala")
-		gs.add_note(I18n.f("Escala da noite de 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30.", ", ".join(ESCALA.map(func(n): return str(n)))))
+		gs.add_note(I18n.f("Escala da noite de 13 para 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30.", ", ".join(ESCALA.map(func(n): return str(n)))))
 		gs.commit()
-	var lines: Array = ["Turma da galeria nova", "Noite de 14 de agosto de 1899", "Chapas:"]
+	var lines: Array = ["Turma da galeria nova", "Noite de 13 para 14 de agosto de 1899", "Chapas:"]
 	var row: Array = []
 	for n in ESCALA:
 		row.append(str(n))

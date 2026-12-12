@@ -136,8 +136,8 @@ msgid "Bilhete"
 msgstr "车票"
 
 #: scripts/game/content.gd:53
-msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n14 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
-msgstr "米纳斯西部铁路。\n里约热内卢 → São Lázaro das Cinzas。\n1899年8月14日。\n乘客：Lúcia Vaz，7岁。"
+msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n13 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
+msgstr "米纳斯西部铁路。\n里约热内卢 → São Lázaro das Cinzas。\n1899年8月13日。\n乘客：Lúcia Vaz，7岁。"
 
 #: scripts/game/content.gd:54
 msgid "No verso, a lápis:\n\"Assento 14. Acompanhante: C. Monteverde.\""
@@ -404,8 +404,8 @@ msgid "Canhoto"
 msgstr "存根"
 
 #: scripts/game/content.gd:108
-msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança."
-msgstr "西米纳斯铁路。存根。\nSão Lázaro das Cinzas → 里约热内卢。\n1899年8月15日，5点10分的火车。\n儿童一名。"
+msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n14 de agosto de 1899, trem das 5h10.\nUma criança."
+msgstr "西米纳斯铁路。存根。\nSão Lázaro das Cinzas → 里约热内卢。\n1899年8月14日，5点10分的火车。\n儿童一名。"
 
 #: scripts/game/content.gd:109
 msgid "No verso, a lápis, na letra de Celeste:\n\"Rua do Catete, 112.\nQue não volte nunca.\""
@@ -528,8 +528,8 @@ msgid "Carta do coronel"
 msgstr "上校的信"
 
 #: scripts/game/content.gd:133
-msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na noite de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
-msgstr "Bento：\n我死后才可拆开，家里任何人都不许看。\n新坑道会暴露我私吞的金子。矿上的保险赔得更多。8月14日夜里，我下令封住坑道、点燃引信，人还在里面。我知道。\nAugusto签了字，Ester闭了嘴，都是我下的令。我不求宽恕。我只求沉默。\n—— Joaquim Monteverde"
+msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na madrugada de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
+msgstr "Bento：\n我死后才可拆开，家里任何人都不许看。\n新坑道会暴露我私吞的金子。矿上的保险赔得更多。8月14日凌晨，我下令封住坑道、点燃引信，人还在里面。我知道。\nAugusto签了字，Ester闭了嘴，都是我下的令。我不求宽恕。我只求沉默。\n—— Joaquim Monteverde"
 
 #: scripts/game/content.gd:134
 msgid "Embaixo, outra letra:\n\"Não o absolvi. Guardei até a morte dele. A cabeça do mineiro de madeira ficou no sino grande: só a acha quem dobrar por eles. Que alguém de fora veja. — B.\"\n\nO lacre foi rompido uma vez e colado de novo com linha amarela."
@@ -1180,8 +1180,8 @@ msgid "Números escritos ao contrário, vistos num espelho."
 msgstr "倒着写的数字，在镜子里看。"
 
 #: scripts/game/content.gd:301
-msgid "No reflexo, lê-se 1408 — a data do bilhete: 14 de agosto."
-msgstr "倒影里写着 1408——就是车票上的日期：8月14日。"
+msgid "No reflexo, lê-se 1408 — a data da tragédia: 14 de agosto."
+msgstr "倒影里写着 1408——就是惨案的日期：8月14日。"
 
 #: scripts/game/content.gd:301
 msgid "Na gaveta do meio da cômoda, use o código 1-4-0-8."
@@ -4276,16 +4276,16 @@ msgid "Alguma coisa ficou fora de ordem. A chama não pega."
 msgstr "有什么顺序不对。火点不着。"
 
 #: scripts/game/logic_cap5.gd:293
-msgid "Escala da noite de 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
-msgstr "1899年8月14日夜班，新坑道班组（考勤簿）：铜牌%s。共30块。"
+msgid "Escala da noite de 13 para 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
+msgstr "1899年8月13日至14日夜班，新坑道班组（考勤簿）：铜牌%s。共30块。"
 
 #: scripts/game/logic_cap5.gd:295
 msgid "Turma da galeria nova"
 msgstr "新坑道班组"
 
 #: scripts/game/logic_cap5.gd:295
-msgid "Noite de 14 de agosto de 1899"
-msgstr "1899年8月14日夜"
+msgid "Noite de 13 para 14 de agosto de 1899"
+msgstr "1899年8月13日至14日夜"
 
 #: scripts/game/logic_cap5.gd:295
 msgid "Chapas:"
@@ -5595,11 +5595,11 @@ msgstr "偏向砝码一边。"
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "钟座上刻着：“拨到官方时间。”"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "时"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "分"
 

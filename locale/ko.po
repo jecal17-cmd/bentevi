@@ -136,8 +136,8 @@ msgid "Bilhete"
 msgstr "기차표"
 
 #: scripts/game/content.gd:53
-msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n14 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
-msgstr "서미나스 철도.\n리우데자네이루 → São Lázaro das Cinzas.\n1899년 8월 14일.\n승객: Lúcia Vaz, 7세."
+msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n13 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
+msgstr "서미나스 철도.\n리우데자네이루 → São Lázaro das Cinzas.\n1899년 8월 13일.\n승객: Lúcia Vaz, 7세."
 
 #: scripts/game/content.gd:54
 msgid "No verso, a lápis:\n\"Assento 14. Acompanhante: C. Monteverde.\""
@@ -404,8 +404,8 @@ msgid "Canhoto"
 msgstr "반쪽"
 
 #: scripts/game/content.gd:108
-msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança."
-msgstr "서미나스 철도. 반쪽.\nSão Lázaro das Cinzas → 리우데자네이루.\n1899년 8월 15일, 5시 10분 기차.\n어린이 한 명."
+msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n14 de agosto de 1899, trem das 5h10.\nUma criança."
+msgstr "서미나스 철도. 반쪽.\nSão Lázaro das Cinzas → 리우데자네이루.\n1899년 8월 14일, 5시 10분 기차.\n어린이 한 명."
 
 #: scripts/game/content.gd:109
 msgid "No verso, a lápis, na letra de Celeste:\n\"Rua do Catete, 112.\nQue não volte nunca.\""
@@ -528,8 +528,8 @@ msgid "Carta do coronel"
 msgstr "대령의 편지"
 
 #: scripts/game/content.gd:133
-msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na noite de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
-msgstr "Bento에게\n내가 죽은 뒤에만 열 것. 가족은 누구도 보지 말 것.\n새 갱도가 열리면 내가 빼돌린 금이 드러났을 것이다. 광산 보험금이 더 많았다. 8월 14일 밤, 나는 사람들이 안에 있는 채로 갱도를 막고 도화선에 불을 붙이게 했다. 알고 있었다.\nAugusto는 서명했고 Ester는 입을 다물었다. 내가 시켰다. 용서는 구하지 않는다. 침묵을 구한다.\n— Joaquim Monteverde"
+msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na madrugada de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
+msgstr "Bento에게\n내가 죽은 뒤에만 열 것. 가족은 누구도 보지 말 것.\n새 갱도가 열리면 내가 빼돌린 금이 드러났을 것이다. 광산 보험금이 더 많았다. 8월 14일 새벽, 나는 사람들이 안에 있는 채로 갱도를 막고 도화선에 불을 붙이게 했다. 알고 있었다.\nAugusto는 서명했고 Ester는 입을 다물었다. 내가 시켰다. 용서는 구하지 않는다. 침묵을 구한다.\n— Joaquim Monteverde"
 
 #: scripts/game/content.gd:134
 msgid "Embaixo, outra letra:\n\"Não o absolvi. Guardei até a morte dele. A cabeça do mineiro de madeira ficou no sino grande: só a acha quem dobrar por eles. Que alguém de fora veja. — B.\"\n\nO lacre foi rompido uma vez e colado de novo com linha amarela."
@@ -1180,8 +1180,8 @@ msgid "Números escritos ao contrário, vistos num espelho."
 msgstr "거꾸로 쓴 숫자를 거울로 본다."
 
 #: scripts/game/content.gd:301
-msgid "No reflexo, lê-se 1408 — a data do bilhete: 14 de agosto."
-msgstr "거울 속에는 1408 — 기차표의 날짜, 8월 14일."
+msgid "No reflexo, lê-se 1408 — a data da tragédia: 14 de agosto."
+msgstr "거울 속에는 1408 — 참사의 날짜, 8월 14일."
 
 #: scripts/game/content.gd:301
 msgid "Na gaveta do meio da cômoda, use o código 1-4-0-8."
@@ -4276,16 +4276,16 @@ msgid "Alguma coisa ficou fora de ordem. A chama não pega."
 msgstr "무언가 순서가 어긋났다. 불이 붙지 않는다."
 
 #: scripts/game/logic_cap5.gd:293
-msgid "Escala da noite de 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
-msgstr "1899년 8월 14일 밤 근무, 새 갱도 조(출근부): 번호판 %s. 모두 30개."
+msgid "Escala da noite de 13 para 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
+msgstr "1899년 8월 13일에서 14일로 넘어가는 밤 근무, 새 갱도 조(출근부): 번호판 %s. 모두 30개."
 
 #: scripts/game/logic_cap5.gd:295
 msgid "Turma da galeria nova"
 msgstr "새 갱도 조"
 
 #: scripts/game/logic_cap5.gd:295
-msgid "Noite de 14 de agosto de 1899"
-msgstr "1899년 8월 14일 밤"
+msgid "Noite de 13 para 14 de agosto de 1899"
+msgstr "1899년 8월 13일에서 14일로 넘어가는 밤"
 
 #: scripts/game/logic_cap5.gd:295
 msgid "Chapas:"
@@ -5595,11 +5595,11 @@ msgstr "추 쪽으로 기운다."
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "받침에 새겨진 글: “공식 시각에 맞춰라.”"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "시"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "분"
 

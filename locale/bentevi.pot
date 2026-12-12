@@ -135,7 +135,7 @@ msgid "Bilhete"
 msgstr ""
 
 #: scripts/game/content.gd:53
-msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n14 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
+msgid "Estrada de Ferro Oeste de Minas.\nRio de Janeiro → São Lázaro das Cinzas.\n13 de agosto de 1899.\nPassageira: Lúcia Vaz, 7 anos."
 msgstr ""
 
 #: scripts/game/content.gd:54
@@ -403,7 +403,7 @@ msgid "Canhoto"
 msgstr ""
 
 #: scripts/game/content.gd:108
-msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n15 de agosto de 1899, trem das 5h10.\nUma criança."
+msgid "Estrada de Ferro Oeste de Minas. Canhoto.\nSão Lázaro das Cinzas → Rio de Janeiro.\n14 de agosto de 1899, trem das 5h10.\nUma criança."
 msgstr ""
 
 #: scripts/game/content.gd:109
@@ -527,7 +527,7 @@ msgid "Carta do coronel"
 msgstr ""
 
 #: scripts/game/content.gd:133
-msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na noite de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
+msgid "Bento,\nAbrir só depois da minha morte, e por ninguém da família.\nA galeria nova ia mostrar o ouro que eu desviava. O seguro da mina pagava mais. Na madrugada de 14 de agosto mandei fechar a galeria e acender o pavio com os homens lá dentro. Eu sabia.\nAugusto assinou e Ester calou porque eu mandei. Não peço perdão. Peço silêncio.\n— Joaquim Monteverde"
 msgstr ""
 
 #: scripts/game/content.gd:134
@@ -1179,7 +1179,7 @@ msgid "Números escritos ao contrário, vistos num espelho."
 msgstr ""
 
 #: scripts/game/content.gd:301
-msgid "No reflexo, lê-se 1408 — a data do bilhete: 14 de agosto."
+msgid "No reflexo, lê-se 1408 — a data da tragédia: 14 de agosto."
 msgstr ""
 
 #: scripts/game/content.gd:301
@@ -4275,7 +4275,7 @@ msgid "Alguma coisa ficou fora de ordem. A chama não pega."
 msgstr ""
 
 #: scripts/game/logic_cap5.gd:293
-msgid "Escala da noite de 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
+msgid "Escala da noite de 13 para 14/08/1899, turma da galeria nova (livro de ponto): chapas %s. São 30."
 msgstr ""
 
 #: scripts/game/logic_cap5.gd:295
@@ -4283,7 +4283,7 @@ msgid "Turma da galeria nova"
 msgstr ""
 
 #: scripts/game/logic_cap5.gd:295
-msgid "Noite de 14 de agosto de 1899"
+msgid "Noite de 13 para 14 de agosto de 1899"
 msgstr ""
 
 #: scripts/game/logic_cap5.gd:295
@@ -5594,11 +5594,11 @@ msgstr ""
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr ""
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr ""
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr ""
 
