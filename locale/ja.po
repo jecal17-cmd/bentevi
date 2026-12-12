@@ -1788,8 +1788,8 @@ msgid "Toque no vidro da mesinha e leia o rótulo de Augusto."
 msgstr "小机の瓶に触れて、Augusto のラベルを読もう。"
 
 #: scripts/game/content.gd:352
-msgid "Um só relógio desta casa não marca 3h17."
-msgstr "この家で3時17分を指していない時計は一つだけ。"
+msgid "Todos os relógios parados desta casa marcam 3h17, menos um."
+msgstr "この家の止まった時計はみな3時17分を指している。一つを除いて。"
 
 #: scripts/game/content.gd:352
 msgid "O rótulo diz 2h40, e 2h40 é a hora do atestado. No verso do atestado: \"Os relógios não mentem.\""
@@ -4880,12 +4880,12 @@ msgid "O relógio do quarto anda: quase três da manhã. O coronel ainda não se
 msgstr "寝室の時計は動いている。もうすぐ午前三時。大佐はまだ床についていない。"
 
 #: scripts/game/logic_epilogo.gd:238
-msgid "O relógio do quarto marca 3h17, como todos os outros da casa."
-msgstr "寝室の時計は3時17分。この家のほかのすべての時計と同じだ。"
+msgid "O relógio do quarto marca 3h17, como os outros relógios parados da casa."
+msgstr "寝室の時計は3時17分。この家のほかの止まった時計と同じだ。"
 
 #: scripts/game/logic_epilogo.gd:241
-msgid "O relógio do quarto parou às 2h40. É a única hora diferente nesta casa."
-msgstr "寝室の時計は2時40分で止まっている。この家でただ一つ違う時刻だ。"
+msgid "O relógio do quarto parou às 2h40. Os outros relógios parados da casa marcam 3h17."
+msgstr "寝室の時計は2時40分で止まっている。この家のほかの止まった時計は3時17分だ。"
 
 #: scripts/game/logic_epilogo.gd:243
 msgid "Relógio do quarto"

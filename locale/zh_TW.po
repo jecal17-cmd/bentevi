@@ -1788,8 +1788,8 @@ msgid "Toque no vidro da mesinha e leia o rótulo de Augusto."
 msgstr "點一下小桌上的藥瓶，讀一讀Augusto寫的標籤。"
 
 #: scripts/game/content.gd:352
-msgid "Um só relógio desta casa não marca 3h17."
-msgstr "這座宅子裡只有一座鐘不是3點17分。"
+msgid "Todos os relógios parados desta casa marcam 3h17, menos um."
+msgstr "這座宅子裡停住的鐘都指著3點17分，只有一座例外。"
 
 #: scripts/game/content.gd:352
 msgid "O rótulo diz 2h40, e 2h40 é a hora do atestado. No verso do atestado: \"Os relógios não mentem.\""
@@ -4880,12 +4880,12 @@ msgid "O relógio do quarto anda: quase três da manhã. O coronel ainda não se
 msgstr "臥室的鐘在走：快凌晨三點了。上校還沒睡下。"
 
 #: scripts/game/logic_epilogo.gd:238
-msgid "O relógio do quarto marca 3h17, como todos os outros da casa."
-msgstr "臥室的鐘指著3點17分，和宅子裡所有的鐘一樣。"
+msgid "O relógio do quarto marca 3h17, como os outros relógios parados da casa."
+msgstr "臥室的鐘指著3點17分，和宅子裡其他停住的鐘一樣。"
 
 #: scripts/game/logic_epilogo.gd:241
-msgid "O relógio do quarto parou às 2h40. É a única hora diferente nesta casa."
-msgstr "臥室的鐘停在2點40分。這是這座宅子裡唯一不同的時刻。"
+msgid "O relógio do quarto parou às 2h40. Os outros relógios parados da casa marcam 3h17."
+msgstr "臥室的鐘停在2點40分。宅子裡其他停住的鐘都是3點17分。"
 
 #: scripts/game/logic_epilogo.gd:243
 msgid "Relógio do quarto"

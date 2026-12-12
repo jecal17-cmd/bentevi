@@ -1788,8 +1788,8 @@ msgid "Toque no vidro da mesinha e leia o rótulo de Augusto."
 msgstr "Touch the bottle on the bedside table and read Augusto's label."
 
 #: scripts/game/content.gd:352
-msgid "Um só relógio desta casa não marca 3h17."
-msgstr "Only one clock in this house does not show 3:17."
+msgid "Todos os relógios parados desta casa marcam 3h17, menos um."
+msgstr "Every stopped clock in this house shows 3:17, except one."
 
 #: scripts/game/content.gd:352
 msgid "O rótulo diz 2h40, e 2h40 é a hora do atestado. No verso do atestado: \"Os relógios não mentem.\""
@@ -4880,12 +4880,12 @@ msgid "O relógio do quarto anda: quase três da manhã. O coronel ainda não se
 msgstr "The bedroom clock is running: almost three in the morning. The colonel hasn't gone to bed yet."
 
 #: scripts/game/logic_epilogo.gd:238
-msgid "O relógio do quarto marca 3h17, como todos os outros da casa."
-msgstr "The bedroom clock shows 3:17, like every other clock in the house."
+msgid "O relógio do quarto marca 3h17, como os outros relógios parados da casa."
+msgstr "The bedroom clock shows 3:17, like the other stopped clocks in the house."
 
 #: scripts/game/logic_epilogo.gd:241
-msgid "O relógio do quarto parou às 2h40. É a única hora diferente nesta casa."
-msgstr "The bedroom clock stopped at 2:40. It is the only different hour in this house."
+msgid "O relógio do quarto parou às 2h40. Os outros relógios parados da casa marcam 3h17."
+msgstr "The bedroom clock stopped at 2:40. The other stopped clocks in the house show 3:17."
 
 #: scripts/game/logic_epilogo.gd:243
 msgid "Relógio do quarto"

@@ -2,7 +2,7 @@
 
 O backlog só dizia "Roteiro, puzzles e os 4 últimos nomes". Este roteiro foi escrito a partir das pistas já plantadas nos capítulos 1 a 5 (pavio às 3h00, morte às 3h17, atestado de Augusto às 2h40, cláusula IV, linha amarela, bem-te-vi na gaiola) e **ainda precisa da aprovação do Jean**. Regras em `scripts/game/logic_epilogo.gd`; textos em `content.gd`; áreas de toque em `hotspots.gd`.
 
-**De madrugada, Lúcia volta da mina ao casarão com o relatório da perícia em branco. Descobre que o cocheiro Damião Ramos é o antigo apontador que acendeu o pavio a mando do coronel, que o coronel não morreu às 2h40 do atestado mas às 3h17, quando o bem-te-vi cantou, e que o ouro da galeria nova saía por fora dos livros. Assina o relatório com três nomes e solta o pássaro da gaiola do poço. Celeste fala pela primeira vez em 25 anos: "Lu."** 11 etapas, 6 puzzles. Duração-alvo: 25 a 35 min. 3 vistas.
+**Já de dia, Lúcia volta da mina ao casarão com o relatório da perícia em branco. Descobre que o cocheiro Damião Ramos é o antigo apontador que acendeu o pavio a mando do coronel, que o coronel não morreu às 2h40 do atestado mas às 3h17, quando o bem-te-vi cantou, e que o ouro da galeria nova saía por fora dos livros. Assina o relatório com três nomes e solta o pássaro da gaiola do poço. Celeste fala pela primeira vez em 25 anos: "Lu."** 11 etapas, 6 puzzles. Duração-alvo: 25 a 35 min. 3 vistas.
 
 ## Vistas (anel: cocheira → quarto do coronel → poço velho)
 
