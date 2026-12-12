@@ -1788,8 +1788,8 @@ msgid "Toque no vidro da mesinha e leia o rótulo de Augusto."
 msgstr "탁자 위의 병을 만지고 Augusto가 쓴 라벨을 읽자."
 
 #: scripts/game/content.gd:352
-msgid "Um só relógio desta casa não marca 3h17."
-msgstr "이 집에서 3시 17분을 가리키지 않는 시계는 단 하나."
+msgid "Todos os relógios parados desta casa marcam 3h17, menos um."
+msgstr "이 집의 멈춘 시계는 모두 3시 17분을 가리킨다. 단 하나만 빼고."
 
 #: scripts/game/content.gd:352
 msgid "O rótulo diz 2h40, e 2h40 é a hora do atestado. No verso do atestado: \"Os relógios não mentem.\""
@@ -4880,12 +4880,12 @@ msgid "O relógio do quarto anda: quase três da manhã. O coronel ainda não se
 msgstr "침실 시계가 가고 있다. 곧 새벽 세 시. 대령은 아직 잠자리에 들지 않았다."
 
 #: scripts/game/logic_epilogo.gd:238
-msgid "O relógio do quarto marca 3h17, como todos os outros da casa."
-msgstr "침실 시계는 3시 17분. 이 집의 다른 모든 시계와 같다."
+msgid "O relógio do quarto marca 3h17, como os outros relógios parados da casa."
+msgstr "침실 시계는 3시 17분. 이 집의 다른 멈춘 시계들과 같다."
 
 #: scripts/game/logic_epilogo.gd:241
-msgid "O relógio do quarto parou às 2h40. É a única hora diferente nesta casa."
-msgstr "침실 시계는 2시 40분에 멈춰 있다. 이 집에서 유일하게 다른 시각이다."
+msgid "O relógio do quarto parou às 2h40. Os outros relógios parados da casa marcam 3h17."
+msgstr "침실 시계는 2시 40분에 멈춰 있다. 이 집의 다른 멈춘 시계들은 3시 17분이다."
 
 #: scripts/game/logic_epilogo.gd:243
 msgid "Relógio do quarto"
@@ -5595,11 +5595,11 @@ msgstr "추 쪽으로 기운다."
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "받침에 새겨진 글: “공식 시각에 맞춰라.”"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "시"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "분"
 

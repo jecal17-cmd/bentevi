@@ -349,7 +349,7 @@ const HINTS := {
 	"e_chapeu": ["O chapéu do prego da cocheira tem dono.", "Em 1899, a cocheira tinha quatro chapéus, cada um sobre uma plaquinha. Fotografe a cocheira e entre na foto.", "Em 1899, toque nos chapéus: o de feltro amassado, de aba virada e com a pena, é de \"D. Ramos\"."],
 	"e_cocheiro": ["O cocheiro não quer conversa. Talvez mude de ideia diante de um papel.", "Agora sei quem ele foi em 1899. Mostre a ele o que estava na caixa.", "Com o vale na mão, toque na carruagem, em 1924."],
 	"e_gotas": ["O quarto do coronel guarda o remédio da última noite.", "Olhe a mesinha ao lado da cama.", "Toque no vidro da mesinha e leia o rótulo de Augusto."],
-	"e_relogio": ["Um só relógio desta casa não marca 3h17.", "O rótulo diz 2h40, e 2h40 é a hora do atestado. No verso do atestado: \"Os relógios não mentem.\"", "Acerte o relógio do quarto em 3h17."],
+	"e_relogio": ["Todos os relógios parados desta casa marcam 3h17, menos um.", "O rótulo diz 2h40, e 2h40 é a hora do atestado. No verso do atestado: \"Os relógios não mentem.\"", "Acerte o relógio do quarto em 3h17."],
 	"e_portao": ["A chave do bilhete de Ester tem fita de luto.", "Na cocheira há um portão trancado, com a torre do poço do outro lado.", "Use a chave do portão no portão da cocheira."],
 	"e_sinais": ["O sarilho do poço tinha regras de uso.", "Em 1899, uma placa nova estava pregada no poste do sino. Fotografe o poço e entre na foto.", "Em 1899, toque na placa do poste do sarilho e leia os sinais."],
 	"e_gaiola": ["A gaiola de descer está presa lá no alto.", "O sarilho precisa da manivela que Damião guardou e dos sinais da placa.", "Com a manivela, toque no sarilho: 1 batida, soltar a trava, 3 batidas, girar a manivela, frear."],

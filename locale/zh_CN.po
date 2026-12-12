@@ -1788,8 +1788,8 @@ msgid "Toque no vidro da mesinha e leia o rótulo de Augusto."
 msgstr "点一下小桌上的药瓶，读一读Augusto写的标签。"
 
 #: scripts/game/content.gd:352
-msgid "Um só relógio desta casa não marca 3h17."
-msgstr "这座宅子里只有一座钟不是3点17分。"
+msgid "Todos os relógios parados desta casa marcam 3h17, menos um."
+msgstr "这座宅子里停住的钟都指着3点17分，只有一座例外。"
 
 #: scripts/game/content.gd:352
 msgid "O rótulo diz 2h40, e 2h40 é a hora do atestado. No verso do atestado: \"Os relógios não mentem.\""
@@ -4880,12 +4880,12 @@ msgid "O relógio do quarto anda: quase três da manhã. O coronel ainda não se
 msgstr "卧室的钟在走：快凌晨三点了。上校还没睡下。"
 
 #: scripts/game/logic_epilogo.gd:238
-msgid "O relógio do quarto marca 3h17, como todos os outros da casa."
-msgstr "卧室的钟指着3点17分，和宅子里所有的钟一样。"
+msgid "O relógio do quarto marca 3h17, como os outros relógios parados da casa."
+msgstr "卧室的钟指着3点17分，和宅子里其他停住的钟一样。"
 
 #: scripts/game/logic_epilogo.gd:241
-msgid "O relógio do quarto parou às 2h40. É a única hora diferente nesta casa."
-msgstr "卧室的钟停在2点40分。这是这座宅子里唯一不同的时刻。"
+msgid "O relógio do quarto parou às 2h40. Os outros relógios parados da casa marcam 3h17."
+msgstr "卧室的钟停在2点40分。宅子里其他停住的钟都是3点17分。"
 
 #: scripts/game/logic_epilogo.gd:243
 msgid "Relógio do quarto"
@@ -5595,11 +5595,11 @@ msgstr "偏向砝码一边。"
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr "钟座上刻着：“拨到官方时间。”"
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr "时"
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr "分"
 

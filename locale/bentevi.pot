@@ -1787,7 +1787,7 @@ msgid "Toque no vidro da mesinha e leia o rótulo de Augusto."
 msgstr ""
 
 #: scripts/game/content.gd:352
-msgid "Um só relógio desta casa não marca 3h17."
+msgid "Todos os relógios parados desta casa marcam 3h17, menos um."
 msgstr ""
 
 #: scripts/game/content.gd:352
@@ -4879,11 +4879,11 @@ msgid "O relógio do quarto anda: quase três da manhã. O coronel ainda não se
 msgstr ""
 
 #: scripts/game/logic_epilogo.gd:238
-msgid "O relógio do quarto marca 3h17, como todos os outros da casa."
+msgid "O relógio do quarto marca 3h17, como os outros relógios parados da casa."
 msgstr ""
 
 #: scripts/game/logic_epilogo.gd:241
-msgid "O relógio do quarto parou às 2h40. É a única hora diferente nesta casa."
+msgid "O relógio do quarto parou às 2h40. Os outros relógios parados da casa marcam 3h17."
 msgstr ""
 
 #: scripts/game/logic_epilogo.gd:243
@@ -5594,11 +5594,11 @@ msgstr ""
 msgid "Na base, gravado: \"Marque a hora oficial.\""
 msgstr ""
 
-#: scripts/ui/panels/clock_set_panel.gd:70
+#: scripts/ui/panels/clock_set_panel.gd:73
 msgid "Horas"
 msgstr ""
 
-#: scripts/ui/panels/clock_set_panel.gd:71
+#: scripts/ui/panels/clock_set_panel.gd:74
 msgid "Minutos"
 msgstr ""
 
