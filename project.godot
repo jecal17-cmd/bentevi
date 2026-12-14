@@ -11,8 +11,8 @@ config_version=5
 [application]
 
 config/name="BENTEVI"
-config/description="Protótipo do prólogo de BENTEVI — O pássaro viu tudo."
-config/version="0.9.1"
+config/description="BENTEVI — O pássaro viu tudo. Mistério em fotografias antigas."
+config/version="0.10.0"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 boot_splash/bg_color=Color(0.105882, 0.0784314, 0.0588235, 1)
@@ -25,6 +25,7 @@ config/quit_on_go_back=false
 Settings="*res://scripts/game/settings.gd"
 Audio="*res://scripts/game/audio.gd"
 GameState="*res://scripts/game/game_state.gd"
+Store="*res://scripts/game/store.gd"
 
 [display]
 
@@ -35,6 +36,10 @@ window/size/window_height_override=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="keep"
 window/handheld/orientation=0
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/GodotGooglePlayBilling/plugin.cfg")
 
 [gui]
 

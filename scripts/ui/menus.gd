@@ -9,8 +9,11 @@ const SettingsPanel := preload("res://scripts/ui/panels/settings_panel.gd")
 const ListPanel := preload("res://scripts/ui/panels/list_panel.gd")
 const StoryPanel := preload("res://scripts/ui/panels/story_panel.gd")
 const IntroPanel := preload("res://scripts/ui/panels/intro_panel.gd")
+const UnlockPanel := preload("res://scripts/ui/panels/unlock_panel.gd")
 
 var main
+## O que fazer quando o jogador fecha a tela de desbloqueio sem comprar (botão ou voltar).
+var _unlock_back := Callable()
 
 
 func _init(owner) -> void:
@@ -125,11 +128,17 @@ func show_chapters(from_title: bool) -> void:
 	for chapter in Content.CHAPTERS:
 		var playable: bool = chapter <= Content.LAST_PLAYABLE_CHAPTER
 		var unlocked: bool = chapter <= Settings.unlocked_chapter
+		var paid: bool = Store.chapter_allowed(chapter)
 		var label := "Jogar" if playable and unlocked else ("Em breve" if not playable else "Bloqueado")
+		var kind := "play"
 		var text := Content.chapter_title(chapter)
 		if playable and not unlocked:
-			text += " · termine o capítulo anterior"
-		rows.append({"text": text, "action": label, "id": str(chapter), "kind": "play", "disabled": not (playable and unlocked)})
+			text += tr(" · termine o capítulo anterior")
+		elif playable and not paid:
+			label = "Desbloquear"
+			kind = "unlock"
+			text += tr(" · jogo completo")
+		rows.append({"text": text, "action": label, "id": str(chapter), "kind": kind, "disabled": not (playable and unlocked)})
 	var panel := ListPanel.new()
 	panel.setup("Capítulos", rows)
 	panel.closed.connect(func():
@@ -137,8 +146,36 @@ func show_chapters(from_title: bool) -> void:
 			show_title()
 		else:
 			main.close_modal())
-	panel.action.connect(func(id, _kind): _confirm_overwrite(int(id), from_title))
+	panel.action.connect(func(id, kind):
+		if kind == "unlock":
+			show_unlock("Continuar", func(): _confirm_overwrite(int(id), from_title), func(): show_chapters(from_title), from_title)
+		else:
+			_confirm_overwrite(int(id), from_title))
 	main.open_modal(panel, "chapters", from_title)
+
+
+## Tela de desbloqueio. after: o que fazer depois da compra; back: ao fechar sem comprar.
+func show_unlock(go_on_text: String, after: Callable, back: Callable, opaque: bool = false) -> void:
+	var panel := UnlockPanel.new()
+	panel.setup(go_on_text)
+	_unlock_back = back
+	panel.closed.connect(func():
+		GameState.play("click")
+		close_unlock())
+	panel.unlocked.connect(func():
+		GameState.play("click")
+		_unlock_back = Callable()
+		after.call())
+	main.open_modal(panel, "unlock", opaque)
+
+
+func close_unlock() -> void:
+	var back := _unlock_back
+	_unlock_back = Callable()
+	if back.is_valid():
+		back.call()
+	else:
+		show_title()
 
 
 func show_credits() -> void:
@@ -152,6 +189,11 @@ func show_credits() -> void:
 
 
 func continue_game() -> void:
+	if GameState.has_save() and not Store.chapter_allowed(_saved_chapter()):
+		# Jogo salvo depois do Capítulo 1 (de antes da compra existir, ou após um reembolso):
+		# fica guardado, mas só continua com o jogo completo.
+		show_unlock("Continuar", continue_game, show_title, true)
+		return
 	main.close_modal()
 	if not GameState.load_game():
 		start_chapter_fresh(0)
@@ -268,9 +310,17 @@ func _on_chapter_end_choice(id: String) -> void:
 		"title":
 			show_title()
 		"next":
-			main.close_modal()
-			Logic.start_chapter(GameState, GameState.chapter + 1)
+			var next_chapter := GameState.chapter + 1
+			if not Store.chapter_allowed(next_chapter):
+				show_unlock("Seguir para a botica", _start_next_chapter, show_chapter_end)
+				return
+			_start_next_chapter()
 		"replay":
 			start_chapter_fresh(GameState.chapter)
 		"credits":
 			show_credits()
+
+
+func _start_next_chapter() -> void:
+	main.close_modal()
+	Logic.start_chapter(GameState, GameState.chapter + 1)

@@ -1,5 +1,7 @@
-# Gera o APK de teste no GitHub e publica em Releases.
-# Roda a cada push no main e também pelo botão "Run workflow" (aba Actions).
+# Roda os testes, gera o APK de teste e o AAB (para a faixa de teste interno da Google Play).
+# Roda a cada push no main e também pelo botão "Run workflow" (aba Actions), em qualquer ramo.
+# Só o main publica em Releases; nos outros ramos o APK e o AAB ficam nos artefatos do build.
+# Desde a 0.10.0 o export usa o build Gradle do Godot, exigido pelo plugin da Google Play Billing.
 # A chave de teste NÃO fica no repositório (que é público): vem do segredo
 # BENTEVI_KEYSTORE_B64 (o bloco base64 do doc da chave de teste). O passo
 # "Conferir a chave" para o build se o segredo não for a mesma chave de sempre,
@@ -20,6 +22,9 @@ concurrency:
 
 env:
   GODOT_VERSION: "4.5"
+  # Plugin oficial da compra no app (addons/GodotGooglePlayBilling). Os scripts estão no
+  # repositório; os .aar vêm da release com o mesmo número se não estiverem em bin/.
+  BILLING_PLUGIN_VERSION: "3.3.0"
   KEY_SHA256: "05:8F:0B:F1:3B:0F:EB:62:67:C3:EE:D3:CC:FB:91:2D:F3:3B:12:03:2E:08:03:63:87:C3:0B:61:E3:14:5C:F0"
 
 jobs:
@@ -49,7 +54,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.local/share/godot/export_templates
-          key: godot-templates-${{ env.GODOT_VERSION }}-android
+          key: godot-templates-${{ env.GODOT_VERSION }}-android-gradle
 
       - name: Instalar Godot
         run: |
@@ -66,18 +71,40 @@ jobs:
           T=~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
           mkdir -p "$T"
           curl -sSL --retry 4 -o /tmp/tpl.tpz "$U/Godot_v${GODOT_VERSION}-stable_export_templates.tpz"
-          unzip -oqj /tmp/tpl.tpz templates/android_release.apk templates/android_debug.apk templates/version.txt -d "$T"
+          unzip -oqj /tmp/tpl.tpz templates/android_release.apk templates/android_debug.apk templates/android_source.zip templates/version.txt -d "$T"
           rm /tmp/tpl.tpz
 
-      # Mesmo esquema do build local: o Godot só confere se o SDK existe; quem
-      # assina é o uber-apk-signer, com a chave de teste.
+      - name: Plugin da Google Play Billing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          A=addons/GodotGooglePlayBilling
+          if [ ! -f "$A/bin/release/GodotGooglePlayBilling-release.aar" ]; then
+            mkdir -p /tmp/gpb
+            gh release download "$BILLING_PLUGIN_VERSION" --repo godot-sdk-integrations/godot-google-play-billing --pattern '*.zip' -D /tmp/gpb
+            unzip -oq /tmp/gpb/*.zip -d /tmp/gpb/x
+            for t in debug release; do
+              mkdir -p "$A/bin/$t"
+              cp "$(find /tmp/gpb/x -name "GodotGooglePlayBilling-$t.aar" | head -1)" "$A/bin/$t/"
+            done
+          fi
+          grep -q "version=\"$BILLING_PLUGIN_VERSION\"" "$A/plugin.cfg" || { echo "::error::plugin.cfg não é da versão $BILLING_PLUGIN_VERSION"; exit 1; }
+          sha256sum "$A"/bin/*/*.aar
+
+      - name: Guardar os .aar do plugin
+        uses: actions/upload-artifact@v4
+        with:
+          name: plugin-google-play-billing-${{ env.BILLING_PLUGIN_VERSION }}
+          path: addons/GodotGooglePlayBilling/bin/
+
+      # O Godot gera o projeto Android (pasta android/, fora do git) e chama o Gradle com o
+      # SDK de verdade que já vem na máquina do GitHub. Quem assina o APK continua sendo o
+      # uber-apk-signer, com a chave de teste.
       - name: Preparar SDK e editor
         run: |
-          S="$HOME/Android/Sdk"
-          mkdir -p "$S/platform-tools" "$S/build-tools/35.0.0"
-          for f in "$S/platform-tools/adb" "$S/build-tools/35.0.0/apksigner"; do
-            printf '#!/bin/sh\nexit 0\n' > "$f"; chmod +x "$f"
-          done
+          S="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
+          yes | "$S/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "$S/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-35" "build-tools;35.0.0" > /dev/null
           godot --headless --import > /tmp/import.log 2>&1 || (tail -40 /tmp/import.log; exit 1)
           F="$HOME/.config/godot/editor_settings-${GODOT_VERSION}.tres"
           python3 - "$F" "$S" "$JAVA_HOME" <<'PY'
@@ -88,6 +115,22 @@ jobs:
           s = s.replace('[resource]\n', f'[resource]\nexport/android/android_sdk_path = "{sdk}"\nexport/android/java_sdk_path = "{jh}"\n', 1)
           open(f, 'w').write(s)
           PY
+          if ! godot --headless --install-android-build-template > /tmp/tpl.log 2>&1 || [ ! -f android/build/build.gradle ]; then
+            # Mesmo resultado do menu Projeto > Instalar modelo de build do Android.
+            tail -20 /tmp/tpl.log
+            T=~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
+            rm -rf android && mkdir -p android/build
+            unzip -oq "$T/android_source.zip" -d android/build
+            cp "$T/version.txt" android/.build_version
+            touch android/.gdignore android/build/.gdignore
+          fi
+          ls android/build | head
+
+      - name: Testes de regra
+        run: godot --headless -s tests/run_tests.gd 2>&1 | tail -60
+
+      - name: Teste de interface (smoke)
+        run: timeout 900 godot --headless -- --smoke 2>&1 | tail -60
 
       - name: Conferir a chave de teste
         env:
@@ -114,8 +157,20 @@ jobs:
           name: bentevi-${{ steps.ver.outputs.name }}-v${{ steps.ver.outputs.code }}
           path: build/android/bentevi-${{ steps.ver.outputs.name }}-v${{ steps.ver.outputs.code }}.apk
 
+      # A compra só funciona com o app baixado da Google Play: este AAB é o que sobe para a
+      # faixa de teste interno. Assinado com a chave de teste, que serve de chave de upload.
+      - name: Gerar AAB
+        run: GODOT=godot KEYSTORE="$RUNNER_TEMP/bentevi-teste.keystore" FORMATO=aab tools/build_android.sh
+
+      - name: Guardar AAB no build
+        uses: actions/upload-artifact@v4
+        with:
+          name: bentevi-${{ steps.ver.outputs.name }}-v${{ steps.ver.outputs.code }}-aab
+          path: build/android/bentevi-${{ steps.ver.outputs.name }}-v${{ steps.ver.outputs.code }}.aab
+
       # Uma release por version/code. Se o code não mudou, o APK da release é trocado.
       - name: Publicar em Releases
+        if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
           NAME: ${{ steps.ver.outputs.name }}

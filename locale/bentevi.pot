@@ -2842,139 +2842,139 @@ msgstr ""
 msgid "%s: %s ao toque. Sem saber o que esse relevo quer dizer, não abro frasco de botica."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:158
+#: scripts/game/logic_cap2.gd:162
 msgid "%s: %s ao toque. Não é o que procuro."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:161
+#: scripts/game/logic_cap2.gd:165
 msgid "Na bandeja da botica, o frasco de caneluras e losangos: arsênico, cheio e lacrado. Ninguém o usou. Embaixo, um bilhete do coronel: \"Para a menina. Hoje. — J. M.\""
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:163
+#: scripts/game/logic_cap2.gd:167
 msgid "Caneluras e losangos: veneno. Arsênico, cheio e lacrado, nunca aberto. Embaixo do frasco, um bilhete dobrado em quatro."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:171
+#: scripts/game/logic_cap2.gd:175
 msgid "O alambique, frio. No vidro, a marca de muitas fervuras."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:174
+#: scripts/game/logic_cap2.gd:178
 msgid "O alambique ferve. Uma gota por segundo, como um relógio."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:180
+#: scripts/game/logic_cap2.gd:184
 msgid "Aqueci o bilhete do coronel no alambique de 1899. A tinta de limão mostrou a resposta de Augusto: \"Não. Dei a ela o chá. Esquecer basta.\""
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:182
+#: scripts/game/logic_cap2.gd:186
 msgid "Seguro o bilhete sobre o vapor do alambique. No verso, letras pardas aparecem devagar: \"Não. Dei a ela o chá. Esquecer basta. — A.\""
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:191
+#: scripts/game/logic_cap2.gd:195
 msgid "Em 1899, o frasco escuro da balança tinha rótulo: \"Xarope de mulungu — 37 gr.\""
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:194
+#: scripts/game/logic_cap2.gd:198
 msgid "Xarope de mulungu"
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:195
+#: scripts/game/logic_cap2.gd:199
 msgid "Sobre o prato, o mesmo frasco escuro, com o rótulo novo: \"Xarope de mulungu — 37 gr.\""
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:197
+#: scripts/game/logic_cap2.gd:201
 msgid "A balança equilibrada. A gavetinha da base está aberta e vazia."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:209
+#: scripts/game/logic_cap2.gd:213
 msgid "O prato do frasco desce."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:209
+#: scripts/game/logic_cap2.gd:213
 msgid "O prato dos pesos desce."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:212
+#: scripts/game/logic_cap2.gd:216
 msgid "Com 37 gramas, a balança equilibrou e a gavetinha da base se abriu: a chave da escrivaninha."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:214
+#: scripts/game/logic_cap2.gd:218
 msgid "Os pratos param no mesmo nível. Na base, uma gavetinha se abre com um clique."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:222
+#: scripts/game/logic_cap2.gd:226
 msgid "Gavetinhas sem cadeado. Cada etiqueta, em latim, na letra caprichada de Augusto."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:225
+#: scripts/game/logic_cap2.gd:229
 msgid "As gavetinhas abertas: Lactuca, Passiflora, Erythrina, Melissa, Tilia, Humulus, Eschscholzia, Valeriana."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:228
+#: scripts/game/logic_cap2.gd:232
 msgid "Cadeado de letras · \"Fale a língua das plantas\""
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:234
+#: scripts/game/logic_cap2.gd:238
 msgid "As letras giram em falso. O cadeado não cede."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:237
+#: scripts/game/logic_cap2.gd:241
 msgid "LETE abriu o armário do herbário. Dentro, um atestado em branco já assinado por Augusto."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:239
+#: scripts/game/logic_cap2.gd:243
 msgid "L-E-T-E. O cadeado abre. Entre as gavetinhas de ervas, um papel dobrado."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:247
+#: scripts/game/logic_cap2.gd:251
 msgid "A tinta ainda está fresca. Sobre a escrivaninha, uma pilha de papéis iguais, já assinados."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:250
+#: scripts/game/logic_cap2.gd:254
 msgid "A gaveta da escrivaninha, vazia. Só o cheiro de tinta."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:255
+#: scripts/game/logic_cap2.gd:259
 msgid "Na escrivaninha: 31 atestados de óbito de 14/08/1899, todos \"febre\", todos assinados por Augusto. E a mão de pilão."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:257
+#: scripts/game/logic_cap2.gd:261
 msgid "A gaveta abre. Um maço amarrado com barbante preto... e, rolando no fundo, uma mão de pilão."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:263
+#: scripts/game/logic_cap2.gd:267
 msgid "Trancada. Pela fresta, vejo papéis: muitos, iguais."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:269
+#: scripts/game/logic_cap2.gd:273
 msgid "No almofariz, ervas recém-moídas. O cheiro me dá vertigem."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:272
+#: scripts/game/logic_cap2.gd:276
 msgid "O chá esfria no almofariz. Não vou beber."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:280
+#: scripts/game/logic_cap2.gd:284
 msgid "Um almofariz de bronze, sem a mão de pilão."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:283
+#: scripts/game/logic_cap2.gd:287
 msgid "O almofariz está pronto, mas as ervas estão trancadas no armário."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:291
+#: scripts/game/logic_cap2.gd:295
 msgid "O cheiro sai errado, amargo. Jogo fora e recomeço."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:294
+#: scripts/game/logic_cap2.gd:298
 msgid "As ervas estão certas, mas a dose não. \"A dose, pela idade.\""
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:297
+#: scripts/game/logic_cap2.gd:301
 msgid "Refiz o chá do esquecimento. Eu conheço este cheiro."
 msgstr ""
 
-#: scripts/game/logic_cap2.gd:332
+#: scripts/game/logic_cap2.gd:336
 msgid "Augusto assinou 31 atestados de 14/08/1899, todos \"febre\". E deu o chá do esquecimento a uma menina de 7 anos."
 msgstr ""
 
@@ -3786,203 +3786,203 @@ msgstr ""
 msgid "%s: não sei dizer se já estava aqui em 1899. Só vendo a parede como era."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:374
+#: scripts/game/logic_cap4.gd:378
 msgid "Na parede dos milagres, uma boneca de madeira que não estava lá em 1899. Linha amarela no pescoço. Na base: \"L., nascida no dia da santa. Que viva longe.\""
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:376
+#: scripts/game/logic_cap4.gd:380
 msgid "A boneca de madeira não estava aqui em 1899. A mesma linha amarela do manto, no pescoço. Celeste a pôs aqui depois."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:384
+#: scripts/game/logic_cap4.gd:388
 msgid "Paramentos dobrados com cuidado. Em cima, o Livro de Batismos, aberto e seco."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:388
+#: scripts/game/logic_cap4.gd:392
 msgid "Livro de Batismos: o ano"
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:389
+#: scripts/game/logic_cap4.gd:393
 msgid "Na cômoda de paramentos, um volume para cada ano. Que ano procurar?"
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:401
+#: scripts/game/logic_cap4.gd:405
 msgid "Livro de Batismos: %s"
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:402
+#: scripts/game/logic_cap4.gd:406
 msgid "Os batismos vêm separados por mês."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:412
+#: scripts/game/logic_cap4.gd:416
 msgid "Batismos de %s de %s: nomes de outras famílias."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:416
+#: scripts/game/logic_cap4.gd:420
 msgid "Livro de Batismos: Lúcia, nascida em 4 de dezembro de 1891, filha de Tomás Vaz, batizada em 8 de dezembro. Padrinhos: Padre Bento e Celeste Monteverde. Celeste é minha madrinha."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:427
 msgid "Aos oito dias de dezembro de 1891,"
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:427
 msgid "nesta capela, batizei Lúcia,"
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:427
 msgid "nascida a quatro do mesmo mês,"
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:424
+#: scripts/game/logic_cap4.gd:428
 msgid "filha legítima de Tomás Vaz, perfurador."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:424
+#: scripts/game/logic_cap4.gd:428
 msgid "Padrinhos: Bento Monteverde, presbítero,"
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:424
+#: scripts/game/logic_cap4.gd:428
 msgid "e Celeste Monteverde."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:426
+#: scripts/game/logic_cap4.gd:430
 msgid "Entre as páginas, um santinho de Santa Bárbara. Minha madrinha. Ela não me levou para longe por acaso."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:433
+#: scripts/game/logic_cap4.gd:437
 msgid "A cortina do penitente, desbotada. Cheira a mofo e a incenso velho."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:437
+#: scripts/game/logic_cap4.gd:441
 msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\""
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:440
+#: scripts/game/logic_cap4.gd:444
 msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:441
+#: scripts/game/logic_cap4.gd:445
 msgid "Abrir a cortina"
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:449
+#: scripts/game/logic_cap4.gd:453
 msgid "Tentei abrir a cortina do confessionário em 1899. O tecido não se moveu. O passado resiste."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:451
+#: scripts/game/logic_cap4.gd:455
 msgid "Puxo a cortina. O tecido é pedra. O passado resiste."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:456
+#: scripts/game/logic_cap4.gd:460
 msgid "O genuflexório da família, com o brasão novo. Ninguém se ajoelha nele esta noite."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:459
+#: scripts/game/logic_cap4.gd:463
 msgid "A gaveta do genuflexório, aberta e vazia."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:465
+#: scripts/game/logic_cap4.gd:469
 msgid "Exame de consciência"
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:466
+#: scripts/game/logic_cap4.gd:470
 msgid "Entalhado na gaveta: \"O que ele fez, não o que desejou.\" Três abas abrem a gaveta."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:474
+#: scripts/game/logic_cap4.gd:478
 msgid "As abas descem e voltam. A gaveta não se mexe."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:477
+#: scripts/game/logic_cap4.gd:481
 msgid "Exame de consciência do coronel: V, VII e VIII. Matar, furtar, levantar falso testemunho. Na gaveta, a chave de um fecho de livro."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:479
+#: scripts/game/logic_cap4.gd:483
 msgid "Matar. Furtar. Levantar falso testemunho. A gaveta se abre: uma chavinha de latão, de fecho de livro."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:487
+#: scripts/game/logic_cap4.gd:491
 msgid "A estante, vazia. O livro desta noite ainda não foi escrito."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:492
+#: scripts/game/logic_cap4.gd:496
 msgid "O Livro de Tombo, fechado por um fecho de latão com uma fechadura miúda."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:503
+#: scripts/game/logic_cap4.gd:507
 msgid "Livro de Tombo, 15 de agosto de 1899, na letra do Padre Bento: \"Foi a febre, disse o médico.\" Na margem: \"O que ouvi pela grade, só pela grade se lê.\""
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:542
+#: scripts/game/logic_cap4.gd:546
 msgid "A portinhola do padre, fechada. Por baixo dela, a barra de uma batina."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:545
+#: scripts/game/logic_cap4.gd:549
 msgid "Entalhado por dentro da portinhola:"
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:548
+#: scripts/game/logic_cap4.gd:552
 msgid "A portinhola do padre, trancada. A fechadura tem a forma de uma cruz."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:553
+#: scripts/game/logic_cap4.gd:557
 msgid "Dentro do confessionário, do lado do padre: a grade que separa quem fala de quem ouve. Ela sai do trilho. Tem uma cruz de duas travessas entalhada numa borda."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:555
+#: scripts/game/logic_cap4.gd:559
 msgid "A chave da cruz gira. Do lado do padre, a grade de madeira desliza no trilho e sai inteira na minha mão."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:565
+#: scripts/game/logic_cap4.gd:569
 msgid "Pelos furos, só palavras soltas. A cruz da grade não está como a da página."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:570
+#: scripts/game/logic_cap4.gd:574
 msgid "Pela grade, com a cruz para cima, o Livro de Tombo diz: \"A ORDEM FOI DELE. ESTÁ ATRÁS DA CRUZ.\""
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:572
+#: scripts/game/logic_cap4.gd:576
 msgid "Pelos furos da grade: \"%s\""
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:580
+#: scripts/game/logic_cap4.gd:584
 msgid "A pia de água benta, seca. Na borda, uma cruz de braços iguais."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:583
+#: scripts/game/logic_cap4.gd:587
 msgid "Uma cruz, como todas as outras, nesta noite em que ninguém reza."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:588
+#: scripts/game/logic_cap4.gd:592
 msgid "A cruz do altar, de pedra, com o braço de baixo mais comprido."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:590
+#: scripts/game/logic_cap4.gd:594
 msgid "Na porta do campanário, uma cruz pintada em forma de T."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:592
+#: scripts/game/logic_cap4.gd:596
 msgid "No alto do confessionário, uma cruz entalhada com duas travessas."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:596
+#: scripts/game/logic_cap4.gd:600
 msgid "Empurro a cruz. Não cede. A da grade tinha duas travessas; esta não."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:599
+#: scripts/game/logic_cap4.gd:603
 msgid "O nicho atrás da cruz, vazio. Ainda corre um vento frio de lá de dentro."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:602
+#: scripts/game/logic_cap4.gd:606
 msgid "Atrás da cruz de duas travessas, um nicho: a carta lacrada do coronel. E um vento frio, com cheiro de terra molhada."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:604
+#: scripts/game/logic_cap4.gd:608
 msgid "A cruz de duas travessas gira. Atrás, um nicho na madeira, uma carta lacrada... e um vento frio, com cheiro de terra."
 msgstr ""
 
-#: scripts/game/logic_cap4.gd:639
+#: scripts/game/logic_cap4.gd:643
 msgid "Celeste e o Padre Bento são meus padrinhos. A carta do coronel confessa: a dinamite foi ordem dele."
 msgstr ""
 
@@ -4570,11 +4570,11 @@ msgstr ""
 msgid "Eu vi o pavio aceso às 3h00. Meu pai entrou às 3h01 para tirar os homens. A companhia em que trabalho pagou a fraude."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:154
+#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:157
 msgid "Tonho"
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:157
+#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:160
 msgid "Dr. Augusto"
 msgstr ""
 
@@ -4582,7 +4582,7 @@ msgstr ""
 msgid "D. Ramos"
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:160
+#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:163
 msgid "Bastião"
 msgstr ""
 
@@ -4714,103 +4714,103 @@ msgstr ""
 msgid "Arreios e rédeas gastos, ainda bem cuidados. Alguém continua engraxando o couro."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:74
+#: scripts/game/logic_epilogo.gd:77
 msgid "Um chapéu de feltro surrado, pendurado num prego: copa amassada no meio, aba virada para baixo na frente e uma pena cinzenta na fita."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:78
+#: scripts/game/logic_epilogo.gd:81
 msgid "Um banco comprido, liso de tanto uso."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:79
+#: scripts/game/logic_epilogo.gd:82
 msgid "Um banco comprido. Em cima dele, uma caixa de lata amassada, de cadeado."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:83
+#: scripts/game/logic_epilogo.gd:86
 msgid "O cavalo come o feno sem pressa. Lá fora, a torre do poço está acesa."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:84
+#: scripts/game/logic_epilogo.gd:87
 msgid "O cavalo da carruagem, ainda suado da estrada. Ele me olha e volta ao feno."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:88
+#: scripts/game/logic_epilogo.gd:91
 msgid "A cama do coronel, feita para uma noite que ainda não acabou. A vela da mesinha está acesa."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:89
+#: scripts/game/logic_epilogo.gd:92
 msgid "A cama do coronel, arrumada. Uma fita preta no espaldar. Ninguém dormiu aqui depois dele."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:94
+#: scripts/game/logic_epilogo.gd:97
 msgid "A gaiola do bem-te-vi, de portinhola aberta. Na madeira, uma linha amarela amarrada num nó."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:95
+#: scripts/game/logic_epilogo.gd:98
 msgid "A gaiola de onde o bem-te-vi cantou às 3h17. Celeste abriu a portinhola na manhã seguinte."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:97
+#: scripts/game/logic_epilogo.gd:100
 msgid "Lá fora, o quintal escuro e a torre do poço, com a gaiola de descer lá em cima."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:98
+#: scripts/game/logic_epilogo.gd:101
 msgid "Pela janela, o quintal e a torre do poço velho. A gaiola de descer está presa lá no alto."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:110
+#: scripts/game/logic_epilogo.gd:113
 msgid "A boca do poço, escura. Lá embaixo, água correndo, e ar frio com cheiro de terra molhada."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:111
+#: scripts/game/logic_epilogo.gd:114
 msgid "A boca do poço, acesa por um lampião. Daqui se desce à galeria nova, por dentro da terra."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:121
+#: scripts/game/logic_epilogo.gd:124
 msgid "O banco está vazio. A caixa de lata ainda não está aqui."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:124
+#: scripts/game/logic_epilogo.gd:127
 msgid "A caixa de lata do cocheiro, aberta e vazia. O vale está comigo."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:126
+#: scripts/game/logic_epilogo.gd:129
 msgid "Caixa de lata. Na tampa, riscado: \"A hora que não esqueço.\""
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:132
+#: scripts/game/logic_epilogo.gd:135
 msgid "O cadeado não cede. Que hora um homem não esqueceria?"
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:135
+#: scripts/game/logic_epilogo.gd:138
 msgid "A caixa de lata do cocheiro abriu com 3-0-0, a hora em que o pavio foi aceso. Dentro, um vale de uma pepita de ouro, assinado J. M."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:137
+#: scripts/game/logic_epilogo.gd:140
 msgid "3h00. O cadeado cede. Dentro, embrulhado num lenço, um vale de papel com o selo do coronel."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:145
+#: scripts/game/logic_epilogo.gd:148
 msgid "O chapéu de feltro com a pena, sobre a plaquinha \"D. Ramos, apontador\"."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:147
+#: scripts/game/logic_epilogo.gd:150
 msgid "De quem é o chapéu do prego?"
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:149
+#: scripts/game/logic_epilogo.gd:152
 msgid "Quatro chapéus, cada um sobre a sua plaquinha. Em 1924, só um deles ficou no prego da cocheira."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:155
+#: scripts/game/logic_epilogo.gd:158
 msgid "Tonho, tratador: um chapéu de palha. O do prego é de feltro."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:158
+#: scripts/game/logic_epilogo.gd:161
 msgid "Um chapéu-coco, preto e duro. Augusto nunca usou outro."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:161
+#: scripts/game/logic_epilogo.gd:164
 msgid "Bastião, cocheiro: feltro e aba virada, mas sem pena. O do prego tem uma pena cinzenta na fita."
 msgstr ""
 
@@ -4818,215 +4818,215 @@ msgstr ""
 msgid "D. Ramos, apontador: feltro amassado, aba virada e uma pena cinzenta na fita. E o chapéu do prego da cocheira, em 1924, como é mesmo?"
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:164
+#: scripts/game/logic_epilogo.gd:170
 msgid "Em 1899, o chapéu de feltro com a pena era de D. Ramos, apontador da mina. Em 1924, está no prego da cocheira: o apontador virou o cocheiro do coronel."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:166
+#: scripts/game/logic_epilogo.gd:172
 msgid "\"D. Ramos, apontador.\" O apontador da mina, o homem do livro de ponto. Vinte e cinco anos depois, ele dirige a carruagem do coronel."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:173
+#: scripts/game/logic_epilogo.gd:179
 msgid "A carruagem nova, de lanterna acesa, pronta para sair. O cocheiro de hoje não é o de 1924."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:176
+#: scripts/game/logic_epilogo.gd:182
 msgid "Damião ficou sentado no estribo, olhando o chão. Já disse tudo o que tinha para dizer."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:179
+#: scripts/game/logic_epilogo.gd:185
 msgid "Alguém respira dentro da carruagem, de cortina fechada. O cocheiro não quer conversa."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:183
+#: scripts/game/logic_epilogo.gd:189
 msgid "Mostro o vale pela janela. A cortina não se mexe. — Não sei ler, senhora. Não sei de vale nenhum."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:189
+#: scripts/game/logic_epilogo.gd:195
 msgid "Damião Ramos, apontador em 1899 e cocheiro do coronel desde então: às 3h00 de 14/08/1899 ele riscou o fósforo do pavio, a mando do coronel. Foi pago com uma pepita."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:190
+#: scripts/game/logic_epilogo.gd:196
 msgid "Damião pôs a pepita e um punhado de terra da mina na boca do coronel, no velório: \"Para ele levar o ouro que custou os homens.\""
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:192
+#: scripts/game/logic_epilogo.gd:198
 msgid "Damião Ramos desce da carruagem e tira o chapéu. — Fui eu que risquei o fósforo, às três. Ele me pagou com uma pepita. No velório, devolvi: pus a pepita e a terra da mina na boca dele, para ele levar. Tome. Tirei isto do poço em 1899, para ninguém mais descer."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:200
+#: scripts/game/logic_epilogo.gd:206
 msgid "O portão do quintal, aberto. Lá fora, a torre do poço tem um lampião aceso."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:203
+#: scripts/game/logic_epilogo.gd:209
 msgid "O portão do quintal, aberto. A seta leva ao poço velho."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:207
+#: scripts/game/logic_epilogo.gd:213
 msgid "O portão do quintal, trancado com um cadeado grande. Pelas grades, a torre do poço velho."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:212
+#: scripts/game/logic_epilogo.gd:218
 msgid "Abri o portão do quintal com a chave de Ester. O caminho leva ao poço velho da mina."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:214
+#: scripts/game/logic_epilogo.gd:220
 msgid "O cadeado cede com um estalo de ferrugem. O portão do quintal se abre para o poço velho."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:223
+#: scripts/game/logic_epilogo.gd:229
 msgid "Na mesinha, só a vela acesa. O remédio ainda não está aqui."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:227
+#: scripts/game/logic_epilogo.gd:233
 msgid "No quarto do coronel, um vidro de dedaleira com o rótulo na letra de Augusto: \"10 gotas às 2h40. — A.\" A hora do atestado é a hora do remédio."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:230
+#: scripts/game/logic_epilogo.gd:236
 msgid "Um vidro de dedaleira, quase vazio, e uma colher. No rótulo, a letra de Augusto: \"10 gotas às 2h40. — A.\""
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:235
+#: scripts/game/logic_epilogo.gd:241
 msgid "O relógio do quarto anda: quase três da manhã. O coronel ainda não se deitou."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:238
+#: scripts/game/logic_epilogo.gd:244
 msgid "O relógio do quarto marca 3h17, como os outros relógios parados da casa."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:241
+#: scripts/game/logic_epilogo.gd:247
 msgid "O relógio do quarto parou às 2h40. Os outros relógios parados da casa marcam 3h17."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:243
+#: scripts/game/logic_epilogo.gd:249
 msgid "Relógio do quarto"
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:244
+#: scripts/game/logic_epilogo.gd:250
 msgid "Parado às 2h40, a hora do remédio e do atestado. No verso do atestado, a letra tremida: \"Os relógios não mentem.\""
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:250
+#: scripts/game/logic_epilogo.gd:256
 msgid "2h40 é a hora que Augusto escreveu. O relógio não se mexe."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:254
+#: scripts/game/logic_epilogo.gd:260
 msgid "O pêndulo balança e para. Não é essa a hora."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:257
+#: scripts/game/logic_epilogo.gd:263
 msgid "Bilhete de Ester, escondido no relógio do quarto: às 2h40 Augusto deu o remédio. Às 3h17 o bem-te-vi cantou na gaiola, Joaquim acordou gritando os nomes dos homens e o coração parou. Augusto escreveu 2h40."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:258
+#: scripts/game/logic_epilogo.gd:264
 msgid "Ester deixou a chave do portão do quintal com o bilhete: \"Celeste está no poço.\""
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:260
+#: scripts/game/logic_epilogo.gd:266
 msgid "3h17. Atrás do mostrador, uma portinhola se abre. Um bilhete de letra tremida e uma chave: \"Às 3h17 o pássaro cantou e ele gritou os nomes. Augusto escreveu 2h40. A chave é do portão. Celeste está no poço. — E.\""
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:269
+#: scripts/game/logic_epilogo.gd:275
 msgid "Livro do ouro do coronel, 1899: dez libras de ouro da galeria nova, por fora dos livros da Companhia. Em 14/08, uma pepita ao apontador D. R., pelo serviço da madrugada."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:273
+#: scripts/game/logic_epilogo.gd:279
 msgid "O livro do ouro, aberto ao lado da balança. A galeria nova dava ouro, e o ouro não ia para a Companhia."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:278
+#: scripts/game/logic_epilogo.gd:284
 msgid "O relatório está assinado e lacrado. Falta só uma coisa nesta casa."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:281
+#: scripts/game/logic_epilogo.gd:287
 msgid "A escrivaninha do coronel, de tampa fechada. Um bom lugar para escrever um relatório."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:285
+#: scripts/game/logic_epilogo.gd:291
 msgid "Ainda não. Tenho a confissão de uma carta, mas um relatório pede provas: quem acendeu, quem ganhou com o ouro, quando ele morreu."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:306
+#: scripts/game/logic_epilogo.gd:312
 msgid "%s: uma perita não escreve um nome sem prova."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:314
+#: scripts/game/logic_epilogo.gd:320
 msgid "Relatório assinado: sinistro provocado por Joaquim Monteverde; pavio aceso por Damião Ramos, a mando dele; laudo e atestados falsos de Augusto Monteverde. A cláusula IV anula a indenização de 1899."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:316
+#: scripts/game/logic_epilogo.gd:322
 msgid "Assino: Lúcia Vaz, perita. A cláusula IV anula a indenização de 1899. Pela primeira vez, os 31 estão num papel oficial com a causa certa."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:326
+#: scripts/game/logic_epilogo.gd:332
 msgid "Placa do sarilho, 1899: 1 batida no sino (atenção), soltar a trava, 3 batidas (desce), girar a manivela e descer no freio."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:330
+#: scripts/game/logic_epilogo.gd:336
 msgid "Uma placa de madeira pregada no poste do sarilho, pintada de novo."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:335
+#: scripts/game/logic_epilogo.gd:341
 msgid "O sarilho, com a manivela no lugar e a corda esticada. Um sino pequeno no poste, para os sinais."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:338
+#: scripts/game/logic_epilogo.gd:344
 msgid "O sarilho travado de novo. A gaiola está aqui embaixo."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:341
+#: scripts/game/logic_epilogo.gd:347
 msgid "O sarilho do poço, sem a manivela: só um buraco quadrado no eixo. A gaiola ficou presa lá no alto."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:344
+#: scripts/game/logic_epilogo.gd:350
 msgid "O eixo do sarilho tem um buraco quadrado do tamanho da manivela de Damião."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:346
+#: scripts/game/logic_epilogo.gd:352
 msgid "Descer a gaiola"
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:346
+#: scripts/game/logic_epilogo.gd:352
 msgid "Descer"
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:347
+#: scripts/game/logic_epilogo.gd:353
 msgid "Manivela encaixada. O sino do poste ainda tem badalo."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:353
+#: scripts/game/logic_epilogo.gd:359
 msgid "A corda range e trava. Não foi assim que a placa mandou."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:358
+#: scripts/game/logic_epilogo.gd:364
 msgid "Desci a gaiola do poço pelos sinais de 1899. Dentro dela, um ninho de bem-te-vi, amarrado com linha amarela."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:360
+#: scripts/game/logic_epilogo.gd:366
 msgid "Uma batida, a trava, três batidas. A manivela gira e a gaiola desce devagar, no freio, até a boca do poço. Dentro dela, um ninho."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:367
+#: scripts/game/logic_epilogo.gd:373
 msgid "A gaiola de descer, lá no alto da torre, pronta para a turma da madrugada."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:370
+#: scripts/game/logic_epilogo.gd:376
 msgid "A gaiola de descer, presa lá no alto da torre. Daqui não alcanço."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:373
+#: scripts/game/logic_epilogo.gd:379
 msgid "A gaiola, de portinhola aberta. O ninho ficou; o pássaro voltou ao alto da torre."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:377
+#: scripts/game/logic_epilogo.gd:383
 msgid "Um bem-te-vi choca num ninho, dentro da gaiola de ferro. Antes de abrir a portinhola, quero terminar o meu relatório."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:380
+#: scripts/game/logic_epilogo.gd:386
 msgid "Abri a gaiola do poço. O bem-te-vi voou para o alto da torre e cantou. Atrás de mim, Celeste disse o meu nome."
 msgstr ""
 
-#: scripts/game/logic_epilogo.gd:382
+#: scripts/game/logic_epilogo.gd:388
 msgid "Abro a portinhola. O bem-te-vi sai, sobe até a roda da torre e canta uma vez. Atrás de mim, uma voz que não fala há vinte e cinco anos: — Lu."
 msgstr ""
 
@@ -5126,7 +5126,7 @@ msgstr ""
 msgid "O fogo come o que sobrou da lenha."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:101 scripts/game/logic_prologo.gd:244
+#: scripts/game/logic_prologo.gd:101 scripts/game/logic_prologo.gd:253
 msgid "Tirei do fogo de 1899 um telegrama do coronel: o carro do casarão só vem ao sinal; o apito repete o sino da matriz."
 msgstr ""
 
@@ -5142,79 +5142,79 @@ msgstr ""
 msgid "Escaninho XIV: papéis de algum passageiro. Não é meu para revirar."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:116
+#: scripts/game/logic_prologo.gd:120
 msgid "No escaninho XIV, o do meu assento, estava o apito do chefe da estação."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:123
+#: scripts/game/logic_prologo.gd:127
 msgid "No escaninho XII, um envelope sem selo, endereçado a:"
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:125
+#: scripts/game/logic_prologo.gd:129
 msgid "Escaninho %s: vazio. Só poeira."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:132
+#: scripts/game/logic_prologo.gd:141
 msgid "O apito ecoa no vale. Nada responde."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:136
+#: scripts/game/logic_prologo.gd:145
 msgid "Apitei o sinal do sino. Ao longe, cascos de cavalo: a carruagem do casarão."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:139
+#: scripts/game/logic_prologo.gd:148
 msgid "Longo, curto, curto, longo. Ao longe, cascos de cavalo."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:141
+#: scripts/game/logic_prologo.gd:150
 msgid "Ao longe, cascos de cavalo. A carruagem para na curva... e espera. Ainda há algo trancado na bilheteria."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:148
+#: scripts/game/logic_prologo.gd:157
 msgid "Madeira podre. Alguém esperou muito tempo aqui."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:151
+#: scripts/game/logic_prologo.gd:160
 msgid "Só o banco, ainda com cheiro de verniz."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:154 scripts/game/logic_prologo.gd:242
+#: scripts/game/logic_prologo.gd:163 scripts/game/logic_prologo.gd:251
 msgid "Bilhete de 1899 com o meu nome: Lúcia Vaz, 7 anos."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:164
+#: scripts/game/logic_prologo.gd:173
 msgid "A gaveta está aberta e vazia."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:167
+#: scripts/game/logic_prologo.gd:176
 msgid "Em 1899 havia uma chave sobre o balcão da bilheteria."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:173
+#: scripts/game/logic_prologo.gd:182
 msgid "A gaveta está vazia agora."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:178 scripts/game/logic_prologo.gd:243
+#: scripts/game/logic_prologo.gd:187 scripts/game/logic_prologo.gd:252
 msgid "Carta bordada em linha amarela: \"O bem-te-vi viu. Volte para casa. — C.\""
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:180
+#: scripts/game/logic_prologo.gd:189
 msgid "A chave de 1899 serviu."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:185
+#: scripts/game/logic_prologo.gd:194
 msgid "Trancada. A fechadura está tomada de ferrugem."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:192
+#: scripts/game/logic_prologo.gd:201
 msgid "O cadeado não cede."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:195
+#: scripts/game/logic_prologo.gd:204
 msgid "Na mala: a câmera de fole, 3 chapas de vidro e a pinça da câmara escura."
 msgstr ""
 
-#: scripts/game/logic_prologo.gd:197
+#: scripts/game/logic_prologo.gd:206
 msgid "A mala abriu. Minha câmera de fole, três chapas de vidro e a pinça da câmara escura."
 msgstr ""
 
@@ -5222,323 +5222,331 @@ msgstr ""
 msgid "Nome %d de 31: %s."
 msgstr ""
 
-#: scripts/main.gd:133 scripts/ui/menus.gd:90
+#: scripts/main.gd:135 scripts/ui/menus.gd:93
 msgid "Caderno"
 msgstr ""
 
-#: scripts/main.gd:134
+#: scripts/main.gd:136
 msgid "Dica"
 msgstr ""
 
-#: scripts/main.gd:141 scripts/ui/menus.gd:189 scripts/ui/menus.gd:201
+#: scripts/main.gd:143 scripts/ui/menus.gd:231 scripts/ui/menus.gd:243
 msgid "Menu"
 msgstr ""
 
-#: scripts/main.gd:176
+#: scripts/main.gd:178
 msgid "Fotografar"
 msgstr ""
 
-#: scripts/main.gd:177
+#: scripts/main.gd:179
 msgid "Álbum"
 msgstr ""
 
-#: scripts/main.gd:178
+#: scripts/main.gd:180
 msgid "Sair da foto"
 msgstr ""
 
-#: scripts/main.gd:218
+#: scripts/main.gd:220
 msgid "1899, dentro da foto"
 msgstr ""
 
-#: scripts/main.gd:222
+#: scripts/main.gd:224
 msgid "Fotografar (%d)"
 msgstr ""
 
-#: scripts/main.gd:385
+#: scripts/main.gd:387
 msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
 msgstr ""
 
-#: scripts/ui/menus.gd:66
+#: scripts/ui/menus.gd:69
 msgid "Começar de novo?"
 msgstr ""
 
-#: scripts/ui/menus.gd:66
+#: scripts/ui/menus.gd:69
 msgid "Sim, apagar o jogo salvo"
 msgstr ""
 
-#: scripts/ui/menus.gd:66 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
+#: scripts/ui/menus.gd:69 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
 msgid "Voltar"
 msgstr ""
 
-#: scripts/ui/menus.gd:67
+#: scripts/ui/menus.gd:70
 msgid "O jogo salvo (%s) será substituído."
 msgstr ""
 
-#: scripts/ui/menus.gd:90
+#: scripts/ui/menus.gd:93
 msgid "Pausa"
 msgstr ""
 
-#: scripts/ui/menus.gd:90 scripts/ui/panels/item_panel.gd:63 scripts/ui/panels/title_screen.gd:10
+#: scripts/ui/menus.gd:93 scripts/ui/menus.gd:151 scripts/ui/menus.gd:195
 msgid "Continuar"
 msgstr ""
 
-#: scripts/ui/menus.gd:90 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:93 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:65
 msgid "Configurações"
 msgstr ""
 
-#: scripts/ui/menus.gd:90
+#: scripts/ui/menus.gd:93
 msgid "Menu principal"
 msgstr ""
 
-#: scripts/ui/menus.gd:128
+#: scripts/ui/menus.gd:132
 msgid "Jogar"
 msgstr ""
 
-#: scripts/ui/menus.gd:128
+#: scripts/ui/menus.gd:132
 msgid "Em breve"
 msgstr ""
 
-#: scripts/ui/menus.gd:128
+#: scripts/ui/menus.gd:132
 msgid "Bloqueado"
 msgstr ""
 
-#: scripts/ui/menus.gd:131
+#: scripts/ui/menus.gd:136
 msgid " · termine o capítulo anterior"
 msgstr ""
 
-#: scripts/ui/menus.gd:134 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:138 scripts/ui/panels/unlock_panel.gd:89
+msgid "Desbloquear"
+msgstr ""
+
+#: scripts/ui/menus.gd:140
+msgid " · jogo completo"
+msgstr ""
+
+#: scripts/ui/menus.gd:143 scripts/ui/panels/title_screen.gd:65
 msgid "Capítulos"
 msgstr ""
 
-#: scripts/ui/menus.gd:149 scripts/ui/menus.gd:259 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:186 scripts/ui/menus.gd:301 scripts/ui/panels/title_screen.gd:65
 msgid "Créditos"
 msgstr ""
 
-#: scripts/ui/menus.gd:159
+#: scripts/ui/menus.gd:201
 msgid "De volta a %s."
 msgstr ""
 
-#: scripts/ui/menus.gd:173
+#: scripts/ui/menus.gd:215
 msgid "Uma estação vazia. Minha mala. Lá fora, um pássaro insiste: bem-te-vi."
 msgstr ""
 
-#: scripts/ui/menus.gd:184
+#: scripts/ui/menus.gd:226
 msgid "Um apito corta a noite. Uma carruagem para diante da estação."
 msgstr ""
 
-#: scripts/ui/menus.gd:185
+#: scripts/ui/menus.gd:227
 msgid "O cocheiro tira o chapéu, sem surpresa nenhuma:"
 msgstr ""
 
-#: scripts/ui/menus.gd:186
+#: scripts/ui/menus.gd:228
 msgid "— Dona Lúcia. Faz vinte e cinco anos que esperamos a senhora."
 msgstr ""
 
-#: scripts/ui/menus.gd:187
+#: scripts/ui/menus.gd:229
 msgid "No alto do relógio parado, o bem-te-vi canta uma vez."
 msgstr ""
 
-#: scripts/ui/menus.gd:188
+#: scripts/ui/menus.gd:230
 msgid "Fim do prólogo"
 msgstr ""
 
-#: scripts/ui/menus.gd:188 scripts/ui/menus.gd:200 scripts/ui/menus.gd:211
+#: scripts/ui/menus.gd:230 scripts/ui/menus.gd:242 scripts/ui/menus.gd:253
 msgid "Nomes dos mineiros encontrados: %d de 31."
 msgstr ""
 
-#: scripts/ui/menus.gd:189 scripts/ui/menus.gd:246
+#: scripts/ui/menus.gd:231 scripts/ui/menus.gd:288
 msgid "Seguir para o casarão"
 msgstr ""
 
-#: scripts/ui/menus.gd:194
+#: scripts/ui/menus.gd:236
 msgid "O fecho cede. A tampa range."
 msgstr ""
 
-#: scripts/ui/menus.gd:195
+#: scripts/ui/menus.gd:237
 msgid "Dentro, o coronel de terno preto. Da boca entreaberta escorre terra escura — terra da mina."
 msgstr ""
 
-#: scripts/ui/menus.gd:196
+#: scripts/ui/menus.gd:238
 msgid "No meio dela, brilha uma pepita de ouro."
 msgstr ""
 
-#: scripts/ui/menus.gd:197
+#: scripts/ui/menus.gd:239
 msgid "Atrás de mim, a voz de Dona Ester:"
 msgstr ""
 
-#: scripts/ui/menus.gd:198
+#: scripts/ui/menus.gd:240
 msgid "— Agora a senhora sabe por que todos os relógios param às 3h17."
 msgstr ""
 
-#: scripts/ui/menus.gd:199
+#: scripts/ui/menus.gd:241
 msgid "Quando me viro, ela já não está. A porta do corredor ficou aberta. Lá dentro, cheiro de álcool e ervas."
 msgstr ""
 
-#: scripts/ui/menus.gd:200
+#: scripts/ui/menus.gd:242
 msgid "Fim do Capítulo 1"
 msgstr ""
 
-#: scripts/ui/menus.gd:201
+#: scripts/ui/menus.gd:243 scripts/ui/menus.gd:315
 msgid "Seguir para a botica"
 msgstr ""
 
-#: scripts/ui/menus.gd:205
+#: scripts/ui/menus.gd:247
 msgid "O vapor sobe do almofariz. Eu conheço este cheiro."
 msgstr ""
 
-#: scripts/ui/menus.gd:206
+#: scripts/ui/menus.gd:248
 msgid "Uma xícara pequena. Uma mão de homem. Uma voz calma, perto demais:"
 msgstr ""
 
-#: scripts/ui/menus.gd:207
+#: scripts/ui/menus.gd:249
 msgid "— Beba, menina. Amanhã você não vai lembrar de nada."
 msgstr ""
 
-#: scripts/ui/menus.gd:208
+#: scripts/ui/menus.gd:250
 msgid "Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto."
 msgstr ""
 
-#: scripts/ui/menus.gd:209
+#: scripts/ui/menus.gd:251
 msgid "Embaixo da ordem do coronel, a letra de Augusto: \"Esquecer basta.\""
 msgstr ""
 
-#: scripts/ui/menus.gd:210
+#: scripts/ui/menus.gd:252
 msgid "No corredor, alguém pedala uma máquina de costura no escuro."
 msgstr ""
 
-#: scripts/ui/menus.gd:211
+#: scripts/ui/menus.gd:253
 msgid "Fim do Capítulo 2"
 msgstr ""
 
-#: scripts/ui/menus.gd:212
+#: scripts/ui/menus.gd:254
 msgid "Seguir para o quarto de costura"
 msgstr ""
 
-#: scripts/ui/menus.gd:216
+#: scripts/ui/menus.gd:258
 msgid "Debaixo da mesa, a menina aperta as duas mãos contra a boca. Em cima, a máquina começa a correr — alto, mais alto, para cobrir o choro."
 msgstr ""
 
-#: scripts/ui/menus.gd:217
+#: scripts/ui/menus.gd:259
 msgid "Passos no corredor. A voz de Augusto: — Onde está a filha do Vaz?"
 msgstr ""
 
-#: scripts/ui/menus.gd:218
+#: scripts/ui/menus.gd:260
 msgid "Celeste não responde. Celeste nunca mais respondeu."
 msgstr ""
 
-#: scripts/ui/menus.gd:219
+#: scripts/ui/menus.gd:261
 msgid "De madrugada, uma mão me tira debaixo da mesa e me põe num trem. Na plataforma, um bem-te-vi canta."
 msgstr ""
 
-#: scripts/ui/menus.gd:220
+#: scripts/ui/menus.gd:262
 msgid "O vestidinho do baú é do meu tamanho de então. Na gola, em linha amarela: L. V."
 msgstr ""
 
-#: scripts/ui/menus.gd:221
+#: scripts/ui/menus.gd:263
 msgid "A menina sou eu."
 msgstr ""
 
-#: scripts/ui/menus.gd:222
+#: scripts/ui/menus.gd:264
 msgid "Fim do Capítulo 3"
 msgstr ""
 
-#: scripts/ui/menus.gd:223
+#: scripts/ui/menus.gd:265
 msgid "Seguir para a capela"
 msgstr ""
 
-#: scripts/ui/menus.gd:227
+#: scripts/ui/menus.gd:269
 msgid "A cruz de duas travessas range e gira. A carta pesa mais do que o papel."
 msgstr ""
 
-#: scripts/ui/menus.gd:228
+#: scripts/ui/menus.gd:270
 msgid "\"Bento, abrir só depois da minha morte.\" A dinamite foi ordem dele. Ele sabia que os homens estavam lá dentro."
 msgstr ""
 
-#: scripts/ui/menus.gd:229
+#: scripts/ui/menus.gd:271
 msgid "No pé da página, a letra do padre: \"Que alguém de fora veja.\""
 msgstr ""
 
-#: scripts/ui/menus.gd:230
+#: scripts/ui/menus.gd:272
 msgid "Eu sou de fora. E sou daqui: afilhada dos dois que guardaram o segredo."
 msgstr ""
 
-#: scripts/ui/menus.gd:231
+#: scripts/ui/menus.gd:273
 msgid "Do nicho vem um vento frio, com cheiro de terra molhada. A mina passa por baixo desta casa."
 msgstr ""
 
-#: scripts/ui/menus.gd:232
+#: scripts/ui/menus.gd:274
 msgid "Lá no alto, o sino grande ainda vibra pelos 31."
 msgstr ""
 
-#: scripts/ui/menus.gd:233
+#: scripts/ui/menus.gd:275
 msgid "Fim do Capítulo 4"
 msgstr ""
 
-#: scripts/ui/menus.gd:234
+#: scripts/ui/menus.gd:276
 msgid "Seguir para a mina"
 msgstr ""
 
-#: scripts/ui/menus.gd:238
+#: scripts/ui/menus.gd:280
 msgid "Atrás do vagonete, uma menina de sete anos aperta uma boneca de madeira."
 msgstr ""
 
-#: scripts/ui/menus.gd:239
+#: scripts/ui/menus.gd:281
 msgid "Um homem de chapéu, de costas, risca o fósforo. Ao lado dele, o coronel olha o relógio: três horas."
 msgstr ""
 
-#: scripts/ui/menus.gd:240
+#: scripts/ui/menus.gd:282
 msgid "Meu pai passa correndo, sem casaco, para dentro da galeria, gritando os nomes."
 msgstr ""
 
-#: scripts/ui/menus.gd:241
+#: scripts/ui/menus.gd:283
 msgid "No arco da mina, um bem-te-vi canta. O coronel se vira para o vagonete. Ele me viu."
 msgstr ""
 
-#: scripts/ui/menus.gd:242
+#: scripts/ui/menus.gd:284
 msgid "Às 3h17, a terra fecha a boca da galeria nova."
 msgstr ""
 
-#: scripts/ui/menus.gd:243
+#: scripts/ui/menus.gd:285
 msgid "O atestado em branco da botica tinha o meu tamanho."
 msgstr ""
 
-#: scripts/ui/menus.gd:244
+#: scripts/ui/menus.gd:286
 msgid "Eu vi. O bem-te-vi viu. E agora eu lembro."
 msgstr ""
 
-#: scripts/ui/menus.gd:245
+#: scripts/ui/menus.gd:287
 msgid "Fim do Capítulo 5"
 msgstr ""
 
-#: scripts/ui/menus.gd:249
+#: scripts/ui/menus.gd:291
 msgid "O bem-te-vi canta no alto da torre. Atrás de mim, Celeste, de luto, com um carretel de linha amarela na mão."
 msgstr ""
 
-#: scripts/ui/menus.gd:250
+#: scripts/ui/menus.gd:292
 msgid "— Lu. — A voz dela falha, como uma porta que ninguém abre há vinte e cinco anos."
 msgstr ""
 
-#: scripts/ui/menus.gd:251
+#: scripts/ui/menus.gd:293
 msgid "Eu não sabia que lembrava do cheiro dela. Lembro."
 msgstr ""
 
-#: scripts/ui/menus.gd:252
+#: scripts/ui/menus.gd:294
 msgid "O relatório vai para o Rio no trem das 5h10. A Companhia vai cobrar o que pagou, e a família de cada um dos 31 vai saber a causa certa."
 msgstr ""
 
-#: scripts/ui/menus.gd:253
+#: scripts/ui/menus.gd:295
 msgid "No casarão, um por um, os relógios voltam a andar."
 msgstr ""
 
-#: scripts/ui/menus.gd:254
+#: scripts/ui/menus.gd:296
 msgid "O pássaro viu tudo. Agora, todo mundo vai ver."
 msgstr ""
 
-#: scripts/ui/menus.gd:257
+#: scripts/ui/menus.gd:299
 msgid "Celeste me entrega o manto dos nomes, dobrado. Os 31 estão comigo: eu achei cada um."
 msgstr ""
 
-#: scripts/ui/menus.gd:258
+#: scripts/ui/menus.gd:300
 msgid "Fim"
 msgstr ""
 
@@ -5686,7 +5694,7 @@ msgstr ""
 msgid "Pular"
 msgstr ""
 
-#: scripts/ui/panels/item_panel.gd:56 scripts/ui/panels/item_panel.gd:161
+#: scripts/ui/panels/item_panel.gd:56 scripts/ui/panels/item_panel.gd:165
 msgid "Virar"
 msgstr ""
 
@@ -5718,7 +5726,7 @@ msgstr ""
 msgid "Um dos 31 mortos da Mina da Aurora. Anotado no caderno."
 msgstr ""
 
-#: scripts/ui/panels/item_panel.gd:161
+#: scripts/ui/panels/item_panel.gd:165
 msgid "Frente"
 msgstr ""
 
@@ -5842,8 +5850,68 @@ msgstr ""
 msgid "Sair"
 msgstr ""
 
-#: scripts/ui/panels/title_screen.gd:77
-msgid "Protótipo %s · Bentevi Apps"
+#: scripts/ui/panels/unlock_panel.gd:13
+msgid "Conectando à Google Play…"
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:14
+msgid "Abrindo a Google Play…"
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:15
+msgid "Procurando uma compra anterior…"
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:16
+msgid "Pagamento pendente. O jogo libera sozinho assim que a Google Play confirmar."
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:17
+msgid "Compra cancelada. Nada foi cobrado."
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:18
+msgid "Sem conexão com a Google Play. Confira a internet e tente de novo."
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:19
+msgid "A compra não está disponível neste aparelho. Instale o jogo pela Google Play."
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:20
+msgid "Nenhuma compra encontrada nesta conta Google."
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:21
+msgid "A Google Play não concluiu a compra. Tente de novo."
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:43
+msgid "O jogo completo"
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:55 scripts/ui/panels/unlock_panel.gd:92
+msgid "Agora não"
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:58
+msgid "Restaurar compra"
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:79
+msgid "Jogo completo liberado. Obrigado por apoiar o Bentevi!"
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:81
+msgid "O prólogo e o Capítulo 1 são grátis. Com uma compra única, você libera os Capítulos 2 a 5 e o epílogo, sem anúncios."
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:83
+msgid "Esta é a versão de demonstração: o prólogo e o Capítulo 1. O jogo completo está na Google Play."
+msgstr ""
+
+#: scripts/ui/panels/unlock_panel.gd:89
+msgid "Desbloquear por %s"
 msgstr ""
 
 #: scripts/ui/panels/zoom_panel.gd:144

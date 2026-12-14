@@ -9,6 +9,7 @@
 **Conta e dados:** sem login. Salvamento local automático (`user://bentevi_save.json`). Funciona offline.
 
 **Monetização (jogo final):** compra única na Steam; no celular, prólogo e capítulo 1 grátis com desbloqueio do jogo completo. Sem anúncios.
+No Android, o desbloqueio é uma compra única na Google Play: produto `jogo_completo` (não consumível), US$ 4,99 / R$ 19,99, oferecido ao seguir do Capítulo 1 para o 2, ao escolher um capítulo travado e ao continuar um save que já passou do Capítulo 1. A compra fica guardada à parte do save (`user://bentevi_compra.cfg`), tem botão de restaurar e some se for reembolsada. Na web, e em builds com a feature `demo`, o jogo para no fim do Capítulo 1. No PC o jogo vem completo. Código: `scripts/game/store.gd`.
 
 **Marca:** Bentevi Apps. Paleta sépia com um único acento amarelo (`#f2c230`), o peito do bem-te-vi.
 
