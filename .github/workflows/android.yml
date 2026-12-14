@@ -147,7 +147,16 @@ jobs:
           echo "Chave de teste conferida."
 
       - name: Gerar APK
-        run: GODOT=godot KEYSTORE="$RUNNER_TEMP/bentevi-teste.keystore" tools/build_android.sh
+        run: |
+          GODOT=godot KEYSTORE="$RUNNER_TEMP/bentevi-teste.keystore" tools/build_android.sh
+          # O que mais pesa no APK (meta: 80 MB).
+          python3 - build/android/bentevi-*-v*.apk <<'PY'
+          import sys, zipfile
+          z = zipfile.ZipFile(sys.argv[1])
+          print(f"APK: {sum(i.compress_size for i in z.infolist()) / 2**20:.1f} MiB")
+          for i in sorted(z.infolist(), key=lambda i: -i.compress_size)[:8]:
+              print(f"  {i.compress_size / 2**20:6.1f} MiB  {i.filename}")
+          PY
 
       - name: Guardar APK no build
         uses: actions/upload-artifact@v4
