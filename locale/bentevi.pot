@@ -1891,26 +1891,30 @@ msgid "Uma produção Bentevi Apps."
 msgstr ""
 
 #: scripts/game/content.gd:365
-msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
+msgid "Roteiro e programação: Bentevi Apps com Claude."
 msgstr ""
 
 #: scripts/game/content.gd:366
-msgid "Arte gerada com inteligência artificial (Nano Banana)."
+msgid "Música e efeitos sonoros gerados com inteligência artificial (ElevenLabs)."
 msgstr ""
 
 #: scripts/game/content.gd:367
-msgid "Fonte: Crimson Text (SIL Open Font License)."
+msgid "Arte gerada com inteligência artificial (Nano Banana)."
 msgstr ""
 
 #: scripts/game/content.gd:368
-msgid "Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License)."
+msgid "Fonte: Crimson Text (SIL Open Font License)."
 msgstr ""
 
 #: scripts/game/content.gd:369
-msgid "Feito com o motor Godot."
+msgid "Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License)."
 msgstr ""
 
 #: scripts/game/content.gd:370
+msgid "Feito com o motor Godot."
+msgstr ""
+
+#: scripts/game/content.gd:371
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr ""
 

@@ -105,7 +105,7 @@ jobs:
           S="${ANDROID_SDK_ROOT:-$ANDROID_HOME}"
           yes | "$S/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
           "$S/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-35" "build-tools;35.0.0" > /dev/null
-          godot --headless --import > /tmp/import.log 2>&1 || (tail -40 /tmp/import.log; exit 1)
+          timeout 900 godot --headless --import > /tmp/import.log 2>&1 || (tail -40 /tmp/import.log; exit 1)
           F="$HOME/.config/godot/editor_settings-${GODOT_VERSION}.tres"
           python3 - "$F" "$S" "$JAVA_HOME" <<'PY'
           import re, sys
@@ -115,15 +115,13 @@ jobs:
           s = s.replace('[resource]\n', f'[resource]\nexport/android/android_sdk_path = "{sdk}"\nexport/android/java_sdk_path = "{jh}"\n', 1)
           open(f, 'w').write(s)
           PY
-          if ! godot --headless --install-android-build-template > /tmp/tpl.log 2>&1 || [ ! -f android/build/build.gradle ]; then
-            # Mesmo resultado do menu Projeto > Instalar modelo de build do Android.
-            tail -20 /tmp/tpl.log
-            T=~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
-            rm -rf android && mkdir -p android/build
-            unzip -oq "$T/android_source.zip" -d android/build
-            cp "$T/version.txt" android/.build_version
-            touch android/.gdignore android/build/.gdignore
-          fi
+          # Mesmo resultado do menu Projeto > Instalar modelo de build do Android.
+          # (A opção --install-android-build-template só vale junto com --export-*; sozinha ela abre o jogo.)
+          T=~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
+          rm -rf android && mkdir -p android/build
+          unzip -oq "$T/android_source.zip" -d android/build
+          cp "$T/version.txt" android/.build_version
+          touch android/.gdignore android/build/.gdignore
           ls android/build | head
 
       - name: Testes de regra

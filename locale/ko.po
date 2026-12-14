@@ -1892,26 +1892,30 @@ msgid "Uma produção Bentevi Apps."
 msgstr "Bentevi Apps 제작."
 
 #: scripts/game/content.gd:365
-msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
-msgstr "시나리오, 프로그래밍, 임시 효과음: Bentevi Apps와 Claude."
+msgid "Roteiro e programação: Bentevi Apps com Claude."
+msgstr "시나리오, 프로그래밍: Bentevi Apps와 Claude."
 
 #: scripts/game/content.gd:366
+msgid "Música e efeitos sonoros gerados com inteligência artificial (ElevenLabs)."
+msgstr "음악과 효과음은 인공지능으로 생성(ElevenLabs)."
+
+#: scripts/game/content.gd:367
 msgid "Arte gerada com inteligência artificial (Nano Banana)."
 msgstr "그림은 인공지능으로 생성(Nano Banana)."
 
-#: scripts/game/content.gd:367
+#: scripts/game/content.gd:368
 msgid "Fonte: Crimson Text (SIL Open Font License)."
 msgstr "글꼴: Crimson Text(SIL Open Font License)."
 
-#: scripts/game/content.gd:368
+#: scripts/game/content.gd:369
 msgid "Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License)."
 msgstr "중국어·일본어·한국어 글꼴: Noto Serif CJK(SIL Open Font License)."
 
-#: scripts/game/content.gd:369
+#: scripts/game/content.gd:370
 msgid "Feito com o motor Godot."
 msgstr "Godot 엔진으로 제작."
 
-#: scripts/game/content.gd:370
+#: scripts/game/content.gd:371
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr "미나스제라이스 광산 노동자들을 기억하며."
 

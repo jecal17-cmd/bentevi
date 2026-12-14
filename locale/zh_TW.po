@@ -1892,26 +1892,30 @@ msgid "Uma produção Bentevi Apps."
 msgstr "Bentevi Apps 出品。"
 
 #: scripts/game/content.gd:365
-msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
-msgstr "劇本、程式和臨時音效：Bentevi Apps 與 Claude。"
+msgid "Roteiro e programação: Bentevi Apps com Claude."
+msgstr "劇本和程式：Bentevi Apps 與 Claude。"
 
 #: scripts/game/content.gd:366
+msgid "Música e efeitos sonoros gerados com inteligência artificial (ElevenLabs)."
+msgstr "音樂和音效由人工智慧生成（ElevenLabs）。"
+
+#: scripts/game/content.gd:367
 msgid "Arte gerada com inteligência artificial (Nano Banana)."
 msgstr "美術由人工智慧生成（Nano Banana）。"
 
-#: scripts/game/content.gd:367
+#: scripts/game/content.gd:368
 msgid "Fonte: Crimson Text (SIL Open Font License)."
 msgstr "字型：Crimson Text（SIL Open Font License）。"
 
-#: scripts/game/content.gd:368
+#: scripts/game/content.gd:369
 msgid "Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License)."
 msgstr "中文、日文和韓文字型：Noto Serif CJK（SIL Open Font License）。"
 
-#: scripts/game/content.gd:369
+#: scripts/game/content.gd:370
 msgid "Feito com o motor Godot."
 msgstr "使用 Godot 引擎製作。"
 
-#: scripts/game/content.gd:370
+#: scripts/game/content.gd:371
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr "謹以此紀念米納斯吉拉斯州的礦工們。"
 
