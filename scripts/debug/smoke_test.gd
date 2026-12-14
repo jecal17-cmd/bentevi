@@ -21,6 +21,8 @@ const MortarPanel := preload("res://scripts/ui/panels/mortar_panel.gd")
 const SpoolPanel := preload("res://scripts/ui/panels/spool_panel.gd")
 const TabsPanel := preload("res://scripts/ui/panels/tabs_panel.gd")
 const GradePanel := preload("res://scripts/ui/panels/grade_panel.gd")
+const UnlockPanel := preload("res://scripts/ui/panels/unlock_panel.gd")
+const StoreScript := preload("res://scripts/game/store.gd")
 
 static var failures: Array[String] = []
 static var shots_dir := ""
@@ -42,6 +44,7 @@ static func run(main: Node) -> void:
 	GameState.save_enabled = false
 	Settings.save_enabled = false
 	Settings.unlocked_chapter = 0
+	Store.save_enabled = false
 
 	main.menus.show_title()
 	await _frames()
@@ -338,8 +341,26 @@ static func _chapter1(main: Node) -> void:
 	await _dismiss_items(main)
 	_expect(main.modal_kind == "chapter_end", "fim do capítulo 1")
 	await _shot(main, "17_fim_capitulo1")
+	# Sem a compra, seguir para o Capítulo 2 abre a tela de desbloqueio.
+	var old_mode: int = Store.mode
+	Store.mode = StoreScript.Mode.PLAY
+	Store.owned = false
 	_find(main, StoryPanel).chosen.emit("next")
 	await _frames()
+	_expect(main.modal_kind == "unlock" and _find(main, UnlockPanel) != null, "sem a compra, o Capítulo 2 pede o desbloqueio")
+	_expect(GameState.chapter == 1, "sem a compra, continua no Capítulo 1")
+	await _shot(main, "17b_desbloqueio")
+	main.on_back(true)
+	await _frames()
+	_expect(main.modal_kind == "chapter_end", "voltar no desbloqueio leva ao fim do capítulo")
+	_find(main, StoryPanel).chosen.emit("next")
+	await _frames()
+	Store.owned = true
+	Store.changed.emit()
+	await _frames()
+	_find(main, UnlockPanel).unlocked.emit()
+	await _frames()
+	Store.mode = old_mode
 	_expect(GameState.chapter == 2 and GameState.view == "balcao", "segue para a botica")
 
 

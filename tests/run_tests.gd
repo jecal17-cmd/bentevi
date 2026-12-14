@@ -11,6 +11,7 @@ const Cap4 := preload("res://scripts/game/logic_cap4.gd")
 const Cardan := preload("res://scripts/game/cardan.gd")
 const Art := preload("res://scripts/ui/art.gd")
 const I18n := preload("res://scripts/game/i18n.gd")
+const StoreScript := preload("res://scripts/game/store.gd")
 
 var failures := 0
 var passed := 0
@@ -38,6 +39,7 @@ func _init() -> void:
 	test_content()
 	test_art_patches()
 	test_languages()
+	test_store()
 	print("%d testes ok, %d falhas" % [passed, failures])
 	quit(1 if failures > 0 else 0)
 
@@ -927,6 +929,145 @@ func test_languages() -> void:
 	TranslationServer.set_locale("pt_BR")
 	check(Content.item_name("camera") == "Câmera", "português volta ao original")
 	check(Art.load_art("coroa_zoom").resource_path.ends_with("coroa_zoom.jpg"), "coroa em português")
+
+
+## Loja falsa com os mesmos sinais e métodos do plugin GodotGooglePlayBilling.
+class FakeBilling extends RefCounted:
+	signal connected
+	signal disconnected
+	signal connect_error(code: int, message: String)
+	signal query_product_details_response(response: Dictionary)
+	signal query_purchases_response(response: Dictionary)
+	signal on_purchase_updated(response: Dictionary)
+	signal acknowledge_purchase_response(response: Dictionary)
+	var ready := false
+	var calls: Array = []
+	var acknowledged: Array = []
+
+	func initPlugin() -> void:
+		calls.append("init")
+
+	func startConnection() -> void:
+		calls.append("connect")
+
+	func isReady() -> bool:
+		return ready
+
+	func queryProductDetails(_ids: PackedStringArray, _type: String) -> void:
+		calls.append("details")
+
+	func queryPurchases(_type: String, _subs: bool) -> void:
+		calls.append("purchases")
+
+	func purchase(_id: String, _option: String, _offer: String, _personalized: bool) -> Dictionary:
+		calls.append("purchase")
+		return {"response_code": 0, "debug_message": ""}
+
+	func acknowledgePurchase(token: String) -> void:
+		acknowledged.append(token)
+
+
+func _purchase(state: int, token: String, acknowledged: bool) -> Dictionary:
+	return {"product_ids": PackedStringArray([StoreScript.PRODUCT_ID]), "purchase_state": state,
+		"purchase_token": token, "is_acknowledged": acknowledged}
+
+
+func _details() -> Dictionary:
+	return {"response_code": 0, "product_details": [{"product_id": StoreScript.PRODUCT_ID,
+		"one_time_purchase_offer_details_list": [{"formatted_price": "R$ 19,99"}]}]}
+
+
+func _new_store():
+	var store = StoreScript.new()
+	store.save_enabled = false
+	store.mode = StoreScript.Mode.PLAY
+	return store
+
+
+func test_store() -> void:
+	# Quem pode jogar o quê.
+	var store = _new_store()
+	check(store.chapter_allowed(0) and store.chapter_allowed(1), "prólogo e Capítulo 1 grátis")
+	check(not store.chapter_allowed(2) and not store.chapter_allowed(6), "Capítulo 2 e epílogo travados sem a compra")
+	store.mode = StoreScript.Mode.FULL
+	check(store.chapter_allowed(6), "no PC o jogo vem completo")
+	store.mode = StoreScript.Mode.DEMO
+	check(not store.chapter_allowed(2) and not store.can_buy(), "na web é só a demonstração, sem compra")
+	store.free()
+
+	# Conexão, preço da loja, cancelamento, pagamento pendente e compra concluída.
+	store = _new_store()
+	var fake := FakeBilling.new()
+	store.use_backend(fake)
+	check(fake.calls == ["init", "connect"] and store.status == "connecting", "liga o plugin e conecta")
+	fake.ready = true
+	fake.connected.emit()
+	check(fake.calls.has("details") and fake.calls.has("purchases"), "ao conectar, pede o preço e as compras")
+	fake.query_purchases_response.emit({"response_code": 0, "purchases": []})
+	check(not store.owned, "sem compra, continua travado")
+	fake.query_product_details_response.emit(_details())
+	check(store.price_text == "R$ 19,99" and store.status == "ready", "preço vem da Google Play")
+	store.buy()
+	check(fake.calls.has("purchase") and store.status == "buying", "comprar abre a Google Play")
+	fake.on_purchase_updated.emit({"response_code": StoreScript.RESPONSE_USER_CANCELED, "debug_message": ""})
+	check(store.status == "canceled" and not store.owned, "compra cancelada não libera")
+	store.buy()
+	fake.on_purchase_updated.emit({"response_code": 0, "purchases": [_purchase(StoreScript.STATE_PENDING, "t1", false)]})
+	check(store.status == "pending" and not store.owned, "pagamento pendente não libera")
+	check(fake.acknowledged.is_empty(), "pendente não é confirmado")
+	fake.on_purchase_updated.emit({"response_code": 0, "purchases": [_purchase(StoreScript.STATE_PURCHASED, "t1", false)]})
+	check(store.owned and store.status == "done", "pagamento confirmado libera o jogo")
+	check(fake.acknowledged == ["t1"], "compra é confirmada (acknowledge)")
+	check(store.chapter_allowed(2) and store.chapter_allowed(6), "com a compra, todos os capítulos")
+	# Reembolso: a loja responde sem a compra.
+	fake.query_purchases_response.emit({"response_code": 0, "purchases": []})
+	check(not store.owned, "reembolso tira o desbloqueio")
+	# Sem resposta da loja (erro), mantém o que estava guardado.
+	store.owned = true
+	fake.query_purchases_response.emit({"response_code": 12, "purchases": []})
+	check(store.owned, "erro de rede não tira a compra")
+	store.free()
+
+	# Restaurar compra feita em outro aparelho.
+	store = _new_store()
+	fake = FakeBilling.new()
+	store.use_backend(fake)
+	fake.ready = true
+	store.restore()
+	check(store.status == "restoring" and fake.calls.count("purchases") == 1, "restaurar consulta as compras")
+	fake.query_purchases_response.emit({"response_code": 0, "purchases": []})
+	check(store.status == "nothing" and not store.owned, "nada para restaurar")
+	store.restore()
+	fake.query_purchases_response.emit({"response_code": 0, "purchases": [_purchase(StoreScript.STATE_PURCHASED, "t2", true)]})
+	check(store.owned and store.status == "done", "restaurar libera o jogo")
+	check(fake.acknowledged.is_empty(), "compra já confirmada não é confirmada de novo")
+	store.free()
+
+	# Comprar antes da loja responder: compra assim que o produto chegar.
+	store = _new_store()
+	fake = FakeBilling.new()
+	store.use_backend(fake)
+	store.buy()
+	check(fake.calls.count("connect") == 2 and not fake.calls.has("purchase"), "sem conexão, reconecta antes")
+	fake.ready = true
+	fake.connected.emit()
+	fake.query_product_details_response.emit(_details())
+	check(fake.calls.has("purchase"), "compra sai quando o produto chega")
+	fake.on_purchase_updated.emit({"response_code": StoreScript.RESPONSE_ITEM_ALREADY_OWNED})
+	check(fake.calls.count("purchases") == 2, "já comprado: busca a compra")
+	store.free()
+
+	# Produto não ativo no Play Console, ou app fora da Google Play; e sem internet.
+	store = _new_store()
+	fake = FakeBilling.new()
+	store.use_backend(fake)
+	fake.ready = true
+	fake.connected.emit()
+	fake.query_product_details_response.emit({"response_code": 0, "product_details": []})
+	check(store.status == "unavailable", "produto ausente: compra indisponível")
+	fake.connect_error.emit(2, "sem rede")
+	check(store.status == "offline", "sem conexão avisa")
+	store.free()
 
 
 func check(condition: bool, label: String) -> void:

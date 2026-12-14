@@ -74,7 +74,7 @@ func _ready() -> void:
 	spacer.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	v.add_child(spacer)
 	# A versão vem do projeto, para o rodapé não ficar desatualizado a cada versão.
-	var footer := ThemeFactory.title(tr("Protótipo %s · Bentevi Apps") % ProjectSettings.get_setting("application/config/version", ""), 26)
+	var footer := ThemeFactory.title("v%s · Bentevi Apps" % ProjectSettings.get_setting("application/config/version", ""), 26)
 	footer.add_theme_color_override("font_color", ThemeFactory.INK_QUIET)
 	footer.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	v.add_child(footer)

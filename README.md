@@ -193,7 +193,7 @@ docs/            briefing e backlog
 
 ## Sobre a arte
 
-As imagens atuais foram geradas com IA para prototipagem. Onde ainda não há imagem (Capítulo 1), o jogo desenha uma arte provisória em código. Os sons são provisórios, gerados por síntese em `tools/gen_audio.py`. A fonte é a Crimson Text (SIL Open Font License, `assets/fonts/OFL.txt`). A arte do jogo é gerada por IA, sem previsão de troca por arte desenhada à mão (fica no backlog para quando houver orçamento); a Steam exige declarar conteúdo gerado por IA que o jogador vê.
+As imagens atuais foram geradas com IA para prototipagem. Onde ainda não há imagem (Capítulo 1), o jogo desenha uma arte provisória em código. As músicas e a maior parte dos efeitos foram gerados com IA no ElevenLabs (`tools/importar_audio.py`); os sinos e apitos do prólogo continuam sintetizados em `tools/gen_audio.py`, porque o puzzle depende da altura do som. A fonte é a Crimson Text (SIL Open Font License, `assets/fonts/OFL.txt`). A arte do jogo é gerada por IA, sem previsão de troca por arte desenhada à mão (fica no backlog para quando houver orçamento); a Steam exige declarar conteúdo gerado por IA que o jogador vê.
 
 Código, história e personagens © Bentevi Apps. Todos os direitos reservados.
 

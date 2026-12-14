@@ -88,4 +88,4 @@
 ## Depois
 
 - [ ] Conquistas e nuvem da Steam.
-- [ ] Desbloqueio pago no celular após o Capítulo 1.
+- [x] Desbloqueio pago no celular após o Capítulo 1 (Google Play, `jogo_completo`, US$ 4,99 / R$ 19,99). Falta cadastrar o produto no Play Console e testar pela faixa de teste interno.

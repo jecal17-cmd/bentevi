@@ -24,6 +24,8 @@ IGNORAR_ARQUIVOS = {"theme_factory.gd", "audio.gd", "art.gd", "scene_art.gd", "r
 IGNORAR = {
     "Hotspot", "SelectedButton", "Button", "Label", "Music", "SFX", "GL Compatibility",
     "%dh%02d", "BENTEVI", "Bentevi Apps", "L-E-T-E", "…", "Não foi possível salvar: %s",
+    # Compra no app: nome do plugin e aviso que só vai para o log.
+    "GodotGooglePlayBilling", "Confirmação da compra falhou: %s", "v%s · Bentevi Apps",
     # Códigos de idioma e nomes de sistema.
     "pt_BR", "zh_CN", "zh_TW", "TW", "HK", "MO", "Hant", "Windows", "macOS", "Linux",
     "Português", "English", "Language", " · Language", "%s:  %s",

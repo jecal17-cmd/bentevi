@@ -362,7 +362,8 @@ const HINTS := {
 const CREDITS := [
 	"BENTEVI — O pássaro viu tudo",
 	"Uma produção Bentevi Apps.",
-	"Roteiro, programação e sons provisórios: Bentevi Apps com Claude.",
+	"Roteiro e programação: Bentevi Apps com Claude.",
+	"Música e efeitos sonoros gerados com inteligência artificial (ElevenLabs).",
 	"Arte gerada com inteligência artificial (Nano Banana).",
 	"Fonte: Crimson Text (SIL Open Font License).",
 	"Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License).",

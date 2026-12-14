@@ -1892,26 +1892,30 @@ msgid "Uma produção Bentevi Apps."
 msgstr "Bentevi Apps 出品。"
 
 #: scripts/game/content.gd:365
-msgid "Roteiro, programação e sons provisórios: Bentevi Apps com Claude."
-msgstr "劇本、程式和臨時音效：Bentevi Apps 與 Claude。"
+msgid "Roteiro e programação: Bentevi Apps com Claude."
+msgstr "劇本和程式：Bentevi Apps 與 Claude。"
 
 #: scripts/game/content.gd:366
+msgid "Música e efeitos sonoros gerados com inteligência artificial (ElevenLabs)."
+msgstr "音樂和音效由人工智慧生成（ElevenLabs）。"
+
+#: scripts/game/content.gd:367
 msgid "Arte gerada com inteligência artificial (Nano Banana)."
 msgstr "美術由人工智慧生成（Nano Banana）。"
 
-#: scripts/game/content.gd:367
+#: scripts/game/content.gd:368
 msgid "Fonte: Crimson Text (SIL Open Font License)."
 msgstr "字型：Crimson Text（SIL Open Font License）。"
 
-#: scripts/game/content.gd:368
+#: scripts/game/content.gd:369
 msgid "Fonte para chinês, japonês e coreano: Noto Serif CJK (SIL Open Font License)."
 msgstr "中文、日文和韓文字型：Noto Serif CJK（SIL Open Font License）。"
 
-#: scripts/game/content.gd:369
+#: scripts/game/content.gd:370
 msgid "Feito com o motor Godot."
 msgstr "使用 Godot 引擎製作。"
 
-#: scripts/game/content.gd:370
+#: scripts/game/content.gd:371
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr "謹以此紀念米納斯吉拉斯州的礦工們。"
 
@@ -2843,139 +2847,139 @@ msgstr "八隻瓶子蒙著灰色的塵土，標籤都爛了。只有玻璃上的
 msgid "%s: %s ao toque. Sem saber o que esse relevo quer dizer, não abro frasco de botica."
 msgstr "%s：摸上去是%s。不知道這種紋路是什麼意思，我不開藥鋪的瓶子。"
 
-#: scripts/game/logic_cap2.gd:158
+#: scripts/game/logic_cap2.gd:162
 msgid "%s: %s ao toque. Não é o que procuro."
 msgstr "%s：摸上去是%s。不是我要找的。"
 
-#: scripts/game/logic_cap2.gd:161
+#: scripts/game/logic_cap2.gd:165
 msgid "Na bandeja da botica, o frasco de caneluras e losangos: arsênico, cheio e lacrado. Ninguém o usou. Embaixo, um bilhete do coronel: \"Para a menina. Hoje. — J. M.\""
 msgstr "藥房托盤上那隻豎紋加菱格的瓶子：砒霜，滿的，封著。沒有人用過。底下壓著上校的便條：“給那個女孩。今天。— J. M.”"
 
-#: scripts/game/logic_cap2.gd:163
+#: scripts/game/logic_cap2.gd:167
 msgid "Caneluras e losangos: veneno. Arsênico, cheio e lacrado, nunca aberto. Embaixo do frasco, um bilhete dobrado em quatro."
 msgstr "豎紋加菱格：毒藥。砒霜，滿的，封著，從沒開啟過。瓶底下壓著一張疊成四折的便條。"
 
-#: scripts/game/logic_cap2.gd:171
+#: scripts/game/logic_cap2.gd:175
 msgid "O alambique, frio. No vidro, a marca de muitas fervuras."
 msgstr "蒸餾器是冷的。玻璃上留著多次煮沸的痕跡。"
 
-#: scripts/game/logic_cap2.gd:174
+#: scripts/game/logic_cap2.gd:178
 msgid "O alambique ferve. Uma gota por segundo, como um relógio."
 msgstr "蒸餾器在沸騰。一秒一滴，像鍾一樣。"
 
-#: scripts/game/logic_cap2.gd:180
+#: scripts/game/logic_cap2.gd:184
 msgid "Aqueci o bilhete do coronel no alambique de 1899. A tinta de limão mostrou a resposta de Augusto: \"Não. Dei a ela o chá. Esquecer basta.\""
 msgstr "我在1899年的蒸餾器上烤了上校的便條。檸檬汁寫的字顯出了Augusto的回答：“不。我給她喝了茶。忘記就夠了。”"
 
-#: scripts/game/logic_cap2.gd:182
+#: scripts/game/logic_cap2.gd:186
 msgid "Seguro o bilhete sobre o vapor do alambique. No verso, letras pardas aparecem devagar: \"Não. Dei a ela o chá. Esquecer basta. — A.\""
 msgstr "我把便條舉在蒸餾器的蒸汽上。背面慢慢顯出褐色的字：“不。我給她喝了茶。忘記就夠了。— A.”"
 
-#: scripts/game/logic_cap2.gd:191
+#: scripts/game/logic_cap2.gd:195
 msgid "Em 1899, o frasco escuro da balança tinha rótulo: \"Xarope de mulungu — 37 gr.\""
 msgstr "1899年，天平上那隻深色藥瓶貼著標籤：「Mulungu syrup — 37 gr.」（刺桐糖漿）"
 
-#: scripts/game/logic_cap2.gd:194
+#: scripts/game/logic_cap2.gd:198
 msgid "Xarope de mulungu"
 msgstr "刺桐糖漿"
 
-#: scripts/game/logic_cap2.gd:195
+#: scripts/game/logic_cap2.gd:199
 msgid "Sobre o prato, o mesmo frasco escuro, com o rótulo novo: \"Xarope de mulungu — 37 gr.\""
 msgstr "秤盤上是同一只深色藥瓶，貼著新標籤：「Mulungu syrup — 37 gr.」（刺桐糖漿）"
 
-#: scripts/game/logic_cap2.gd:197
+#: scripts/game/logic_cap2.gd:201
 msgid "A balança equilibrada. A gavetinha da base está aberta e vazia."
 msgstr "天平平衡了。底座的小抽屜開著，空空的。"
 
-#: scripts/game/logic_cap2.gd:209
+#: scripts/game/logic_cap2.gd:213
 msgid "O prato do frasco desce."
 msgstr "藥瓶那邊的秤盤沉下去了。"
 
-#: scripts/game/logic_cap2.gd:209
+#: scripts/game/logic_cap2.gd:213
 msgid "O prato dos pesos desce."
 msgstr "砝碼那邊的秤盤沉下去了。"
 
-#: scripts/game/logic_cap2.gd:212
+#: scripts/game/logic_cap2.gd:216
 msgid "Com 37 gramas, a balança equilibrou e a gavetinha da base se abriu: a chave da escrivaninha."
 msgstr "放上37克，天平平衡了，底座的小抽屜彈開：書桌鑰匙。"
 
-#: scripts/game/logic_cap2.gd:214
+#: scripts/game/logic_cap2.gd:218
 msgid "Os pratos param no mesmo nível. Na base, uma gavetinha se abre com um clique."
 msgstr "兩邊秤盤停在同一高度。底座上，一個小抽屜咔噠一聲彈開了。"
 
-#: scripts/game/logic_cap2.gd:222
+#: scripts/game/logic_cap2.gd:226
 msgid "Gavetinhas sem cadeado. Cada etiqueta, em latim, na letra caprichada de Augusto."
 msgstr "沒有掛鎖的小抽屜。每張標籤都是拉丁文，是 Augusto 工整的字跡。"
 
-#: scripts/game/logic_cap2.gd:225
+#: scripts/game/logic_cap2.gd:229
 msgid "As gavetinhas abertas: Lactuca, Passiflora, Erythrina, Melissa, Tilia, Humulus, Eschscholzia, Valeriana."
 msgstr "開啟的小抽屜：Lactuca、Passiflora、Erythrina、Melissa、Tilia、Humulus、Eschscholzia、Valeriana。"
 
-#: scripts/game/logic_cap2.gd:228
+#: scripts/game/logic_cap2.gd:232
 msgid "Cadeado de letras · \"Fale a língua das plantas\""
 msgstr "字母掛鎖 · 「說植物的語言」"
 
-#: scripts/game/logic_cap2.gd:234
+#: scripts/game/logic_cap2.gd:238
 msgid "As letras giram em falso. O cadeado não cede."
 msgstr "字母空轉。掛鎖紋絲不動。"
 
-#: scripts/game/logic_cap2.gd:237
+#: scripts/game/logic_cap2.gd:241
 msgid "LETE abriu o armário do herbário. Dentro, um atestado em branco já assinado por Augusto."
 msgstr "LETE 開啟了植物標本櫃。裡面有一份 Augusto 已經簽好字的空白證明。"
 
-#: scripts/game/logic_cap2.gd:239
+#: scripts/game/logic_cap2.gd:243
 msgid "L-E-T-E. O cadeado abre. Entre as gavetinhas de ervas, um papel dobrado."
 msgstr "L-E-T-E。掛鎖開了。草藥小抽屜之間，有一張折起來的紙。"
 
-#: scripts/game/logic_cap2.gd:247
+#: scripts/game/logic_cap2.gd:251
 msgid "A tinta ainda está fresca. Sobre a escrivaninha, uma pilha de papéis iguais, já assinados."
 msgstr "墨跡還沒幹。書桌上有一摞一模一樣的紙，都已簽好字。"
 
-#: scripts/game/logic_cap2.gd:250
+#: scripts/game/logic_cap2.gd:254
 msgid "A gaveta da escrivaninha, vazia. Só o cheiro de tinta."
 msgstr "書桌的抽屜空了。只剩墨水的氣味。"
 
-#: scripts/game/logic_cap2.gd:255
+#: scripts/game/logic_cap2.gd:259
 msgid "Na escrivaninha: 31 atestados de óbito de 14/08/1899, todos \"febre\", todos assinados por Augusto. E a mão de pilão."
 msgstr "書桌裡：31份1899年8月14日的死亡證明，全都寫著「發燒」，全都由 Augusto 簽字。還有那根杵。"
 
-#: scripts/game/logic_cap2.gd:257
+#: scripts/game/logic_cap2.gd:261
 msgid "A gaveta abre. Um maço amarrado com barbante preto... e, rolando no fundo, uma mão de pilão."
 msgstr "抽屜開啟了。一沓用黑繩捆著的檔案……還有一根杵在抽屜深處滾動。"
 
-#: scripts/game/logic_cap2.gd:263
+#: scripts/game/logic_cap2.gd:267
 msgid "Trancada. Pela fresta, vejo papéis: muitos, iguais."
 msgstr "鎖著。從縫隙裡能看見紙：很多，一模一樣。"
 
-#: scripts/game/logic_cap2.gd:269
+#: scripts/game/logic_cap2.gd:273
 msgid "No almofariz, ervas recém-moídas. O cheiro me dá vertigem."
 msgstr "研缽裡是剛磨好的草藥。那股味道讓我頭暈。"
 
-#: scripts/game/logic_cap2.gd:272
+#: scripts/game/logic_cap2.gd:276
 msgid "O chá esfria no almofariz. Não vou beber."
 msgstr "茶在研缽裡慢慢變涼。我不會喝的。"
 
-#: scripts/game/logic_cap2.gd:280
+#: scripts/game/logic_cap2.gd:284
 msgid "Um almofariz de bronze, sem a mão de pilão."
 msgstr "一隻青銅研缽，沒有杵。"
 
-#: scripts/game/logic_cap2.gd:283
+#: scripts/game/logic_cap2.gd:287
 msgid "O almofariz está pronto, mas as ervas estão trancadas no armário."
 msgstr "研缽準備好了，但草藥鎖在櫃子裡。"
 
-#: scripts/game/logic_cap2.gd:291
+#: scripts/game/logic_cap2.gd:295
 msgid "O cheiro sai errado, amargo. Jogo fora e recomeço."
 msgstr "味道不對，發苦。我倒掉重來。"
 
-#: scripts/game/logic_cap2.gd:294
+#: scripts/game/logic_cap2.gd:298
 msgid "As ervas estão certas, mas a dose não. \"A dose, pela idade.\""
 msgstr "草藥對了，但劑量不對。「劑量按年齡。」"
 
-#: scripts/game/logic_cap2.gd:297
+#: scripts/game/logic_cap2.gd:301
 msgid "Refiz o chá do esquecimento. Eu conheço este cheiro."
 msgstr "我重新調出了遺忘之茶。我認得這個味道。"
 
-#: scripts/game/logic_cap2.gd:332
+#: scripts/game/logic_cap2.gd:336
 msgid "Augusto assinou 31 atestados de 14/08/1899, todos \"febre\". E deu o chá do esquecimento a uma menina de 7 anos."
 msgstr "Augusto 簽了31份1899年8月14日的死亡證明，全都寫著「發燒」。他還給一個7歲的女孩喝了遺忘之茶。"
 
@@ -3787,203 +3791,203 @@ msgstr "%s：蠟是舊的，釘子和它一起生了鏽。它早就在這兒了�
 msgid "%s: não sei dizer se já estava aqui em 1899. Só vendo a parede como era."
 msgstr "%s：說不準1899年時它在不在這兒。得看看牆當年的樣子。"
 
-#: scripts/game/logic_cap4.gd:374
+#: scripts/game/logic_cap4.gd:378
 msgid "Na parede dos milagres, uma boneca de madeira que não estava lá em 1899. Linha amarela no pescoço. Na base: \"L., nascida no dia da santa. Que viva longe.\""
 msgstr "還願牆上有一個1899年時不在的木娃娃。脖子上繞著黃線。底座上刻著：「L.，生於聖人之日。願她遠走他鄉。」"
 
-#: scripts/game/logic_cap4.gd:376
+#: scripts/game/logic_cap4.gd:380
 msgid "A boneca de madeira não estava aqui em 1899. A mesma linha amarela do manto, no pescoço. Celeste a pôs aqui depois."
 msgstr "這個木娃娃在1899年時並不在這裡。脖子上繞著和斗篷上一樣的黃線。是Celeste後來放的。"
 
-#: scripts/game/logic_cap4.gd:384
+#: scripts/game/logic_cap4.gd:388
 msgid "Paramentos dobrados com cuidado. Em cima, o Livro de Batismos, aberto e seco."
 msgstr "祭衣疊得整整齊齊。上面放著洗禮簿，攤開著，墨跡已幹。"
 
-#: scripts/game/logic_cap4.gd:388
+#: scripts/game/logic_cap4.gd:392
 msgid "Livro de Batismos: o ano"
 msgstr "洗禮簿：年份"
 
-#: scripts/game/logic_cap4.gd:389
+#: scripts/game/logic_cap4.gd:393
 msgid "Na cômoda de paramentos, um volume para cada ano. Que ano procurar?"
 msgstr "祭衣櫃裡一年一冊。該找哪一年？"
 
-#: scripts/game/logic_cap4.gd:401
+#: scripts/game/logic_cap4.gd:405
 msgid "Livro de Batismos: %s"
 msgstr "洗禮簿：%s"
 
-#: scripts/game/logic_cap4.gd:402
+#: scripts/game/logic_cap4.gd:406
 msgid "Os batismos vêm separados por mês."
 msgstr "洗禮按月份分開記錄。"
 
-#: scripts/game/logic_cap4.gd:412
+#: scripts/game/logic_cap4.gd:416
 msgid "Batismos de %s de %s: nomes de outras famílias."
 msgstr "%s，%s年的洗禮：都是別家的名字。"
 
-#: scripts/game/logic_cap4.gd:416
+#: scripts/game/logic_cap4.gd:420
 msgid "Livro de Batismos: Lúcia, nascida em 4 de dezembro de 1891, filha de Tomás Vaz, batizada em 8 de dezembro. Padrinhos: Padre Bento e Celeste Monteverde. Celeste é minha madrinha."
 msgstr "洗禮簿：Lúcia，生於1891年12月4日，Tomás Vaz之女，12月8日受洗。代父母：Bento神父和Celeste Monteverde。Celeste是我的代母。"
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:427
 msgid "Aos oito dias de dezembro de 1891,"
 msgstr "1891年12月8日，"
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:427
 msgid "nesta capela, batizei Lúcia,"
 msgstr "我在本小教堂為Lúcia付洗，"
 
-#: scripts/game/logic_cap4.gd:423
+#: scripts/game/logic_cap4.gd:427
 msgid "nascida a quatro do mesmo mês,"
 msgstr "她生於同月4日，"
 
-#: scripts/game/logic_cap4.gd:424
+#: scripts/game/logic_cap4.gd:428
 msgid "filha legítima de Tomás Vaz, perfurador."
 msgstr "是鑽孔工Tomás Vaz的婚生女。"
 
-#: scripts/game/logic_cap4.gd:424
+#: scripts/game/logic_cap4.gd:428
 msgid "Padrinhos: Bento Monteverde, presbítero,"
 msgstr "代父母：司鐸Bento Monteverde，"
 
-#: scripts/game/logic_cap4.gd:424
+#: scripts/game/logic_cap4.gd:428
 msgid "e Celeste Monteverde."
 msgstr "以及Celeste Monteverde。"
 
-#: scripts/game/logic_cap4.gd:426
+#: scripts/game/logic_cap4.gd:430
 msgid "Entre as páginas, um santinho de Santa Bárbara. Minha madrinha. Ela não me levou para longe por acaso."
 msgstr "書頁間夾著一張聖芭芭拉的聖像卡。我的代母。她把我送走，不是偶然。"
 
-#: scripts/game/logic_cap4.gd:433
+#: scripts/game/logic_cap4.gd:437
 msgid "A cortina do penitente, desbotada. Cheira a mofo e a incenso velho."
 msgstr "告解者那側的簾子褪了色，有黴味和陳年的香味。"
 
-#: scripts/game/logic_cap4.gd:437
+#: scripts/game/logic_cap4.gd:441
 msgid "Em 1899, atrás da grade do confessionário, a voz do coronel: \"Não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\""
 msgstr "1899年，告解亭的格柵後傳來上校的聲音：「神父，他們本來就不該出來。一個都不該。新坑道要是挖開，他們會發現少了的金子。我讓Augusto寫上『發燒』，就沒人會問。」"
 
-#: scripts/game/logic_cap4.gd:440
+#: scripts/game/logic_cap4.gd:444
 msgid "Sob a cortina, botas de montaria. Uma voz de homem, baixa: \"...não eram para sair, padre. Nenhum deles. Se a galeria nova abrisse, iam ver o ouro que falta. Mandei o Augusto escrever 'febre', e ninguém pergunta.\" Outra voz: \"Isso não se absolve, Joaquim.\""
 msgstr "簾子底下露出一雙馬靴。一個男人低聲說：「……神父，他們本來就不該出來。一個都不該。新坑道要是挖開，他們會發現少了的金子。我讓Augusto寫上『發燒』，就沒人會問。」另一個聲音：「這是不能赦免的，Joaquim。」"
 
-#: scripts/game/logic_cap4.gd:441
+#: scripts/game/logic_cap4.gd:445
 msgid "Abrir a cortina"
 msgstr "拉開簾子"
 
-#: scripts/game/logic_cap4.gd:449
+#: scripts/game/logic_cap4.gd:453
 msgid "Tentei abrir a cortina do confessionário em 1899. O tecido não se moveu. O passado resiste."
 msgstr "我在1899年試著拉開告解亭的簾子。布紋絲不動。過去在抗拒。"
 
-#: scripts/game/logic_cap4.gd:451
+#: scripts/game/logic_cap4.gd:455
 msgid "Puxo a cortina. O tecido é pedra. O passado resiste."
 msgstr "我拉簾子。那布像石頭一樣。過去在抗拒。"
 
-#: scripts/game/logic_cap4.gd:456
+#: scripts/game/logic_cap4.gd:460
 msgid "O genuflexório da família, com o brasão novo. Ninguém se ajoelha nele esta noite."
 msgstr "家族的跪凳，上面有嶄新的家徽。今晚沒人跪在上面。"
 
-#: scripts/game/logic_cap4.gd:459
+#: scripts/game/logic_cap4.gd:463
 msgid "A gaveta do genuflexório, aberta e vazia."
 msgstr "跪凳的抽屜開著，空空的。"
 
-#: scripts/game/logic_cap4.gd:465
+#: scripts/game/logic_cap4.gd:469
 msgid "Exame de consciência"
 msgstr "省察良心"
 
-#: scripts/game/logic_cap4.gd:466
+#: scripts/game/logic_cap4.gd:470
 msgid "Entalhado na gaveta: \"O que ele fez, não o que desejou.\" Três abas abrem a gaveta."
 msgstr "抽屜上刻著：「他做過的，不是他想過的。」按下三片就能開啟抽屜。"
 
-#: scripts/game/logic_cap4.gd:474
+#: scripts/game/logic_cap4.gd:478
 msgid "As abas descem e voltam. A gaveta não se mexe."
 msgstr "那幾片按下去又彈了回來。抽屜紋絲不動。"
 
-#: scripts/game/logic_cap4.gd:477
+#: scripts/game/logic_cap4.gd:481
 msgid "Exame de consciência do coronel: V, VII e VIII. Matar, furtar, levantar falso testemunho. Na gaveta, a chave de um fecho de livro."
 msgstr "上校的省察：V、VII和VIII。殺人、偷盜、作假見證。抽屜裡有一把書扣的鑰匙。"
 
-#: scripts/game/logic_cap4.gd:479
+#: scripts/game/logic_cap4.gd:483
 msgid "Matar. Furtar. Levantar falso testemunho. A gaveta se abre: uma chavinha de latão, de fecho de livro."
 msgstr "殺人。偷盜。作假見證。抽屜開了：一把開書扣的黃銅小鑰匙。"
 
-#: scripts/game/logic_cap4.gd:487
+#: scripts/game/logic_cap4.gd:491
 msgid "A estante, vazia. O livro desta noite ainda não foi escrito."
 msgstr "書架是空的。今晚的記錄還沒寫。"
 
-#: scripts/game/logic_cap4.gd:492
+#: scripts/game/logic_cap4.gd:496
 msgid "O Livro de Tombo, fechado por um fecho de latão com uma fechadura miúda."
 msgstr "教區紀事簿用黃銅書扣鎖著，鎖孔很小。"
 
-#: scripts/game/logic_cap4.gd:503
+#: scripts/game/logic_cap4.gd:507
 msgid "Livro de Tombo, 15 de agosto de 1899, na letra do Padre Bento: \"Foi a febre, disse o médico.\" Na margem: \"O que ouvi pela grade, só pela grade se lê.\""
 msgstr "教區紀事簿，1899年8月15日，Bento神父的筆跡：「醫生說，是發燒。」頁邊寫著：「我隔著格柵聽到的，只能隔著格柵讀到。」"
 
-#: scripts/game/logic_cap4.gd:542
+#: scripts/game/logic_cap4.gd:546
 msgid "A portinhola do padre, fechada. Por baixo dela, a barra de uma batina."
 msgstr "神父那側的小門關著。門下露出一截長袍的下襬。"
 
-#: scripts/game/logic_cap4.gd:545
+#: scripts/game/logic_cap4.gd:549
 msgid "Entalhado por dentro da portinhola:"
 msgstr "刻在小門的內側："
 
-#: scripts/game/logic_cap4.gd:548
+#: scripts/game/logic_cap4.gd:552
 msgid "A portinhola do padre, trancada. A fechadura tem a forma de uma cruz."
 msgstr "神父那側的小門鎖著。鎖的形狀像個十字。"
 
-#: scripts/game/logic_cap4.gd:553
+#: scripts/game/logic_cap4.gd:557
 msgid "Dentro do confessionário, do lado do padre: a grade que separa quem fala de quem ouve. Ela sai do trilho. Tem uma cruz de duas travessas entalhada numa borda."
 msgstr "告解亭裡神父那一側：隔開說話的人和聆聽的人的格柵。它能從滑槽裡抽出來。上面刻著一個雙橫槓的十字。"
 
-#: scripts/game/logic_cap4.gd:555
+#: scripts/game/logic_cap4.gd:559
 msgid "A chave da cruz gira. Do lado do padre, a grade de madeira desliza no trilho e sai inteira na minha mão."
 msgstr "十字鑰匙轉動了。神父那側的木格柵順著滑槽滑出，完整地落在我手裡。"
 
-#: scripts/game/logic_cap4.gd:565
+#: scripts/game/logic_cap4.gd:569
 msgid "Pelos furos, só palavras soltas. A cruz da grade não está como a da página."
 msgstr "孔裡只露出零散的字。格柵上的十字和那一頁上的方向不一樣。"
 
-#: scripts/game/logic_cap4.gd:570
+#: scripts/game/logic_cap4.gd:574
 msgid "Pela grade, com a cruz para cima, o Livro de Tombo diz: \"A ORDEM FOI DELE. ESTÁ ATRÁS DA CRUZ.\""
 msgstr "隔著格柵，十字朝上，教區紀事簿上寫著：「命令是他下的。就在十字架後面。」"
 
-#: scripts/game/logic_cap4.gd:572
+#: scripts/game/logic_cap4.gd:576
 msgid "Pelos furos da grade: \"%s\""
 msgstr "從格柵的孔裡看到：「%s」"
 
-#: scripts/game/logic_cap4.gd:580
+#: scripts/game/logic_cap4.gd:584
 msgid "A pia de água benta, seca. Na borda, uma cruz de braços iguais."
 msgstr "乾涸的聖水盆。盆沿上有一個四臂等長的十字。"
 
-#: scripts/game/logic_cap4.gd:583
+#: scripts/game/logic_cap4.gd:587
 msgid "Uma cruz, como todas as outras, nesta noite em que ninguém reza."
 msgstr "一個十字，和其他的一樣，在這個沒人祈禱的夜裡。"
 
-#: scripts/game/logic_cap4.gd:588
+#: scripts/game/logic_cap4.gd:592
 msgid "A cruz do altar, de pedra, com o braço de baixo mais comprido."
 msgstr "祭壇上的石十字，下面那一臂比較長。"
 
-#: scripts/game/logic_cap4.gd:590
+#: scripts/game/logic_cap4.gd:594
 msgid "Na porta do campanário, uma cruz pintada em forma de T."
 msgstr "鐘樓的門上畫著一個T字形的十字。"
 
-#: scripts/game/logic_cap4.gd:592
+#: scripts/game/logic_cap4.gd:596
 msgid "No alto do confessionário, uma cruz entalhada com duas travessas."
 msgstr "告解亭頂上刻著一個雙橫槓的十字。"
 
-#: scripts/game/logic_cap4.gd:596
+#: scripts/game/logic_cap4.gd:600
 msgid "Empurro a cruz. Não cede. A da grade tinha duas travessas; esta não."
 msgstr "我推了推十字。紋絲不動。格柵上那個有兩道橫槓，這個沒有。"
 
-#: scripts/game/logic_cap4.gd:599
+#: scripts/game/logic_cap4.gd:603
 msgid "O nicho atrás da cruz, vazio. Ainda corre um vento frio de lá de dentro."
 msgstr "十字後面的壁龕空了。裡面還吹出一股冷風。"
 
-#: scripts/game/logic_cap4.gd:602
+#: scripts/game/logic_cap4.gd:606
 msgid "Atrás da cruz de duas travessas, um nicho: a carta lacrada do coronel. E um vento frio, com cheiro de terra molhada."
 msgstr "雙橫槓的十字後面有一個壁龕：上校封好的信。還有一股帶著溼土味的冷風。"
 
-#: scripts/game/logic_cap4.gd:604
+#: scripts/game/logic_cap4.gd:608
 msgid "A cruz de duas travessas gira. Atrás, um nicho na madeira, uma carta lacrada... e um vento frio, com cheiro de terra."
 msgstr "雙橫槓的十字轉了過去。後面的木頭裡有個壁龕，一封封好的信……還有一股帶著泥土味的冷風。"
 
-#: scripts/game/logic_cap4.gd:639
+#: scripts/game/logic_cap4.gd:643
 msgid "Celeste e o Padre Bento são meus padrinhos. A carta do coronel confessa: a dinamite foi ordem dele."
 msgstr "Celeste和Bento神父是我的代父母。上校的信承認了：炸藥是他下令的。"
 
@@ -4571,11 +4575,11 @@ msgstr "我用兩隻手拉導火索。它紋絲不動。過去在抗拒。然後
 msgid "Eu vi o pavio aceso às 3h00. Meu pai entrou às 3h01 para tirar os homens. A companhia em que trabalho pagou a fraude."
 msgstr "我看見導火索在3點整被點燃。我父親3點01分進去，要把人帶出來。我工作的那家公司為那場詐騙付了錢。"
 
-#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:154
+#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:157
 msgid "Tonho"
 msgstr "Tonho"
 
-#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:157
+#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:160
 msgid "Dr. Augusto"
 msgstr "Dr. Augusto"
 
@@ -4583,7 +4587,7 @@ msgstr "Dr. Augusto"
 msgid "D. Ramos"
 msgstr "D. Ramos"
 
-#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:160
+#: scripts/game/logic_epilogo.gd:20 scripts/game/logic_epilogo.gd:163
 msgid "Bastião"
 msgstr "Bastião"
 
@@ -4715,103 +4719,103 @@ msgstr "馬具、韁繩和一根鞭子，為一個喜慶的夜晚擦得發亮。
 msgid "Arreios e rédeas gastos, ainda bem cuidados. Alguém continua engraxando o couro."
 msgstr "馬具和韁繩都舊了，但保養得很好。有人一直在給皮子上油。"
 
-#: scripts/game/logic_epilogo.gd:74
+#: scripts/game/logic_epilogo.gd:77
 msgid "Um chapéu de feltro surrado, pendurado num prego: copa amassada no meio, aba virada para baixo na frente e uma pena cinzenta na fita."
 msgstr "一頂破舊的氈帽掛在釘子上：帽頂中間壓扁了，前面的帽簷朝下翻，帽帶上插著一根灰色羽毛。"
 
-#: scripts/game/logic_epilogo.gd:78
+#: scripts/game/logic_epilogo.gd:81
 msgid "Um banco comprido, liso de tanto uso."
 msgstr "一條長凳，被用得很光滑。"
 
-#: scripts/game/logic_epilogo.gd:79
+#: scripts/game/logic_epilogo.gd:82
 msgid "Um banco comprido. Em cima dele, uma caixa de lata amassada, de cadeado."
 msgstr "一條長凳。凳子上有一個壓扁的鐵皮盒，掛著鎖。"
 
-#: scripts/game/logic_epilogo.gd:83
+#: scripts/game/logic_epilogo.gd:86
 msgid "O cavalo come o feno sem pressa. Lá fora, a torre do poço está acesa."
 msgstr "馬不慌不忙地吃著乾草。外面，豎井的井架亮著燈。"
 
-#: scripts/game/logic_epilogo.gd:84
+#: scripts/game/logic_epilogo.gd:87
 msgid "O cavalo da carruagem, ainda suado da estrada. Ele me olha e volta ao feno."
 msgstr "拉車的馬，趕路的汗還沒乾。牠看了我一眼，又回去吃草。"
 
-#: scripts/game/logic_epilogo.gd:88
+#: scripts/game/logic_epilogo.gd:91
 msgid "A cama do coronel, feita para uma noite que ainda não acabou. A vela da mesinha está acesa."
 msgstr "上校的床，為一個還沒結束的夜晚鋪好了。小桌上的蠟燭點著。"
 
-#: scripts/game/logic_epilogo.gd:89
+#: scripts/game/logic_epilogo.gd:92
 msgid "A cama do coronel, arrumada. Uma fita preta no espaldar. Ninguém dormiu aqui depois dele."
 msgstr "上校的床，整整齊齊。床頭繫著一條黑帶。他死後再沒人在這裡睡過。"
 
-#: scripts/game/logic_epilogo.gd:94
+#: scripts/game/logic_epilogo.gd:97
 msgid "A gaiola do bem-te-vi, de portinhola aberta. Na madeira, uma linha amarela amarrada num nó."
 msgstr "Bem-te-vi的鳥籠，小門開著。木頭上繫著一根黃線，打了個結。"
 
-#: scripts/game/logic_epilogo.gd:95
+#: scripts/game/logic_epilogo.gd:98
 msgid "A gaiola de onde o bem-te-vi cantou às 3h17. Celeste abriu a portinhola na manhã seguinte."
 msgstr "3點17分Bem-te-vi在這個籠子裡叫過。第二天早上，Celeste打開了籠門。"
 
-#: scripts/game/logic_epilogo.gd:97
+#: scripts/game/logic_epilogo.gd:100
 msgid "Lá fora, o quintal escuro e a torre do poço, com a gaiola de descer lá em cima."
 msgstr "外面是漆黑的院子和豎井的井架，升降罐籠在最上面。"
 
-#: scripts/game/logic_epilogo.gd:98
+#: scripts/game/logic_epilogo.gd:101
 msgid "Pela janela, o quintal e a torre do poço velho. A gaiola de descer está presa lá no alto."
 msgstr "窗外是院子和舊豎井的井架。升降罐籠卡在最上面。"
 
-#: scripts/game/logic_epilogo.gd:110
+#: scripts/game/logic_epilogo.gd:113
 msgid "A boca do poço, escura. Lá embaixo, água correndo, e ar frio com cheiro de terra molhada."
 msgstr "井口一片漆黑。下面有流水聲，冷風帶著濕土的氣味。"
 
-#: scripts/game/logic_epilogo.gd:111
+#: scripts/game/logic_epilogo.gd:114
 msgid "A boca do poço, acesa por um lampião. Daqui se desce à galeria nova, por dentro da terra."
 msgstr "井口被一盞馬燈照亮。從這裡穿過地下，可以下到新坑道。"
 
-#: scripts/game/logic_epilogo.gd:121
+#: scripts/game/logic_epilogo.gd:124
 msgid "O banco está vazio. A caixa de lata ainda não está aqui."
 msgstr "長凳上空空的。鐵皮盒還不在這裡。"
 
-#: scripts/game/logic_epilogo.gd:124
+#: scripts/game/logic_epilogo.gd:127
 msgid "A caixa de lata do cocheiro, aberta e vazia. O vale está comigo."
 msgstr "車夫的鐵皮盒，開著，空了。憑條在我手裡。"
 
-#: scripts/game/logic_epilogo.gd:126
+#: scripts/game/logic_epilogo.gd:129
 msgid "Caixa de lata. Na tampa, riscado: \"A hora que não esqueço.\""
 msgstr "鐵皮盒。盒蓋上刻著：「我忘不了的那個時刻。」"
 
-#: scripts/game/logic_epilogo.gd:132
+#: scripts/game/logic_epilogo.gd:135
 msgid "O cadeado não cede. Que hora um homem não esqueceria?"
 msgstr "鎖打不開。一個人忘不了的會是哪個時刻？"
 
-#: scripts/game/logic_epilogo.gd:135
+#: scripts/game/logic_epilogo.gd:138
 msgid "A caixa de lata do cocheiro abriu com 3-0-0, a hora em que o pavio foi aceso. Dentro, um vale de uma pepita de ouro, assinado J. M."
 msgstr "車夫的鐵皮盒用3-0-0打開了，正是引信點燃的時刻。裡面是一張一塊金塊的憑條，署名J. M.。"
 
-#: scripts/game/logic_epilogo.gd:137
+#: scripts/game/logic_epilogo.gd:140
 msgid "3h00. O cadeado cede. Dentro, embrulhado num lenço, um vale de papel com o selo do coronel."
 msgstr "3點整。鎖開了。裡面用手帕包著一張紙憑條，蓋著上校的印。"
 
-#: scripts/game/logic_epilogo.gd:145
+#: scripts/game/logic_epilogo.gd:148
 msgid "O chapéu de feltro com a pena, sobre a plaquinha \"D. Ramos, apontador\"."
 msgstr "那頂插著羽毛的氈帽，下面的小牌子寫著「D. Ramos，記工員」。"
 
-#: scripts/game/logic_epilogo.gd:147
+#: scripts/game/logic_epilogo.gd:150
 msgid "De quem é o chapéu do prego?"
 msgstr "釘子上的帽子是誰的？"
 
-#: scripts/game/logic_epilogo.gd:149
+#: scripts/game/logic_epilogo.gd:152
 msgid "Quatro chapéus, cada um sobre a sua plaquinha. Em 1924, só um deles ficou no prego da cocheira."
 msgstr "四頂帽子，每頂下面都有一塊小名牌。到了1924年，只剩一頂掛在馬車房的釘子上。"
 
-#: scripts/game/logic_epilogo.gd:155
+#: scripts/game/logic_epilogo.gd:158
 msgid "Tonho, tratador: um chapéu de palha. O do prego é de feltro."
 msgstr "Tonho，馬夫：一頂草帽。釘子上的是氈帽。"
 
-#: scripts/game/logic_epilogo.gd:158
+#: scripts/game/logic_epilogo.gd:161
 msgid "Um chapéu-coco, preto e duro. Augusto nunca usou outro."
 msgstr "一頂圓頂禮帽，又黑又硬。Augusto從沒戴過別的帽子。"
 
-#: scripts/game/logic_epilogo.gd:161
+#: scripts/game/logic_epilogo.gd:164
 msgid "Bastião, cocheiro: feltro e aba virada, mas sem pena. O do prego tem uma pena cinzenta na fita."
 msgstr "Bastião，車夫：氈帽、帽簷朝下，但沒有羽毛。釘子上那頂的帽帶上插著灰色羽毛。"
 
@@ -4819,215 +4823,215 @@ msgstr "Bastião，車夫：氈帽、帽簷朝下，但沒有羽毛。釘子上�
 msgid "D. Ramos, apontador: feltro amassado, aba virada e uma pena cinzenta na fita. E o chapéu do prego da cocheira, em 1924, como é mesmo?"
 msgstr "D. Ramos，記工員：壓扁的氈帽，帽簷朝下，帽帶上插著灰色羽毛。1924年馬車房釘子上的那頂帽子，又是什麼樣的？"
 
-#: scripts/game/logic_epilogo.gd:164
+#: scripts/game/logic_epilogo.gd:170
 msgid "Em 1899, o chapéu de feltro com a pena era de D. Ramos, apontador da mina. Em 1924, está no prego da cocheira: o apontador virou o cocheiro do coronel."
 msgstr "1899年，那頂插著羽毛的氈帽屬於礦上的記工員D. Ramos。1924年，它掛在馬車房的釘子上：記工員成了上校的車夫。"
 
-#: scripts/game/logic_epilogo.gd:166
+#: scripts/game/logic_epilogo.gd:172
 msgid "\"D. Ramos, apontador.\" O apontador da mina, o homem do livro de ponto. Vinte e cinco anos depois, ele dirige a carruagem do coronel."
 msgstr "「D. Ramos，記工員。」礦上的記工員，管考勤簿的人。二十五年後，他替上校駕馬車。"
 
-#: scripts/game/logic_epilogo.gd:173
+#: scripts/game/logic_epilogo.gd:179
 msgid "A carruagem nova, de lanterna acesa, pronta para sair. O cocheiro de hoje não é o de 1924."
 msgstr "新馬車，車燈點著，隨時可以出發。今晚的車夫不是1924年的那個。"
 
-#: scripts/game/logic_epilogo.gd:176
+#: scripts/game/logic_epilogo.gd:182
 msgid "Damião ficou sentado no estribo, olhando o chão. Já disse tudo o que tinha para dizer."
 msgstr "Damião坐在踏板上，看著地面。該說的他都說了。"
 
-#: scripts/game/logic_epilogo.gd:179
+#: scripts/game/logic_epilogo.gd:185
 msgid "Alguém respira dentro da carruagem, de cortina fechada. O cocheiro não quer conversa."
 msgstr "馬車裡有人在呼吸，簾子拉著。車夫不肯說話。"
 
-#: scripts/game/logic_epilogo.gd:183
+#: scripts/game/logic_epilogo.gd:189
 msgid "Mostro o vale pela janela. A cortina não se mexe. — Não sei ler, senhora. Não sei de vale nenhum."
 msgstr "我把憑條舉到車窗前。簾子一動不動。——我不識字，太太。什麼憑條我都不知道。"
 
-#: scripts/game/logic_epilogo.gd:189
+#: scripts/game/logic_epilogo.gd:195
 msgid "Damião Ramos, apontador em 1899 e cocheiro do coronel desde então: às 3h00 de 14/08/1899 ele riscou o fósforo do pavio, a mando do coronel. Foi pago com uma pepita."
 msgstr "Damião Ramos，1899年的記工員，從那以後一直是上校的車夫：1899年8月14日3點整，他受上校指使，劃著火柴點燃了引信。報酬是一塊金塊。"
 
-#: scripts/game/logic_epilogo.gd:190
+#: scripts/game/logic_epilogo.gd:196
 msgid "Damião pôs a pepita e um punhado de terra da mina na boca do coronel, no velório: \"Para ele levar o ouro que custou os homens.\""
 msgstr "守靈時，Damião把金塊和一把礦井的土放進了上校嘴裡：「讓他把那些人用命換來的金子帶走。」"
 
-#: scripts/game/logic_epilogo.gd:192
+#: scripts/game/logic_epilogo.gd:198
 msgid "Damião Ramos desce da carruagem e tira o chapéu. — Fui eu que risquei o fósforo, às três. Ele me pagou com uma pepita. No velório, devolvi: pus a pepita e a terra da mina na boca dele, para ele levar. Tome. Tirei isto do poço em 1899, para ninguém mais descer."
 msgstr "Damião Ramos從馬車上下來，摘下帽子。——火柴是我劃的，三點整。他用一塊金塊付了我。守靈那天，我還給他了：把金塊和礦上的土放進他嘴裡，讓他帶走。拿著。這是我1899年從豎井上卸下來的，好讓誰也別再下去。"
 
-#: scripts/game/logic_epilogo.gd:200
+#: scripts/game/logic_epilogo.gd:206
 msgid "O portão do quintal, aberto. Lá fora, a torre do poço tem um lampião aceso."
 msgstr "院子的鐵門開著。外面，豎井的井架上點著一盞馬燈。"
 
-#: scripts/game/logic_epilogo.gd:203
+#: scripts/game/logic_epilogo.gd:209
 msgid "O portão do quintal, aberto. A seta leva ao poço velho."
 msgstr "院子的鐵門開著。箭頭通往舊豎井。"
 
-#: scripts/game/logic_epilogo.gd:207
+#: scripts/game/logic_epilogo.gd:213
 msgid "O portão do quintal, trancado com um cadeado grande. Pelas grades, a torre do poço velho."
 msgstr "院子的鐵門掛著一把大鎖。透過欄杆，能看見舊豎井的井架。"
 
-#: scripts/game/logic_epilogo.gd:212
+#: scripts/game/logic_epilogo.gd:218
 msgid "Abri o portão do quintal com a chave de Ester. O caminho leva ao poço velho da mina."
 msgstr "我用Ester的鑰匙打開了院子的鐵門。小路通向礦上的舊豎井。"
 
-#: scripts/game/logic_epilogo.gd:214
+#: scripts/game/logic_epilogo.gd:220
 msgid "O cadeado cede com um estalo de ferrugem. O portão do quintal se abre para o poço velho."
 msgstr "鎖喀嚓一聲，鐵鏽掉落。院子的鐵門向舊豎井打開了。"
 
-#: scripts/game/logic_epilogo.gd:223
+#: scripts/game/logic_epilogo.gd:229
 msgid "Na mesinha, só a vela acesa. O remédio ainda não está aqui."
 msgstr "小桌上只有點著的蠟燭。藥還不在這裡。"
 
-#: scripts/game/logic_epilogo.gd:227
+#: scripts/game/logic_epilogo.gd:233
 msgid "No quarto do coronel, um vidro de dedaleira com o rótulo na letra de Augusto: \"10 gotas às 2h40. — A.\" A hora do atestado é a hora do remédio."
 msgstr "上校的臥室裡有一瓶毛地黃，標籤是Augusto的筆跡：「2點40分，10滴。— A.」證明上的時間，就是吃藥的時間。"
 
-#: scripts/game/logic_epilogo.gd:230
+#: scripts/game/logic_epilogo.gd:236
 msgid "Um vidro de dedaleira, quase vazio, e uma colher. No rótulo, a letra de Augusto: \"10 gotas às 2h40. — A.\""
 msgstr "一瓶毛地黃，幾乎空了，還有一把湯匙。標籤上是Augusto的筆跡：「2點40分，10滴。— A.」"
 
-#: scripts/game/logic_epilogo.gd:235
+#: scripts/game/logic_epilogo.gd:241
 msgid "O relógio do quarto anda: quase três da manhã. O coronel ainda não se deitou."
 msgstr "臥室的鐘在走：快凌晨三點了。上校還沒睡下。"
 
-#: scripts/game/logic_epilogo.gd:238
+#: scripts/game/logic_epilogo.gd:244
 msgid "O relógio do quarto marca 3h17, como os outros relógios parados da casa."
 msgstr "臥室的鐘指著3點17分，和宅子裡其他停住的鐘一樣。"
 
-#: scripts/game/logic_epilogo.gd:241
+#: scripts/game/logic_epilogo.gd:247
 msgid "O relógio do quarto parou às 2h40. Os outros relógios parados da casa marcam 3h17."
 msgstr "臥室的鐘停在2點40分。宅子裡其他停住的鐘都是3點17分。"
 
-#: scripts/game/logic_epilogo.gd:243
+#: scripts/game/logic_epilogo.gd:249
 msgid "Relógio do quarto"
 msgstr "臥室的鐘"
 
-#: scripts/game/logic_epilogo.gd:244
+#: scripts/game/logic_epilogo.gd:250
 msgid "Parado às 2h40, a hora do remédio e do atestado. No verso do atestado, a letra tremida: \"Os relógios não mentem.\""
 msgstr "停在2點40分，吃藥和開證明的時間。證明背面，顫抖的筆跡寫著：「鐘不會說謊。」"
 
-#: scripts/game/logic_epilogo.gd:250
+#: scripts/game/logic_epilogo.gd:256
 msgid "2h40 é a hora que Augusto escreveu. O relógio não se mexe."
 msgstr "2點40分是Augusto寫下的時間。鐘一動不動。"
 
-#: scripts/game/logic_epilogo.gd:254
+#: scripts/game/logic_epilogo.gd:260
 msgid "O pêndulo balança e para. Não é essa a hora."
 msgstr "鐘擺晃了晃，停了。不是這個時間。"
 
-#: scripts/game/logic_epilogo.gd:257
+#: scripts/game/logic_epilogo.gd:263
 msgid "Bilhete de Ester, escondido no relógio do quarto: às 2h40 Augusto deu o remédio. Às 3h17 o bem-te-vi cantou na gaiola, Joaquim acordou gritando os nomes dos homens e o coração parou. Augusto escreveu 2h40."
 msgstr "Ester的字條，藏在臥室的鐘裡：2點40分Augusto給了藥。3點17分Bem-te-vi在籠子裡叫了，Joaquim驚醒，喊著那些人的名字，心臟停了。Augusto寫的是2點40分。"
 
-#: scripts/game/logic_epilogo.gd:258
+#: scripts/game/logic_epilogo.gd:264
 msgid "Ester deixou a chave do portão do quintal com o bilhete: \"Celeste está no poço.\""
 msgstr "Ester把院子鐵門的鑰匙和字條放在一起：「Celeste在豎井那裡。」"
 
-#: scripts/game/logic_epilogo.gd:260
+#: scripts/game/logic_epilogo.gd:266
 msgid "3h17. Atrás do mostrador, uma portinhola se abre. Um bilhete de letra tremida e uma chave: \"Às 3h17 o pássaro cantou e ele gritou os nomes. Augusto escreveu 2h40. A chave é do portão. Celeste está no poço. — E.\""
 msgstr "3點17分。錶盤後面，一扇小門打開了。一張筆跡顫抖的字條和一把鑰匙：「3點17分鳥叫了，他喊出了那些名字。Augusto寫的是2點40分。鑰匙是鐵門的。Celeste在豎井那裡。— E.」"
 
-#: scripts/game/logic_epilogo.gd:269
+#: scripts/game/logic_epilogo.gd:275
 msgid "Livro do ouro do coronel, 1899: dez libras de ouro da galeria nova, por fora dos livros da Companhia. Em 14/08, uma pepita ao apontador D. R., pelo serviço da madrugada."
 msgstr "上校的金帳，1899年：新坑道出了十磅金子，不入公司的帳。8月14日，一塊金塊給記工員D. R.，酬謝凌晨的差事。"
 
-#: scripts/game/logic_epilogo.gd:273
+#: scripts/game/logic_epilogo.gd:279
 msgid "O livro do ouro, aberto ao lado da balança. A galeria nova dava ouro, e o ouro não ia para a Companhia."
 msgstr "金帳攤在天平旁邊。新坑道在出金子，而金子沒有進公司。"
 
-#: scripts/game/logic_epilogo.gd:278
+#: scripts/game/logic_epilogo.gd:284
 msgid "O relatório está assinado e lacrado. Falta só uma coisa nesta casa."
 msgstr "報告已經簽好封好。這座宅子裡只剩一件事。"
 
-#: scripts/game/logic_epilogo.gd:281
+#: scripts/game/logic_epilogo.gd:287
 msgid "A escrivaninha do coronel, de tampa fechada. Um bom lugar para escrever um relatório."
 msgstr "上校的書桌，蓋子合著。寫報告的好地方。"
 
-#: scripts/game/logic_epilogo.gd:285
+#: scripts/game/logic_epilogo.gd:291
 msgid "Ainda não. Tenho a confissão de uma carta, mas um relatório pede provas: quem acendeu, quem ganhou com o ouro, quando ele morreu."
 msgstr "還不行。我有一封信裡的認罪，但報告需要證據：誰點的火，誰從金子裡得了好處，他是幾點死的。"
 
-#: scripts/game/logic_epilogo.gd:306
+#: scripts/game/logic_epilogo.gd:312
 msgid "%s: uma perita não escreve um nome sem prova."
 msgstr "%s：查勘員不會在沒有證據時寫下名字。"
 
-#: scripts/game/logic_epilogo.gd:314
+#: scripts/game/logic_epilogo.gd:320
 msgid "Relatório assinado: sinistro provocado por Joaquim Monteverde; pavio aceso por Damião Ramos, a mando dele; laudo e atestados falsos de Augusto Monteverde. A cláusula IV anula a indenização de 1899."
 msgstr "報告已簽：事故由Joaquim Monteverde造成；引信由Damião Ramos受其指使點燃；鑑定和證明由Augusto Monteverde偽造。第四條使1899年的賠款無效。"
 
-#: scripts/game/logic_epilogo.gd:316
+#: scripts/game/logic_epilogo.gd:322
 msgid "Assino: Lúcia Vaz, perita. A cláusula IV anula a indenização de 1899. Pela primeira vez, os 31 estão num papel oficial com a causa certa."
 msgstr "我簽下：Lúcia Vaz，查勘員。第四條使1899年的賠款無效。這是第一次，那31個人以正確的死因寫在了一份正式文件上。"
 
-#: scripts/game/logic_epilogo.gd:326
+#: scripts/game/logic_epilogo.gd:332
 msgid "Placa do sarilho, 1899: 1 batida no sino (atenção), soltar a trava, 3 batidas (desce), girar a manivela e descer no freio."
 msgstr "絞車牌子，1899年：敲鐘1下（注意），鬆開卡鎖，敲3下（下降），轉動搖把，靠煞車放下。"
 
-#: scripts/game/logic_epilogo.gd:330
+#: scripts/game/logic_epilogo.gd:336
 msgid "Uma placa de madeira pregada no poste do sarilho, pintada de novo."
 msgstr "一塊木牌釘在絞車的柱子上，剛刷過漆。"
 
-#: scripts/game/logic_epilogo.gd:335
+#: scripts/game/logic_epilogo.gd:341
 msgid "O sarilho, com a manivela no lugar e a corda esticada. Um sino pequeno no poste, para os sinais."
 msgstr "絞車，搖把裝在上面，繩子繃緊。柱子上有一個小鐘，用來打信號。"
 
-#: scripts/game/logic_epilogo.gd:338
+#: scripts/game/logic_epilogo.gd:344
 msgid "O sarilho travado de novo. A gaiola está aqui embaixo."
 msgstr "絞車又鎖住了。罐籠已經降到下面。"
 
-#: scripts/game/logic_epilogo.gd:341
+#: scripts/game/logic_epilogo.gd:347
 msgid "O sarilho do poço, sem a manivela: só um buraco quadrado no eixo. A gaiola ficou presa lá no alto."
 msgstr "豎井的絞車沒有搖把：軸上只有一個方孔。罐籠卡在最上面。"
 
-#: scripts/game/logic_epilogo.gd:344
+#: scripts/game/logic_epilogo.gd:350
 msgid "O eixo do sarilho tem um buraco quadrado do tamanho da manivela de Damião."
 msgstr "絞車的軸上有個方孔，正好是Damião那根搖把的大小。"
 
-#: scripts/game/logic_epilogo.gd:346
+#: scripts/game/logic_epilogo.gd:352
 msgid "Descer a gaiola"
 msgstr "放下罐籠"
 
-#: scripts/game/logic_epilogo.gd:346
+#: scripts/game/logic_epilogo.gd:352
 msgid "Descer"
 msgstr "放下"
 
-#: scripts/game/logic_epilogo.gd:347
+#: scripts/game/logic_epilogo.gd:353
 msgid "Manivela encaixada. O sino do poste ainda tem badalo."
 msgstr "搖把裝好了。柱子上的鐘還有鐘舌。"
 
-#: scripts/game/logic_epilogo.gd:353
+#: scripts/game/logic_epilogo.gd:359
 msgid "A corda range e trava. Não foi assim que a placa mandou."
 msgstr "繩子吱嘎作響，卡住了。牌子上不是這麼說的。"
 
-#: scripts/game/logic_epilogo.gd:358
+#: scripts/game/logic_epilogo.gd:364
 msgid "Desci a gaiola do poço pelos sinais de 1899. Dentro dela, um ninho de bem-te-vi, amarrado com linha amarela."
 msgstr "我按1899年的信號放下了豎井的罐籠。裡面有一個Bem-te-vi的鳥窩，用黃線綁著。"
 
-#: scripts/game/logic_epilogo.gd:360
+#: scripts/game/logic_epilogo.gd:366
 msgid "Uma batida, a trava, três batidas. A manivela gira e a gaiola desce devagar, no freio, até a boca do poço. Dentro dela, um ninho."
 msgstr "敲一下，鬆開卡鎖，敲三下。搖把轉動，罐籠靠著煞車慢慢降到井口。裡面有一個鳥窩。"
 
-#: scripts/game/logic_epilogo.gd:367
+#: scripts/game/logic_epilogo.gd:373
 msgid "A gaiola de descer, lá no alto da torre, pronta para a turma da madrugada."
 msgstr "升降罐籠在井架最上面，等著夜班的工人。"
 
-#: scripts/game/logic_epilogo.gd:370
+#: scripts/game/logic_epilogo.gd:376
 msgid "A gaiola de descer, presa lá no alto da torre. Daqui não alcanço."
 msgstr "升降罐籠卡在井架最上面。從這裡搆不著。"
 
-#: scripts/game/logic_epilogo.gd:373
+#: scripts/game/logic_epilogo.gd:379
 msgid "A gaiola, de portinhola aberta. O ninho ficou; o pássaro voltou ao alto da torre."
 msgstr "罐籠的小門開著。鳥窩留下了；鳥回到了井架頂上。"
 
-#: scripts/game/logic_epilogo.gd:377
+#: scripts/game/logic_epilogo.gd:383
 msgid "Um bem-te-vi choca num ninho, dentro da gaiola de ferro. Antes de abrir a portinhola, quero terminar o meu relatório."
 msgstr "一隻Bem-te-vi在鐵罐籠裡的窩上孵蛋。打開小門之前，我想先寫完我的報告。"
 
-#: scripts/game/logic_epilogo.gd:380
+#: scripts/game/logic_epilogo.gd:386
 msgid "Abri a gaiola do poço. O bem-te-vi voou para o alto da torre e cantou. Atrás de mim, Celeste disse o meu nome."
 msgstr "我打開了豎井的罐籠。Bem-te-vi飛上井架頂端，叫了一聲。在我身後，Celeste叫了我的名字。"
 
-#: scripts/game/logic_epilogo.gd:382
+#: scripts/game/logic_epilogo.gd:388
 msgid "Abro a portinhola. O bem-te-vi sai, sobe até a roda da torre e canta uma vez. Atrás de mim, uma voz que não fala há vinte e cinco anos: — Lu."
 msgstr "我打開小門。Bem-te-vi飛出來，落到井架的輪子上，叫了一聲。在我身後，一個二十五年沒開過口的聲音：——Lu。"
 
@@ -5127,7 +5131,7 @@ msgstr "冷了很多年。灰燼裡有一角紙：「……老規矩的訊號…
 msgid "O fogo come o que sobrou da lenha."
 msgstr "火吞噬著剩下的木柴。"
 
-#: scripts/game/logic_prologo.gd:101 scripts/game/logic_prologo.gd:244
+#: scripts/game/logic_prologo.gd:101 scripts/game/logic_prologo.gd:253
 msgid "Tirei do fogo de 1899 um telegrama do coronel: o carro do casarão só vem ao sinal; o apito repete o sino da matriz."
 msgstr "我從1899年的火裡抽出一封上校的電報：莊園馬車只認訊號；哨聲要重複教堂的鐘聲。"
 
@@ -5143,79 +5147,79 @@ msgstr "火裡有一封電報正開始燃燒。太燙了，手指拿不了。"
 msgid "Escaninho XIV: papéis de algum passageiro. Não é meu para revirar."
 msgstr "XIV 號信格：某位乘客的文件。不是我該翻的。"
 
-#: scripts/game/logic_prologo.gd:116
+#: scripts/game/logic_prologo.gd:120
 msgid "No escaninho XIV, o do meu assento, estava o apito do chefe da estação."
 msgstr "在 XIV 號信格——我的座位號——裡，有站長的哨子。"
 
-#: scripts/game/logic_prologo.gd:123
+#: scripts/game/logic_prologo.gd:127
 msgid "No escaninho XII, um envelope sem selo, endereçado a:"
 msgstr "在 XII 號信格里，有一個沒貼郵票的信封，收件人是："
 
-#: scripts/game/logic_prologo.gd:125
+#: scripts/game/logic_prologo.gd:129
 msgid "Escaninho %s: vazio. Só poeira."
 msgstr "%s 號信格：空的。只有灰塵。"
 
-#: scripts/game/logic_prologo.gd:132
+#: scripts/game/logic_prologo.gd:141
 msgid "O apito ecoa no vale. Nada responde."
 msgstr "哨聲在山谷間迴盪。沒有回應。"
 
-#: scripts/game/logic_prologo.gd:136
+#: scripts/game/logic_prologo.gd:145
 msgid "Apitei o sinal do sino. Ao longe, cascos de cavalo: a carruagem do casarão."
 msgstr "我吹出了鐘聲的訊號。遠處傳來馬蹄聲：是莊園的馬車。"
 
-#: scripts/game/logic_prologo.gd:139
+#: scripts/game/logic_prologo.gd:148
 msgid "Longo, curto, curto, longo. Ao longe, cascos de cavalo."
 msgstr "長、短、短、長。遠處傳來馬蹄聲。"
 
-#: scripts/game/logic_prologo.gd:141
+#: scripts/game/logic_prologo.gd:150
 msgid "Ao longe, cascos de cavalo. A carruagem para na curva... e espera. Ainda há algo trancado na bilheteria."
 msgstr "遠處傳來馬蹄聲。馬車停在拐彎處……等著。售票處裡還有東西鎖著。"
 
-#: scripts/game/logic_prologo.gd:148
+#: scripts/game/logic_prologo.gd:157
 msgid "Madeira podre. Alguém esperou muito tempo aqui."
 msgstr "腐朽的木頭。曾有人在這裡等了很久。"
 
-#: scripts/game/logic_prologo.gd:151
+#: scripts/game/logic_prologo.gd:160
 msgid "Só o banco, ainda com cheiro de verniz."
 msgstr "只有長椅，還帶著清漆味。"
 
-#: scripts/game/logic_prologo.gd:154 scripts/game/logic_prologo.gd:242
+#: scripts/game/logic_prologo.gd:163 scripts/game/logic_prologo.gd:251
 msgid "Bilhete de 1899 com o meu nome: Lúcia Vaz, 7 anos."
 msgstr "一張1899年的車票，上面是我的名字：Lúcia Vaz，7歲。"
 
-#: scripts/game/logic_prologo.gd:164
+#: scripts/game/logic_prologo.gd:173
 msgid "A gaveta está aberta e vazia."
 msgstr "抽屜開著，空空的。"
 
-#: scripts/game/logic_prologo.gd:167
+#: scripts/game/logic_prologo.gd:176
 msgid "Em 1899 havia uma chave sobre o balcão da bilheteria."
 msgstr "1899年，售票處的櫃檯上有一把鑰匙。"
 
-#: scripts/game/logic_prologo.gd:173
+#: scripts/game/logic_prologo.gd:182
 msgid "A gaveta está vazia agora."
 msgstr "抽屜現在空了。"
 
-#: scripts/game/logic_prologo.gd:178 scripts/game/logic_prologo.gd:243
+#: scripts/game/logic_prologo.gd:187 scripts/game/logic_prologo.gd:252
 msgid "Carta bordada em linha amarela: \"O bem-te-vi viu. Volte para casa. — C.\""
 msgstr "一封用黃線繡成的信：「Bem-te-vi 看見了。回家吧。— C.」"
 
-#: scripts/game/logic_prologo.gd:180
+#: scripts/game/logic_prologo.gd:189
 msgid "A chave de 1899 serviu."
 msgstr "1899年的鑰匙能用。"
 
-#: scripts/game/logic_prologo.gd:185
+#: scripts/game/logic_prologo.gd:194
 msgid "Trancada. A fechadura está tomada de ferrugem."
 msgstr "鎖著。鎖眼裡塞滿了鐵鏽。"
 
-#: scripts/game/logic_prologo.gd:192
+#: scripts/game/logic_prologo.gd:201
 msgid "O cadeado não cede."
 msgstr "掛鎖紋絲不動。"
 
-#: scripts/game/logic_prologo.gd:195
+#: scripts/game/logic_prologo.gd:204
 msgid "Na mala: a câmera de fole, 3 chapas de vidro e a pinça da câmara escura."
 msgstr "手提箱裡：摺疊式相機、3塊玻璃底片和暗房用的夾子。"
 
-#: scripts/game/logic_prologo.gd:197
+#: scripts/game/logic_prologo.gd:206
 msgid "A mala abriu. Minha câmera de fole, três chapas de vidro e a pinça da câmara escura."
 msgstr "手提箱開啟了。我的摺疊式相機、三塊玻璃底片和暗房用的夾子。"
 
@@ -5223,323 +5227,331 @@ msgstr "手提箱開啟了。我的摺疊式相機、三塊玻璃底片和暗房
 msgid "Nome %d de 31: %s."
 msgstr "第 %d 個名字，共31個：%s。"
 
-#: scripts/main.gd:133 scripts/ui/menus.gd:90
+#: scripts/main.gd:135 scripts/ui/menus.gd:93
 msgid "Caderno"
 msgstr "筆記本"
 
-#: scripts/main.gd:134
+#: scripts/main.gd:136
 msgid "Dica"
 msgstr "提示"
 
-#: scripts/main.gd:141 scripts/ui/menus.gd:189 scripts/ui/menus.gd:201
+#: scripts/main.gd:143 scripts/ui/menus.gd:231 scripts/ui/menus.gd:243
 msgid "Menu"
 msgstr "選單"
 
-#: scripts/main.gd:176
+#: scripts/main.gd:178
 msgid "Fotografar"
 msgstr "拍照"
 
-#: scripts/main.gd:177
+#: scripts/main.gd:179
 msgid "Álbum"
 msgstr "相簿"
 
-#: scripts/main.gd:178
+#: scripts/main.gd:180
 msgid "Sair da foto"
 msgstr "離開照片"
 
-#: scripts/main.gd:218
+#: scripts/main.gd:220
 msgid "1899, dentro da foto"
 msgstr "1899年，照片之中"
 
-#: scripts/main.gd:222
+#: scripts/main.gd:224
 msgid "Fotografar (%d)"
 msgstr "拍照（%d）"
 
-#: scripts/main.gd:385
+#: scripts/main.gd:387
 msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
 msgstr "%s已拿在手上。點擊場景使用，或再次點擊物品查看。"
 
-#: scripts/ui/menus.gd:66
+#: scripts/ui/menus.gd:69
 msgid "Começar de novo?"
 msgstr "重新開始？"
 
-#: scripts/ui/menus.gd:66
+#: scripts/ui/menus.gd:69
 msgid "Sim, apagar o jogo salvo"
 msgstr "是，刪除存檔"
 
-#: scripts/ui/menus.gd:66 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
+#: scripts/ui/menus.gd:69 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
 msgid "Voltar"
 msgstr "返回"
 
-#: scripts/ui/menus.gd:67
+#: scripts/ui/menus.gd:70
 msgid "O jogo salvo (%s) será substituído."
 msgstr "存檔（%s）將被覆蓋。"
 
-#: scripts/ui/menus.gd:90
+#: scripts/ui/menus.gd:93
 msgid "Pausa"
 msgstr "暫停"
 
-#: scripts/ui/menus.gd:90 scripts/ui/panels/item_panel.gd:63 scripts/ui/panels/title_screen.gd:10
+#: scripts/ui/menus.gd:93 scripts/ui/menus.gd:151 scripts/ui/menus.gd:195
 msgid "Continuar"
 msgstr "繼續"
 
-#: scripts/ui/menus.gd:90 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:93 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:65
 msgid "Configurações"
 msgstr "設定"
 
-#: scripts/ui/menus.gd:90
+#: scripts/ui/menus.gd:93
 msgid "Menu principal"
 msgstr "主選單"
 
-#: scripts/ui/menus.gd:128
+#: scripts/ui/menus.gd:132
 msgid "Jogar"
 msgstr "開始"
 
-#: scripts/ui/menus.gd:128
+#: scripts/ui/menus.gd:132
 msgid "Em breve"
 msgstr "敬請期待"
 
-#: scripts/ui/menus.gd:128
+#: scripts/ui/menus.gd:132
 msgid "Bloqueado"
 msgstr "未解鎖"
 
-#: scripts/ui/menus.gd:131
+#: scripts/ui/menus.gd:136
 msgid " · termine o capítulo anterior"
 msgstr " · 請先完成上一章"
 
-#: scripts/ui/menus.gd:134 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:138 scripts/ui/panels/unlock_panel.gd:89
+msgid "Desbloquear"
+msgstr "解鎖"
+
+#: scripts/ui/menus.gd:140
+msgid " · jogo completo"
+msgstr " · 完整遊戲"
+
+#: scripts/ui/menus.gd:143 scripts/ui/panels/title_screen.gd:65
 msgid "Capítulos"
 msgstr "章節"
 
-#: scripts/ui/menus.gd:149 scripts/ui/menus.gd:259 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:186 scripts/ui/menus.gd:301 scripts/ui/panels/title_screen.gd:65
 msgid "Créditos"
 msgstr "製作人員"
 
-#: scripts/ui/menus.gd:159
+#: scripts/ui/menus.gd:201
 msgid "De volta a %s."
 msgstr "回到了%s。"
 
-#: scripts/ui/menus.gd:173
+#: scripts/ui/menus.gd:215
 msgid "Uma estação vazia. Minha mala. Lá fora, um pássaro insiste: bem-te-vi."
 msgstr "一座空蕩蕩的車站。我的手提箱。外面，一隻鳥執拗地叫著：bem-te-vi。"
 
-#: scripts/ui/menus.gd:184
+#: scripts/ui/menus.gd:226
 msgid "Um apito corta a noite. Uma carruagem para diante da estação."
 msgstr "一聲汽笛劃破夜空。一輛馬車停在車站前。"
 
-#: scripts/ui/menus.gd:185
+#: scripts/ui/menus.gd:227
 msgid "O cocheiro tira o chapéu, sem surpresa nenhuma:"
 msgstr "車伕摘下帽子，絲毫不感到意外："
 
-#: scripts/ui/menus.gd:186
+#: scripts/ui/menus.gd:228
 msgid "— Dona Lúcia. Faz vinte e cinco anos que esperamos a senhora."
 msgstr "— Lúcia 小姐。我們等您等了二十五年。"
 
-#: scripts/ui/menus.gd:187
+#: scripts/ui/menus.gd:229
 msgid "No alto do relógio parado, o bem-te-vi canta uma vez."
 msgstr "在停擺的鐘頂上，bem-te-vi 叫了一聲。"
 
-#: scripts/ui/menus.gd:188
+#: scripts/ui/menus.gd:230
 msgid "Fim do prólogo"
 msgstr "序章完"
 
-#: scripts/ui/menus.gd:188 scripts/ui/menus.gd:200 scripts/ui/menus.gd:211
+#: scripts/ui/menus.gd:230 scripts/ui/menus.gd:242 scripts/ui/menus.gd:253
 msgid "Nomes dos mineiros encontrados: %d de 31."
 msgstr "找到的礦工名字：%d / 31。"
 
-#: scripts/ui/menus.gd:189 scripts/ui/menus.gd:246
+#: scripts/ui/menus.gd:231 scripts/ui/menus.gd:288
 msgid "Seguir para o casarão"
 msgstr "前往莊園"
 
-#: scripts/ui/menus.gd:194
+#: scripts/ui/menus.gd:236
 msgid "O fecho cede. A tampa range."
 msgstr "鎖釦鬆開了。棺蓋吱呀作響。"
 
-#: scripts/ui/menus.gd:195
+#: scripts/ui/menus.gd:237
 msgid "Dentro, o coronel de terno preto. Da boca entreaberta escorre terra escura — terra da mina."
 msgstr "裡面是穿著黑西裝的上校。從他半張的嘴裡流出黑色的土——礦井的土。"
 
-#: scripts/ui/menus.gd:196
+#: scripts/ui/menus.gd:238
 msgid "No meio dela, brilha uma pepita de ouro."
 msgstr "土中間，閃著一塊金塊。"
 
-#: scripts/ui/menus.gd:197
+#: scripts/ui/menus.gd:239
 msgid "Atrás de mim, a voz de Dona Ester:"
 msgstr "我身後傳來 Ester 夫人的聲音："
 
-#: scripts/ui/menus.gd:198
+#: scripts/ui/menus.gd:240
 msgid "— Agora a senhora sabe por que todos os relógios param às 3h17."
 msgstr "— 現在您知道，為什麼所有的鐘都停在3點17分了。"
 
-#: scripts/ui/menus.gd:199
+#: scripts/ui/menus.gd:241
 msgid "Quando me viro, ela já não está. A porta do corredor ficou aberta. Lá dentro, cheiro de álcool e ervas."
 msgstr "等我轉過身，她已經不在了。走廊的門開著。裡面飄出酒精和草藥的氣味。"
 
-#: scripts/ui/menus.gd:200
+#: scripts/ui/menus.gd:242
 msgid "Fim do Capítulo 1"
 msgstr "第一章完"
 
-#: scripts/ui/menus.gd:201
+#: scripts/ui/menus.gd:243 scripts/ui/menus.gd:315
 msgid "Seguir para a botica"
 msgstr "前往藥房"
 
-#: scripts/ui/menus.gd:205
+#: scripts/ui/menus.gd:247
 msgid "O vapor sobe do almofariz. Eu conheço este cheiro."
 msgstr "研缽裡升起蒸汽。我認得這個味道。"
 
-#: scripts/ui/menus.gd:206
+#: scripts/ui/menus.gd:248
 msgid "Uma xícara pequena. Uma mão de homem. Uma voz calma, perto demais:"
 msgstr "一隻小杯子。一隻男人的手。一個平靜的聲音，近得過分："
 
-#: scripts/ui/menus.gd:207
+#: scripts/ui/menus.gd:249
 msgid "— Beba, menina. Amanhã você não vai lembrar de nada."
 msgstr "— 喝吧，小姑娘。明天你什麼都不會記得了。"
 
-#: scripts/ui/menus.gd:208
+#: scripts/ui/menus.gd:250
 msgid "Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto."
 msgstr "抽屜裡，三十一份證明。全都是8月14日。全都寫著「發燒」。全都由 Augusto 簽字。"
 
-#: scripts/ui/menus.gd:209
+#: scripts/ui/menus.gd:251
 msgid "Embaixo da ordem do coronel, a letra de Augusto: \"Esquecer basta.\""
 msgstr "上校的命令下面，是Augusto的字：“忘記就夠了。”"
 
-#: scripts/ui/menus.gd:210
+#: scripts/ui/menus.gd:252
 msgid "No corredor, alguém pedala uma máquina de costura no escuro."
 msgstr "走廊裡，有人在黑暗中踩著縫紉機。"
 
-#: scripts/ui/menus.gd:211
+#: scripts/ui/menus.gd:253
 msgid "Fim do Capítulo 2"
 msgstr "第二章完"
 
-#: scripts/ui/menus.gd:212
+#: scripts/ui/menus.gd:254
 msgid "Seguir para o quarto de costura"
 msgstr "前往縫紉室"
 
-#: scripts/ui/menus.gd:216
+#: scripts/ui/menus.gd:258
 msgid "Debaixo da mesa, a menina aperta as duas mãos contra a boca. Em cima, a máquina começa a correr — alto, mais alto, para cobrir o choro."
 msgstr "桌子底下，女孩雙手緊緊捂住嘴。上面，縫紉機開始轉動——響，更響，蓋過了哭聲。"
 
-#: scripts/ui/menus.gd:217
+#: scripts/ui/menus.gd:259
 msgid "Passos no corredor. A voz de Augusto: — Onde está a filha do Vaz?"
 msgstr "走廊裡有腳步聲。Augusto 的聲音：— Vaz 家的女兒在哪兒？"
 
-#: scripts/ui/menus.gd:218
+#: scripts/ui/menus.gd:260
 msgid "Celeste não responde. Celeste nunca mais respondeu."
 msgstr "Celeste 沒有回答。Celeste 再也沒有回答過。"
 
-#: scripts/ui/menus.gd:219
+#: scripts/ui/menus.gd:261
 msgid "De madrugada, uma mão me tira debaixo da mesa e me põe num trem. Na plataforma, um bem-te-vi canta."
 msgstr "天亮前，一隻手把我從桌子底下拉出來，送上了火車。站臺上，一隻 bem-te-vi 在叫。"
 
-#: scripts/ui/menus.gd:220
+#: scripts/ui/menus.gd:262
 msgid "O vestidinho do baú é do meu tamanho de então. Na gola, em linha amarela: L. V."
 msgstr "箱子裡的小裙子，正是我那時的尺寸。領口用黃線繡著：L. V."
 
-#: scripts/ui/menus.gd:221
+#: scripts/ui/menus.gd:263
 msgid "A menina sou eu."
 msgstr "那個女孩就是我。"
 
-#: scripts/ui/menus.gd:222
+#: scripts/ui/menus.gd:264
 msgid "Fim do Capítulo 3"
 msgstr "第三章完"
 
-#: scripts/ui/menus.gd:223
+#: scripts/ui/menus.gd:265
 msgid "Seguir para a capela"
 msgstr "前往小教堂"
 
-#: scripts/ui/menus.gd:227
+#: scripts/ui/menus.gd:269
 msgid "A cruz de duas travessas range e gira. A carta pesa mais do que o papel."
 msgstr "雙橫槓的十字吱呀一聲轉開。這封信比紙重得多。"
 
-#: scripts/ui/menus.gd:228
+#: scripts/ui/menus.gd:270
 msgid "\"Bento, abrir só depois da minha morte.\" A dinamite foi ordem dele. Ele sabia que os homens estavam lá dentro."
 msgstr "「Bento，我死後才可拆開。」炸藥是他下令的。他知道那些人還在裡面。"
 
-#: scripts/ui/menus.gd:229
+#: scripts/ui/menus.gd:271
 msgid "No pé da página, a letra do padre: \"Que alguém de fora veja.\""
 msgstr "頁尾是神父的筆跡：「願外面的人看見。」"
 
-#: scripts/ui/menus.gd:230
+#: scripts/ui/menus.gd:272
 msgid "Eu sou de fora. E sou daqui: afilhada dos dois que guardaram o segredo."
 msgstr "我是外面的人。我也是這裡的人：是守住秘密的那兩個人的教女。"
 
-#: scripts/ui/menus.gd:231
+#: scripts/ui/menus.gd:273
 msgid "Do nicho vem um vento frio, com cheiro de terra molhada. A mina passa por baixo desta casa."
 msgstr "壁龕裡吹來一股冷風，帶著溼土的氣味。礦井就在這座宅子底下。"
 
-#: scripts/ui/menus.gd:232
+#: scripts/ui/menus.gd:274
 msgid "Lá no alto, o sino grande ainda vibra pelos 31."
 msgstr "高處，大鐘還在為那31人震顫。"
 
-#: scripts/ui/menus.gd:233
+#: scripts/ui/menus.gd:275
 msgid "Fim do Capítulo 4"
 msgstr "第四章完"
 
-#: scripts/ui/menus.gd:234
+#: scripts/ui/menus.gd:276
 msgid "Seguir para a mina"
 msgstr "前往礦井"
 
-#: scripts/ui/menus.gd:238
+#: scripts/ui/menus.gd:280
 msgid "Atrás do vagonete, uma menina de sete anos aperta uma boneca de madeira."
 msgstr "礦車後面，一個七歲的小女孩緊緊攥著一個木頭娃娃。"
 
-#: scripts/ui/menus.gd:239
+#: scripts/ui/menus.gd:281
 msgid "Um homem de chapéu, de costas, risca o fósforo. Ao lado dele, o coronel olha o relógio: três horas."
 msgstr "一個戴帽子的男人背對著我，劃亮了火柴。上校站在他旁邊看著表：三點。"
 
-#: scripts/ui/menus.gd:240
+#: scripts/ui/menus.gd:282
 msgid "Meu pai passa correndo, sem casaco, para dentro da galeria, gritando os nomes."
 msgstr "我父親沒穿外套，從旁邊跑過去，衝進坑道，一路喊著那些名字。"
 
-#: scripts/ui/menus.gd:241
+#: scripts/ui/menus.gd:283
 msgid "No arco da mina, um bem-te-vi canta. O coronel se vira para o vagonete. Ele me viu."
 msgstr "礦井的拱門上，一隻bem-te-vi叫了。上校轉身看向礦車。他看見我了。"
 
-#: scripts/ui/menus.gd:242
+#: scripts/ui/menus.gd:284
 msgid "Às 3h17, a terra fecha a boca da galeria nova."
 msgstr "3點17分，泥土封住了新坑道的入口。"
 
-#: scripts/ui/menus.gd:243
+#: scripts/ui/menus.gd:285
 msgid "O atestado em branco da botica tinha o meu tamanho."
 msgstr "藥房裡那張空白的死亡證明，是照著我的身量準備的。"
 
-#: scripts/ui/menus.gd:244
+#: scripts/ui/menus.gd:286
 msgid "Eu vi. O bem-te-vi viu. E agora eu lembro."
 msgstr "我看見了。bem-te-vi看見了。現在，我想起來了。"
 
-#: scripts/ui/menus.gd:245
+#: scripts/ui/menus.gd:287
 msgid "Fim do Capítulo 5"
 msgstr "第五章完"
 
-#: scripts/ui/menus.gd:249
+#: scripts/ui/menus.gd:291
 msgid "O bem-te-vi canta no alto da torre. Atrás de mim, Celeste, de luto, com um carretel de linha amarela na mão."
 msgstr "Bem-te-vi在井架頂上鳴叫。在我身後，Celeste穿著喪服，手裡拿著一捲黃線。"
 
-#: scripts/ui/menus.gd:250
+#: scripts/ui/menus.gd:292
 msgid "— Lu. — A voz dela falha, como uma porta que ninguém abre há vinte e cinco anos."
 msgstr "——Lu。——她的聲音發顫，像一扇二十五年沒人推開的門。"
 
-#: scripts/ui/menus.gd:251
+#: scripts/ui/menus.gd:293
 msgid "Eu não sabia que lembrava do cheiro dela. Lembro."
 msgstr "我不知道自己還記得她的氣味。我記得。"
 
-#: scripts/ui/menus.gd:252
+#: scripts/ui/menus.gd:294
 msgid "O relatório vai para o Rio no trem das 5h10. A Companhia vai cobrar o que pagou, e a família de cada um dos 31 vai saber a causa certa."
 msgstr "報告搭5點10分的火車去里約。公司會追回賠款，那31個人的每一個家庭都會知道真正的死因。"
 
-#: scripts/ui/menus.gd:253
+#: scripts/ui/menus.gd:295
 msgid "No casarão, um por um, os relógios voltam a andar."
 msgstr "宅子裡，一座接一座，鐘又走了起來。"
 
-#: scripts/ui/menus.gd:254
+#: scripts/ui/menus.gd:296
 msgid "O pássaro viu tudo. Agora, todo mundo vai ver."
 msgstr "那隻鳥看見了一切。現在，所有人都會看見。"
 
-#: scripts/ui/menus.gd:257
+#: scripts/ui/menus.gd:299
 msgid "Celeste me entrega o manto dos nomes, dobrado. Os 31 estão comigo: eu achei cada um."
 msgstr "Celeste把疊好的名字斗篷交給我。那31個人都在我這裡：每一個都是我找到的。"
 
-#: scripts/ui/menus.gd:258
+#: scripts/ui/menus.gd:300
 msgid "Fim"
 msgstr "完"
 
@@ -5687,7 +5699,7 @@ msgstr "里約一家保險公司的理賠鑑定員 Lúcia Vaz，前來評估上�
 msgid "Pular"
 msgstr "略過"
 
-#: scripts/ui/panels/item_panel.gd:56 scripts/ui/panels/item_panel.gd:161
+#: scripts/ui/panels/item_panel.gd:56 scripts/ui/panels/item_panel.gd:165
 msgid "Virar"
 msgstr "翻面"
 
@@ -5719,7 +5731,7 @@ msgstr "第 %d 個名字，共31個"
 msgid "Um dos 31 mortos da Mina da Aurora. Anotado no caderno."
 msgstr "曙光礦的31名死者之一。已記入筆記本。"
 
-#: scripts/ui/panels/item_panel.gd:161
+#: scripts/ui/panels/item_panel.gd:165
 msgid "Frente"
 msgstr "正面"
 
@@ -5843,9 +5855,69 @@ msgstr "新遊戲"
 msgid "Sair"
 msgstr "退出"
 
-#: scripts/ui/panels/title_screen.gd:77
-msgid "Protótipo %s · Bentevi Apps"
-msgstr "原型 %s · Bentevi Apps"
+#: scripts/ui/panels/unlock_panel.gd:13
+msgid "Conectando à Google Play…"
+msgstr "正在連線至 Google Play…"
+
+#: scripts/ui/panels/unlock_panel.gd:14
+msgid "Abrindo a Google Play…"
+msgstr "正在開啟 Google Play…"
+
+#: scripts/ui/panels/unlock_panel.gd:15
+msgid "Procurando uma compra anterior…"
+msgstr "正在找先前的購入…"
+
+#: scripts/ui/panels/unlock_panel.gd:16
+msgid "Pagamento pendente. O jogo libera sozinho assim que a Google Play confirmar."
+msgstr "付款處理中。Google Play 確認後，遊戲會自動解鎖。"
+
+#: scripts/ui/panels/unlock_panel.gd:17
+msgid "Compra cancelada. Nada foi cobrado."
+msgstr "購入已取消，沒有扣款。"
+
+#: scripts/ui/panels/unlock_panel.gd:18
+msgid "Sem conexão com a Google Play. Confira a internet e tente de novo."
+msgstr "不能連線至 Google Play。請確認已連上網後再試一次。"
+
+#: scripts/ui/panels/unlock_panel.gd:19
+msgid "A compra não está disponível neste aparelho. Instale o jogo pela Google Play."
+msgstr "這台裝置不能購入。請從 Google Play 安裝遊戲。"
+
+#: scripts/ui/panels/unlock_panel.gd:20
+msgid "Nenhuma compra encontrada nesta conta Google."
+msgstr "這個 Google 帳戶沒有購入紀錄。"
+
+#: scripts/ui/panels/unlock_panel.gd:21
+msgid "A Google Play não concluiu a compra. Tente de novo."
+msgstr "Google Play 沒有完成購入。請再試一次。"
+
+#: scripts/ui/panels/unlock_panel.gd:43
+msgid "O jogo completo"
+msgstr "完整遊戲"
+
+#: scripts/ui/panels/unlock_panel.gd:55 scripts/ui/panels/unlock_panel.gd:92
+msgid "Agora não"
+msgstr "以後再說"
+
+#: scripts/ui/panels/unlock_panel.gd:58
+msgid "Restaurar compra"
+msgstr "找回購入"
+
+#: scripts/ui/panels/unlock_panel.gd:79
+msgid "Jogo completo liberado. Obrigado por apoiar o Bentevi!"
+msgstr "完整遊戲已解鎖。謝謝你購入 Bentevi！"
+
+#: scripts/ui/panels/unlock_panel.gd:81
+msgid "O prólogo e o Capítulo 1 são grátis. Com uma compra única, você libera os Capítulos 2 a 5 e o epílogo, sem anúncios."
+msgstr "序章和第一章不用付款。只要購入一次，就能解鎖第二至第五章和尾聲。"
+
+#: scripts/ui/panels/unlock_panel.gd:83
+msgid "Esta é a versão de demonstração: o prólogo e o Capítulo 1. O jogo completo está na Google Play."
+msgstr "這是試玩：序章和第一章。完整遊戲在 Google Play 上。"
+
+#: scripts/ui/panels/unlock_panel.gd:89
+msgid "Desbloquear por %s"
+msgstr "以 %s 解鎖"
 
 #: scripts/ui/panels/zoom_panel.gd:144
 msgid "Saudades eternas — Ester, Augusto e Celeste"
@@ -5862,6 +5934,9 @@ msgstr "中"
 #: scripts/ui/panels/zoom_panel.gd:303
 msgid "Direita"
 msgstr "右"
+
+#~ msgid "Protótipo %s · Bentevi Apps"
+#~ msgstr "原型 %s · Bentevi Apps"
 
 #~ msgid "Epílogo — A Gaiola: em breve. Nomes dos mineiros encontrados: %d de 31."
 #~ msgstr "尾聲 — 鳥籠：敬請期待。找到的礦工名字：%d / 31。"
