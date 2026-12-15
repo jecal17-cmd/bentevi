@@ -38,6 +38,7 @@ func _init() -> void:
 	test_save_roundtrip()
 	test_content()
 	test_art_patches()
+	test_closing_video()
 	test_languages()
 	test_store()
 	print("%d testes ok, %d falhas" % [passed, failures])
@@ -859,6 +860,21 @@ func test_content() -> void:
 			check(hidden[spot].has_point(m["at"]), "marca %s dentro da área de toque" % spot)
 
 
+## Vídeo de encerramento: está no pacote, só toca em português e a web não o leva.
+func test_closing_video() -> void:
+	var ClosingVideo = load("res://scripts/ui/panels/closing_video.gd")
+	check(ResourceLoader.exists(ClosingVideo.VIDEO), "vídeo de encerramento no projeto")
+	var before := TranslationServer.get_locale()
+	TranslationServer.set_locale("pt_BR")
+	check(ClosingVideo.available(), "vídeo toca em português")
+	TranslationServer.set_locale("en")
+	check(not ClosingVideo.available(), "vídeo não toca em inglês (narração em português)")
+	TranslationServer.set_locale(before)
+	var presets := FileAccess.get_file_as_string("res://export_presets.cfg")
+	var web := presets.substr(0, presets.find("[preset.1]"))
+	check(web.contains("assets/video/*"), "a web não leva o vídeo")
+
+
 ## Remendos (0.7.5): cada um tem marca, posição gravada e imagem.
 func test_art_patches() -> void:
 	var PatchPos = load("res://scripts/ui/remendos_pos.gd")
@@ -871,6 +887,9 @@ func test_art_patches() -> void:
 			"coro_1924_cabeca_caida", "coro_1924_tombo_aberto",
 			"cocheira_1924_caixa_aberta", "cocheira_1924_portao_aberto", "poco_1924_gaiola_aberta"]:
 		check(PatchPos.POS.has(n), "remendo %s gerado" % n)
+	var order: Array = Hotspots.ART_PATCHES.map(func(p): return p["patch"])
+	check(order.find("espelho_1924_sem_recado") > order.find("espelho_1924_aparador_aberto"),
+			"recado pego não volta com o aparador aberto (o remendo sem recado vem por cima)")
 	var gs = fresh()
 	var ids := func(): return Content.hotspots_for("espelho", 1924, gs).map(func(h): return h["id"])
 	check(ids.call().has("bilhete_ester"), "recado tocável com a porta fechada")

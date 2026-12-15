@@ -262,8 +262,9 @@ const ART_PATCHES := [
 	{"view": "relogios", "era": 1924, "flag": "fosforos_pegos", "patch": "relogios_1924_gaveta_cima"},
 	{"view": "relogios", "era": 1924, "flag": "comoda_aberta", "patch": "relogios_1924_comoda_aberta"},
 	{"view": "relogios", "era": 1924, "flag": "pendulo_aberto", "patch": "relogios_1924_pendulo_aberto"},
-	{"view": "espelho", "era": 1924, "flag": "recado_pego", "patch": "espelho_1924_sem_recado"},
+	# O remendo do aparador aberto traz o tampo com o recado: o "sem recado" vem depois, por cima dele.
 	{"view": "espelho", "era": 1924, "flag": "aparador_aberto", "patch": "espelho_1924_aparador_aberto"},
+	{"view": "espelho", "era": 1924, "flag": "recado_pego", "patch": "espelho_1924_sem_recado"},
 	{"view": "espelho", "era": 1924, "flag": "porta_aberta", "patch": "espelho_1924_porta_aberta"},
 	{"view": "laboratorio", "era": 1924, "flag": "receita_pega", "patch": "laboratorio_1924_sem_receita"},
 	{"view": "laboratorio", "era": 1924, "flag": "escrivaninha_aberta", "patch": "laboratorio_1924_escrivaninha"},

@@ -9,6 +9,7 @@ const SettingsPanel := preload("res://scripts/ui/panels/settings_panel.gd")
 const ListPanel := preload("res://scripts/ui/panels/list_panel.gd")
 const StoryPanel := preload("res://scripts/ui/panels/story_panel.gd")
 const IntroPanel := preload("res://scripts/ui/panels/intro_panel.gd")
+const ClosingVideo := preload("res://scripts/ui/panels/closing_video.gd")
 const UnlockPanel := preload("res://scripts/ui/panels/unlock_panel.gd")
 
 var main
@@ -217,7 +218,11 @@ func start_chapter_fresh(chapter: int) -> void:
 		Logic.start_chapter(GameState, chapter)
 
 
-func show_chapter_end() -> void:
+## Fim do epílogo: o vídeo de encerramento vem antes do painel "Fim" (só com o vídeo no pacote).
+func show_chapter_end(after_video: bool = false) -> void:
+	if GameState.chapter >= 6 and not after_video and ClosingVideo.available():
+		_play_closing_video()
+		return
 	var names := GameState.names_found.size()
 	var panel := StoryPanel.new()
 	if GameState.chapter == 0:
@@ -302,6 +307,15 @@ func show_chapter_end() -> void:
 	panel.chosen.connect(_on_chapter_end_choice)
 	main.open_modal(panel, "chapter_end")
 	Audio.bed("music_menu")
+
+
+func _play_closing_video() -> void:
+	main.close_modal()
+	main.modal_kind = "video"
+	Audio.bed("")
+	var video := ClosingVideo.new()
+	video.finished.connect(func(): show_chapter_end(true))
+	main.modal_layer.add_child(video)
 
 
 func _on_chapter_end_choice(id: String) -> void:
