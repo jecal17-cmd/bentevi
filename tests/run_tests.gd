@@ -871,6 +871,9 @@ func test_art_patches() -> void:
 			"coro_1924_cabeca_caida", "coro_1924_tombo_aberto",
 			"cocheira_1924_caixa_aberta", "cocheira_1924_portao_aberto", "poco_1924_gaiola_aberta"]:
 		check(PatchPos.POS.has(n), "remendo %s gerado" % n)
+	var order: Array = Hotspots.ART_PATCHES.map(func(p): return p["patch"])
+	check(order.find("espelho_1924_sem_recado") > order.find("espelho_1924_aparador_aberto"),
+			"recado pego não volta com o aparador aberto (o remendo sem recado vem por cima)")
 	var gs = fresh()
 	var ids := func(): return Content.hotspots_for("espelho", 1924, gs).map(func(h): return h["id"])
 	check(ids.call().has("bilhete_ester"), "recado tocável com a porta fechada")
