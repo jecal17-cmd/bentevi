@@ -38,6 +38,7 @@ func _init() -> void:
 	test_save_roundtrip()
 	test_content()
 	test_art_patches()
+	test_closing_video()
 	test_languages()
 	test_store()
 	print("%d testes ok, %d falhas" % [passed, failures])
@@ -857,6 +858,21 @@ func test_content() -> void:
 		check(kinds.has(m["kind"]), "marca %s de tipo conhecido" % spot)
 		if hidden.has(spot):
 			check(hidden[spot].has_point(m["at"]), "marca %s dentro da área de toque" % spot)
+
+
+## Vídeo de encerramento: está no pacote, só toca em português e a web não o leva.
+func test_closing_video() -> void:
+	var ClosingVideo = load("res://scripts/ui/panels/closing_video.gd")
+	check(ResourceLoader.exists(ClosingVideo.VIDEO), "vídeo de encerramento no projeto")
+	var before := TranslationServer.get_locale()
+	TranslationServer.set_locale("pt_BR")
+	check(ClosingVideo.available(), "vídeo toca em português")
+	TranslationServer.set_locale("en")
+	check(not ClosingVideo.available(), "vídeo não toca em inglês (narração em português)")
+	TranslationServer.set_locale(before)
+	var presets := FileAccess.get_file_as_string("res://export_presets.cfg")
+	var web := presets.substr(0, presets.find("[preset.1]"))
+	check(web.contains("assets/video/*"), "a web não leva o vídeo")
 
 
 ## Remendos (0.7.5): cada um tem marca, posição gravada e imagem.
