@@ -57,6 +57,9 @@ func _ready() -> void:
 
 
 static func detect_mode() -> int:
+	# Só no ramo de teste teste/jogo-liberado: o APK de teste vem com o jogo todo aberto.
+	if OS.has_feature("liberado"):
+		return Mode.FULL
 	if OS.has_feature("web") or OS.has_feature("demo"):
 		return Mode.DEMO
 	if OS.has_feature("android"):

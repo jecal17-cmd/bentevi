@@ -167,9 +167,11 @@ jobs:
       # A compra só funciona com o app baixado da Google Play: este AAB é o que sobe para a
       # faixa de teste interno. Assinado com a chave de teste, que serve de chave de upload.
       - name: Gerar AAB
+        if: false  # ramo de teste: o AAB liberado nunca vai para a Play
         run: GODOT=godot KEYSTORE="$RUNNER_TEMP/bentevi-teste.keystore" FORMATO=aab tools/build_android.sh
 
       - name: Guardar AAB no build
+        if: false  # ramo de teste: o AAB liberado nunca vai para a Play
         uses: actions/upload-artifact@v4
         with:
           name: bentevi-${{ steps.ver.outputs.name }}-v${{ steps.ver.outputs.code }}-aab
