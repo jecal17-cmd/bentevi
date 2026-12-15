@@ -79,7 +79,7 @@ func on_back(from_android: bool) -> void:
 			pass
 		"unlock":
 			menus.close_unlock()
-		"intro":
+		"intro", "video":
 			for child in modal_layer.get_children():
 				if child.has_method("finish"):
 					child.finish()
@@ -399,7 +399,7 @@ func leave_photo() -> void:
 func check_chapter_end() -> void:
 	if not Logic.chapter_complete(GameState):
 		return
-	if not item_queue.is_empty() or modal_kind in ["item", "name", "chapter_end", "story"]:
+	if not item_queue.is_empty() or modal_kind in ["item", "name", "chapter_end", "story", "video"]:
 		return
 	menus.show_chapter_end()
 
