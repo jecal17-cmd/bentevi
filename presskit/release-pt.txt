@@ -1,0 +1,20 @@
+BENTEVI, mistério brasileiro em que você entra nas fotografias, abre teste fechado no Android
+
+A Bentevi Apps abriu o teste fechado de BENTEVI, jogo de mistério e quebra-cabeças em estilo escape room ambientado em Minas Gerais, em 1924. A perita de seguros Lúcia Vaz revela fotografias que sempre mostram o mesmo dia, 14 de agosto de 1899, quando 31 mineiros morreram na Mina da Aurora, e pode entrar nelas para mudar o passado.
+
+O jogo tem prólogo, cinco capítulos e epílogo, quebra-cabeças de dedução, dicas em três níveis e textos em seis idiomas. O prólogo e o Capítulo 1 são gratuitos; o jogo completo é liberado por compra única, sem anúncios. O lançamento na Google Play está previsto para 2027, com versão para PC planejada.
+
+Ficha técnica
+- Desenvolvedora: Bentevi Apps (Brasil)
+- Lançamento: Android: teste fechado em andamento; lançamento em 2027. PC (Steam): planejado.
+- Plataformas: Android · navegador (demo) · PC (planejado)
+- Preço: Grátis para começar (prólogo e Capítulo 1). Jogo completo por compra única. Sem anúncios, sem assinatura.
+- Gênero: Mistério · quebra-cabeças · escape room (point-and-click)
+- Duração: 3 a 4 horas
+- Idiomas: Português, inglês, japonês, coreano, chinês simplificado e tradicional
+- Demo no navegador: https://jecal17-cmd.github.io/bentevi/
+- Teste fechado no Android: https://play.google.com/apps/testing/com.benteviapps.bentevi
+- Contato de imprensa: {EMAIL}
+
+Sobre a Bentevi Apps
+A Bentevi Apps é um estúdio independente brasileiro. BENTEVI é o primeiro jogo do estúdio, inspirado nos escape rooms de atmosfera surreal e na história das minas de Minas Gerais.
