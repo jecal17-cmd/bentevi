@@ -1,0 +1,20 @@
+BENTEVI, a Brazilian mystery where you step into photographs, opens its Android closed test
+
+Bentevi Apps has opened the closed test of BENTEVI, an escape-room style mystery puzzle game set in Minas Gerais, Brazil, in 1924. Insurance investigator Lúcia Vaz develops photographs that always show the same day, August 14, 1899, when 31 miners died in the Aurora Mine, and she can step into them to change the past.
+
+The game features a prologue, five chapters and an epilogue, deduction puzzles, three-level hints and text in six languages. The prologue and Chapter 1 are free; the full game is unlocked with a one-time purchase, with no ads. The Google Play launch is planned for 2027, with a PC version planned.
+
+Factsheet
+- Developer: Bentevi Apps (Brazil)
+- Release: Android: closed test under way; launch in 2027. PC (Steam): planned.
+- Platforms: Android · browser (demo) · PC (planned)
+- Price: Free to start (prologue and Chapter 1). Full game via a one-time purchase. No ads, no subscription.
+- Genre: Mystery · puzzle · escape room (point-and-click)
+- Length: 3 to 4 hours
+- Languages: English, Portuguese, Japanese, Korean, Simplified and Traditional Chinese
+- Browser demo: https://jecal17-cmd.github.io/bentevi/
+- Android closed test: https://play.google.com/apps/testing/com.benteviapps.bentevi
+- Press contact: {EMAIL}
+
+About Bentevi Apps
+Bentevi Apps is an independent studio from Brazil. BENTEVI is its first game, inspired by atmospheric escape-room games and by the mining history of Minas Gerais.
