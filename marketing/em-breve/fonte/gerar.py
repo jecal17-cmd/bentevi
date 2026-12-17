@@ -1,16 +1,21 @@
 """Gera as peças "em breve" do BENTEVI com a arte do jogo (HTML -> PNG via Playwright)."""
-import sys, pathlib
+import sys, pathlib, tempfile
 from playwright.sync_api import sync_playwright
 
-ART = "file:///home/claude/bentevi/assets/art"
-EXTRA = "file:///home/claude/mkt/extra"
-FONTS = "/home/claude/bentevi/assets/fonts"
-OUT = pathlib.Path("/home/claude/mkt/out")
+# Caminhos a partir deste arquivo: funciona em qualquer computador (antes eram fixos em /home/claude).
+AQUI = pathlib.Path(__file__).resolve().parent
+REPO = AQUI.parents[2]
+ART = (REPO / "assets/art").as_uri()
+EXTRA_DIR = AQUI.parent / "extra"
+EXTRA = EXTRA_DIR.as_uri()
+FONTS = (REPO / "assets/fonts").as_uri()
+OUT = AQUI.parent   # grava em marketing/em-breve/feed, stories, play...
+SRC = pathlib.Path(tempfile.mkdtemp(prefix="bentevi-pecas-"))
 
 BASE_CSS = f"""
-@font-face {{ font-family: Crimson; src: url(file://{FONTS}/CrimsonText-Regular.ttf); }}
-@font-face {{ font-family: Crimson; font-style: italic; src: url(file://{FONTS}/CrimsonText-Italic.ttf); }}
-@font-face {{ font-family: Crimson; font-weight: 600; src: url(file://{FONTS}/CrimsonText-SemiBold.ttf); }}
+@font-face {{ font-family: Crimson; src: url({FONTS}/CrimsonText-Regular.ttf); }}
+@font-face {{ font-family: Crimson; font-style: italic; src: url({FONTS}/CrimsonText-Italic.ttf); }}
+@font-face {{ font-family: Crimson; font-weight: 600; src: url({FONTS}/CrimsonText-SemiBold.ttf); }}
 * {{ margin:0; padding:0; box-sizing:border-box; }}
 html,body {{ width:var(--w); height:var(--h); overflow:hidden; background:#140f0b; }}
 body {{ font-family: Crimson, serif; color:#efe4cc; position:relative; }}
@@ -200,12 +205,12 @@ def render(only=None):
         for name, (w, h, fn) in PIECES.items():
             if only and not any(o in name for o in only):
                 continue
-            if "gemini" in name and not pathlib.Path("/home/claude/mkt/extra/poster_gemini.png").exists():
+            if "gemini" in name and not (EXTRA_DIR / "poster_gemini.png").exists():
                 continue
             html = f"<html><head><meta charset='utf-8'><style>:root{{--w:{w}px;--h:{h}px}}{BASE_CSS}</style></head><body>{fn()}</body></html>"
-            src = pathlib.Path(f"/home/claude/mkt/src/{name.replace('/','_')}.html"); src.write_text(html)
+            src = SRC / f"{name.replace('/','_')}.html"; src.write_text(html, encoding="utf-8")
             pg = b.new_page(viewport={"width": w, "height": h})
-            pg.goto(f"file://{src}"); pg.wait_for_timeout(500)
+            pg.goto(src.as_uri()); pg.wait_for_timeout(500)
             dest = OUT / f"{name}.png"; dest.parent.mkdir(parents=True, exist_ok=True)
             pg.screenshot(path=str(dest)); pg.close(); print("ok", dest)
         b.close()
