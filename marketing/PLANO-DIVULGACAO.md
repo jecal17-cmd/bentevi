@@ -6,7 +6,7 @@
 1. **Play Console:** criar o teste fechado e a lista de testadores por **Grupo do Google** (quem entra no grupo vira testador, sem você digitar e-mails). Copiar o link de inscrição: `https://play.google.com/apps/testing/com.benteviapps.bentevi`.
 2. **Link na bio** do Instagram: uma página simples com os dois links (grupo + inscrição). Pode ser o próprio presskit publicado ou um Linktree.
 3. **E-mail de imprensa** (ex.: um Gmail só do jogo). Ele entra no presskit (`marketing/presskit/fonte/textos_presskit.py`, campo `email`).
-4. Trocar `{GRUPO}` e `{TESTE}` nas legendas (`marketing/teste/<idioma>/LEGENDAS.md`).
+4. Legendas com os links já trocados (`marketing/teste/<idioma>/LEGENDAS.md`): grupo https://groups.google.com/g/testadores-bentevi e inscrição https://play.google.com/apps/testing/com.benteviapps.bentevi.
 
 ## 2. Onde buscar testadores (ordem de rendimento)
 | Canal | Por que funciona | Idioma |

@@ -13,6 +13,7 @@ Bentevi Apps가 1924년 브라질 미나스제라이스를 배경으로 한 방�
 - 플레이 시간: 약 3~4시간
 - 지원 언어: 한국어, 영어, 포르투갈어, 일본어, 중국어(간체·번체)
 - 브라우저 체험판: https://jecal17-cmd.github.io/bentevi/
+- 테스터 그룹: https://groups.google.com/g/testadores-bentevi
 - Android 비공개 테스트: https://play.google.com/apps/testing/com.benteviapps.bentevi
 - 보도 문의: {EMAIL}
 

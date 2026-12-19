@@ -13,6 +13,7 @@ Factsheet
 - Length: 3 to 4 hours
 - Languages: English, Portuguese, Japanese, Korean, Simplified and Traditional Chinese
 - Browser demo: https://jecal17-cmd.github.io/bentevi/
+- Testers group: https://groups.google.com/g/testadores-bentevi
 - Android closed test: https://play.google.com/apps/testing/com.benteviapps.bentevi
 - Press contact: {EMAIL}
 

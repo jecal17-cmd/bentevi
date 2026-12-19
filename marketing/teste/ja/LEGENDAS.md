@@ -1,7 +1,8 @@
 # BENTEVI ・「テスター募集」キャンペーン ・ 日本語
 
-`{GRUPO}` はテスト用Googleグループのリンク、`{TESTE}` はGoogle Playのテスト参加リンク
-（`https://play.google.com/apps/testing/com.benteviapps.bentevi`）に置き換えてください。ブラウザ版：https://jecal17-cmd.github.io/bentevi/
+テスターグループ：https://groups.google.com/g/testadores-bentevi
+Google Playのテスト参加：https://play.google.com/apps/testing/com.benteviapps.bentevi
+ブラウザ版：https://jecal17-cmd.github.io/bentevi/
 
 ## リール（`reels/bentevi-testadores-ja-vertical.mp4`）
 彼女が現像する写真は、すべて同じ日を写している。1899年8月14日。そして、彼女は写真の中に入れる。📷
@@ -22,16 +23,16 @@ Android向けミステリー謎解きゲーム『BENTEVI』のテスターを募
 1️⃣ テストグループに参加（プロフィールのリンク）2️⃣ Google PlayでBENTEVIをインストール 3️⃣ 遊んで感想を教えてください。⚠️ 14日間は登録したままにしてください。ストア公開のためのGoogleのルールです。ありがとうございます！🐦
 
 ## ストーリーズ
-- s1：`[ LINK ]` の上に `{GRUPO}` へのリンクスタンプ。文言：「テストしたい」
+- s1：`[ LINK ]` の上に https://groups.google.com/g/testadores-bentevi へのリンクスタンプ。文言：「テストしたい」
 - s2：リンクスタンプ＋アンケート「Androidで遊んでいますか？ はい／いいえ」
 
 ## X（横長 `h1` または `h2`）
-Android向けミステリー謎解きゲーム『BENTEVI』のテスター募集中。1924年を撮影し、乾板を現像して、1899年に入る。無料・広告なし。参加はこちら：{GRUPO} #インディーゲーム #謎解き #ゲーム制作
+Android向けミステリー謎解きゲーム『BENTEVI』のテスター募集中。1924年を撮影し、乾板を現像して、1899年に入る。無料・広告なし。参加はこちら：https://groups.google.com/g/testadores-bentevi #インディーゲーム #謎解き #ゲーム制作
 
 ## Discord・コミュニティ向け
 ブラジルの鉱山町を舞台にした脱出ゲーム風ミステリー『BENTEVI』を作りました。Google Playの公開条件として、Androidテスターに14日間参加していただく必要があります。無料・広告なしです。
-1. グループに参加：{GRUPO}
-2. Google Playから参加・インストール：{TESTE}
+1. グループに参加：https://groups.google.com/g/testadores-bentevi
+2. Google Playから参加・インストール：https://play.google.com/apps/testing/com.benteviapps.bentevi
 3. いつでも遊んで、感想を教えてください。14日間は退出しないでください。🙏
 Androidがない方は、序章と第1章をブラウザで遊べます：https://jecal17-cmd.github.io/bentevi/
 

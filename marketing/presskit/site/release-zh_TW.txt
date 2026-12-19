@@ -13,6 +13,7 @@ Bentevi Apps 宣布開啟《BENTEVI》的封閉測試。這是一款以1924年�
 - 遊戲時長: 約3至4小時
 - 支援語言: 繁體中文、簡體中文、英語、葡萄牙語、日語、韓語
 - 網頁試玩版: https://jecal17-cmd.github.io/bentevi/
+- 測試者群組: https://groups.google.com/g/testadores-bentevi
 - Android 封閉測試: https://play.google.com/apps/testing/com.benteviapps.bentevi
 - 媒體聯絡: {EMAIL}
 

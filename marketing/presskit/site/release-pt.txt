@@ -13,6 +13,7 @@ Ficha técnica
 - Duração: 3 a 4 horas
 - Idiomas: Português, inglês, japonês, coreano, chinês simplificado e tradicional
 - Demo no navegador: https://jecal17-cmd.github.io/bentevi/
+- Grupo de testadores: https://groups.google.com/g/testadores-bentevi
 - Teste fechado no Android: https://play.google.com/apps/testing/com.benteviapps.bentevi
 - Contato de imprensa: {EMAIL}
 
