@@ -8,12 +8,13 @@ CONFIG = {
     "email": "{EMAIL}",                     # e-mail de imprensa (ainda não definido)
     "web": "https://jecal17-cmd.github.io/bentevi/",
     "teste": "https://play.google.com/apps/testing/com.benteviapps.bentevi",
-    "grupo": "{GRUPO}",                     # Grupo do Google do teste fechado
+    "grupo": "https://groups.google.com/g/testadores-bentevi",  # Grupo do Google do teste fechado
     "instagram": "",                        # @ do perfil, se quiser mostrar
 }
 
 # Rótulos da ficha técnica e títulos de seção
 UI = {
+"play_group": {"pt": "Grupo de testadores", "en": "Testers group", "ja": "テスターグループ", "ko": "테스터 그룹", "zh_CN": "测试者群组", "zh_TW": "測試者群組"},
 "factsheet": {"pt": "Ficha técnica", "en": "Factsheet", "ja": "基本情報", "ko": "기본 정보", "zh_CN": "基本信息", "zh_TW": "基本資訊"},
 "developer": {"pt": "Desenvolvedora", "en": "Developer", "ja": "開発", "ko": "개발사", "zh_CN": "开发商", "zh_TW": "開發商"},
 "based": {"pt": "Brasil", "en": "Brazil", "ja": "ブラジル", "ko": "브라질", "zh_CN": "巴西", "zh_TW": "巴西"},

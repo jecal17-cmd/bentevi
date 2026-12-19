@@ -1,7 +1,8 @@
 # BENTEVI · "테스터 모집" 캠페인 · 한국어
 
-`{GRUPO}`는 테스트용 구글 그룹 링크로, `{TESTE}`는 Google Play 테스트 참여 링크
-(`https://play.google.com/apps/testing/com.benteviapps.bentevi`)로 바꿔 주세요. 브라우저 버전: https://jecal17-cmd.github.io/bentevi/
+테스터 그룹: https://groups.google.com/g/testadores-bentevi
+Google Play 테스트 참여: https://play.google.com/apps/testing/com.benteviapps.bentevi
+브라우저 버전: https://jecal17-cmd.github.io/bentevi/
 
 ## 릴스 (`reels/bentevi-testadores-ko-vertical.mp4`)
 그녀가 현상하는 사진은 모두 같은 날을 보여준다. 1899년 8월 14일. 그리고 그녀는 그 사진 속으로 들어갈 수 있다. 📷
@@ -22,16 +23,16 @@ Android 미스터리 퍼즐 게임 BENTEVI의 테스터를 모집합니다. 무�
 1️⃣ 테스트 그룹 가입 (프로필 링크) 2️⃣ Google Play에서 BENTEVI 설치 3️⃣ 플레이하고 의견 들려주기. ⚠️ 14일 동안 등록을 유지해 주세요. 게임이 스토어에 나오기 위한 Google의 규칙입니다. 감사합니다! 🐦
 
 ## 스토리
-- s1: `[ LINK ]` 위에 `{GRUPO}` 링크 스티커. 문구: "테스트할래요"
+- s1: `[ LINK ]` 위에 https://groups.google.com/g/testadores-bentevi 링크 스티커. 문구: "테스트할래요"
 - s2: 링크 스티커 + 투표 스티커 "Android로 게임하나요? 네 / 아니요"
 
 ## X (가로형 `h1` 또는 `h2`)
-Android 미스터리 퍼즐 게임 BENTEVI 테스터 모집 중. 1924년을 찍고, 건판을 현상하고, 1899년으로 들어가세요. 무료, 광고 없음. 참여: {GRUPO} #인디게임 #퍼즐게임 #게임개발
+Android 미스터리 퍼즐 게임 BENTEVI 테스터 모집 중. 1924년을 찍고, 건판을 현상하고, 1899년으로 들어가세요. 무료, 광고 없음. 참여: https://groups.google.com/g/testadores-bentevi #인디게임 #퍼즐게임 #게임개발
 
 ## 커뮤니티 (디스코드, 카페, 인디 게임 게시판)
 브라질의 광산 마을을 배경으로 한 방탈출 스타일 미스터리 게임 BENTEVI를 만들었습니다. Google Play 출시 조건 때문에 Android 테스터가 14일 동안 참여해 주셔야 해요. 무료, 광고 없음입니다.
-1. 그룹 가입: {GRUPO}
-2. Google Play에서 참여 및 설치: {TESTE}
+1. 그룹 가입: https://groups.google.com/g/testadores-bentevi
+2. Google Play에서 참여 및 설치: https://play.google.com/apps/testing/com.benteviapps.bentevi
 3. 편할 때 플레이하고 의견을 들려주세요. 14일 전에는 나가지 말아 주세요. 🙏
 Android가 없다면 프롤로그와 1장을 브라우저에서 플레이할 수 있어요: https://jecal17-cmd.github.io/bentevi/
 

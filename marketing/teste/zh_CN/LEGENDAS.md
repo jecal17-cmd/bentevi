@@ -1,7 +1,8 @@
 # BENTEVI ·「招募测试玩家」活动 · 简体中文
 
-把 `{GRUPO}` 换成测试用 Google 群组链接，`{TESTE}` 换成 Google Play 测试加入链接
-（`https://play.google.com/apps/testing/com.benteviapps.bentevi`）。网页版：https://jecal17-cmd.github.io/bentevi/
+测试者群组：https://groups.google.com/g/testadores-bentevi
+Google Play 测试加入：https://play.google.com/apps/testing/com.benteviapps.bentevi
+网页版：https://jecal17-cmd.github.io/bentevi/
 注意：中国大陆无法使用 Google Play。简体中文素材适合新加坡、马来西亚及海外华人社群；大陆玩家可先玩网页版（序章和第一章）。
 
 ## 短视频（`reels/bentevi-testadores-zh_CN-vertical.mp4`）
@@ -23,16 +24,16 @@
 1️⃣ 加入测试群组（链接见主页）2️⃣ 在 Google Play 安装 BENTEVI 3️⃣ 游玩并告诉我们你的感受。⚠️ 请保持加入14天：这是 Google 让游戏上架的规定。谢谢！🐦
 
 ## 快拍（Stories）
-- s1：在 `[ LINK ]` 上放 `{GRUPO}` 的链接贴纸，文字：「我要测试」
+- s1：在 `[ LINK ]` 上放 https://groups.google.com/g/testadores-bentevi 的链接贴纸，文字：「我要测试」
 - s2：链接贴纸 + 投票贴纸「你用 Android 玩游戏吗？是 / 否」
 
 ## X / 社群贴文（横图 `h1` 或 `h2`）
-招募《BENTEVI》Android 测试玩家：拍下1924年，冲洗底片，走进1899年的悬疑解谜游戏。免费、无广告。加入：{GRUPO} #独立游戏 #解谜游戏 #indiedev
+招募《BENTEVI》Android 测试玩家：拍下1924年，冲洗底片，走进1899年的悬疑解谜游戏。免费、无广告。加入：https://groups.google.com/g/testadores-bentevi #独立游戏 #解谜游戏 #indiedev
 
 ## Discord / 论坛
 我做了一款以巴西矿业小镇为背景的密室逃脱风格悬疑游戏《BENTEVI》。按照 Google Play 的上架规定，需要 Android 测试玩家连续参加14天。免费、无广告。
-1. 加入群组：{GRUPO}
-2. 在 Google Play 加入并安装：{TESTE}
+1. 加入群组：https://groups.google.com/g/testadores-bentevi
+2. 在 Google Play 加入并安装：https://play.google.com/apps/testing/com.benteviapps.bentevi
 3. 随时游玩并告诉我你的感受。14天内请不要退出。🙏
 没有 Android？序章和第一章可以在浏览器里玩：https://jecal17-cmd.github.io/bentevi/
 

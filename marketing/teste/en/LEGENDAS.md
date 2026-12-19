@@ -1,7 +1,8 @@
 # BENTEVI · "Testers wanted" campaign · English
 
-Replace `{GRUPO}` with the Google Group link for the test and `{TESTE}` with the Google Play opt-in link
-(`https://play.google.com/apps/testing/com.benteviapps.bentevi`). Browser version: https://jecal17-cmd.github.io/bentevi/
+Testers group: https://groups.google.com/g/testadores-bentevi
+Google Play test opt-in: https://play.google.com/apps/testing/com.benteviapps.bentevi
+Browser version: https://jecal17-cmd.github.io/bentevi/
 
 ## Reel (`reels/bentevi-testadores-en-vertical.mp4`)
 Every photo she develops shows the same day: August 14, 1899. And she can step inside them. 📷
@@ -22,11 +23,11 @@ An apothecary's scale, five stopped clocks, bell ropes, a wall of post boxes. Ev
 1️⃣ Join the test group (link in bio). 2️⃣ Install BENTEVI from Google Play. 3️⃣ Play and tell me what you think. ⚠️ Please stay opted in for 14 days: that's Google's rule before a game can reach the store. Thank you! 🐦
 
 ## Stories
-- s1: link sticker to `{GRUPO}` over `[ LINK ]`. Sticker text: "I want to test".
+- s1: link sticker to https://groups.google.com/g/testadores-bentevi over `[ LINK ]`. Sticker text: "I want to test".
 - s2: link sticker over `[ LINK ]` + poll sticker "Do you play on Android? Yes / No".
 
 ## X, Threads, Bluesky (landscape `h1` or `h2`)
-Looking for Android testers for BENTEVI, a mystery puzzle game: photograph 1924, develop the plate, step into 1899. Free, no ads. Join here: {GRUPO} #indiedev #puzzlegame #gamedev
+Looking for Android testers for BENTEVI, a mystery puzzle game: photograph 1924, develop the plate, step into 1899. Free, no ads. Join here: https://groups.google.com/g/testadores-bentevi #indiedev #puzzlegame #gamedev
 
 ## Reddit (r/AndroidGaming, r/puzzlevideogames, r/playmygame, r/IndieGaming, r/AndroidClosedTesting)
 **Title:** I made a hand-drawn-style mystery puzzle game set in 1920s Brazil where you walk into old photographs. Looking for Android testers
@@ -37,13 +38,13 @@ BENTEVI is a point-and-click escape-room mystery. Lúcia, an insurance investiga
 - English, Portuguese, Japanese, Korean, Simplified and Traditional Chinese
 
 Google Play requires 14 days of closed testing before launch, so I'd be grateful for testers who stay opted in for two weeks:
-1. Join the group: {GRUPO}
-2. Opt in and install: {TESTE}
+1. Join the group: https://groups.google.com/g/testadores-bentevi
+2. Opt in and install: https://play.google.com/apps/testing/com.benteviapps.bentevi
 No Android? The prologue and Chapter 1 run in the browser: https://jecal17-cmd.github.io/bentevi/
 Happy to test your game back. Feedback of any kind is welcome!
 
 ## Discord (community #share-your-game / #looking-for-testers channels)
-🐦 **BENTEVI** — mystery puzzle game, Android closed test. Walk into old photographs, change 1899, fix 1924. Free, no ads, 14 days opted in. Group: {GRUPO} · Play: {TESTE}
+🐦 **BENTEVI** — mystery puzzle game, Android closed test. Walk into old photographs, change 1899, fix 1924. Free, no ads, 14 days opted in. Group: https://groups.google.com/g/testadores-bentevi · Play: https://play.google.com/apps/testing/com.benteviapps.bentevi
 
 ## Hashtags
 `#bentevi #puzzlegame #escaperoom #indiegame #mysterygame #indiedev #androidgame #pointandclick`

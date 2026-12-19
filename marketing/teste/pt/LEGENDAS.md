@@ -1,7 +1,8 @@
 # BENTEVI · Campanha "Procuram-se testadores" · Português
 
-Troque `{GRUPO}` pelo link do Grupo do Google do teste e `{TESTE}` pelo link de inscrição da Google Play
-(`https://play.google.com/apps/testing/com.benteviapps.bentevi`). Jogo no navegador: https://jecal17-cmd.github.io/bentevi/
+Grupo de testadores: https://groups.google.com/g/testadores-bentevi
+Inscrição no teste da Google Play: https://play.google.com/apps/testing/com.benteviapps.bentevi
+Jogo no navegador: https://jecal17-cmd.github.io/bentevi/
 
 ## Reel (`reels/bentevi-testadores-pt-vertical.mp4`)
 Toda foto que ela revela mostra o mesmo dia: 14 de agosto de 1899. E ela pode entrar nelas. 📷
@@ -22,17 +23,17 @@ Balança de botica, cinco relógios parados, cordas de sino, escaninhos de corre
 1️⃣ Entre no grupo de testes (link na bio). 2️⃣ Instale o BENTEVI pela Google Play. 3️⃣ Jogue e conte o que achou. ⚠️ Fique inscrito por 14 dias: é a regra da Google para o jogo chegar à loja. Obrigado! 🐦
 
 ## Stories
-- s1: adesivo de link para `{GRUPO}` sobre o `[ LINK ]`. Texto do adesivo: "Quero testar".
+- s1: adesivo de link para https://groups.google.com/g/testadores-bentevi sobre o `[ LINK ]`. Texto do adesivo: "Quero testar".
 - s2: adesivo de link sobre o `[ LINK ]` + adesivo de enquete "Você joga no Android? Sim / Não".
 - Reposte cada post do feed no story no mesmo dia.
 
 ## X, Threads, Bluesky (horizontal `h1` ou `h2`)
-Procuro testadores para BENTEVI, um jogo de mistério e quebra-cabeças no Android: você fotografa 1924, revela a chapa e entra em 1899. Grátis, sem anúncios. Entre no grupo e baixe: {GRUPO} #indiedev #jogosindie
+Procuro testadores para BENTEVI, um jogo de mistério e quebra-cabeças no Android: você fotografa 1924, revela a chapa e entra em 1899. Grátis, sem anúncios. Entre no grupo e baixe: https://groups.google.com/g/testadores-bentevi #indiedev #jogosindie
 
 ## Grupos de WhatsApp, Discord e Facebook
 Oi! Fiz um jogo de mistério estilo escape room, ambientado em Minas Gerais em 1924, e preciso de testadores no Android por 14 dias (regra da Google Play para lançar). É grátis, sem anúncios, e leva 2 minutos para entrar:
-1. Entre no grupo: {GRUPO}
-2. Baixe pela Google Play: {TESTE}
+1. Entre no grupo: https://groups.google.com/g/testadores-bentevi
+2. Baixe pela Google Play: https://play.google.com/apps/testing/com.benteviapps.bentevi
 3. Jogue quando quiser e me conte o que achou. Só não saia do teste antes de 14 dias. 🙏
 Sem Android? Dá para jogar o prólogo e o Capítulo 1 no navegador: https://jecal17-cmd.github.io/bentevi/
 

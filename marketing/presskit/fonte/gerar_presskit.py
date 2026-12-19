@@ -80,7 +80,7 @@ def release_txt(l):
     linhas = [f"- {u('developer', l)}: Bentevi Apps ({u('based', l)})"]
     for k in ("release", "platforms", "price", "genre", "length", "languages"):
         linhas.append(f"- {u(k, l)}: {u(k + '_v', l).replace('<br>', ' ')}")
-    linhas += [f"- {u('play_web', l)}: {CONFIG['web']}", f"- {u('play_test', l)}: {CONFIG['teste']}",
+    linhas += [f"- {u('play_web', l)}: {CONFIG['web']}", f"- {u('play_group', l)}: {CONFIG['grupo']}", f"- {u('play_test', l)}: {CONFIG['teste']}",
                f"- {u('contact', l)}: {CONFIG['email']}"]
     return f"{t}\n\n{corpo}\n\n{u('factsheet', l)}\n" + "\n".join(linhas) + f"\n\n{u('about', l)}\n{ABOUT[l]}\n"
 
@@ -128,7 +128,7 @@ border:1px solid #4a3b2c;text-decoration:none;font-size:16px}} .assets img{{widt
 <header><div><img src="img/logo-claro.png" alt="BENTEVI"><p>{PITCH[l]}</p></div></header>
 <main>
 <p style="text-align:center"><a class="btn y" href="bentevi-presskit-{l}.zip">{u('download', l)}</a>
-<a class="btn" href="{CONFIG['web']}">{u('play_web', l)}</a><a class="btn" href="{CONFIG['teste']}">{u('play_test', l)}</a></p>
+<a class="btn" href="{CONFIG['web']}">{u('play_web', l)}</a><a class="btn" href="{CONFIG['grupo']}">{u('play_group', l)}</a><a class="btn" href="{CONFIG['teste']}">{u('play_test', l)}</a></p>
 <div class="grid"><section><h2>{u('factsheet', l)}</h2><dl>
 <dt>{u('developer', l)}</dt><dd>Bentevi Apps ({u('based', l)})</dd>{ficha}
 <dt>{u('engine', l)}</dt><dd>Godot 4.5</dd>
