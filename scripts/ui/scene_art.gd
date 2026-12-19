@@ -118,7 +118,7 @@ func _draw_overlays() -> void:
 	for o in overlays:
 		match o["type"]:
 			"dark":
-				_overlay_layer.draw_rect(Rect2(Vector2.ZERO, _overlay_layer.size), Color(0.02, 0.015, 0.01, 0.5))
+				_overlay_layer.draw_rect(Rect2(Vector2.ZERO, _overlay_layer.size), Color(0.02, 0.015, 0.01, o.get("alpha", 0.5)))
 			"glow":
 				var points: Array = o["points"]
 				var c: Vector2 = points[2]

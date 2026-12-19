@@ -219,8 +219,8 @@ const HOTSPOTS := {
 }
 
 ## Arte alternativa quando algo muda na cena (ex.: item pego). Vale a primeira da
-## lista cujas marcas (flag, ou todas de flags) estiverem ativas e cuja imagem
-## existir; sem imagem, fica a arte base.
+## lista cujas marcas (flag, ou todas de flags) estiverem ativas, sem a marca de unless,
+## e cuja imagem existir; sem imagem, fica a arte base.
 const ART_VARIANTS := [
 	{"view": "bilheteria", "era": 1924, "flag": "gaveta_aberta", "art": "bilheteria_1924_gaveta_aberta"},
 	{"view": "bilheteria", "era": 1924, "flag": "mala_aberta", "art": "bilheteria_1924_mala_aberta"},
@@ -247,6 +247,8 @@ const ART_VARIANTS := [
 	{"view": "bocamina", "era": 1924, "flag": "tabuas_soltas", "art": "bocamina_1924_sem_tabuas"},
 	{"view": "escritorio", "era": 1924, "flag": "lamparina_pega", "art": "escritorio_1924_sem_lamparina"},
 	{"view": "galeria", "era": 1924, "flag": "boca_certa", "art": "galeria_1924_galeria2"},
+	# 0.10.2: a galeria escura é pintada (sem a lamparina, luz fria da entrada); a acesa é a base.
+	{"view": "galeria", "era": 1924, "unless": "lamparina_acesa", "art": "galeria_1924_escura"},
 	{"view": "poco", "era": 1924, "flag": "gaiola_desceu", "art": "poco_1924_gaiola_baixa"},
 ]
 
@@ -296,6 +298,7 @@ const ART_PATCHES := [
 
 ## Efeitos desenhados por cima da cena. flag = só com a marca; unless = só sem ela;
 ## painted = some quando a cena usa uma dessas variantes de arte ou remendos (o efeito já vem pintado nela).
+## light_on / light_alpha (só "dark"): com uma dessas artes, o véu fica com essa opacidade (o padrão é 0,5).
 const OVERLAYS := [
 	{"view": "salao", "era": 1924, "unless": "velas_acesas", "type": "dark"},
 	{"view": "salao", "era": 1924, "flag": "velas_acesas", "type": "glow", "painted": ["salao_1924_velas"],
@@ -308,7 +311,8 @@ const OVERLAYS := [
 	# Capítulo 5: a arte do relógio do escritório vem sem ponteiros; a galeria é escura sem a lamparina.
 	{"view": "escritorio", "era": 1924, "type": "office_clock"},
 	{"view": "escritorio", "era": 1899, "type": "office_clock"},
-	{"view": "galeria", "era": 1924, "unless": "lamparina_acesa", "type": "dark"},
+	# Com a arte escura pintada, só um véu leve, para os rabiscos dos nomes não brilharem no escuro.
+	{"view": "galeria", "era": 1924, "unless": "lamparina_acesa", "type": "dark", "light_on": ["galeria_1924_escura"], "light_alpha": 0.25},
 	{"view": "galeria", "era": 1899, "type": "plaques"},
 	# Epílogo: o relógio do quarto vem sem ponteiros; em 1924 marca a hora oficial até ser acertado.
 	{"view": "quarto", "era": 1924, "unless": "hora_morte", "type": "bedroom_clock", "time": [2, 40]},
