@@ -234,7 +234,9 @@ func _art_name() -> String:
 	for v in Hotspots.ART_VARIANTS:
 		if v["view"] != GameState.view or v["era"] != GameState.era:
 			continue
-		var needed: Array = v.get("flags", [v.get("flag", "")])
+		if v.has("unless") and GameState.has_flag(v["unless"]):
+			continue
+		var needed: Array = v.get("flags", [v["flag"]] if v.has("flag") else [])
 		if needed.all(func(f): return GameState.has_flag(f)) and Art.load_art(v["art"]) != null:
 			return v["art"]
 	return "%s_%d" % [GameState.view, GameState.era]
@@ -286,6 +288,9 @@ func _overlays() -> Array:
 			continue
 		if o.has("painted") and (o["painted"].has(_art_name()) or o["painted"].any(func(n): return _patches().has(n))):
 			continue
+		if o.has("light_on") and o["light_on"].has(_art_name()):
+			o = o.duplicate()
+			o["alpha"] = o["light_alpha"]
 		if o["type"] == "wall_clocks":
 			o = o.duplicate()
 			o["times"] = Logic.Cap1.wall_times(GameState.is_past())

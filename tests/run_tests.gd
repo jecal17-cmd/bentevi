@@ -669,6 +669,8 @@ func test_chapter5_walkthrough() -> void:
 
 	# A galeria.
 	gs.view = "galeria"
+	var escura: Array = Hotspots.ART_VARIANTS.filter(func(v): return v["view"] == "galeria" and v.get("unless", "") == "lamparina_acesa")
+	check(escura.size() == 1 and escura[0]["art"] == "galeria_1924_escura" and Art.load_art("galeria_1924_escura") != null, "galeria de 1924 pintada no escuro até a lamparina acender")
 	Logic.interact(gs, "boca_1")
 	Logic.select_item(gs, "pe_de_cabra")
 	Logic.interact(gs, "boca_3")
