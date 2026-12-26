@@ -11,6 +11,7 @@ const StoryPanel := preload("res://scripts/ui/panels/story_panel.gd")
 const IntroPanel := preload("res://scripts/ui/panels/intro_panel.gd")
 const ClosingVideo := preload("res://scripts/ui/panels/closing_video.gd")
 const UnlockPanel := preload("res://scripts/ui/panels/unlock_panel.gd")
+const GamesPanel := preload("res://scripts/ui/panels/games_panel.gd")
 
 var main
 ## O que fazer quando o jogador fecha a tela de desbloqueio sem comprar (botão ou voltar).
@@ -56,6 +57,8 @@ func _on_title_choice(id: String) -> void:
 			show_settings(true)
 		"credits":
 			show_credits()
+		"games":
+			show_games()
 		"quit":
 			main.get_tree().quit()
 
@@ -187,6 +190,14 @@ func show_credits() -> void:
 	panel.setup("Créditos", rows)
 	panel.closed.connect(show_title)
 	main.open_modal(panel, "credits", true)
+
+
+func show_games() -> void:
+	var panel := GamesPanel.new()
+	panel.closed.connect(func():
+		GameState.play("click")
+		show_title())
+	main.open_modal(panel, "games", true)
 
 
 func continue_game() -> void:

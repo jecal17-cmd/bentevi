@@ -26,6 +26,8 @@ IGNORAR = {
     "%dh%02d", "BENTEVI", "Bentevi Apps", "L-E-T-E", "…", "Não foi possível salvar: %s",
     # Compra no app: nome do plugin e aviso que só vai para o log.
     "GodotGooglePlayBilling", "Confirmação da compra falhou: %s", "v%s · Bentevi Apps",
+    # Nomes dos outros jogos (Content.OTHER_GAMES): iguais em todos os idiomas.
+    "Quitanda Zen", "Vertente", "Cobertura", "Correnteza", "Lume: o Canto Perdido", "Ler Brincando",
     # Códigos de idioma e nomes de sistema.
     "pt_BR", "zh_CN", "zh_TW", "TW", "HK", "MO", "Hant", "Windows", "macOS", "Linux",
     "Português", "English", "Language", " · Language", "%s:  %s",

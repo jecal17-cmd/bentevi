@@ -6,7 +6,12 @@ Protótipo jogável do **prólogo**, dos **Capítulos 1 a 5** e do **Epílogo** 
 
 **Jogar no navegador:** https://jecal17-cmd.github.io/bentevi/ (funciona no celular, deitado)
 
-## O que tem nesta versão (0.9.1)
+## O que tem nesta versão (0.10.3)
+
+- **Mais jogos** no menu principal: os outros jogos da Bentevi Apps, em cartões, com link da Quitanda Zen na Google Play. Entram também os três jogos de lógica, Vertente, Cobertura e Correnteza. A lista fica em `OTHER_GAMES`, em `scripts/game/content.gd`.
+- Textos novos nos 6 idiomas; fontes chinesas, japonesa e coreana recortadas de novo. Alguns caracteres que já eram usados e saíam em branco (como 惨 e 闻) agora aparecem.
+
+## Versão 0.9.1
 
 - Epílogo: a caixa de lata aberta, o portão aberto e a gaiola aberta agora aparecem na arte (remendos feitos no Gemini), em qualquer ordem.
 - O relógio do quarto anda de 1 em 1 minuto, para dar para acertar 3h17 (os relógios dos Caps. 1 e 5 continuam de 5 em 5).

@@ -1918,6 +1918,42 @@ msgstr ""
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr ""
 
+#: scripts/game/content.gd:378
+msgid "Na Google Play"
+msgstr ""
+
+#: scripts/game/content.gd:379
+msgid "Junte frutas, queijos e temperos numa viagem calma pelas feiras do Brasil."
+msgstr ""
+
+#: scripts/game/content.gd:380 scripts/game/content.gd:382 scripts/game/content.gd:384
+msgid "Em desenvolvimento"
+msgstr ""
+
+#: scripts/game/content.gd:381
+msgid "Lógica com água: erga o relevo e deixe a água contar se você acertou."
+msgstr ""
+
+#: scripts/game/content.gd:383
+msgid "Lógica com antenas: ache cada uma pelo sinal que chega aos prédios."
+msgstr ""
+
+#: scripts/game/content.gd:385
+msgid "Lógica com setas: descubra a corrente e leve o barquinho até a saída."
+msgstr ""
+
+#: scripts/game/content.gd:387
+msgid "Aventura de exploração num mundo grande, cheio de caminhos escondidos."
+msgstr ""
+
+#: scripts/game/content.gd:388
+msgid "Em teste"
+msgstr ""
+
+#: scripts/game/content.gd:389
+msgid "Para crianças que estão aprendendo a ler: letras, sílabas e palavras."
+msgstr ""
+
 #: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:35 scripts/game/hotspots.gd:72
 msgid "Janela"
 msgstr ""
@@ -5226,7 +5262,7 @@ msgstr ""
 msgid "Nome %d de 31: %s."
 msgstr ""
 
-#: scripts/main.gd:135 scripts/ui/menus.gd:93
+#: scripts/main.gd:135 scripts/ui/menus.gd:97
 msgid "Caderno"
 msgstr ""
 
@@ -5234,7 +5270,7 @@ msgstr ""
 msgid "Dica"
 msgstr ""
 
-#: scripts/main.gd:143 scripts/ui/menus.gd:231 scripts/ui/menus.gd:243
+#: scripts/main.gd:143 scripts/ui/menus.gd:247 scripts/ui/menus.gd:259
 msgid "Menu"
 msgstr ""
 
@@ -5258,299 +5294,299 @@ msgstr ""
 msgid "Fotografar (%d)"
 msgstr ""
 
-#: scripts/main.gd:387
+#: scripts/main.gd:392
 msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
 msgstr ""
 
-#: scripts/ui/menus.gd:69
+#: scripts/ui/menus.gd:73
 msgid "Começar de novo?"
 msgstr ""
 
-#: scripts/ui/menus.gd:69
+#: scripts/ui/menus.gd:73
 msgid "Sim, apagar o jogo salvo"
 msgstr ""
 
-#: scripts/ui/menus.gd:69 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
+#: scripts/ui/menus.gd:73 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
 msgid "Voltar"
 msgstr ""
 
-#: scripts/ui/menus.gd:70
+#: scripts/ui/menus.gd:74
 msgid "O jogo salvo (%s) será substituído."
 msgstr ""
 
-#: scripts/ui/menus.gd:93
+#: scripts/ui/menus.gd:97
 msgid "Pausa"
 msgstr ""
 
-#: scripts/ui/menus.gd:93 scripts/ui/menus.gd:151 scripts/ui/menus.gd:195
+#: scripts/ui/menus.gd:97 scripts/ui/menus.gd:155 scripts/ui/menus.gd:207
 msgid "Continuar"
 msgstr ""
 
-#: scripts/ui/menus.gd:93 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:97 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:66
 msgid "Configurações"
 msgstr ""
 
-#: scripts/ui/menus.gd:93
+#: scripts/ui/menus.gd:97
 msgid "Menu principal"
 msgstr ""
 
-#: scripts/ui/menus.gd:132
+#: scripts/ui/menus.gd:136
 msgid "Jogar"
 msgstr ""
 
-#: scripts/ui/menus.gd:132
+#: scripts/ui/menus.gd:136
 msgid "Em breve"
 msgstr ""
 
-#: scripts/ui/menus.gd:132
+#: scripts/ui/menus.gd:136
 msgid "Bloqueado"
 msgstr ""
 
-#: scripts/ui/menus.gd:136
+#: scripts/ui/menus.gd:140
 msgid " · termine o capítulo anterior"
 msgstr ""
 
-#: scripts/ui/menus.gd:138 scripts/ui/panels/unlock_panel.gd:89
+#: scripts/ui/menus.gd:142 scripts/ui/panels/unlock_panel.gd:89
 msgid "Desbloquear"
 msgstr ""
 
-#: scripts/ui/menus.gd:140
+#: scripts/ui/menus.gd:144
 msgid " · jogo completo"
 msgstr ""
 
-#: scripts/ui/menus.gd:143 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:147 scripts/ui/panels/title_screen.gd:66
 msgid "Capítulos"
 msgstr ""
 
-#: scripts/ui/menus.gd:186 scripts/ui/menus.gd:301 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:190 scripts/ui/menus.gd:317 scripts/ui/panels/title_screen.gd:66
 msgid "Créditos"
 msgstr ""
 
-#: scripts/ui/menus.gd:201
+#: scripts/ui/menus.gd:213
 msgid "De volta a %s."
 msgstr ""
 
-#: scripts/ui/menus.gd:215
+#: scripts/ui/menus.gd:227
 msgid "Uma estação vazia. Minha mala. Lá fora, um pássaro insiste: bem-te-vi."
 msgstr ""
 
-#: scripts/ui/menus.gd:226
+#: scripts/ui/menus.gd:242
 msgid "Um apito corta a noite. Uma carruagem para diante da estação."
 msgstr ""
 
-#: scripts/ui/menus.gd:227
+#: scripts/ui/menus.gd:243
 msgid "O cocheiro tira o chapéu, sem surpresa nenhuma:"
 msgstr ""
 
-#: scripts/ui/menus.gd:228
+#: scripts/ui/menus.gd:244
 msgid "— Dona Lúcia. Faz vinte e cinco anos que esperamos a senhora."
 msgstr ""
 
-#: scripts/ui/menus.gd:229
+#: scripts/ui/menus.gd:245
 msgid "No alto do relógio parado, o bem-te-vi canta uma vez."
 msgstr ""
 
-#: scripts/ui/menus.gd:230
+#: scripts/ui/menus.gd:246
 msgid "Fim do prólogo"
 msgstr ""
 
-#: scripts/ui/menus.gd:230 scripts/ui/menus.gd:242 scripts/ui/menus.gd:253
+#: scripts/ui/menus.gd:246 scripts/ui/menus.gd:258 scripts/ui/menus.gd:269
 msgid "Nomes dos mineiros encontrados: %d de 31."
 msgstr ""
 
-#: scripts/ui/menus.gd:231 scripts/ui/menus.gd:288
+#: scripts/ui/menus.gd:247 scripts/ui/menus.gd:304
 msgid "Seguir para o casarão"
 msgstr ""
 
-#: scripts/ui/menus.gd:236
+#: scripts/ui/menus.gd:252
 msgid "O fecho cede. A tampa range."
 msgstr ""
 
-#: scripts/ui/menus.gd:237
+#: scripts/ui/menus.gd:253
 msgid "Dentro, o coronel de terno preto. Da boca entreaberta escorre terra escura — terra da mina."
 msgstr ""
 
-#: scripts/ui/menus.gd:238
+#: scripts/ui/menus.gd:254
 msgid "No meio dela, brilha uma pepita de ouro."
 msgstr ""
 
-#: scripts/ui/menus.gd:239
+#: scripts/ui/menus.gd:255
 msgid "Atrás de mim, a voz de Dona Ester:"
 msgstr ""
 
-#: scripts/ui/menus.gd:240
+#: scripts/ui/menus.gd:256
 msgid "— Agora a senhora sabe por que todos os relógios param às 3h17."
 msgstr ""
 
-#: scripts/ui/menus.gd:241
+#: scripts/ui/menus.gd:257
 msgid "Quando me viro, ela já não está. A porta do corredor ficou aberta. Lá dentro, cheiro de álcool e ervas."
 msgstr ""
 
-#: scripts/ui/menus.gd:242
+#: scripts/ui/menus.gd:258
 msgid "Fim do Capítulo 1"
 msgstr ""
 
-#: scripts/ui/menus.gd:243 scripts/ui/menus.gd:315
+#: scripts/ui/menus.gd:259 scripts/ui/menus.gd:340
 msgid "Seguir para a botica"
 msgstr ""
 
-#: scripts/ui/menus.gd:247
+#: scripts/ui/menus.gd:263
 msgid "O vapor sobe do almofariz. Eu conheço este cheiro."
 msgstr ""
 
-#: scripts/ui/menus.gd:248
+#: scripts/ui/menus.gd:264
 msgid "Uma xícara pequena. Uma mão de homem. Uma voz calma, perto demais:"
 msgstr ""
 
-#: scripts/ui/menus.gd:249
+#: scripts/ui/menus.gd:265
 msgid "— Beba, menina. Amanhã você não vai lembrar de nada."
 msgstr ""
 
-#: scripts/ui/menus.gd:250
+#: scripts/ui/menus.gd:266
 msgid "Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto."
 msgstr ""
 
-#: scripts/ui/menus.gd:251
+#: scripts/ui/menus.gd:267
 msgid "Embaixo da ordem do coronel, a letra de Augusto: \"Esquecer basta.\""
 msgstr ""
 
-#: scripts/ui/menus.gd:252
+#: scripts/ui/menus.gd:268
 msgid "No corredor, alguém pedala uma máquina de costura no escuro."
 msgstr ""
 
-#: scripts/ui/menus.gd:253
+#: scripts/ui/menus.gd:269
 msgid "Fim do Capítulo 2"
 msgstr ""
 
-#: scripts/ui/menus.gd:254
+#: scripts/ui/menus.gd:270
 msgid "Seguir para o quarto de costura"
 msgstr ""
 
-#: scripts/ui/menus.gd:258
+#: scripts/ui/menus.gd:274
 msgid "Debaixo da mesa, a menina aperta as duas mãos contra a boca. Em cima, a máquina começa a correr — alto, mais alto, para cobrir o choro."
 msgstr ""
 
-#: scripts/ui/menus.gd:259
+#: scripts/ui/menus.gd:275
 msgid "Passos no corredor. A voz de Augusto: — Onde está a filha do Vaz?"
 msgstr ""
 
-#: scripts/ui/menus.gd:260
+#: scripts/ui/menus.gd:276
 msgid "Celeste não responde. Celeste nunca mais respondeu."
 msgstr ""
 
-#: scripts/ui/menus.gd:261
+#: scripts/ui/menus.gd:277
 msgid "De madrugada, uma mão me tira debaixo da mesa e me põe num trem. Na plataforma, um bem-te-vi canta."
 msgstr ""
 
-#: scripts/ui/menus.gd:262
+#: scripts/ui/menus.gd:278
 msgid "O vestidinho do baú é do meu tamanho de então. Na gola, em linha amarela: L. V."
 msgstr ""
 
-#: scripts/ui/menus.gd:263
+#: scripts/ui/menus.gd:279
 msgid "A menina sou eu."
 msgstr ""
 
-#: scripts/ui/menus.gd:264
+#: scripts/ui/menus.gd:280
 msgid "Fim do Capítulo 3"
 msgstr ""
 
-#: scripts/ui/menus.gd:265
+#: scripts/ui/menus.gd:281
 msgid "Seguir para a capela"
 msgstr ""
 
-#: scripts/ui/menus.gd:269
+#: scripts/ui/menus.gd:285
 msgid "A cruz de duas travessas range e gira. A carta pesa mais do que o papel."
 msgstr ""
 
-#: scripts/ui/menus.gd:270
+#: scripts/ui/menus.gd:286
 msgid "\"Bento, abrir só depois da minha morte.\" A dinamite foi ordem dele. Ele sabia que os homens estavam lá dentro."
 msgstr ""
 
-#: scripts/ui/menus.gd:271
+#: scripts/ui/menus.gd:287
 msgid "No pé da página, a letra do padre: \"Que alguém de fora veja.\""
 msgstr ""
 
-#: scripts/ui/menus.gd:272
+#: scripts/ui/menus.gd:288
 msgid "Eu sou de fora. E sou daqui: afilhada dos dois que guardaram o segredo."
 msgstr ""
 
-#: scripts/ui/menus.gd:273
+#: scripts/ui/menus.gd:289
 msgid "Do nicho vem um vento frio, com cheiro de terra molhada. A mina passa por baixo desta casa."
 msgstr ""
 
-#: scripts/ui/menus.gd:274
+#: scripts/ui/menus.gd:290
 msgid "Lá no alto, o sino grande ainda vibra pelos 31."
 msgstr ""
 
-#: scripts/ui/menus.gd:275
+#: scripts/ui/menus.gd:291
 msgid "Fim do Capítulo 4"
 msgstr ""
 
-#: scripts/ui/menus.gd:276
+#: scripts/ui/menus.gd:292
 msgid "Seguir para a mina"
 msgstr ""
 
-#: scripts/ui/menus.gd:280
+#: scripts/ui/menus.gd:296
 msgid "Atrás do vagonete, uma menina de sete anos aperta uma boneca de madeira."
 msgstr ""
 
-#: scripts/ui/menus.gd:281
+#: scripts/ui/menus.gd:297
 msgid "Um homem de chapéu, de costas, risca o fósforo. Ao lado dele, o coronel olha o relógio: três horas."
 msgstr ""
 
-#: scripts/ui/menus.gd:282
+#: scripts/ui/menus.gd:298
 msgid "Meu pai passa correndo, sem casaco, para dentro da galeria, gritando os nomes."
 msgstr ""
 
-#: scripts/ui/menus.gd:283
+#: scripts/ui/menus.gd:299
 msgid "No arco da mina, um bem-te-vi canta. O coronel se vira para o vagonete. Ele me viu."
 msgstr ""
 
-#: scripts/ui/menus.gd:284
+#: scripts/ui/menus.gd:300
 msgid "Às 3h17, a terra fecha a boca da galeria nova."
 msgstr ""
 
-#: scripts/ui/menus.gd:285
+#: scripts/ui/menus.gd:301
 msgid "O atestado em branco da botica tinha o meu tamanho."
 msgstr ""
 
-#: scripts/ui/menus.gd:286
+#: scripts/ui/menus.gd:302
 msgid "Eu vi. O bem-te-vi viu. E agora eu lembro."
 msgstr ""
 
-#: scripts/ui/menus.gd:287
+#: scripts/ui/menus.gd:303
 msgid "Fim do Capítulo 5"
 msgstr ""
 
-#: scripts/ui/menus.gd:291
+#: scripts/ui/menus.gd:307
 msgid "O bem-te-vi canta no alto da torre. Atrás de mim, Celeste, de luto, com um carretel de linha amarela na mão."
 msgstr ""
 
-#: scripts/ui/menus.gd:292
+#: scripts/ui/menus.gd:308
 msgid "— Lu. — A voz dela falha, como uma porta que ninguém abre há vinte e cinco anos."
 msgstr ""
 
-#: scripts/ui/menus.gd:293
+#: scripts/ui/menus.gd:309
 msgid "Eu não sabia que lembrava do cheiro dela. Lembro."
 msgstr ""
 
-#: scripts/ui/menus.gd:294
+#: scripts/ui/menus.gd:310
 msgid "O relatório vai para o Rio no trem das 5h10. A Companhia vai cobrar o que pagou, e a família de cada um dos 31 vai saber a causa certa."
 msgstr ""
 
-#: scripts/ui/menus.gd:295
+#: scripts/ui/menus.gd:311
 msgid "No casarão, um por um, os relógios voltam a andar."
 msgstr ""
 
-#: scripts/ui/menus.gd:296
+#: scripts/ui/menus.gd:312
 msgid "O pássaro viu tudo. Agora, todo mundo vai ver."
 msgstr ""
 
-#: scripts/ui/menus.gd:299
+#: scripts/ui/menus.gd:315
 msgid "Celeste me entrega o manto dos nomes, dobrado. Os 31 estão comigo: eu achei cada um."
 msgstr ""
 
-#: scripts/ui/menus.gd:300
+#: scripts/ui/menus.gd:316
 msgid "Fim"
 msgstr ""
 
@@ -5630,6 +5666,10 @@ msgstr ""
 msgid "Minutos"
 msgstr ""
 
+#: scripts/ui/panels/closing_video.gd:45 scripts/ui/panels/intro_panel.gd:79
+msgid "Pular"
+msgstr ""
+
 #: scripts/ui/panels/darkroom_panel.gd:16
 msgid "Retire a chapa quando o marcador estiver na faixa clara."
 msgstr ""
@@ -5662,6 +5702,18 @@ msgstr ""
 msgid "Tarde demais. A chapa escureceu."
 msgstr ""
 
+#: scripts/ui/panels/games_panel.gd:20 scripts/ui/panels/title_screen.gd:106
+msgid "Mais jogos"
+msgstr ""
+
+#: scripts/ui/panels/games_panel.gd:23
+msgid "Outros jogos feitos pela Bentevi Apps."
+msgstr ""
+
+#: scripts/ui/panels/games_panel.gd:74
+msgid "Ver na Google Play"
+msgstr ""
+
 #: scripts/ui/panels/grade_panel.gd:48
 msgid "A grade sobre a página"
 msgstr ""
@@ -5692,10 +5744,6 @@ msgstr ""
 
 #: scripts/ui/panels/intro_panel.gd:18
 msgid "Lúcia Vaz, perita de uma seguradora do Rio, vem avaliar a apólice do coronel. Na mala, uma câmera de fole."
-msgstr ""
-
-#: scripts/ui/panels/intro_panel.gd:79
-msgid "Pular"
 msgstr ""
 
 #: scripts/ui/panels/item_panel.gd:56 scripts/ui/panels/item_panel.gd:165
@@ -5838,19 +5886,19 @@ msgstr ""
 msgid "Abrir a gaveta"
 msgstr ""
 
-#: scripts/ui/panels/title_screen.gd:16
+#: scripts/ui/panels/title_screen.gd:17
 msgid "Continuar · %s"
 msgstr ""
 
-#: scripts/ui/panels/title_screen.gd:54
+#: scripts/ui/panels/title_screen.gd:55
 msgid "O pássaro viu tudo"
 msgstr ""
 
-#: scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/panels/title_screen.gd:66
 msgid "Novo jogo"
 msgstr ""
 
-#: scripts/ui/panels/title_screen.gd:67
+#: scripts/ui/panels/title_screen.gd:68
 msgid "Sair"
 msgstr ""
 

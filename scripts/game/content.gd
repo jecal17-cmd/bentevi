@@ -371,6 +371,24 @@ const CREDITS := [
 	"Em memória dos trabalhadores das minas de Minas Gerais.",
 ]
 
+## Outros jogos da Bentevi Apps, na tela "Mais jogos" do menu principal. Situação conferida em
+## 26/12/2026; o mesmo conteúdo está na Quitanda Zen e na Rota (feira-viva) e em src/jogos.js da
+## Vertente, da Cobertura e da Correnteza: ao mudar aqui, mude lá. Ícones em assets/art/jogos/.
+const OTHER_GAMES := [
+	{"id": "quitanda_zen", "name": "Quitanda Zen", "status": "Na Google Play", "url": "https://play.google.com/store/apps/details?id=com.feiraviva.quitanda",
+		"text": "Junte frutas, queijos e temperos numa viagem calma pelas feiras do Brasil."},
+	{"id": "vertente", "name": "Vertente", "status": "Em desenvolvimento",
+		"text": "Lógica com água: erga o relevo e deixe a água contar se você acertou."},
+	{"id": "cobertura", "name": "Cobertura", "status": "Em desenvolvimento",
+		"text": "Lógica com antenas: ache cada uma pelo sinal que chega aos prédios."},
+	{"id": "correnteza", "name": "Correnteza", "status": "Em desenvolvimento",
+		"text": "Lógica com setas: descubra a corrente e leve o barquinho até a saída."},
+	{"id": "lume", "name": "Lume: o Canto Perdido", "status": "Em desenvolvimento",
+		"text": "Aventura de exploração num mundo grande, cheio de caminhos escondidos."},
+	{"id": "ler_brincando", "name": "Ler Brincando", "status": "Em teste",
+		"text": "Para crianças que estão aprendendo a ler: letras, sílabas e palavras."},
+]
+
 
 static func item_name(id: String) -> String:
 	return I18n.t(ITEMS.get(id, {}).get("name", id))

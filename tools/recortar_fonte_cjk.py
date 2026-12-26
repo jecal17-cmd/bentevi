@@ -6,7 +6,8 @@ traduções usam, cai para 100–200 KB em WOFF2. Rode de novo sempre que um .po
 
 Origem das fontes: pacotes npm @fontsource/noto-serif-{sc,tc,jp,kr} (licença OFL),
 que trazem a fonte em fatias .woff2. Uso:
-  for r in sc tc jp kr; do npm pack @fontsource/noto-serif-$r; done
+  for r in sc tc jp kr; do npm pack @fontsource/noto-serif-$r@5.3.2; done
+(a versão 6.0.0 vem com a fonte incompleta: faltam sinais como ！ e ， no chinês tradicional)
   python3 tools/recortar_fonte_cjk.py /pasta/com/os/tgz
 """
 import pathlib

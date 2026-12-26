@@ -919,6 +919,11 @@ func test_languages() -> void:
 		texts.append(Content.CHAPTERS[c]["title"])
 	for spot in Content.NAME_SPOTS:
 		texts.append(Content.NAME_SPOTS[spot][1])
+	# Tela "Mais jogos": texto e situação traduzidos; todo jogo tem ícone.
+	for game in Content.OTHER_GAMES:
+		texts.append(game["text"])
+		texts.append(game["status"])
+		check(ResourceLoader.exists("res://assets/art/jogos/%s.png" % game["id"]), "ícone de %s em Mais jogos" % game["name"])
 	# Iguais ao português por natureza (nome de planta, nome próprio).
 	var same_ok := ["Mulungu", "Altar"]
 	for l in I18n.LANGUAGES:
