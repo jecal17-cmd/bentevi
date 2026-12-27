@@ -6,6 +6,7 @@ extends Node
 ##   - Android: produto não consumível na Google Play (plugin oficial GodotGooglePlayBilling,
 ##     em addons/). O preço vem da loja, já na moeda do jogador.
 ##   - Web (ou exportação com o recurso "demo"): só a demonstração, sem compra.
+##   - Recurso "teste" (preset "Android Teste"): jogo completo, sem loja.
 ##   - PC: jogo completo (a versão da Steam já é paga na compra).
 ##
 ## A compra fica guardada em user://bentevi_compra.cfg, separada do jogo salvo e das
@@ -57,6 +58,8 @@ func _ready() -> void:
 
 
 static func detect_mode() -> int:
+	if OS.has_feature("teste"):
+		return Mode.FULL
 	if OS.has_feature("web") or OS.has_feature("demo"):
 		return Mode.DEMO
 	if OS.has_feature("android"):

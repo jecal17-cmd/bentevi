@@ -36,6 +36,12 @@ func unlock(chapter: int) -> void:
 		set_value("unlocked_chapter", chapter)
 
 
+## No APK de teste (recurso "teste") todos os capítulos ficam abertos, mesmo depois de
+## "Apagar progresso". Não grava nada: o progresso real continua em unlocked_chapter.
+func is_chapter_unlocked(chapter: int) -> bool:
+	return OS.has_feature("teste") or chapter <= unlocked_chapter
+
+
 func save_settings() -> void:
 	if not save_enabled:
 		return

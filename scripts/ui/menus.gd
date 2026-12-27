@@ -128,7 +128,7 @@ func show_chapters(from_title: bool) -> void:
 	var rows: Array = []
 	for chapter in Content.CHAPTERS:
 		var playable: bool = chapter <= Content.LAST_PLAYABLE_CHAPTER
-		var unlocked: bool = chapter <= Settings.unlocked_chapter
+		var unlocked: bool = Settings.is_chapter_unlocked(chapter)
 		var paid: bool = Store.chapter_allowed(chapter)
 		var label := "Jogar" if playable and unlocked else ("Em breve" if not playable else "Bloqueado")
 		var kind := "play"
