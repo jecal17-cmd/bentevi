@@ -15,7 +15,7 @@ Factsheet
 - Browser demo: https://jecal17-cmd.github.io/bentevi/
 - Testers group: https://groups.google.com/g/testadores-bentevi
 - Android closed test: https://play.google.com/apps/testing/com.benteviapps.bentevi
-- Press contact: {EMAIL}
+- Press contact: jecal17@gmail.com
 
 About Bentevi Apps
 Bentevi Apps is an independent studio from Brazil. BENTEVI is its first game, inspired by atmospheric escape-room games and by the mining history of Minas Gerais.
