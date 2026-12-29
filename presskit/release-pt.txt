@@ -13,8 +13,9 @@ Ficha técnica
 - Duração: 3 a 4 horas
 - Idiomas: Português, inglês, japonês, coreano, chinês simplificado e tradicional
 - Demo no navegador: https://jecal17-cmd.github.io/bentevi/
+- Grupo de testadores: https://groups.google.com/g/testadores-bentevi
 - Teste fechado no Android: https://play.google.com/apps/testing/com.benteviapps.bentevi
-- Contato de imprensa: {EMAIL}
+- Contato de imprensa: jecal17@gmail.com
 
 Sobre a Bentevi Apps
 A Bentevi Apps é um estúdio independente brasileiro. BENTEVI é o primeiro jogo do estúdio, inspirado nos escape rooms de atmosfera surreal e na história das minas de Minas Gerais.

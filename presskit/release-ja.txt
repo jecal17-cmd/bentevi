@@ -13,8 +13,9 @@ Bentevi Appsは、1924年のブラジル・ミナスジェライスを舞台に�
 - プレイ時間: 約3〜4時間
 - 対応言語: 日本語、英語、ポルトガル語、韓国語、中国語（簡体字・繁体字）
 - ブラウザ体験版: https://jecal17-cmd.github.io/bentevi/
+- テスターグループ: https://groups.google.com/g/testadores-bentevi
 - Androidクローズドテスト: https://play.google.com/apps/testing/com.benteviapps.bentevi
-- プレスお問い合わせ: {EMAIL}
+- プレスお問い合わせ: jecal17@gmail.com
 
 Bentevi Appsについて
 Bentevi Appsはブラジルのインディースタジオです。『BENTEVI』はスタジオ初の作品で、雰囲気のある脱出ゲームと、ミナスジェライスの鉱山の歴史から着想を得ています。
