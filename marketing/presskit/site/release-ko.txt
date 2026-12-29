@@ -15,7 +15,7 @@ Bentevi Apps가 1924년 브라질 미나스제라이스를 배경으로 한 방�
 - 브라우저 체험판: https://jecal17-cmd.github.io/bentevi/
 - 테스터 그룹: https://groups.google.com/g/testadores-bentevi
 - Android 비공개 테스트: https://play.google.com/apps/testing/com.benteviapps.bentevi
-- 보도 문의: {EMAIL}
+- 보도 문의: jecal17@gmail.com
 
 Bentevi Apps 소개
 Bentevi Apps는 브라질의 인디 스튜디오입니다. BENTEVI는 스튜디오의 첫 작품으로, 분위기 있는 방탈출 게임과 미나스제라이스 광산의 역사에서 영감을 받았습니다.

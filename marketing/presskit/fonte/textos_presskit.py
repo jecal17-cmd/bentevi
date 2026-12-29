@@ -5,7 +5,7 @@ troque e rode gerar_presskit.py de novo.
 """
 
 CONFIG = {
-    "email": "{EMAIL}",                     # e-mail de imprensa (ainda não definido)
+    "email": "jecal17@gmail.com",  # e-mail de imprensa
     "web": "https://jecal17-cmd.github.io/bentevi/",
     "teste": "https://play.google.com/apps/testing/com.benteviapps.bentevi",
     "grupo": "https://groups.google.com/g/testadores-bentevi",  # Grupo do Google do teste fechado

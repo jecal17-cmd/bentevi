@@ -15,7 +15,7 @@ Bentevi Apps 宣布開啟《BENTEVI》的封閉測試。這是一款以1924年�
 - 網頁試玩版: https://jecal17-cmd.github.io/bentevi/
 - 測試者群組: https://groups.google.com/g/testadores-bentevi
 - Android 封閉測試: https://play.google.com/apps/testing/com.benteviapps.bentevi
-- 媒體聯絡: {EMAIL}
+- 媒體聯絡: jecal17@gmail.com
 
 關於 Bentevi Apps
 Bentevi Apps 是一家來自巴西的獨立工作室。《BENTEVI》是工作室的首款作品，靈感來自氛圍感十足的密室逃脫遊戲，以及米納斯吉拉斯的礦業歷史。
