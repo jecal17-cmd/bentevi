@@ -1919,6 +1919,42 @@ msgstr "Godot 엔진으로 제작."
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr "미나스제라이스 광산 노동자들을 기억하며."
 
+#: scripts/game/content.gd:378
+msgid "Na Google Play"
+msgstr "Google Play에서 제공 중"
+
+#: scripts/game/content.gd:379
+msgid "Junte frutas, queijos e temperos numa viagem calma pelas feiras do Brasil."
+msgstr "과일과 치즈, 향신료를 합치며 브라질의 시장을 느긋하게 여행합니다."
+
+#: scripts/game/content.gd:380 scripts/game/content.gd:382 scripts/game/content.gd:384
+msgid "Em desenvolvimento"
+msgstr "개발 중"
+
+#: scripts/game/content.gd:381
+msgid "Lógica com água: erga o relevo e deixe a água contar se você acertou."
+msgstr "물의 논리 퍼즐: 지형을 쌓으면 맞았는지 물이 알려 줍니다."
+
+#: scripts/game/content.gd:383
+msgid "Lógica com antenas: ache cada uma pelo sinal que chega aos prédios."
+msgstr "안테나 논리 퍼즐: 건물에 닿는 신호로 안테나를 하나씩 찾아냅니다."
+
+#: scripts/game/content.gd:385
+msgid "Lógica com setas: descubra a corrente e leve o barquinho até a saída."
+msgstr "화살표 논리 퍼즐: 물살의 방향을 알아내 작은 배를 출구로 이끕니다."
+
+#: scripts/game/content.gd:387
+msgid "Aventura de exploração num mundo grande, cheio de caminhos escondidos."
+msgstr "숨은 길로 가득한 넓은 세계를 탐험하는 모험입니다."
+
+#: scripts/game/content.gd:388
+msgid "Em teste"
+msgstr "테스트 중"
+
+#: scripts/game/content.gd:389
+msgid "Para crianças que estão aprendendo a ler: letras, sílabas e palavras."
+msgstr "글을 배우기 시작한 아이를 위한 게임(포르투갈어): 글자, 음절, 낱말을 익힙니다."
+
 #: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:35 scripts/game/hotspots.gd:72
 msgid "Janela"
 msgstr "창문"
@@ -5227,7 +5263,7 @@ msgstr "여행 가방이 열렸다. 내 주름상자 카메라, 유리 건판 �
 msgid "Nome %d de 31: %s."
 msgstr "이름 %d / 31: %s."
 
-#: scripts/main.gd:135 scripts/ui/menus.gd:93
+#: scripts/main.gd:135 scripts/ui/menus.gd:97
 msgid "Caderno"
 msgstr "수첩"
 
@@ -5235,7 +5271,7 @@ msgstr "수첩"
 msgid "Dica"
 msgstr "힌트"
 
-#: scripts/main.gd:143 scripts/ui/menus.gd:231 scripts/ui/menus.gd:243
+#: scripts/main.gd:143 scripts/ui/menus.gd:247 scripts/ui/menus.gd:259
 msgid "Menu"
 msgstr "메뉴"
 
@@ -5259,299 +5295,299 @@ msgstr "1899년, 사진 속"
 msgid "Fotografar (%d)"
 msgstr "촬영 (%d)"
 
-#: scripts/main.gd:387
+#: scripts/main.gd:392
 msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
 msgstr "%s을(를) 손에 들었다. 장면을 눌러 사용하거나, 아이템을 다시 눌러 살펴보자."
 
-#: scripts/ui/menus.gd:69
+#: scripts/ui/menus.gd:73
 msgid "Começar de novo?"
 msgstr "처음부터 다시 할까요?"
 
-#: scripts/ui/menus.gd:69
+#: scripts/ui/menus.gd:73
 msgid "Sim, apagar o jogo salvo"
 msgstr "네, 저장된 게임 삭제"
 
-#: scripts/ui/menus.gd:69 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
+#: scripts/ui/menus.gd:73 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
 msgid "Voltar"
 msgstr "뒤로"
 
-#: scripts/ui/menus.gd:70
+#: scripts/ui/menus.gd:74
 msgid "O jogo salvo (%s) será substituído."
 msgstr "저장된 게임(%s)을 덮어씁니다."
 
-#: scripts/ui/menus.gd:93
+#: scripts/ui/menus.gd:97
 msgid "Pausa"
 msgstr "일시 정지"
 
-#: scripts/ui/menus.gd:93 scripts/ui/menus.gd:151 scripts/ui/menus.gd:195
+#: scripts/ui/menus.gd:97 scripts/ui/menus.gd:155 scripts/ui/menus.gd:207
 msgid "Continuar"
 msgstr "계속하기"
 
-#: scripts/ui/menus.gd:93 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:97 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:66
 msgid "Configurações"
 msgstr "설정"
 
-#: scripts/ui/menus.gd:93
+#: scripts/ui/menus.gd:97
 msgid "Menu principal"
 msgstr "메인 메뉴"
 
-#: scripts/ui/menus.gd:132
+#: scripts/ui/menus.gd:136
 msgid "Jogar"
 msgstr "플레이"
 
-#: scripts/ui/menus.gd:132
+#: scripts/ui/menus.gd:136
 msgid "Em breve"
 msgstr "곧 공개"
 
-#: scripts/ui/menus.gd:132
+#: scripts/ui/menus.gd:136
 msgid "Bloqueado"
 msgstr "잠김"
 
-#: scripts/ui/menus.gd:136
+#: scripts/ui/menus.gd:140
 msgid " · termine o capítulo anterior"
 msgstr " · 이전 장을 끝내세요"
 
-#: scripts/ui/menus.gd:138 scripts/ui/panels/unlock_panel.gd:89
+#: scripts/ui/menus.gd:142 scripts/ui/panels/unlock_panel.gd:89
 msgid "Desbloquear"
 msgstr "잠금 해제"
 
-#: scripts/ui/menus.gd:140
+#: scripts/ui/menus.gd:144
 msgid " · jogo completo"
 msgstr " · 정식판"
 
-#: scripts/ui/menus.gd:143 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:147 scripts/ui/panels/title_screen.gd:66
 msgid "Capítulos"
 msgstr "장 선택"
 
-#: scripts/ui/menus.gd:186 scripts/ui/menus.gd:301 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:190 scripts/ui/menus.gd:317 scripts/ui/panels/title_screen.gd:66
 msgid "Créditos"
 msgstr "제작진"
 
-#: scripts/ui/menus.gd:201
+#: scripts/ui/menus.gd:213
 msgid "De volta a %s."
 msgstr "다시 %s(으)로."
 
-#: scripts/ui/menus.gd:215
+#: scripts/ui/menus.gd:227
 msgid "Uma estação vazia. Minha mala. Lá fora, um pássaro insiste: bem-te-vi."
 msgstr "텅 빈 기차역. 내 여행 가방. 밖에서 새 한 마리가 끈질기게 운다: bem-te-vi."
 
-#: scripts/ui/menus.gd:226
+#: scripts/ui/menus.gd:242
 msgid "Um apito corta a noite. Uma carruagem para diante da estação."
 msgstr "기적 소리가 밤을 가른다. 마차 한 대가 역 앞에 선다."
 
-#: scripts/ui/menus.gd:227
+#: scripts/ui/menus.gd:243
 msgid "O cocheiro tira o chapéu, sem surpresa nenhuma:"
 msgstr "마부가 모자를 벗는다. 조금도 놀라지 않은 얼굴이다:"
 
-#: scripts/ui/menus.gd:228
+#: scripts/ui/menus.gd:244
 msgid "— Dona Lúcia. Faz vinte e cinco anos que esperamos a senhora."
 msgstr "— Lúcia 아가씨. 이십오 년 동안 기다렸습니다."
 
-#: scripts/ui/menus.gd:229
+#: scripts/ui/menus.gd:245
 msgid "No alto do relógio parado, o bem-te-vi canta uma vez."
 msgstr "멈춘 시계 꼭대기에서 bem-te-vi가 한 번 운다."
 
-#: scripts/ui/menus.gd:230
+#: scripts/ui/menus.gd:246
 msgid "Fim do prólogo"
 msgstr "프롤로그 끝"
 
-#: scripts/ui/menus.gd:230 scripts/ui/menus.gd:242 scripts/ui/menus.gd:253
+#: scripts/ui/menus.gd:246 scripts/ui/menus.gd:258 scripts/ui/menus.gd:269
 msgid "Nomes dos mineiros encontrados: %d de 31."
 msgstr "찾은 광부 이름: %d / 31."
 
-#: scripts/ui/menus.gd:231 scripts/ui/menus.gd:288
+#: scripts/ui/menus.gd:247 scripts/ui/menus.gd:304
 msgid "Seguir para o casarão"
 msgstr "저택으로 가기"
 
-#: scripts/ui/menus.gd:236
+#: scripts/ui/menus.gd:252
 msgid "O fecho cede. A tampa range."
 msgstr "걸쇠가 풀린다. 뚜껑이 삐걱거린다."
 
-#: scripts/ui/menus.gd:237
+#: scripts/ui/menus.gd:253
 msgid "Dentro, o coronel de terno preto. Da boca entreaberta escorre terra escura — terra da mina."
 msgstr "안에는 검은 양복을 입은 대령. 반쯤 벌린 입에서 검은 흙이 흘러나온다 — 광산의 흙."
 
-#: scripts/ui/menus.gd:238
+#: scripts/ui/menus.gd:254
 msgid "No meio dela, brilha uma pepita de ouro."
 msgstr "그 한가운데서 금덩이가 빛난다."
 
-#: scripts/ui/menus.gd:239
+#: scripts/ui/menus.gd:255
 msgid "Atrás de mim, a voz de Dona Ester:"
 msgstr "등 뒤에서 Ester 부인의 목소리:"
 
-#: scripts/ui/menus.gd:240
+#: scripts/ui/menus.gd:256
 msgid "— Agora a senhora sabe por que todos os relógios param às 3h17."
 msgstr "— 이제 아시겠지요, 왜 모든 시계가 3시 17분에 멈추는지."
 
-#: scripts/ui/menus.gd:241
+#: scripts/ui/menus.gd:257
 msgid "Quando me viro, ela já não está. A porta do corredor ficou aberta. Lá dentro, cheiro de álcool e ervas."
 msgstr "돌아보니 그녀는 이미 없다. 복도 문이 열려 있다. 안쪽에서 알코올과 약초 냄새가 난다."
 
-#: scripts/ui/menus.gd:242
+#: scripts/ui/menus.gd:258
 msgid "Fim do Capítulo 1"
 msgstr "1장 끝"
 
-#: scripts/ui/menus.gd:243 scripts/ui/menus.gd:315
+#: scripts/ui/menus.gd:259 scripts/ui/menus.gd:340
 msgid "Seguir para a botica"
 msgstr "약방으로 가기"
 
-#: scripts/ui/menus.gd:247
+#: scripts/ui/menus.gd:263
 msgid "O vapor sobe do almofariz. Eu conheço este cheiro."
 msgstr "막자사발에서 김이 오른다. 나는 이 냄새를 안다."
 
-#: scripts/ui/menus.gd:248
+#: scripts/ui/menus.gd:264
 msgid "Uma xícara pequena. Uma mão de homem. Uma voz calma, perto demais:"
 msgstr "작은 잔. 남자의 손. 너무 가까이서 들리는 차분한 목소리:"
 
-#: scripts/ui/menus.gd:249
+#: scripts/ui/menus.gd:265
 msgid "— Beba, menina. Amanhã você não vai lembrar de nada."
 msgstr "— 마시렴, 꼬마야. 내일이면 아무것도 기억하지 못할 거야."
 
-#: scripts/ui/menus.gd:250
+#: scripts/ui/menus.gd:266
 msgid "Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto."
 msgstr "서랍 속에 진단서 서른한 장. 모두 8월 14일. 모두 “열병”. 모두 Augusto의 서명."
 
-#: scripts/ui/menus.gd:251
+#: scripts/ui/menus.gd:267
 msgid "Embaixo da ordem do coronel, a letra de Augusto: \"Esquecer basta.\""
 msgstr "대령의 명령 아래에 Augusto의 글씨: \"잊는 것으로 충분합니다.\""
 
-#: scripts/ui/menus.gd:252
+#: scripts/ui/menus.gd:268
 msgid "No corredor, alguém pedala uma máquina de costura no escuro."
 msgstr "복도에서 누군가 어둠 속에서 재봉틀을 밟는다."
 
-#: scripts/ui/menus.gd:253
+#: scripts/ui/menus.gd:269
 msgid "Fim do Capítulo 2"
 msgstr "2장 끝"
 
-#: scripts/ui/menus.gd:254
+#: scripts/ui/menus.gd:270
 msgid "Seguir para o quarto de costura"
 msgstr "바느질 방으로 가기"
 
-#: scripts/ui/menus.gd:258
+#: scripts/ui/menus.gd:274
 msgid "Debaixo da mesa, a menina aperta as duas mãos contra a boca. Em cima, a máquina começa a correr — alto, mais alto, para cobrir o choro."
 msgstr "탁자 밑에서 여자아이가 두 손으로 입을 꽉 누른다. 위에서 재봉틀이 돌기 시작한다 — 크게, 더 크게, 울음소리를 덮으려고."
 
-#: scripts/ui/menus.gd:259
+#: scripts/ui/menus.gd:275
 msgid "Passos no corredor. A voz de Augusto: — Onde está a filha do Vaz?"
 msgstr "복도에 발소리. Augusto의 목소리: — Vaz의 딸은 어디 있지?"
 
-#: scripts/ui/menus.gd:260
+#: scripts/ui/menus.gd:276
 msgid "Celeste não responde. Celeste nunca mais respondeu."
 msgstr "Celeste는 대답하지 않는다. Celeste는 다시는 대답하지 않았다."
 
-#: scripts/ui/menus.gd:261
+#: scripts/ui/menus.gd:277
 msgid "De madrugada, uma mão me tira debaixo da mesa e me põe num trem. Na plataforma, um bem-te-vi canta."
 msgstr "새벽에 누군가의 손이 나를 탁자 밑에서 꺼내 기차에 태운다. 승강장에서 bem-te-vi가 운다."
 
-#: scripts/ui/menus.gd:262
+#: scripts/ui/menus.gd:278
 msgid "O vestidinho do baú é do meu tamanho de então. Na gola, em linha amarela: L. V."
 msgstr "트렁크의 작은 드레스는 그때의 내 치수다. 옷깃에 노란 실로: L. V."
 
-#: scripts/ui/menus.gd:263
+#: scripts/ui/menus.gd:279
 msgid "A menina sou eu."
 msgstr "그 여자아이는 나다."
 
-#: scripts/ui/menus.gd:264
+#: scripts/ui/menus.gd:280
 msgid "Fim do Capítulo 3"
 msgstr "3장 끝"
 
-#: scripts/ui/menus.gd:265
+#: scripts/ui/menus.gd:281
 msgid "Seguir para a capela"
 msgstr "경당으로 가기"
 
-#: scripts/ui/menus.gd:269
+#: scripts/ui/menus.gd:285
 msgid "A cruz de duas travessas range e gira. A carta pesa mais do que o papel."
 msgstr "가로대 둘인 십자가가 삐걱이며 돈다. 편지는 종이보다 무겁다."
 
-#: scripts/ui/menus.gd:270
+#: scripts/ui/menus.gd:286
 msgid "\"Bento, abrir só depois da minha morte.\" A dinamite foi ordem dele. Ele sabia que os homens estavam lá dentro."
 msgstr "“Bento에게, 내가 죽은 뒤에만 열 것.” 다이너마이트는 그의 명령이었다. 그는 사람들이 안에 있는 걸 알았다."
 
-#: scripts/ui/menus.gd:271
+#: scripts/ui/menus.gd:287
 msgid "No pé da página, a letra do padre: \"Que alguém de fora veja.\""
 msgstr "쪽 아래에 신부의 필체: “바깥의 누군가가 보기를.”"
 
-#: scripts/ui/menus.gd:272
+#: scripts/ui/menus.gd:288
 msgid "Eu sou de fora. E sou daqui: afilhada dos dois que guardaram o segredo."
 msgstr "나는 바깥사람이다. 그리고 이곳 사람이다. 비밀을 지킨 두 사람의 대녀다."
 
-#: scripts/ui/menus.gd:273
+#: scripts/ui/menus.gd:289
 msgid "Do nicho vem um vento frio, com cheiro de terra molhada. A mina passa por baixo desta casa."
 msgstr "벽감에서 젖은 흙냄새 나는 찬바람이 분다. 광산이 이 집 아래로 지나간다."
 
-#: scripts/ui/menus.gd:274
+#: scripts/ui/menus.gd:290
 msgid "Lá no alto, o sino grande ainda vibra pelos 31."
 msgstr "저 위에서 큰 종이 아직 31명을 위해 떨리고 있다."
 
-#: scripts/ui/menus.gd:275
+#: scripts/ui/menus.gd:291
 msgid "Fim do Capítulo 4"
 msgstr "4장 끝"
 
-#: scripts/ui/menus.gd:276
+#: scripts/ui/menus.gd:292
 msgid "Seguir para a mina"
 msgstr "광산으로 가기"
 
-#: scripts/ui/menus.gd:280
+#: scripts/ui/menus.gd:296
 msgid "Atrás do vagonete, uma menina de sete anos aperta uma boneca de madeira."
 msgstr "광차 뒤에서 일곱 살 여자아이가 나무 인형을 꼭 쥐고 있다."
 
-#: scripts/ui/menus.gd:281
+#: scripts/ui/menus.gd:297
 msgid "Um homem de chapéu, de costas, risca o fósforo. Ao lado dele, o coronel olha o relógio: três horas."
 msgstr "모자를 쓴 남자가 등을 돌린 채 성냥을 긋는다. 그 옆에서 대령이 시계를 본다. 세 시."
 
-#: scripts/ui/menus.gd:282
+#: scripts/ui/menus.gd:298
 msgid "Meu pai passa correndo, sem casaco, para dentro da galeria, gritando os nomes."
 msgstr "아버지가 외투도 없이 달려 지나간다. 이름들을 외치며 갱도 안으로."
 
-#: scripts/ui/menus.gd:283
+#: scripts/ui/menus.gd:299
 msgid "No arco da mina, um bem-te-vi canta. O coronel se vira para o vagonete. Ele me viu."
 msgstr "갱구 아치에서 bem-te-vi가 운다. 대령이 광차 쪽으로 돌아선다. 그가 나를 보았다."
 
-#: scripts/ui/menus.gd:284
+#: scripts/ui/menus.gd:300
 msgid "Às 3h17, a terra fecha a boca da galeria nova."
 msgstr "3시 17분, 흙이 새 갱도의 입구를 막는다."
 
-#: scripts/ui/menus.gd:285
+#: scripts/ui/menus.gd:301
 msgid "O atestado em branco da botica tinha o meu tamanho."
 msgstr "약방의 빈 사망 진단서는 내 몸에 맞춘 것이었다."
 
-#: scripts/ui/menus.gd:286
+#: scripts/ui/menus.gd:302
 msgid "Eu vi. O bem-te-vi viu. E agora eu lembro."
 msgstr "나는 보았다. bem-te-vi도 보았다. 그리고 이제 나는 기억한다."
 
-#: scripts/ui/menus.gd:287
+#: scripts/ui/menus.gd:303
 msgid "Fim do Capítulo 5"
 msgstr "5장 끝"
 
-#: scripts/ui/menus.gd:291
+#: scripts/ui/menus.gd:307
 msgid "O bem-te-vi canta no alto da torre. Atrás de mim, Celeste, de luto, com um carretel de linha amarela na mão."
 msgstr "탑 꼭대기에서 Bem-te-vi가 운다. 내 뒤에는 상복 차림의 Celeste, 손에 노란 실패를 들고 있다."
 
-#: scripts/ui/menus.gd:292
+#: scripts/ui/menus.gd:308
 msgid "— Lu. — A voz dela falha, como uma porta que ninguém abre há vinte e cinco anos."
 msgstr "— Lu. — 목소리가 갈라진다. 25년 동안 아무도 열지 않은 문처럼."
 
-#: scripts/ui/menus.gd:293
+#: scripts/ui/menus.gd:309
 msgid "Eu não sabia que lembrava do cheiro dela. Lembro."
 msgstr "그녀의 냄새를 기억하는 줄 몰랐다. 기억한다."
 
-#: scripts/ui/menus.gd:294
+#: scripts/ui/menus.gd:310
 msgid "O relatório vai para o Rio no trem das 5h10. A Companhia vai cobrar o que pagou, e a família de cada um dos 31 vai saber a causa certa."
 msgstr "보고서는 5시 10분 기차로 리우에 간다. 회사는 지급한 돈을 돌려받고, 31명 각자의 가족은 올바른 사인을 알게 될 것이다."
 
-#: scripts/ui/menus.gd:295
+#: scripts/ui/menus.gd:311
 msgid "No casarão, um por um, os relógios voltam a andar."
 msgstr "저택에서, 하나씩, 시계들이 다시 가기 시작한다."
 
-#: scripts/ui/menus.gd:296
+#: scripts/ui/menus.gd:312
 msgid "O pássaro viu tudo. Agora, todo mundo vai ver."
 msgstr "새는 모든 것을 보았다. 이제는 모두가 보게 될 것이다."
 
-#: scripts/ui/menus.gd:299
+#: scripts/ui/menus.gd:315
 msgid "Celeste me entrega o manto dos nomes, dobrado. Os 31 estão comigo: eu achei cada um."
 msgstr "Celeste가 접은 이름의 망토를 건넨다. 31명은 나와 함께 있다. 한 사람도 빠짐없이, 내가 찾았다."
 
-#: scripts/ui/menus.gd:300
+#: scripts/ui/menus.gd:316
 msgid "Fim"
 msgstr "끝"
 
@@ -5631,6 +5667,10 @@ msgstr "시"
 msgid "Minutos"
 msgstr "분"
 
+#: scripts/ui/panels/closing_video.gd:45 scripts/ui/panels/intro_panel.gd:79
+msgid "Pular"
+msgstr "건너뛰기"
+
 #: scripts/ui/panels/darkroom_panel.gd:16
 msgid "Retire a chapa quando o marcador estiver na faixa clara."
 msgstr "표시가 밝은 띠에 있을 때 건판을 꺼내자."
@@ -5663,6 +5703,18 @@ msgstr "너무 일렀다. 건판이 아직 거의 하얗다."
 msgid "Tarde demais. A chapa escureceu."
 msgstr "너무 늦었다. 건판이 검게 변했다."
 
+#: scripts/ui/panels/games_panel.gd:20 scripts/ui/panels/title_screen.gd:106
+msgid "Mais jogos"
+msgstr "다른 게임"
+
+#: scripts/ui/panels/games_panel.gd:23
+msgid "Outros jogos feitos pela Bentevi Apps."
+msgstr "Bentevi Apps가 만든 다른 게임입니다."
+
+#: scripts/ui/panels/games_panel.gd:74
+msgid "Ver na Google Play"
+msgstr "Google Play에서 보기"
+
 #: scripts/ui/panels/grade_panel.gd:48
 msgid "A grade sobre a página"
 msgstr "쪽 위에 올린 창살"
@@ -5694,10 +5746,6 @@ msgstr "그보다 스물다섯 해 전, 1899년 8월 14일, 광산이 무너졌�
 #: scripts/ui/panels/intro_panel.gd:18
 msgid "Lúcia Vaz, perita de uma seguradora do Rio, vem avaliar a apólice do coronel. Na mala, uma câmera de fole."
 msgstr "리우의 보험회사 손해사정인 Lúcia Vaz가 대령의 보험을 심사하러 온다. 가방 안에는 주름상자 카메라 한 대."
-
-#: scripts/ui/panels/intro_panel.gd:79
-msgid "Pular"
-msgstr "건너뛰기"
 
 #: scripts/ui/panels/item_panel.gd:56 scripts/ui/panels/item_panel.gd:165
 msgid "Virar"
@@ -5839,19 +5887,19 @@ msgstr "모두 올리기"
 msgid "Abrir a gaveta"
 msgstr "서랍 열기"
 
-#: scripts/ui/panels/title_screen.gd:16
+#: scripts/ui/panels/title_screen.gd:17
 msgid "Continuar · %s"
 msgstr "계속하기 · %s"
 
-#: scripts/ui/panels/title_screen.gd:54
+#: scripts/ui/panels/title_screen.gd:55
 msgid "O pássaro viu tudo"
 msgstr "새는 모든 것을 보았다"
 
-#: scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/panels/title_screen.gd:66
 msgid "Novo jogo"
 msgstr "새 게임"
 
-#: scripts/ui/panels/title_screen.gd:67
+#: scripts/ui/panels/title_screen.gd:68
 msgid "Sair"
 msgstr "종료"
 

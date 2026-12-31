@@ -1919,6 +1919,42 @@ msgstr "Godot エンジンで制作。"
 msgid "Em memória dos trabalhadores das minas de Minas Gerais."
 msgstr "ミナスジェライスの鉱山労働者たちに捧ぐ。"
 
+#: scripts/game/content.gd:378
+msgid "Na Google Play"
+msgstr "Google Play で配信中"
+
+#: scripts/game/content.gd:379
+msgid "Junte frutas, queijos e temperos numa viagem calma pelas feiras do Brasil."
+msgstr "果物やチーズ、スパイスを合わせながら、ブラジルの市場をのんびり旅します。"
+
+#: scripts/game/content.gd:380 scripts/game/content.gd:382 scripts/game/content.gd:384
+msgid "Em desenvolvimento"
+msgstr "開発中"
+
+#: scripts/game/content.gd:381
+msgid "Lógica com água: erga o relevo e deixe a água contar se você acertou."
+msgstr "水の論理パズル。地形を築けば、正しいかどうかは水の流れが教えてくれます。"
+
+#: scripts/game/content.gd:383
+msgid "Lógica com antenas: ache cada uma pelo sinal que chega aos prédios."
+msgstr "アンテナの論理パズル。建物に届く電波を手がかりに、すべてのアンテナを見つけます。"
+
+#: scripts/game/content.gd:385
+msgid "Lógica com setas: descubra a corrente e leve o barquinho até a saída."
+msgstr "矢印の論理パズル。流れの向きを読み解き、小舟を出口まで導きます。"
+
+#: scripts/game/content.gd:387
+msgid "Aventura de exploração num mundo grande, cheio de caminhos escondidos."
+msgstr "隠し道に満ちた広い世界を探索する冒険です。"
+
+#: scripts/game/content.gd:388
+msgid "Em teste"
+msgstr "テスト中"
+
+#: scripts/game/content.gd:389
+msgid "Para crianças que estão aprendendo a ler: letras, sílabas e palavras."
+msgstr "文字を学び始めた子ども向け（ポルトガル語）。文字、音節、単語を学びます。"
+
 #: scripts/game/hotspots.gd:10 scripts/game/hotspots.gd:35 scripts/game/hotspots.gd:72
 msgid "Janela"
 msgstr "窓"
@@ -5227,7 +5263,7 @@ msgstr "トランクが開いた。私の蛇腹カメラ、ガラス乾板三枚
 msgid "Nome %d de 31: %s."
 msgstr "名前 %d / 31：%s。"
 
-#: scripts/main.gd:135 scripts/ui/menus.gd:93
+#: scripts/main.gd:135 scripts/ui/menus.gd:97
 msgid "Caderno"
 msgstr "手帳"
 
@@ -5235,7 +5271,7 @@ msgstr "手帳"
 msgid "Dica"
 msgstr "ヒント"
 
-#: scripts/main.gd:143 scripts/ui/menus.gd:231 scripts/ui/menus.gd:243
+#: scripts/main.gd:143 scripts/ui/menus.gd:247 scripts/ui/menus.gd:259
 msgid "Menu"
 msgstr "メニュー"
 
@@ -5259,299 +5295,299 @@ msgstr "1899年、写真の中"
 msgid "Fotografar (%d)"
 msgstr "撮影（%d）"
 
-#: scripts/main.gd:387
+#: scripts/main.gd:392
 msgid "%s na mão. Toque na cena para usar, ou toque de novo no item para examinar."
 msgstr "%sを手に持った。シーンをタップして使うか、もう一度アイテムをタップして調べよう。"
 
-#: scripts/ui/menus.gd:69
+#: scripts/ui/menus.gd:73
 msgid "Começar de novo?"
 msgstr "最初からやり直す？"
 
-#: scripts/ui/menus.gd:69
+#: scripts/ui/menus.gd:73
 msgid "Sim, apagar o jogo salvo"
 msgstr "はい、セーブデータを消す"
 
-#: scripts/ui/menus.gd:69 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
+#: scripts/ui/menus.gd:73 scripts/ui/panels/balance_panel.gd:91 scripts/ui/panels/choice_panel.gd:83
 msgid "Voltar"
 msgstr "戻る"
 
-#: scripts/ui/menus.gd:70
+#: scripts/ui/menus.gd:74
 msgid "O jogo salvo (%s) será substituído."
 msgstr "セーブデータ（%s）は上書きされます。"
 
-#: scripts/ui/menus.gd:93
+#: scripts/ui/menus.gd:97
 msgid "Pausa"
 msgstr "ポーズ"
 
-#: scripts/ui/menus.gd:93 scripts/ui/menus.gd:151 scripts/ui/menus.gd:195
+#: scripts/ui/menus.gd:97 scripts/ui/menus.gd:155 scripts/ui/menus.gd:207
 msgid "Continuar"
 msgstr "続ける"
 
-#: scripts/ui/menus.gd:93 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:97 scripts/ui/panels/settings_panel.gd:19 scripts/ui/panels/title_screen.gd:66
 msgid "Configurações"
 msgstr "設定"
 
-#: scripts/ui/menus.gd:93
+#: scripts/ui/menus.gd:97
 msgid "Menu principal"
 msgstr "メインメニュー"
 
-#: scripts/ui/menus.gd:132
+#: scripts/ui/menus.gd:136
 msgid "Jogar"
 msgstr "プレイ"
 
-#: scripts/ui/menus.gd:132
+#: scripts/ui/menus.gd:136
 msgid "Em breve"
 msgstr "近日公開"
 
-#: scripts/ui/menus.gd:132
+#: scripts/ui/menus.gd:136
 msgid "Bloqueado"
 msgstr "未解放"
 
-#: scripts/ui/menus.gd:136
+#: scripts/ui/menus.gd:140
 msgid " · termine o capítulo anterior"
 msgstr " · 前の章をクリアしてください"
 
-#: scripts/ui/menus.gd:138 scripts/ui/panels/unlock_panel.gd:89
+#: scripts/ui/menus.gd:142 scripts/ui/panels/unlock_panel.gd:89
 msgid "Desbloquear"
 msgstr "解除する"
 
-#: scripts/ui/menus.gd:140
+#: scripts/ui/menus.gd:144
 msgid " · jogo completo"
 msgstr " · 完全版"
 
-#: scripts/ui/menus.gd:143 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:147 scripts/ui/panels/title_screen.gd:66
 msgid "Capítulos"
 msgstr "章"
 
-#: scripts/ui/menus.gd:186 scripts/ui/menus.gd:301 scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/menus.gd:190 scripts/ui/menus.gd:317 scripts/ui/panels/title_screen.gd:66
 msgid "Créditos"
 msgstr "クレジット"
 
-#: scripts/ui/menus.gd:201
+#: scripts/ui/menus.gd:213
 msgid "De volta a %s."
 msgstr "%sに戻ってきた。"
 
-#: scripts/ui/menus.gd:215
+#: scripts/ui/menus.gd:227
 msgid "Uma estação vazia. Minha mala. Lá fora, um pássaro insiste: bem-te-vi."
 msgstr "誰もいない駅。私のトランク。外で、一羽の鳥がしつこく鳴いている：bem-te-vi。"
 
-#: scripts/ui/menus.gd:226
+#: scripts/ui/menus.gd:242
 msgid "Um apito corta a noite. Uma carruagem para diante da estação."
 msgstr "汽笛が夜を裂く。馬車が駅の前に止まる。"
 
-#: scripts/ui/menus.gd:227
+#: scripts/ui/menus.gd:243
 msgid "O cocheiro tira o chapéu, sem surpresa nenhuma:"
 msgstr "御者は帽子を取った。少しも驚いた様子はない："
 
-#: scripts/ui/menus.gd:228
+#: scripts/ui/menus.gd:244
 msgid "— Dona Lúcia. Faz vinte e cinco anos que esperamos a senhora."
 msgstr "— Lúcia さま。二十五年、お待ちしておりました。"
 
-#: scripts/ui/menus.gd:229
+#: scripts/ui/menus.gd:245
 msgid "No alto do relógio parado, o bem-te-vi canta uma vez."
 msgstr "止まった時計の上で、bem-te-vi が一度だけ鳴く。"
 
-#: scripts/ui/menus.gd:230
+#: scripts/ui/menus.gd:246
 msgid "Fim do prólogo"
 msgstr "序章 完"
 
-#: scripts/ui/menus.gd:230 scripts/ui/menus.gd:242 scripts/ui/menus.gd:253
+#: scripts/ui/menus.gd:246 scripts/ui/menus.gd:258 scripts/ui/menus.gd:269
 msgid "Nomes dos mineiros encontrados: %d de 31."
 msgstr "見つけた鉱夫の名前：%d / 31。"
 
-#: scripts/ui/menus.gd:231 scripts/ui/menus.gd:288
+#: scripts/ui/menus.gd:247 scripts/ui/menus.gd:304
 msgid "Seguir para o casarão"
 msgstr "屋敷へ向かう"
 
-#: scripts/ui/menus.gd:236
+#: scripts/ui/menus.gd:252
 msgid "O fecho cede. A tampa range."
 msgstr "留め金が外れる。蓋がきしむ。"
 
-#: scripts/ui/menus.gd:237
+#: scripts/ui/menus.gd:253
 msgid "Dentro, o coronel de terno preto. Da boca entreaberta escorre terra escura — terra da mina."
 msgstr "中には、黒い背広の大佐。半開きの口から黒い土がこぼれている——鉱山の土。"
 
-#: scripts/ui/menus.gd:238
+#: scripts/ui/menus.gd:254
 msgid "No meio dela, brilha uma pepita de ouro."
 msgstr "その真ん中で、金塊が光っている。"
 
-#: scripts/ui/menus.gd:239
+#: scripts/ui/menus.gd:255
 msgid "Atrás de mim, a voz de Dona Ester:"
 msgstr "背後から、Ester 夫人の声："
 
-#: scripts/ui/menus.gd:240
+#: scripts/ui/menus.gd:256
 msgid "— Agora a senhora sabe por que todos os relógios param às 3h17."
 msgstr "— これで、なぜ時計がみな3時17分で止まるのか、おわかりでしょう。"
 
-#: scripts/ui/menus.gd:241
+#: scripts/ui/menus.gd:257
 msgid "Quando me viro, ela já não está. A porta do corredor ficou aberta. Lá dentro, cheiro de álcool e ervas."
 msgstr "振り返ると、彼女はもういない。廊下の扉が開いたままだ。奥から、アルコールと薬草の匂い。"
 
-#: scripts/ui/menus.gd:242
+#: scripts/ui/menus.gd:258
 msgid "Fim do Capítulo 1"
 msgstr "第1章 完"
 
-#: scripts/ui/menus.gd:243 scripts/ui/menus.gd:315
+#: scripts/ui/menus.gd:259 scripts/ui/menus.gd:340
 msgid "Seguir para a botica"
 msgstr "薬局へ向かう"
 
-#: scripts/ui/menus.gd:247
+#: scripts/ui/menus.gd:263
 msgid "O vapor sobe do almofariz. Eu conheço este cheiro."
 msgstr "乳鉢から湯気が立ちのぼる。私はこの匂いを知っている。"
 
-#: scripts/ui/menus.gd:248
+#: scripts/ui/menus.gd:264
 msgid "Uma xícara pequena. Uma mão de homem. Uma voz calma, perto demais:"
 msgstr "小さなカップ。男の手。落ち着いた声が、近すぎるところで："
 
-#: scripts/ui/menus.gd:249
+#: scripts/ui/menus.gd:265
 msgid "— Beba, menina. Amanhã você não vai lembrar de nada."
 msgstr "— お飲み、お嬢ちゃん。明日には何も覚えていないよ。"
 
-#: scripts/ui/menus.gd:250
+#: scripts/ui/menus.gd:266
 msgid "Na gaveta, trinta e um atestados. Todos de 14 de agosto. Todos \"febre\". Todos assinados por Augusto."
 msgstr "引き出しに三十一枚の診断書。すべて8月14日。すべて「熱病」。すべて Augusto の署名。"
 
-#: scripts/ui/menus.gd:251
+#: scripts/ui/menus.gd:267
 msgid "Embaixo da ordem do coronel, a letra de Augusto: \"Esquecer basta.\""
 msgstr "大佐の命令の下に、Augustoの字：「忘れれば十分だ」"
 
-#: scripts/ui/menus.gd:252
+#: scripts/ui/menus.gd:268
 msgid "No corredor, alguém pedala uma máquina de costura no escuro."
 msgstr "廊下で、誰かが暗闇の中でミシンを踏んでいる。"
 
-#: scripts/ui/menus.gd:253
+#: scripts/ui/menus.gd:269
 msgid "Fim do Capítulo 2"
 msgstr "第2章 完"
 
-#: scripts/ui/menus.gd:254
+#: scripts/ui/menus.gd:270
 msgid "Seguir para o quarto de costura"
 msgstr "裁縫部屋へ向かう"
 
-#: scripts/ui/menus.gd:258
+#: scripts/ui/menus.gd:274
 msgid "Debaixo da mesa, a menina aperta as duas mãos contra a boca. Em cima, a máquina começa a correr — alto, mais alto, para cobrir o choro."
 msgstr "テーブルの下で、女の子は両手で口を強く押さえている。上で、ミシンが動きだす——大きく、もっと大きく、泣き声を消すために。"
 
-#: scripts/ui/menus.gd:259
+#: scripts/ui/menus.gd:275
 msgid "Passos no corredor. A voz de Augusto: — Onde está a filha do Vaz?"
 msgstr "廊下に足音。Augusto の声：— Vaz の娘はどこだ？"
 
-#: scripts/ui/menus.gd:260
+#: scripts/ui/menus.gd:276
 msgid "Celeste não responde. Celeste nunca mais respondeu."
 msgstr "Celeste は答えない。Celeste は二度と答えなかった。"
 
-#: scripts/ui/menus.gd:261
+#: scripts/ui/menus.gd:277
 msgid "De madrugada, uma mão me tira debaixo da mesa e me põe num trem. Na plataforma, um bem-te-vi canta."
 msgstr "夜明け前、誰かの手が私をテーブルの下から連れ出し、汽車に乗せる。ホームで、bem-te-vi が鳴いている。"
 
-#: scripts/ui/menus.gd:262
+#: scripts/ui/menus.gd:278
 msgid "O vestidinho do baú é do meu tamanho de então. Na gola, em linha amarela: L. V."
 msgstr "トランクの小さなドレスは、あのころの私の大きさ。襟に黄色い糸で：L. V."
 
-#: scripts/ui/menus.gd:263
+#: scripts/ui/menus.gd:279
 msgid "A menina sou eu."
 msgstr "あの女の子は、私だ。"
 
-#: scripts/ui/menus.gd:264
+#: scripts/ui/menus.gd:280
 msgid "Fim do Capítulo 3"
 msgstr "第3章 完"
 
-#: scripts/ui/menus.gd:265
+#: scripts/ui/menus.gd:281
 msgid "Seguir para a capela"
 msgstr "礼拝堂へ向かう"
 
-#: scripts/ui/menus.gd:269
+#: scripts/ui/menus.gd:285
 msgid "A cruz de duas travessas range e gira. A carta pesa mais do que o papel."
 msgstr "二本の横木の十字架がきしんで回る。手紙は紙よりも重い。"
 
-#: scripts/ui/menus.gd:270
+#: scripts/ui/menus.gd:286
 msgid "\"Bento, abrir só depois da minha morte.\" A dinamite foi ordem dele. Ele sabia que os homens estavam lá dentro."
 msgstr "「Bento へ、私の死後にのみ開けること」。ダイナマイトは彼の命令だった。男たちが中にいると知っていた。"
 
-#: scripts/ui/menus.gd:271
+#: scripts/ui/menus.gd:287
 msgid "No pé da página, a letra do padre: \"Que alguém de fora veja.\""
 msgstr "ページの下に司祭の筆跡：「外の誰かが見てくれますように」"
 
-#: scripts/ui/menus.gd:272
+#: scripts/ui/menus.gd:288
 msgid "Eu sou de fora. E sou daqui: afilhada dos dois que guardaram o segredo."
 msgstr "私は外の者だ。そして、ここの者でもある。秘密を守った二人の代子だ。"
 
-#: scripts/ui/menus.gd:273
+#: scripts/ui/menus.gd:289
 msgid "Do nicho vem um vento frio, com cheiro de terra molhada. A mina passa por baixo desta casa."
 msgstr "くぼみから湿った土の匂いの冷たい風。鉱山はこの屋敷の下を通っている。"
 
-#: scripts/ui/menus.gd:274
+#: scripts/ui/menus.gd:290
 msgid "Lá no alto, o sino grande ainda vibra pelos 31."
 msgstr "高みで、大きな鐘がまだ31人のために震えている。"
 
-#: scripts/ui/menus.gd:275
+#: scripts/ui/menus.gd:291
 msgid "Fim do Capítulo 4"
 msgstr "第4章 完"
 
-#: scripts/ui/menus.gd:276
+#: scripts/ui/menus.gd:292
 msgid "Seguir para a mina"
 msgstr "鉱山へ向かう"
 
-#: scripts/ui/menus.gd:280
+#: scripts/ui/menus.gd:296
 msgid "Atrás do vagonete, uma menina de sete anos aperta uma boneca de madeira."
 msgstr "トロッコの陰で、七歳の女の子が木の人形を握りしめている。"
 
-#: scripts/ui/menus.gd:281
+#: scripts/ui/menus.gd:297
 msgid "Um homem de chapéu, de costas, risca o fósforo. Ao lado dele, o coronel olha o relógio: três horas."
 msgstr "帽子の男が背を向けてマッチを擦る。その横で大佐が時計を見る。三時。"
 
-#: scripts/ui/menus.gd:282
+#: scripts/ui/menus.gd:298
 msgid "Meu pai passa correndo, sem casaco, para dentro da galeria, gritando os nomes."
 msgstr "父が上着も着ずに駆け抜け、坑道の中へ、名前を叫びながら入っていく。"
 
-#: scripts/ui/menus.gd:283
+#: scripts/ui/menus.gd:299
 msgid "No arco da mina, um bem-te-vi canta. O coronel se vira para o vagonete. Ele me viu."
 msgstr "坑口のアーチで、bem-te-viが鳴く。大佐がトロッコのほうへ振り向く。彼は私を見た。"
 
-#: scripts/ui/menus.gd:284
+#: scripts/ui/menus.gd:300
 msgid "Às 3h17, a terra fecha a boca da galeria nova."
 msgstr "3時17分、土が新しい坑道の口をふさぐ。"
 
-#: scripts/ui/menus.gd:285
+#: scripts/ui/menus.gd:301
 msgid "O atestado em branco da botica tinha o meu tamanho."
 msgstr "薬局の白紙の証明書は、私の大きさだった。"
 
-#: scripts/ui/menus.gd:286
+#: scripts/ui/menus.gd:302
 msgid "Eu vi. O bem-te-vi viu. E agora eu lembro."
 msgstr "私は見た。bem-te-viも見た。そして今、私は思い出す。"
 
-#: scripts/ui/menus.gd:287
+#: scripts/ui/menus.gd:303
 msgid "Fim do Capítulo 5"
 msgstr "第5章 完"
 
-#: scripts/ui/menus.gd:291
+#: scripts/ui/menus.gd:307
 msgid "O bem-te-vi canta no alto da torre. Atrás de mim, Celeste, de luto, com um carretel de linha amarela na mão."
 msgstr "櫓のてっぺんで Bem-te-vi が鳴く。後ろには喪服の Celeste。手に黄色い糸の糸巻きを持っている。"
 
-#: scripts/ui/menus.gd:292
+#: scripts/ui/menus.gd:308
 msgid "— Lu. — A voz dela falha, como uma porta que ninguém abre há vinte e cinco anos."
 msgstr "——Lu。——声がかすれる。二十五年、誰も開けなかった扉のように。"
 
-#: scripts/ui/menus.gd:293
+#: scripts/ui/menus.gd:309
 msgid "Eu não sabia que lembrava do cheiro dela. Lembro."
 msgstr "彼女のにおいを覚えているとは思わなかった。覚えている。"
 
-#: scripts/ui/menus.gd:294
+#: scripts/ui/menus.gd:310
 msgid "O relatório vai para o Rio no trem das 5h10. A Companhia vai cobrar o que pagou, e a família de cada um dos 31 vai saber a causa certa."
 msgstr "報告書は5時10分の汽車でリオへ行く。会社は払ったものを取り戻し、31人それぞれの家族が本当の死因を知ることになる。"
 
-#: scripts/ui/menus.gd:295
+#: scripts/ui/menus.gd:311
 msgid "No casarão, um por um, os relógios voltam a andar."
 msgstr "屋敷では、ひとつ、またひとつと、時計がふたたび動き出す。"
 
-#: scripts/ui/menus.gd:296
+#: scripts/ui/menus.gd:312
 msgid "O pássaro viu tudo. Agora, todo mundo vai ver."
 msgstr "鳥はすべてを見ていた。これからは、みんなが見ることになる。"
 
-#: scripts/ui/menus.gd:299
+#: scripts/ui/menus.gd:315
 msgid "Celeste me entrega o manto dos nomes, dobrado. Os 31 estão comigo: eu achei cada um."
 msgstr "Celeste が、たたんだ名前のマントを手渡してくれる。31人は私とともにいる。一人残らず、私が見つけた。"
 
-#: scripts/ui/menus.gd:300
+#: scripts/ui/menus.gd:316
 msgid "Fim"
 msgstr "終"
 
@@ -5631,6 +5667,10 @@ msgstr "時"
 msgid "Minutos"
 msgstr "分"
 
+#: scripts/ui/panels/closing_video.gd:45 scripts/ui/panels/intro_panel.gd:79
+msgid "Pular"
+msgstr "スキップ"
+
 #: scripts/ui/panels/darkroom_panel.gd:16
 msgid "Retire a chapa quando o marcador estiver na faixa clara."
 msgstr "目印が明るい帯に来たら乾板を取り出そう。"
@@ -5663,6 +5703,18 @@ msgstr "早すぎた。乾板はまだほとんど白い。"
 msgid "Tarde demais. A chapa escureceu."
 msgstr "遅すぎた。乾板が黒くなった。"
 
+#: scripts/ui/panels/games_panel.gd:20 scripts/ui/panels/title_screen.gd:106
+msgid "Mais jogos"
+msgstr "その他のゲーム"
+
+#: scripts/ui/panels/games_panel.gd:23
+msgid "Outros jogos feitos pela Bentevi Apps."
+msgstr "Bentevi Apps が作ったほかのゲームです。"
+
+#: scripts/ui/panels/games_panel.gd:74
+msgid "Ver na Google Play"
+msgstr "Google Play で見る"
+
 #: scripts/ui/panels/grade_panel.gd:48
 msgid "A grade sobre a página"
 msgstr "ページに重ねた格子"
@@ -5694,10 +5746,6 @@ msgstr "その二十五年前、1899年8月14日、鉱山が崩れた。三十�
 #: scripts/ui/panels/intro_panel.gd:18
 msgid "Lúcia Vaz, perita de uma seguradora do Rio, vem avaliar a apólice do coronel. Na mala, uma câmera de fole."
 msgstr "リオの保険会社の査定人 Lúcia Vaz が、大佐の保険を査定しにやって来る。鞄の中には、蛇腹カメラがひとつ。"
-
-#: scripts/ui/panels/intro_panel.gd:79
-msgid "Pular"
-msgstr "スキップ"
 
 #: scripts/ui/panels/item_panel.gd:56 scripts/ui/panels/item_panel.gd:165
 msgid "Virar"
@@ -5839,19 +5887,19 @@ msgstr "全部上げる"
 msgid "Abrir a gaveta"
 msgstr "引き出しを開ける"
 
-#: scripts/ui/panels/title_screen.gd:16
+#: scripts/ui/panels/title_screen.gd:17
 msgid "Continuar · %s"
 msgstr "続ける · %s"
 
-#: scripts/ui/panels/title_screen.gd:54
+#: scripts/ui/panels/title_screen.gd:55
 msgid "O pássaro viu tudo"
 msgstr "鳥はすべてを見ていた"
 
-#: scripts/ui/panels/title_screen.gd:65
+#: scripts/ui/panels/title_screen.gd:66
 msgid "Novo jogo"
 msgstr "はじめから"
 
-#: scripts/ui/panels/title_screen.gd:67
+#: scripts/ui/panels/title_screen.gd:68
 msgid "Sair"
 msgstr "終了"
 

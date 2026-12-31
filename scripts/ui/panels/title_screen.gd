@@ -5,6 +5,7 @@ signal chosen(id: String)
 
 const ThemeFactory := preload("res://scripts/ui/theme_factory.gd")
 const Art := preload("res://scripts/ui/art.gd")
+const Content := preload("res://scripts/game/content.gd")
 
 var can_continue := false
 var continue_label := "Continuar"
@@ -78,3 +79,33 @@ func _ready() -> void:
 	footer.add_theme_color_override("font_color", ThemeFactory.INK_QUIET)
 	footer.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	v.add_child(footer)
+	add_child(_more_games())
+
+
+## Botão "Mais jogos", embaixo à esquerda: a coluna do menu já ocupa a altura toda.
+func _more_games() -> Button:
+	var b := ThemeFactory.button("", Vector2(0, 0))
+	b.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_LEFT)
+	b.grow_vertical = Control.GROW_DIRECTION_BEGIN
+	b.position += Vector2(70, -40)
+	b.pressed.connect(chosen.emit.bind("games"))
+	var row := HBoxContainer.new()
+	row.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	row.set_anchors_preset(Control.PRESET_FULL_RECT)
+	row.alignment = BoxContainer.ALIGNMENT_CENTER
+	row.add_theme_constant_override("separation", 12)
+	b.add_child(row)
+	for game in Content.OTHER_GAMES.slice(0, 5):
+		var icon := TextureRect.new()
+		icon.texture = load("res://assets/art/jogos/%s.png" % game["id"])
+		icon.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		icon.custom_minimum_size = Vector2(60, 60)
+		icon.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		icon.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		row.add_child(icon)
+	var text := ThemeFactory.title("Mais jogos", 34)
+	text.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	row.add_child(text)
+	row.minimum_size_changed.connect(func(): b.custom_minimum_size.x = row.get_combined_minimum_size().x + 56)
+	b.custom_minimum_size.x = row.get_combined_minimum_size().x + 56
+	return b
