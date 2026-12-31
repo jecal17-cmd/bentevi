@@ -37,7 +37,7 @@ def end_card(l, w, h):
 <div class="center" style="top:{int((560 if vert else 150)*S)}px;padding:0 {int(80*k)}px">
 <div class="logo" style="font-size:{int(124*S)}px">Bentevi</div>
 <div class="tag" style="font-size:{int(G.CJK_SCALE[l]*50*k)}px">{T['tag'][l]}</div>
-<div style="margin-top:{int(60*k)}px"><span class="breve" style="font-size:{int(G.CJK_SCALE[l]*38*k)}px;white-space:nowrap">{T['kicker'][l]}</span></div>
+<div style="margin-top:{int(60*k)}px"><span class="breve" style="font-size:{int(G.CJK_SCALE[l]*(30 if vert else 38)*k)}px;white-space:nowrap">{T['kicker'][l]}</span></div>
 <div style="font-size:{int(G.CJK_SCALE[l]*70*k)}px;font-weight:600;line-height:1.18;margin:{int(36*k)}px 0 {int(20*k)}px">{T['title'][l]}</div>
 <div style="font-size:{int(G.CJK_SCALE[l]*34*k)}px;color:#d8c9a8">{T['sub'][l]}</div>
 <div class="y" style="font-size:{int(G.CJK_SCALE[l]*40*k)}px;margin-top:{int(30*k)}px">{cta}</div></div>
@@ -46,6 +46,18 @@ def end_card(l, w, h):
 def bg_body(img, pos, l, w, h):
     if img == "FIM":
         return end_card(l, w, h)
+    if h > w:
+        # Vertical: a arte do jogo é 16:9; cortar para 9:16 jogava fora dois terços da cena.
+        # Ela aparece inteira, como uma fotografia, sobre um fundo desfocado da mesma imagem.
+        W, H = int(w * S), int(h * S)
+        ih = int(W * 9 / 16)
+        top = int(H * 0.42 - ih / 2)
+        return f"""<div class="bg" style="background-image:url({ART}/{img});filter:blur(28px) brightness(.35);transform:scale(1.1)"></div>
+<div class="vig"></div>
+<div style="position:absolute;left:0;top:{top}px;width:{W}px;height:{ih}px;background:url({ART}/{img}) center/cover;
+ box-shadow:0 0 0 3px rgba(239,228,204,.18),0 30px 80px rgba(0,0,0,.85)"></div>
+<div class="center" style="top:{int(H*0.10)}px"><div class="logo" style="font-size:{int(70*S)}px">Bentevi</div></div>
+<div class="grain"></div>"""
     return f"""<div class="bg" style="background-image:url({ART}/{img});background-position:{pos}"></div>
 <div class="vig"></div><div class="fade-bot" style="height:34%"></div><div class="fade-top" style="height:18%"></div><div class="grain"></div>"""
 
@@ -74,6 +86,8 @@ def video(w, h, tmp, out):
     XF = 0.5
     args, filt = ["ffmpeg", "-y", "-loglevel", "error"], []
     for i, (_, _, z, d) in enumerate(SEGS):
+        if h > w:
+            z = 1 + (z - 1) * 0.4   # vertical: zoom curto, para a cena não perder as bordas
         L = d + (XF if i < len(SEGS) - 1 else 0)
         args += ["-loop", "1", "-t", f"{L}", "-framerate", "30", "-i", str(tmp / f"bg{i}.png")]
         filt.append(f"[{i}:v]scale=w='trunc({w}*(1+({z}-1)*t/{L})/2)*2':h='trunc({h}*(1+({z}-1)*t/{L})/2)*2':eval=frame:flags=bicubic,"
